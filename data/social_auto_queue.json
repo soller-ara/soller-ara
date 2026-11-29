@@ -1,45 +1,6 @@
 {
   "version": 1,
   "enabled": true,
-  "generated_at": "2026-11-29T17:45:40.282322+00:00",
-  "entries": [
-    {
-      "post_id": "6558848da89916998641",
-      "title": "La participació es dispara a Sóller: 13 punts més que el 2023 a dues hores del tancament de les urnes",
-      "summary": "",
-      "source": "Setmanari Sóller",
-      "source_id": "setmanari-soller",
-      "source_type": "media",
-      "category": "alerts",
-      "language": "ca",
-      "published_at": "2026-11-29T18:24:00+01:00",
-      "original_url": "https://www.elsoller.cat/soller/local/2026/11/29/354879/participacio-dispara-soller-punts-mes-2023-dues-hores-del-tancament-les-urnes.html",
-      "content_policy": "headline_date_link_only",
-      "rights_status": "permission_pending",
-      "platforms": [
-        "facebook",
-        "instagram"
-      ],
-      "image_url": "https://soller-ara.github.io/soller-ara/assets/generated/social/6558848da89916998641.jpg"
-    },
-    {
-      "post_id": "e28489dac81071838b03",
-      "title": "La participació a les 18 hores, tretze punts per damunt la de 2023",
-      "summary": "",
-      "source": "Sa Veu de Sóller",
-      "source_id": "sa-veu-soller",
-      "source_type": "media",
-      "category": "news",
-      "language": "ca",
-      "published_at": "2026-11-29T17:18:56+00:00",
-      "original_url": "https://saveu.cat/noticies/la-participacio-a-les-18-hores-tretze-punts-per-damunt-la-de-2023/",
-      "content_policy": "headline_date_link_only",
-      "rights_status": "permission_pending",
-      "platforms": [
-        "facebook",
-        "instagram"
-      ],
-      "image_url": "https://soller-ara.github.io/soller-ara/assets/generated/social/e28489dac81071838b03.jpg"
-    }
-  ]
+  "generated_at": null,
+  "entries": []
 }
