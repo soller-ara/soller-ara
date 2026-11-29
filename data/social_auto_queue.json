@@ -1,6 +1,26 @@
 {
   "version": 1,
   "enabled": true,
-  "generated_at": null,
-  "entries": []
+  "generated_at": "2026-11-29T08:06:40.122081+00:00",
+  "entries": [
+    {
+      "post_id": "36e180c0521de1e0127b",
+      "title": "Les compravendes d’habitatges a Sóller assoleixen el millor semestre dels darrers quatre anys",
+      "summary": "",
+      "source": "Sa Veu de Sóller",
+      "source_id": "sa-veu-soller",
+      "source_type": "media",
+      "category": "services",
+      "language": "ca",
+      "published_at": "2026-11-29T08:00:00+00:00",
+      "original_url": "https://saveu.cat/noticies/les-compravendes-dhabitatges-a-soller-assoleixen-el-millor-semestre-dels-darrers-quatre-anys/",
+      "content_policy": "headline_date_link_only",
+      "rights_status": "permission_pending",
+      "platforms": [
+        "facebook",
+        "instagram"
+      ],
+      "image_url": "https://soller-ara.github.io/soller-ara/assets/generated/social/36e180c0521de1e0127b.jpg"
+    }
+  ]
 }
