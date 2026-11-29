@@ -1,6 +1,26 @@
 {
   "version": 1,
   "enabled": true,
-  "generated_at": null,
-  "entries": []
+  "generated_at": "2026-11-29T17:07:22.830002+00:00",
+  "entries": [
+    {
+      "post_id": "7249c5f805175dccb376",
+      "title": "El Parlament se posicionará el martes sobre el rescate del túnel de Sóller y el PSIB pedirá ayudas contra la inflación",
+      "summary": "",
+      "source": "Europa Press Illes Balears · Sóller",
+      "source_id": "europa-press-balears-soller",
+      "source_type": "media",
+      "category": "news",
+      "language": "es",
+      "published_at": "2026-11-29T13:59:52+00:00",
+      "original_url": "https://www.europapress.es/illes-balears/noticia-parlament-posicionara-martes-rescate-tunel-soller-psib-pedira-ayudas-contra-inflacion-20261129145952.html",
+      "content_policy": "headline_date_link_only",
+      "rights_status": "link_only_no_media_license",
+      "platforms": [
+        "facebook",
+        "instagram"
+      ],
+      "image_url": "https://soller-ara.github.io/soller-ara/assets/generated/social/7249c5f805175dccb376.jpg"
+    }
+  ]
 }
