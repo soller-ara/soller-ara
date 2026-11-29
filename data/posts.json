@@ -683,7 +683,7 @@
     }
   ],
   "social_integration_status": [],
-  "post_count": 396,
+  "post_count": 395,
   "related_pair_count": 0,
   "errors": [
     {
@@ -704,26 +704,6 @@
     }
   ],
   "posts": [
-    {
-      "id": "soller-ara-6cfa52a5a7b9ac25",
-      "category": "sports",
-      "source_id": "soller-ara",
-      "source": "Publicació de xarxa",
-      "source_type": "own",
-      "language": "ca",
-      "locality": "Sóller",
-      "published_at": "2026-11-29T14:52:48.107074+00:00",
-      "show_in_now": true,
-      "content_type": "social_link",
-      "title": "",
-      "summary": "",
-      "url": "https://soller-ara.github.io/soller-ara/noticies/soller-ara-6cfa52a5a7b9ac25.html",
-      "content_policy": "manual_link_reference",
-      "rights_status": "no_reuse_reference_only",
-      "image_allowed": false,
-      "original_url": "https://www.instagram.com/cfportdesoller?hvrq=MW10YnFobWlreHB6bA==",
-      "related_sources": []
-    },
     {
       "id": "7249c5f805175dccb376",
       "category": "news",
@@ -9006,5 +8986,5 @@
     }
   ],
   "sources_checked_at": "2026-11-29T17:07:22.704335+00:00",
-  "fetched_at": "2026-11-29T17:07:22.704335+00:00"
+  "fetched_at": "2026-11-29T17:34:10.001943+00:00"
 }
