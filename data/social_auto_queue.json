@@ -1,26 +1,6 @@
 {
   "version": 1,
   "enabled": true,
-  "generated_at": "2026-11-29T09:34:44.984212+00:00",
-  "entries": [
-    {
-      "post_id": "396b4e32510cdc101cfe",
-      "title": "Arranca la jornada electoral amb totes les meses constituïdes",
-      "summary": "",
-      "source": "Setmanari Sóller",
-      "source_id": "setmanari-soller",
-      "source_type": "media",
-      "category": "agenda",
-      "language": "ca",
-      "published_at": "2026-11-29T09:51:48+01:00",
-      "original_url": "https://www.elsoller.cat/soller/local/2026/11/29/354875/arranca-jornada-electoral-amb-totes-les-meses-constituides.html",
-      "content_policy": "headline_date_link_only",
-      "rights_status": "permission_pending",
-      "platforms": [
-        "facebook",
-        "instagram"
-      ],
-      "image_url": "https://soller-ara.github.io/soller-ara/assets/generated/social/396b4e32510cdc101cfe.jpg"
-    }
-  ]
+  "generated_at": null,
+  "entries": []
 }
