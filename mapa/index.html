@@ -22,11 +22,12 @@
   <section class="map-frame" aria-labelledby="map-title"><div id="map"></div></section>
   <header class="map-top">
     <a href="../" class="brand" aria-label="Sóller Ara"><span class="logo">SA</span><span>Sóller Ara</span></a>
-    <h1 id="map-title" data-t="title">Mapa de mobilitat</h1>
+    <h1 id="map-title" class="sr" data-t="title">Mapa de mobilitat</h1>
     <label class="language"><span class="sr" data-t="language">Idioma</span><span aria-hidden="true">◎</span><select id="lang"><option value="ca">Català</option><option value="es">Español</option><option value="en">English</option><option value="de">Deutsch</option><option value="fr">Français</option></select></label>
   </header>
   <aside class="map-tools">
     <div class="tool-card search-card">
+      <svg class="search-icon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.3"/><path d="m15.2 15.2 4.4 4.4"/></svg>
       <label for="query" class="sr" data-t="search">Cerca un carrer</label>
       <input id="query" type="search" autocomplete="off" placeholder="Carrer, plaça…" aria-controls="suggestions">
       <ul id="suggestions" class="suggestions" hidden></ul>

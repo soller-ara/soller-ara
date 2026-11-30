@@ -74,6 +74,27 @@ def normalize(text):
 def street_key(text):
     return re.sub(r"^(carrer|calle|c|avinguda|av|placa|pl)\s+(?:(?:de la|de l|d|de|des|del)\s+)?", '', normalize(text))
 
+# Verified naming variants of the same street in the police and OSM lists.
+STREET_ALIASES = {
+    'cami de can vives': 'cami de ca n vives',
+    'cami des cingle': 'cami dels cingles',
+    'espanya aparcament de motos': 'espanya',
+    'juli ramis': 'pintor juli ramis',
+    'joan marques arbona': 'joan marques i arbona',
+    'victoria 11 de maig': 'victoria de l 11 de maig',
+    'es traves': 'passeig es traves',
+    'rentadores': 'ses rentadores',
+}
+
+def match_street(text):
+    # Portals in the street field do not participate in street-name matching.
+    text = re.sub(r'[, ]+\s*\d+[a-z]?(?:\s*-\s*\d+[a-z]?)?\.?$', '', text.strip(), flags=re.I)
+    key = street_key(text)
+    return STREET_ALIASES.get(key, key)
+
+def approximate_street(key, centres):
+    return geom([centres[key][1]]) if key in centres else None
+
 def day(text):
     for fmt in ('%Y-%m-%d', '%d/%m/%Y', '%d/%m/%y'):
         try:
@@ -88,6 +109,14 @@ def clock(d, hours, minutes=0):
 def timing(start, hours, duration):
     first = day(start)
     h, length = hours.lower(), normalize(duration)
+    span = re.fullmatch(r'(\d{1,2})(?:[:.,](\d{2}))?\s+del\s+(\d{1,2})\s+a\s+(\d{1,2})(?:[:.,](\d{2}))?\s+del\s+(\d{1,2})', h)
+    if span:
+        a,b,from_day,c,e,to_day = (int(x or 0) for x in span.groups())
+        finish = first.replace(day=to_day)
+        begin, end = clock(first,a,b), clock(finish,c,e)
+        if from_day != first.day or max(a,c)>23 or max(b,e)>59 or not begin < end:
+            raise ValueError('horari')
+        return [[begin.isoformat(timespec='minutes'),end.isoformat(timespec='minutes')]]
     daily = re.fullmatch(r'(?:de\s*)?(\d{1,2})(?:[:.,](\d{2}))?\s*h?\s*(?:a|[-–])\s*(\d{1,2})(?:[:.,](\d{2}))?\s*(?:h|hores|horas)?', h)
     opened = re.fullmatch(r'(\d{1,2})[:.,](\d{2})', h)
     hourly = re.fullmatch(r'(\d{1,2})\s*(?:hores?|horas?)', length)
@@ -108,8 +137,17 @@ def timing(start, hours, duration):
     explicit = re.fullmatch(r'(?:fins(?: a)?(?: dia)?\s+)?(\d{1,2}/\d{1,2}/\d{2,4})', duration.lower())
     days = re.fullmatch(r'(\d+)\s*(?:dia|dies|dias)', length)
     months = re.fullmatch(r'(\d+)\s*(?:mes|mesos|meses)', length)
+    named = re.fullmatch(r"fins(?: a)?(?: dia)?(?: l)? (\d{1,2})(?: de)? ([a-z]+)",length)
+    month_names = 'gener febrer marc abril maig juny juliol agost setembre octubre novembre desembre'.split()
     if explicit:
         last = day(explicit[1])
+    elif named and named[2] in month_names:
+        month = month_names.index(named[2])+1
+        last = date(first.year + (month<first.month),month,int(named[1]))
+    elif length in ('1 demati','1 mati','1 matinal','1 tarde','1 horabaixa'):
+        if lo == 0 and hi == 1440:
+            raise ValueError('horari')
+        last = first
     elif days:
         last = first + timedelta(days=int(days[1])-1)
     elif months:
@@ -154,7 +192,7 @@ def route(graph, first, last):
     raise ValueError('tram sense connexió')
 
 def locate(street, a, b, streets, addresses):
-    key = street_key(street)
+    key = match_street(street)
     graph = streets.get(key, {})
     if not graph:
         raise ValueError('carrer sense coincidència')
@@ -195,7 +233,7 @@ def load(name):
 def save(name, obj):
     (ROOT/name).write_text(json.dumps(obj, ensure_ascii=False, separators=(',', ':'))+'\n')
 
-def convert(raw, catalogue, overrides, now):
+def convert(raw, catalogue, overrides, now, centres=None):
     parser = Table()
     parser.feed(raw)
     parser.close()
@@ -203,6 +241,7 @@ def convert(raw, catalogue, overrides, now):
     # present in this snapshot, and a complete header-only table clears the map.
     rows = parser.source_rows()
     notices, review, seen = [], [], set()
+    centres = centres or {}
     for street, a, b, icon, note, start, hours, duration in rows:
         # Include observations in the fingerprint so a changed restriction invalidates older corrections.
         fields = [street,a,b,icon,note,start,hours,duration]
@@ -214,6 +253,9 @@ def convert(raw, catalogue, overrides, now):
         if override.get('hidden'):
             continue
         record = dict(id=key, street=street, from_=a, to=b, date=start, hours=hours, duration=duration)
+        for field in ('title','description'):
+            if override.get(field):
+                record[field] = override[field]
         errors = []
         intervals = []
         try:
@@ -236,15 +278,86 @@ def convert(raw, catalogue, overrides, now):
                 raise ValueError('tipus de correcció')
         except ValueError as err:
             errors.append('Tipus: '+str(err))
+        coords = None
+        approximate = False
         try:
             coords = geom(override['geometry']) if 'geometry' in override else locate(street,a,b,catalogue['nodes'],catalogue['addresses'])
         except ValueError as err:
+            if 'geometry' not in override:
+                coords = approximate_street(match_street(street),centres)
+                approximate = coords is not None
             errors.append('Ubicació: '+str(err))
         if errors:
-            review.append(dict(record, errors=errors))
-        else:
-            notices.append(dict(record, types=tags, geometry=coords, intervals=intervals))
+            review.append(dict(record, errors=errors, publishedApproximately=approximate and len(errors)==1))
+        if coords and (not errors or approximate and len(errors)==1):
+            match = centres.get(match_street(street))
+            notices.append(dict(record, types=tags, geometry=coords, intervals=intervals, approximate=approximate, matchedStreet=match[0] if match else street))
     return notices, review
+
+def correction_time(value):
+    result = datetime.fromisoformat(value)
+    if not result.tzinfo:
+        local = result.replace(tzinfo=TZ)
+        other = local.replace(fold=1)
+        if local.utcoffset() != other.utcoffset():
+            raise ValueError('Hora de canvi d’hora: afegeix el fus explícit, +01:00 o +02:00')
+        result = local
+    return result
+
+def apply_manual_correction(raw, overrides, env):
+    action = env.get('MOBILITY_ACTION', '')
+    if action in ('', 'actualizar'):
+        return False
+    key = env.get('MOBILITY_ID', '').strip()
+    if not re.fullmatch(r'[a-f0-9]{16}', key):
+        raise ValueError('ID d’avís incorrecte')
+    parser = Table()
+    parser.feed(raw)
+    parser.close()
+    ids = {hashlib.sha256(json.dumps(row,ensure_ascii=False).encode()).hexdigest()[:16]
+           for row in parser.source_rows()}
+    if key not in ids and action != 'restaurar':
+        raise ValueError('L’avís ja no consta a la font oficial')
+    if action == 'restaurar':
+        return overrides.pop(key, None) is not None
+    entry = dict(overrides.get(key, {}))
+    if action == 'ocultar':
+        entry['hidden'] = True
+    elif action == 'editar':
+        entry.pop('hidden', None)
+        geometry = env.get('MOBILITY_GEOMETRY', '').strip()
+        coordinates = [p.strip() for p in geometry.split(';')] if geometry else []
+        if coordinates:
+            points = [[float(n.strip()) for n in point.split(',')] for point in coordinates]
+            entry['geometry'] = geom(points)
+        kinds = env.get('MOBILITY_TYPE', '').strip()
+        if kinds:
+            types = [k.strip() for k in kinds.split(',')]
+            if not set(types) <= {'closure','parking','works','occupation','other'}:
+                raise ValueError('Tipus incorrecte')
+            entry['types'] = sorted(set(types),key=types.index)
+        for field,limit in [('title',100),('description',450)]:
+            value = env.get('MOBILITY_'+field.upper(), '').strip()
+            if value == '-':
+                entry.pop(field, None)
+            elif value:
+                if len(value) > limit or any(ord(c)<32 for c in value):
+                    raise ValueError('Text massa llarg o no vàlid')
+                entry[field] = value
+        start,end = (env.get('MOBILITY_'+f,'').strip() for f in ('START','END'))
+        if start or end:
+            if not start or not end:
+                raise ValueError('Cal indicar inici i fi')
+            a,b = correction_time(start),correction_time(end)
+            if a >= b:
+                raise ValueError('La fi ha de ser posterior a l’inici')
+            entry.update(start=a.isoformat(),end=b.isoformat())
+        if not entry and key not in overrides:
+            raise ValueError('No s’ha indicat cap canvi')
+    else:
+        raise ValueError('Operació desconeguda')
+    overrides[key] = entry
+    return True
 
 def main():
     if len(sys.argv) > 1:
@@ -260,9 +373,15 @@ def main():
     except UnicodeDecodeError:
         html = binary.decode('cp1252')
     now = datetime.now(timezone.utc)
-    items, pending = convert(html,load('streets.json'),load('corrections.json'),now)
+    overrides = load('corrections.json')
+    changed = apply_manual_correction(html,overrides,os.environ)
+    catalog = load('streets.json')
+    centres = {street_key(name): (name,point) for name,point in load('street-index.json')}
+    items, pending = convert(html,catalog,overrides,now,centres)
     save('notices.json',dict(checkedAt=now.isoformat(timespec='seconds'),items=items,pending=len(pending)))
     save('review.json',pending)
+    if changed:
+        save('corrections.json',overrides)
     print(f'{len(items)} avisos publicables · {len(pending)} pendents de revisar')
     if summary_path := os.environ.get('GITHUB_STEP_SUMMARY'):
         with open(summary_path,'a') as summary:

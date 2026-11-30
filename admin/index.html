@@ -54,6 +54,7 @@
         <button class="nav-button" data-view="social-links" type="button">Enlaces de redes</button>
         <button class="nav-button" data-view="social-watch" type="button">Cuentas que sigo</button>
         <button class="nav-button" data-view="web-search" type="button">Buscar en la web</button>
+        <button class="nav-button" data-view="mobility" type="button">Mapa de movilidad</button>
         <button class="nav-button" data-view="moderation" type="button">Moderación</button>
       </nav>
 
@@ -67,6 +68,19 @@
         <div class="panel-grid">
           <article class="panel-card"><h3>Fuentes</h3><div id="sourceStatus"></div></article>
           <article class="panel-card"><h3>Redes sociales</h3><div id="socialStatus"></div></article>
+        </div>
+      </section>
+
+      <section id="mobility" class="module">
+        <div class="module-heading"><div><p class="eyebrow">Mobilitat</p><h2>Editar avisos del mapa</h2></div></div>
+        <div class="panel-card">
+          <p>Localiza el aviso y copia su <strong>ID</strong>. En «Editar una señal», pulsa <strong>Run workflow</strong>, elige <strong>editar</strong>, pega el ID y completa solo los campos que quieras cambiar. Puedes corregir coordenadas, título, texto, tipo y vigencia. Los cambios de vigencia indican un intervalo continuo.</p>
+          <div class="header-actions">
+            <a class="button-secondary" href="https://github.com/soller-ara/soller-ara/blob/main/mapa/notices.json" target="_blank" rel="noopener">Avisos publicados</a>
+            <a class="button-secondary" href="https://github.com/soller-ara/soller-ara/blob/main/mapa/review.json" target="_blank" rel="noopener">Avisos por revisar</a>
+            <a class="button-secondary" href="https://github.com/soller-ara/soller-ara/actions/workflows/update-mobility.yml" target="_blank" rel="noopener">Editar una señal</a>
+          </div>
+          <p class="hint">La edición se guarda con la cuenta propietaria de GitHub. El mapa incorpora el cambio después de la ejecución.</p>
         </div>
       </section>
 

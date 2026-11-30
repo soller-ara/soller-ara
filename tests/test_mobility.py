@@ -1,0 +1,63 @@
+import html
+import sys
+import unittest
+from datetime import datetime, timezone
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
+from update_mobility import HEAD, apply_manual_correction, convert, timing
+
+def sheet(*rows):
+    return '<table>'+''.join('<tr>'+''.join('<td>'+html.escape(c)+'</td>' for c in row)+'</tr>' for row in (HEAD,*rows))+'</table>'
+
+class MobilityTests(unittest.TestCase):
+    def setUp(self):
+        self.row = ('Carrer Gregal','7','7','RESERVA_ESTACIONAMENT.png','','2026-11-30','Tot el dia','Fins dia 09/12/2026')
+        self.centres = {'gregal': ('Carrer Gregal',[39.76,2.71])}
+        self.catalogue = {'nodes':{},'addresses':{}}
+        self.now = datetime(2026,11,30,12,tzinfo=timezone.utc)
+
+    def convert(self, source, overrides=None):
+        return convert(source,self.catalogue,overrides or {},self.now,self.centres)
+
+    def test_approximate_only_for_recognized_street_and_valid_dates(self):
+        items, review = self.convert(sheet(self.row))
+        self.assertEqual(items[0]['geometry'], [[39.76,2.71]])
+        self.assertTrue(items[0]['approximate'])
+        self.assertTrue(review[0]['publishedApproximately'])
+        self.assertFalse(self.convert(sheet(self.row[:-1]+("fi d'obres",)))[0])
+        self.assertFalse(self.convert(sheet(('Carrer Desconegut',)+self.row[1:]))[0])
+
+    def test_manual_update_and_source_cancellation(self):
+        source = sheet(self.row)
+        key = self.convert(source)[0][0]['id']
+        values = dict(MOBILITY_ACTION='editar',MOBILITY_ID=key,MOBILITY_GEOMETRY='39.77,2.71',
+                      MOBILITY_TITLE='Reserva temporal',MOBILITY_DESCRIPTION='Espai per al camió',
+                      MOBILITY_TYPE='parking',MOBILITY_START='2026-11-30T10:00',MOBILITY_END='2026-12-02T10:00')
+        corrections = {}
+        self.assertTrue(apply_manual_correction(source,corrections,values))
+        items, review = self.convert(source,corrections)
+        self.assertEqual(items[0]['title'],'Reserva temporal')
+        self.assertEqual(items[0]['description'],'Espai per al camió')
+        self.assertEqual(items[0]['intervals'][0][1],'2026-12-02T10:00:00+01:00')
+        self.assertFalse(items[0]['approximate'])
+        self.assertFalse(review)
+        self.assertEqual(self.convert(sheet(),corrections),([],[]))
+        with self.assertRaises(ValueError):
+            apply_manual_correction(sheet(),corrections,values)
+
+    def test_invalid_coordinates_leave_existing_correction_intact(self):
+        source = sheet(self.row)
+        key = self.convert(source)[0][0]['id']
+        original = {key: {'title':'Reserva'}}
+        with self.assertRaises(ValueError):
+            apply_manual_correction(source,original,dict(MOBILITY_ACTION='editar',MOBILITY_ID=key,MOBILITY_GEOMETRY='0,0'))
+        self.assertEqual(original,{key:{'title':'Reserva'}})
+
+    def test_time_formats_found_in_source(self):
+        self.assertEqual(timing('2026-11-26','12 del 26 a 12 del 28','48 hores')[0][1],'2026-11-28T12:00+01:00')
+        self.assertEqual(timing('2026-09-28','tot el dia',"fins l’11 de desembre")[0][1],'2026-12-12T00:00+01:00')
+        self.assertEqual(timing('2026-11-27','11H A 12H','1 DEMATÍ')[0][1],'2026-11-27T12:00+01:00')
+
+if __name__ == '__main__':
+    unittest.main()

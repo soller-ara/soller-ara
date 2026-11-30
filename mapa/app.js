@@ -53,7 +53,12 @@ function state(item,now) {
 }
 function details(item, status) {
   const content=make('div');
-  content.append(make('strong',item.street),make('p',item.types.map(t).join(' · ')+' — '+t(status)));
+  content.append(make('strong',item.title||item.street),make('p',item.types.map(t).join(' · ')+' — '+t(status)));
+  if(item.title) content.append(make('p',item.street));
+  if(item.description) content.append(make('p',item.description));
+  if(item.approximate){
+    const precision=make('p',t('approximate'));precision.className='approx-label';content.append(precision);
+  }
   const tramo=[item.from_,item.to].filter(Boolean);
   if(tramo.length) content.append(make('p',t('range')+': '+[...new Set(tramo)].join(' → ')));
   const from=item.intervals[0][0], to=item.intervals.at(-1)[1];
@@ -63,11 +68,12 @@ function details(item, status) {
 }
 function addNotice(item,status) {
   const li=make('li'), button=make('button'), label=make('small',item.types.map(t).join(' · ')+' • '+t(status));
-  button.type='button';button.append(make('span',item.street),label);li.append(button);$('results').append(li);
+  if(item.approximate) label.append(' · '+t('approxShort'));
+  button.type='button';button.append(make('span',item.title||item.street),label);li.append(button);$('results').append(li);
   if (!map) return;
   const [glyph,color]=options[item.types[0]];
   const coords=item.geometry, pos=coords[Math.floor(coords.length/2)];
-  const icon=L.divIcon({className:'notice-icon',html:'<div class="pin" style="--symbol:'+color+'"><span aria-hidden="true">'+glyph+'</span></div>',iconSize:[36,40],iconAnchor:[18,34],popupAnchor:[0,-27]});
+  const icon=L.divIcon({className:'notice-icon'+(item.approximate?' is-approximate':''),html:'<div class="pin" style="--symbol:'+color+'"><span aria-hidden="true">'+glyph+'</span></div>',iconSize:[36,40],iconAnchor:[18,34],popupAnchor:[0,-27]});
   const marker=L.marker(pos,{icon,alt:item.street+' · '+item.types.map(t).join(' · ')}).addTo(pins).bindPopup(()=>details(item,status));
   const arm = layer => layer.on('mouseover',()=>marker.openPopup()).on('click',()=>marker.openPopup());
   arm(marker);
@@ -75,6 +81,7 @@ function addNotice(item,status) {
   marker.getElement()?.addEventListener('focus',()=>marker.openPopup());
   if(coords.length>1) arm(L.polyline(coords,{color,weight:7,opacity:.82,dashArray:status==='upcoming'?'9 8':null}).addTo(pins));
   button.addEventListener('click',()=>{
+    document.querySelector('.notice-card').open=false;
     if(coords.length>1) map.fitBounds(L.latLngBounds(coords),{maxZoom:18,padding:[36,36]});
     else map.setView(pos,18);
     marker.openPopup();
@@ -84,7 +91,7 @@ function render(force=false) {
   const now=Date.now(), period=$('period').value, query=streetKey($('query').value);
   const visible=(dataset?.items||[]).flatMap(item=>{
     const status=state(item,now);
-    if(!status || (period!=='all' && status!==period) || !item.types.some(tag=>matches.has(tag)) || !streetKey(item.street).includes(query)) return [];
+    if(!status || (period!=='all' && status!==period) || !item.types.some(tag=>matches.has(tag)) || !streetKey(item.street).includes(query) && !streetKey(item.matchedStreet||'').includes(query)) return [];
     return [[item,status]];
   }).sort((a,b)=>a[1].localeCompare(b[1])||a[0].street.localeCompare(b[0].street,'ca'));
   const key=JSON.stringify(visible.map(([item,status])=>[item.id,status]));
@@ -99,7 +106,7 @@ function render(force=false) {
   $('updated').textContent=dataset?.checkedAt?t('updated')+' '+format(dataset.checkedAt):'';
   const last=Date.parse(dataset?.checkedAt);
   if(lateCheck(last,now)) $('updated').append(' · '+t('stale'));
-  $('coverage').textContent=dataset?.pending?t('coverage')+' '+dataset.pending:'';
+  $('coverage').textContent=dataset?.pending?t('reviewCount')+' '+dataset.pending:'';
 }
 function renderFilters() {
   $('filters').replaceChildren(...Object.entries(options).map(([key,[glyph,color]])=>{
@@ -118,7 +125,7 @@ function renderLanguage() {
   document.documentElement.lang=lang;
   document.title=t('title')+' · Sóller Ara';
   document.querySelectorAll('[data-t]').forEach(el=>{el.textContent=t(el.dataset.t);});
-  $('query').placeholder=t('placeholder');
+  $('query').placeholder=t('search');
   document.querySelectorAll('[data-a]').forEach(el=>el.title=t(el.dataset.a));
   if (personal) personLayer.eachLayer(l=>{if(l.getTooltip()) l.setTooltipContent(t('locationName'));});
   renderFilters();setMessage(note || (loadError?'loadFail':''));
