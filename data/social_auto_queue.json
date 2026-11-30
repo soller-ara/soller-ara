@@ -1,26 +1,6 @@
 {
   "version": 1,
   "enabled": true,
-  "generated_at": "2026-11-30T08:00:59.409150+00:00",
-  "entries": [
-    {
-      "post_id": "d78c7987322d288442bc",
-      "title": "Una trentena de persones assisteixen a la conferència sobre funga i bolets de les Illes Balears al MUCBO",
-      "summary": "",
-      "source": "MUCBO · Jardí Botànic i Museu de Ciències Naturals",
-      "source_id": "mucbo-noticies",
-      "source_type": "institution",
-      "category": "culture",
-      "language": "ca",
-      "published_at": "2026-11-30T07:38:02+00:00",
-      "original_url": "https://mucbo.org/una-trentena-de-persones-assisteixen-a-la-conferencia-sobre-funga-i-bolets-de-les-illes-balears-al-mucbo/",
-      "content_policy": "headline_date_link_only",
-      "rights_status": "link_only_no_media_license",
-      "platforms": [
-        "facebook",
-        "instagram"
-      ],
-      "image_url": "https://soller-ara.github.io/soller-ara/assets/generated/social/d78c7987322d288442bc.jpg"
-    }
-  ]
+  "generated_at": null,
+  "entries": []
 }
