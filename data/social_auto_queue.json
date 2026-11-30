@@ -1,26 +1,6 @@
 {
   "version": 1,
   "enabled": true,
-  "generated_at": "2026-11-30T13:06:37.668913+00:00",
-  "entries": [
-    {
-      "post_id": "aee40a9bff91f479e1d9",
-      "title": "La màgia de Nadal ja comença a prendre forma a Sóller…",
-      "summary": "dmaimo dl., 30/11/2026 - 13:10 30-Novembre-2026 Dies per retrobar-nos, compartir il·lusions i omplir el poble de música, rialles i moments que es convertiran en records. Ja teniu aquí el programa de Nadal, amb totes les…",
-      "source": "Ajuntament de Sóller",
-      "source_id": "ajuntament-soller-noticies",
-      "source_type": "official",
-      "category": "culture",
-      "language": "ca",
-      "published_at": "2026-11-30T12:10:06+00:00",
-      "original_url": "https://ajsoller.net/ca/noticies/la-magia-de-nadal-ja-comenca-prendre-forma-soller",
-      "content_policy": "short_factual_excerpt",
-      "rights_status": "public_source_reviewed",
-      "platforms": [
-        "facebook",
-        "instagram"
-      ],
-      "image_url": "https://soller-ara.github.io/soller-ara/assets/generated/social/aee40a9bff91f479e1d9.jpg"
-    }
-  ]
+  "generated_at": null,
+  "entries": []
 }
