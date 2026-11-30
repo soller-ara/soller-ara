@@ -78,7 +78,7 @@
         <p id="mobilityListStatus" class="message" role="status"></p>
         <form id="mobilityEditor" class="form-card" hidden>
           <div class="form-row">
-            <label>Mostrar<select id="mobilityFilter"><option value="all">Todos</option><option value="published">Publicados</option><option value="review">Pendientes de revisión</option><option value="hidden">Ocultos</option></select></label>
+            <label>Mostrar<select id="mobilityFilter"><option value="all">Todos</option><option value="confirmed">Publicados · ubicación confirmada</option><option value="approximate">Publicados · ubicación por revisar</option><option value="unpublished">Sin publicar · por revisar</option><option value="expired">Finalizados · fuera del mapa</option><option value="hidden">Ocultos</option></select></label>
             <label>Buscar calle<input id="mobilityQuery" type="search"></label>
           </div>
           <label>Aviso<select id="mobilityNotice" required></select></label>
@@ -271,7 +271,7 @@
   <script src="./collection-health.js?v=0.93.3"></script>
   <script src="./editorial-guide.js?v=0.94.4"></script>
   <script src="./web-discovery.js?v=0.94.4"></script>
-  <script src="./mobility.js?v=1"></script>
+  <script src="./mobility.js?v=2"></script>
   <script src="./admin.js?v=0.94.4.1"></script>
   <script src="./social-watch.js?v=0.94.4"></script>
 </body>

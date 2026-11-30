@@ -10,7 +10,7 @@ window.SollerMobility = function(api) {
   const search = s => s.normalize("NFD").replace(/\p{Diacritic}/gu,"").toLowerCase();
   function pick() {
     const row = rows.find(r=>r.id===picker.value);
-    el("mobilityDetails").textContent = row ? [row.date,row.hours,row.duration,...(row.errors||[])].filter(Boolean).join(" · ") : "";
+    el("mobilityDetails").textContent = row ? [row.stateLabel,row.date,row.hours,row.duration,...(row.errors||[])].filter(Boolean).join(" · ") : "";
     for (const key of ["geometry","title","description","notice_type","start","end"]) field(key).value = "";
     const correction = row && data.corrections[row.id];
     const geometry = correction?.geometry || (!row?.approximate && row?.geometry);
@@ -20,20 +20,43 @@ window.SollerMobility = function(api) {
     save.disabled = !row || busy;
   }
   function showRows() {
-    const published = new Set(data.notices.map(r=>r.id));
-    const needsReview = new Set(data.review.map(r=>r.id));
-    const all = new Map([...data.notices,...data.review].map(r=>[r.id,r]));
+    const labels = {
+      confirmed:"Publicado · ubicación confirmada",
+      approximate:"Publicado · ubicación por revisar",
+      unpublished:"Sin publicar · por revisar",
+      expired:"Finalizado · fuera del mapa",
+      hidden:"Oculto"
+    };
+    const published = new Map(data.notices.map(r=>[r.id,r]));
+    const all = new Map(data.notices.map(r=>[r.id,r]));
+    for (const row of data.review) all.set(row.id,{ ...all.get(row.id), ...row });
     for (const [id,c] of Object.entries(data.corrections)) {
       if (c.hidden && !all.has(id)) all.set(id,{id, street:c.title || "Aviso oculto ("+id+")"});
     }
+    const now = Date.now();
+    const entries = [...all.values()].map(row=>{
+      const notice = published.get(row.id);
+      const expired = notice?.intervals?.length && notice.intervals.every(([,end])=>Date.parse(end)<=now);
+      const state = data.corrections[row.id]?.hidden ? "hidden" :
+        expired ? "expired" : notice ? (notice.approximate ? "approximate" : "confirmed") : "unpublished";
+      return { ...row, state, stateLabel:labels[state] };
+    });
+    const counts = {confirmed:0,approximate:0,unpublished:0,expired:0,hidden:0};
+    for(const row of entries) counts[row.state]++;
+    listStatus.textContent = [
+      counts.confirmed+" publicados con ubicación confirmada",
+      counts.approximate+" publicados con ubicación por revisar",
+      counts.unpublished+" sin publicar, por revisar",
+      counts.expired ? counts.expired+" finalizados" : "",
+      counts.hidden ? counts.hidden+" ocultos" : ""
+    ].filter(Boolean).join(" · ");
     const filter = el("mobilityFilter").value, q = search(el("mobilityQuery").value.trim());
     const selected = picker.value;
-    rows = [...all.values()].filter(row=>search(row.street+" "+row.id).includes(q) &&
-      (filter==="all" || (filter==="published" && published.has(row.id)) ||
-      (filter==="review" && needsReview.has(row.id)) || (filter==="hidden" && data.corrections[row.id]?.hidden)));
+    rows = entries.filter(row=>search(row.street+" "+row.id).includes(q) &&
+      (filter==="all" || filter===row.state));
     rows.sort((a,b)=>a.street.localeCompare(b.street,"ca") || (a.date||"").localeCompare(b.date||""));
-    picker.replaceChildren(new Option("Selecciona un aviso",""),...rows.map(row=>
-      new Option(row.street+(row.date?" · "+row.date:"")+(data.corrections[row.id]?.hidden?" · Oculto":needsReview.has(row.id)?" · Por revisar":""),row.id)));
+    picker.replaceChildren(new Option(rows.length?"Selecciona un aviso":"No hay avisos en esta categoría",""),...rows.map(row=>
+      new Option(row.street+(row.date?" · "+row.date:"")+" · "+row.stateLabel,row.id)));
     if (rows.some(r=>r.id===selected)) picker.value=selected;
     pick();
   }
@@ -45,7 +68,6 @@ window.SollerMobility = function(api) {
       data = await api("/api/mobility");
       ready = true;
       form.hidden = false;
-      listStatus.textContent = data.notices.length+" publicados · "+data.review.length+" pendientes de revisión";
       showRows();
     } catch (error) {
       listStatus.textContent = error.message==="Ruta no encontrada." ? "El editor aún no está activo en producción." : error.message;
