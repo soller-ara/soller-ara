@@ -54,6 +54,26 @@ class MobilityTests(unittest.TestCase):
             apply_manual_correction(source,original,dict(MOBILITY_ACTION='editar',MOBILITY_ID=key,MOBILITY_GEOMETRY='0,0'))
         self.assertEqual(original,{key:{'title':'Reserva'}})
 
+    def test_manual_open_end_stays_visible_only_while_listed(self):
+        roadworks = self.row[:3]+('OBRES.png',)+self.row[4:-1]+("fi d'obres",)
+        source = sheet(roadworks)
+        key = self.convert(source)[1][0]['id']
+        corrections = {}
+        values = dict(MOBILITY_ACTION='editar',MOBILITY_ID=key,MOBILITY_TYPE='works',
+                      MOBILITY_GEOMETRY='39.77,2.71',MOBILITY_START='2026-11-30T10:00')
+        for end in ('', 'sin-fecha'):
+            with self.subTest(end=end):
+                apply_manual_correction(source,corrections,dict(values,MOBILITY_END=end))
+                self.assertIsNone(corrections[key]['end'])
+                items, review = self.convert(source,corrections)
+                self.assertEqual(items[0]['intervals'],[['2026-11-30T10:00:00+01:00',None]])
+                self.assertEqual(review,[])
+        apply_manual_correction(source,corrections,dict(MOBILITY_ACTION='editar',MOBILITY_ID=key,MOBILITY_TITLE='Obres'))
+        self.assertIsNone(self.convert(source,corrections)[0][0]['intervals'][0][1])
+        self.assertEqual(self.convert(sheet(),corrections),([],[]))
+        apply_manual_correction(source,corrections,dict(values,MOBILITY_END='2026-11-30T11:00'))
+        self.assertEqual(self.convert(source,corrections),([],[]))
+
     def test_time_formats_found_in_source(self):
         self.assertEqual(timing('2026-11-26','12 del 26 a 12 del 28','48 hores')[0][1],'2026-11-28T12:00+01:00')
         self.assertEqual(timing('2026-09-28','tot el dia',"fins l’11 de desembre")[0][1],'2026-12-12T00:00+01:00')

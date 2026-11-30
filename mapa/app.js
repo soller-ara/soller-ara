@@ -51,7 +51,7 @@ try {
 }
 function setMessage(key) { note=key; $('message').textContent=key?t(key):''; }
 function state(item,now) {
-  if(item.intervals.some(([a,b])=>Date.parse(a)<=now && now<Date.parse(b))) return 'active';
+  if(item.intervals.some(([a,b])=>Date.parse(a)<=now && (b===null || now<Date.parse(b)))) return 'active';
   return item.intervals.some(([a])=>Date.parse(a)>now) ? 'upcoming' : null;
 }
 function details(item, status, interactive=true) {
@@ -65,7 +65,7 @@ function details(item, status, interactive=true) {
   const tramo=[item.from_,item.to].filter(Boolean);
   if(tramo.length) content.append(make('p',t('range')+': '+[...new Set(tramo)].join(' → ')));
   const from=item.intervals[0][0], to=item.intervals.at(-1)[1];
-  content.append(make('p',format(from)+' – '+format(to)),make('p',t('schedule')+': '+item.hours));
+  content.append(make('p',format(from)+' – '+(to===null?t('noEndDate'):format(to))),make('p',t('schedule')+': '+item.hours));
   if(interactive){const link=make('a',t('official'));link.href=policeURL;content.append(link);}
   return content;
 }
@@ -107,7 +107,7 @@ function render(force=false) {
     const status=state(item,now);
     if(!status || (period!=='all' && status!==period) || !item.types.some(tag=>matches.has(tag)) || !streetKey(item.street).includes(query) && !streetKey(item.matchedStreet||'').includes(query)) return [];
     if(selectedDay!==null && !item.intervals.some(([start,end])=>
-      localParts(Date.parse(start))[0]<=selectedDay && selectedDay<=localParts(Date.parse(end)-1)[0])) return [];
+      localParts(Date.parse(start))[0]<=selectedDay && (end===null || selectedDay<=localParts(Date.parse(end)-1)[0]))) return [];
     return [[item,status]];
   }).sort((a,b)=>a[1].localeCompare(b[1])||a[0].street.localeCompare(b[0].street,'ca'));
   const key=JSON.stringify(visible.map(([item,status])=>[item.id,status]));

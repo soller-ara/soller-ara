@@ -10,9 +10,9 @@ window.SollerMobility = function(api) {
   const search = s => s.normalize("NFD").replace(/\p{Diacritic}/gu,"").toLowerCase();
   function pick() {
     const row = rows.find(r=>r.id===picker.value);
-    el("mobilityDetails").textContent = row ? [row.stateLabel,row.date,row.hours,row.duration,...(row.errors||[])].filter(Boolean).join(" · ") : "";
-    for (const key of ["geometry","title","description","notice_type","start","end"]) field(key).value = "";
     const correction = row && data.corrections[row.id];
+    el("mobilityDetails").textContent = row ? [row.stateLabel,correction?.end===null?"Sin fecha de fin":"",row.date,row.hours,row.duration,...(row.errors||[])].filter(Boolean).join(" · ") : "";
+    for (const key of ["geometry","title","description","notice_type","start","end"]) field(key).value = "";
     const geometry = correction?.geometry || (!row?.approximate && row?.geometry);
     field("geometry").placeholder = geometry ? geometry.map(p=>p.join(", ")).join("; ") : "latitud,longitud; latitud,longitud";
     field("title").placeholder = correction?.title || row?.street || "";
@@ -36,7 +36,7 @@ window.SollerMobility = function(api) {
     const now = Date.now();
     const entries = [...all.values()].map(row=>{
       const notice = published.get(row.id);
-      const expired = notice?.intervals?.length && notice.intervals.every(([,end])=>Date.parse(end)<=now);
+      const expired = notice?.intervals?.length && notice.intervals.every(([,end])=>end!==null && Date.parse(end)<=now);
       const state = data.corrections[row.id]?.hidden ? "hidden" :
         expired ? "expired" : notice ? (notice.approximate ? "approximate" : "confirmed") : "unpublished";
       return { ...row, state, stateLabel:labels[state] };
@@ -111,10 +111,20 @@ window.SollerMobility = function(api) {
         const value=field(key).value.trim();
         if(value) body[key]=value.replace(/\s*\n\s*/g,"");
       }
-      if(Object.keys(body).length===2 || Boolean(body.start)!==Boolean(body.end)){
-        saveStatus.textContent="Indica un cambio y, si modificas la vigencia, completa inicio y fin.";
+      if(Object.keys(body).length===2){
+        saveStatus.textContent="No has rellenado ningún campo. Añade, por ejemplo, unas coordenadas, un título o una fecha de inicio.";
         return;
       }
+      if(body.end && !body.start){
+        saveStatus.textContent="Para fijar una fecha de fin, rellena también la fecha de inicio.";
+        return;
+      }
+      if(body.start && body.end && body.end<=body.start){
+        saveStatus.textContent="La fecha de fin debe ser posterior a la de inicio.";
+        return;
+      }
+      // The deployed Worker forwards date edits as a pair; use an explicit value for an open end.
+      if(body.start && !body.end) body.end="sin-fecha";
     }
     busy=true; save.disabled=true; saveStatus.textContent="Enviando el cambio…";
     try {

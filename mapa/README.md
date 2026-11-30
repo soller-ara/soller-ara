@@ -8,7 +8,7 @@ El web públic només permet consultar. La llista de revisió és a review.json 
 
 Les correccions autoritzades es mantenen a corrections.json, amb l'ID de revisió com a clau. Cada entrada pot incloure:
 - geometry: llista de coordenades [latitud, longitud]; un punt o tots els vèrtexs d'un tram verificat.
-- start i end: data i hora ISO 8601 amb fus horari. Només per a un interval continu verificat.
+- start i end: data i hora ISO 8601 amb fus horari per a un interval continu verificat. end és null si no hi ha data de fi. A Administració, indica l’inici i deixa la fi en blanc. L’avís només es manté mentre consti al llistat oficial.
 - types: llista de closure, parking, works, occupation, other.
 - title i description: textos públics redactats per Administració.
 - hidden: true per retirar un avís concret.

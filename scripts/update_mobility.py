@@ -278,15 +278,17 @@ def convert(raw, catalogue, overrides, now, centres=None):
                     continue
                 raise ValueError('vigència intermitent o condicional')
             if 'start' in override or 'end' in override:
-                begin, end = (datetime.fromisoformat(override[x]) for x in ('start','end'))
-                if not begin.tzinfo or not end.tzinfo or begin >= end:
+                begin = datetime.fromisoformat(override['start'])
+                finish = override['end']
+                end = datetime.fromisoformat(finish) if finish is not None else None
+                if not begin.tzinfo or (end is not None and (not end.tzinfo or begin >= end)):
                     raise ValueError('dates de correcció')
-                intervals = [[begin.isoformat(),end.isoformat()]]
+                intervals = [[begin.isoformat(),end.isoformat() if end is not None else None]]
             else:
                 intervals = timing(start,hours,duration)
         except (ValueError, KeyError, OverflowError) as err:
             errors.append('Vigència: '+str(err))
-        if intervals and datetime.fromisoformat(intervals[-1][1]) <= now:
+        if intervals and intervals[-1][1] is not None and datetime.fromisoformat(intervals[-1][1]) <= now:
             continue
         try:
             tags = override.get('types') or categories(normalize(icon),normalize(note))
@@ -362,12 +364,13 @@ def apply_manual_correction(raw, overrides, env):
                 entry[field] = value
         start,end = (env.get('MOBILITY_'+f,'').strip() for f in ('START','END'))
         if start or end:
-            if not start or not end:
-                raise ValueError('Cal indicar inici i fi')
-            a,b = correction_time(start),correction_time(end)
-            if a >= b:
+            if not start:
+                raise ValueError('Cal indicar l’inici de la vigència')
+            a = correction_time(start)
+            b = None if end in ('','sin-fecha') else correction_time(end)
+            if b is not None and a >= b:
                 raise ValueError('La fi ha de ser posterior a l’inici')
-            entry.update(start=a.isoformat(),end=b.isoformat())
+            entry.update(start=a.isoformat(),end=b.isoformat() if b is not None else None)
         if not entry and key not in overrides:
             raise ValueError('No s’ha indicat cap canvi')
     else:

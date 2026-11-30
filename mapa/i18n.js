@@ -28,3 +28,8 @@ Object.entries({
 ca:['Cartografia','Sóller i el Port'],es:['Cartografía','Sóller y el Port'],en:['Map layer','Sóller and the Port'],
 de:['Kartenebene','Sóller und der Hafen'],fr:['Fond de carte','Sóller et son port']
 }).forEach(([locale,[baseMap,localMap]])=>Object.assign(messages[locale],{baseMap,localMap}));
+
+Object.entries({
+ca:'Sense data de fi',es:'Sin fecha de fin',en:'No end date',
+de:'Kein Enddatum',fr:'Sans date de fin'
+}).forEach(([locale,label])=>{messages[locale].noEndDate=label;});
