@@ -8,7 +8,7 @@ El web públic només permet consultar. La llista de revisió és a review.json 
 
 Les correccions autoritzades es mantenen a corrections.json, amb l'ID de revisió com a clau. Cada entrada pot incloure:
 - geometry: llista de coordenades [latitud, longitud]; un punt o tots els vèrtexs d'un tram verificat.
-- start i end: data i hora ISO 8601 amb fus horari per a un interval continu verificat. end és null si no hi ha data de fi. A Administració, indica l’inici i deixa la fi en blanc. L’avís només es manté mentre consti al llistat oficial.
+- start i end: data ISO 8601, amb hora opcional, per a un interval continu verificat. Sense hora de fi, el darrer dia s’inclou sencer; end és null si no hi ha data de fi. L’avís només es manté mentre consti al llistat oficial.
 - types: llista de closure, parking, works, occupation, other.
 - title i description: textos públics redactats per Administració.
 - hidden: true per retirar un avís concret.
@@ -16,6 +16,8 @@ Les correccions autoritzades es mantenen a corrections.json, amb l'ID de revisi�
 Si canvia la fila original, l'identificador canvia i es revisa de nou. Si es confirma el carrer i la vigència, però no el tram, es mostra un punt aproximat al centre del carrer i l’avís queda pendent de corregir. Quan el carrer o les dates no són clars, l’avís queda fora del mapa. Les observacions lliures poden contenir matrícules i altres dades alienes a l'avís: es consulten al web oficial i no es republicen.
 
 Quan la font indica explícitament «fi d’obres» o «final d’obres» i l’horari és clar, l’avís es pot publicar sense data de fi. Es respecta l’horari diari de la font i es retira l’avís quan desapareix del llistat oficial. Una durada buida o ambigua encara requereix revisió.
+
+Si les dates són clares però la font no indica l’horari, es publica la vigència per dies i es mostra «Horari no indicat». Un horari escrit que no es pot interpretar es deixa en revisió.
 
 Per actualitzar les dades amb una còpia local de l'HTML, executa python3 scripts/update_mobility.py fitxer.html. Cada consulta correcta substitueix la llista anterior sencera: si la Policia retira un avís, deixa d'aparèixer encara que el termini no hagi acabat o tengui una correcció manual. Una taula oficial completa amb capçalera i sense avisos buida el mapa. Si falla la consulta o la taula és incompleta, es conserva la darrera còpia correcta.
 

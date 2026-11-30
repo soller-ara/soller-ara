@@ -95,5 +95,38 @@ class MobilityTests(unittest.TestCase):
         self.assertEqual(timing('2026-09-28','tot el dia',"fins l’11 de desembre")[0][1],'2026-12-12T00:00+01:00')
         self.assertEqual(timing('2026-11-27','11H A 12H','1 DEMATÍ')[0][1],'2026-11-27T12:00+01:00')
 
+    def test_official_notice_with_dates_but_no_hours(self):
+        for hours in ('','-','Sense horari'):
+            row = self.row[:-2]+(hours,self.row[-1])
+            items, _ = self.convert(sheet(row))
+            item = items[0]
+            self.assertEqual(item['intervals'],[['2026-11-30T00:00+01:00','2026-12-10T00:00+01:00']])
+            self.assertTrue(item['dateOnlyStart'] and item['dateOnlyEnd'])
+        self.assertFalse(self.convert(sheet(self.row[:-2]+('','')))[0])
+        self.assertFalse(self.convert(sheet(self.row[:-2]+('Segons obres',self.row[-1])))[0])
+
+    def test_manual_dates_without_hours_persist_in_next_import(self):
+        source = sheet(self.row)
+        key = self.convert(source)[0][0]['id']
+        values = dict(MOBILITY_ACTION='editar',MOBILITY_ID=key,MOBILITY_GEOMETRY='39.77,2.71',
+                      MOBILITY_START='2026-11-30',MOBILITY_END='2026-11-30')
+        corrections = {}
+        apply_manual_correction(source,corrections,values)
+        item = self.convert(source,corrections)[0][0]
+        self.assertEqual(item['intervals'],[['2026-11-30T00:00:00+01:00','2026-12-01T00:00:00+01:00']])
+        self.assertTrue(item['dateOnlyStart'] and item['dateOnlyEnd'])
+        self.assertFalse(item['approximate'])
+        updated = sheet(self.row[:-1]+('1 mes',))
+        self.assertTrue(self.convert(updated,corrections)[0][0]['approximate'])
+        self.assertEqual(self.convert(sheet(),corrections),([],[]))
+        apply_manual_correction(source,corrections,dict(values,MOBILITY_START='2026-11-30T08:00',MOBILITY_END='2026-11-30'))
+        item = self.convert(source,corrections)[0][0]
+        self.assertNotIn('dateOnlyStart',item)
+        self.assertTrue(item['dateOnlyEnd'])
+        apply_manual_correction(source,corrections,dict(values,MOBILITY_END='sin-fecha'))
+        item = self.convert(source,corrections)[0][0]
+        self.assertTrue(item['dateOnlyStart'])
+        self.assertIsNone(item['intervals'][0][1])
+
 if __name__ == '__main__':
     unittest.main()

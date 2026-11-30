@@ -91,8 +91,9 @@
             <label>Título público<input name="title" maxlength="100"></label>
             <label>Texto público<input name="description" maxlength="450"></label>
             <label>Tipo<select name="notice_type"><option value="">Mantener el tipo</option><option value="closure">Corte</option><option value="parking">Reserva de estacionamiento</option><option value="works">Obras</option><option value="occupation">Ocupación</option><option value="other">Otros</option></select></label>
-            <div class="form-row"><label>Inicio (hora de Mallorca)<input name="start" type="datetime-local" aria-describedby="mobilityDatesHelp"></label><label>Fin (opcional, hora de Mallorca)<input name="end" type="datetime-local" aria-describedby="mobilityDatesHelp"></label></div>
-            <p class="hint" id="mobilityDatesHelp">Si la obra no tiene fecha de fin, indica el inicio y deja «Fin» en blanco. Para conservar la vigencia actual, deja las dos fechas en blanco.</p>
+            <div class="form-row"><label>Fecha de inicio<input name="start" type="date" aria-describedby="mobilityDatesHelp"></label><label>Hora de inicio (opcional)<input name="start_time" type="time" aria-describedby="mobilityDatesHelp"></label></div>
+            <div class="form-row"><label>Fecha de fin (opcional)<input name="end" type="date" aria-describedby="mobilityDatesHelp"></label><label>Hora de fin (opcional)<input name="end_time" type="time" aria-describedby="mobilityDatesHelp"></label></div>
+            <p class="hint" id="mobilityDatesHelp">Puedes indicar solo las fechas. Sin hora de fin, el aviso se mantiene hasta que acabe ese día. Si no hay fecha de fin, déjala en blanco. Para conservar la vigencia actual, deja todas las fechas y horas en blanco. Las horas se interpretan en horario de Mallorca.</p>
           </fieldset>
           <button id="mobilitySave" type="submit">Guardar cambio</button>
           <p id="mobilitySaveStatus" class="message" role="status"></p>
@@ -272,7 +273,7 @@
   <script src="./collection-health.js?v=0.93.3"></script>
   <script src="./editorial-guide.js?v=0.94.4"></script>
   <script src="./web-discovery.js?v=0.94.4"></script>
-  <script src="./mobility.js?v=3"></script>
+  <script src="./mobility.js?v=4"></script>
   <script src="./admin.js?v=0.94.4.1"></script>
   <script src="./social-watch.js?v=0.94.4"></script>
 </body>

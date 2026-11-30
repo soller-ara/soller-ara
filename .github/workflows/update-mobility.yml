@@ -27,10 +27,10 @@ on:
         description: 'Tipo: closure, parking, works, occupation u other'
         type: string
       start:
-        description: 'Inicio de la vigencia en hora local: AAAA-MM-DDTHH:MM'
+        description: 'Inicio: AAAA-MM-DD, con hora local opcional (AAAA-MM-DDTHH:MM).'
         type: string
       end:
-        description: 'Fin opcional en hora local: AAAA-MM-DDTHH:MM. Déjalo vacío si no se conoce.'
+        description: 'Fin opcional: AAAA-MM-DD, con hora local opcional (AAAA-MM-DDTHH:MM).'
         type: string
 
 permissions:

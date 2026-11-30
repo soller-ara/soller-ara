@@ -32,6 +32,7 @@ function lateCheck(last,now) {
   return checkedDay<expected || (checkedDay===expected && checkedHour<15);
 }
 const format = value => new Intl.DateTimeFormat(lang,{dateStyle:'medium',timeStyle:'short',timeZone:'Europe/Madrid'}).format(new Date(value));
+const formatDay = value => new Intl.DateTimeFormat(lang,{dateStyle:'medium',timeZone:'Europe/Madrid'}).format(new Date(value));
 const matches = new Set(Object.keys(options));
 let dataset = null, streetIndex = [], displayed = '', personal = null, loadError = false, note = '';
 let map, tileLayer, pins, pointer, personLayer;
@@ -71,7 +72,10 @@ function details(item, status, interactive=true) {
   const tramo=[item.from_,item.to].filter(Boolean);
   if(tramo.length) content.append(make('p',t('range')+': '+[...new Set(tramo)].join(' → ')));
   const from=item.intervals[0][0], to=item.intervals.at(-1)[1];
-  content.append(make('p',format(from)+' – '+(to===null?t('noEndDate'):format(to))),make('p',t('schedule')+': '+item.hours));
+  const startLabel=item.dateOnlyStart ? formatDay(from) : format(from);
+  const endLabel=to===null ? t('noEndDate') : item.dateOnlyEnd ? formatDay(Date.parse(to)-1) : format(to);
+  const missingHours=['','no indicat','no indicado','sense horari','sin horario','no consta'].includes(normalize(item.hours));
+  content.append(make('p',startLabel+' – '+endLabel),make('p',missingHours?t('noHours'):t('schedule')+': '+item.hours));
   if(interactive){const link=make('a',t('official'));link.href=policeURL;content.append(link);}
   return content;
 }

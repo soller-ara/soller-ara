@@ -33,3 +33,8 @@ Object.entries({
 ca:'Sense data de fi',es:'Sin fecha de fin',en:'No end date',
 de:'Kein Enddatum',fr:'Sans date de fin'
 }).forEach(([locale,label])=>{messages[locale].noEndDate=label;});
+
+Object.entries({
+ca:'Horari no indicat',es:'Horario no indicado',en:'Hours not specified',
+de:'Keine Uhrzeiten angegeben',fr:'Horaires non précisés'
+}).forEach(([locale,label])=>{messages[locale].noHours=label;});

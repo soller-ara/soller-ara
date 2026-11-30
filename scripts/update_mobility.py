@@ -122,6 +122,8 @@ def expired_conditional_window(note, start, now):
 
 DAILY_HOURS = re.compile(r'(?:de\s*)?(\d{1,2})(?:[:.,](\d{2}))?\s*h?\s*(?:a|[-–])\s*(\d{1,2})(?:[:.,](\d{2}))?\s*(?:h|hores|horas)?')
 ALL_DAY_HOURS = ('tot el dia', '24 hores', '24 horas', '24h', '24 h', '24')
+UNSPECIFIED_HOURS = ('', 'no indicat', 'no indicado', 'sense horari', 'sin horario', 'no consta')
+DATE_ONLY = re.compile(r'\d{4}-\d{2}-\d{2}')
 
 def daily_minutes(match):
     a, b, c, e = [int(x or 0) for x in match.groups()]
@@ -135,7 +137,7 @@ def open_works_timing(start, hours, duration):
     if not re.fullmatch(r'(?:(?:fins|hasta)(?: a)?(?: la| el)? )?(?:fi|final|fin)(?: d| de)? (?:obres|obras)', normalize(duration)):
         return None
     first = day(start)
-    if normalize(hours) in ALL_DAY_HOURS:
+    if normalize(hours) in ALL_DAY_HOURS + UNSPECIFIED_HOURS:
         lo, hi = 0, 1440
     elif daily := DAILY_HOURS.fullmatch(hours.lower()):
         lo, hi = daily_minutes(daily)
@@ -159,7 +161,7 @@ def timing(start, hours, duration):
     hourly = re.fullmatch(r'(\d{1,2})\s*(?:hores?|horas?)', length)
     if daily:
         lo, hi = daily_minutes(daily)
-    elif normalize(h) in ALL_DAY_HOURS:
+    elif normalize(h) in ALL_DAY_HOURS + UNSPECIFIED_HOURS:
         lo, hi = 0, 1440
     elif opened and hourly:
         a,b = map(int, opened.groups())
@@ -293,17 +295,18 @@ def convert(raw, catalogue, overrides, now, centres=None):
         errors = []
         intervals = []
         daily_window = None
+        date_only_start = date_only_end = False
         try:
             if not override.get('start') and re.search(r'\b(?:nomes sera un dia|forma intermitent|forma intermitente)\b',normalize(note)):
                 if expired_conditional_window(note,start,now):
                     continue
                 raise ValueError('vigència intermitent o condicional')
             if 'start' in override or 'end' in override:
-                begin = datetime.fromisoformat(override['start'])
+                start_value = override['start']
                 finish = override['end']
-                end = datetime.fromisoformat(finish) if finish is not None else None
-                if not begin.tzinfo or (end is not None and (not end.tzinfo or begin >= end)):
-                    raise ValueError('dates de correcció')
+                begin, end = correction_interval(start_value, finish)
+                date_only_start = bool(DATE_ONLY.fullmatch(start_value))
+                date_only_end = finish is not None and bool(DATE_ONLY.fullmatch(finish))
                 intervals = [[begin.isoformat(),end.isoformat() if end is not None else None]]
             else:
                 open_works = open_works_timing(start,hours,duration)
@@ -311,6 +314,9 @@ def convert(raw, catalogue, overrides, now, centres=None):
                     intervals, daily_window = open_works
                 else:
                     intervals = timing(start,hours,duration)
+                if normalize(hours) in UNSPECIFIED_HOURS:
+                    date_only_start = True
+                    date_only_end = intervals[-1][1] is not None
         except (ValueError, KeyError, OverflowError) as err:
             errors.append('Vigència: '+str(err))
         if intervals and intervals[-1][1] is not None and datetime.fromisoformat(intervals[-1][1]) <= now:
@@ -337,6 +343,10 @@ def convert(raw, catalogue, overrides, now, centres=None):
             notice = dict(record, types=tags, geometry=coords, intervals=intervals, approximate=approximate, matchedStreet=match[0] if match else street)
             if daily_window is not None:
                 notice['dailyWindow'] = daily_window
+            if date_only_start:
+                notice['dateOnlyStart'] = True
+            if date_only_end:
+                notice['dateOnlyEnd'] = True
             notices.append(notice)
     return notices, review
 
@@ -349,6 +359,14 @@ def correction_time(value):
             raise ValueError('Hora de canvi d’hora: afegeix el fus explícit, +01:00 o +02:00')
         result = local
     return result
+
+def correction_interval(start, end):
+    begin = correction_time(start)
+    finish = (clock(date.fromisoformat(end),24) if DATE_ONLY.fullmatch(end)
+              else correction_time(end)) if end is not None else None
+    if finish is not None and finish.timestamp() <= begin.timestamp():
+        raise ValueError('La fi ha de ser posterior a l’inici')
+    return begin, finish
 
 def apply_manual_correction(raw, overrides, env):
     action = env.get('MOBILITY_ACTION', '')
@@ -394,11 +412,10 @@ def apply_manual_correction(raw, overrides, env):
         if start or end:
             if not start:
                 raise ValueError('Cal indicar l’inici de la vigència')
-            a = correction_time(start)
-            b = None if end in ('','sin-fecha') else correction_time(end)
-            if b is not None and a >= b:
-                raise ValueError('La fi ha de ser posterior a l’inici')
-            entry.update(start=a.isoformat(),end=b.isoformat() if b is not None else None)
+            finish = None if end in ('','sin-fecha') else end
+            a,b = correction_interval(start,finish)
+            entry.update(start=start if DATE_ONLY.fullmatch(start) else a.isoformat(),
+                         end=None if b is None else (finish if DATE_ONLY.fullmatch(finish) else b.isoformat()))
         if not entry and key not in overrides:
             raise ValueError('No s’ha indicat cap canvi')
     else:

@@ -12,7 +12,7 @@ window.SollerMobility = function(api) {
     const row = rows.find(r=>r.id===picker.value);
     const correction = row && data.corrections[row.id];
     el("mobilityDetails").textContent = row ? [row.stateLabel,correction?.end===null?"Sin fecha de fin":"",row.date,row.hours,row.duration,...(row.errors||[])].filter(Boolean).join(" · ") : "";
-    for (const key of ["geometry","title","description","notice_type","start","end"]) field(key).value = "";
+    for (const key of ["geometry","title","description","notice_type","start","start_time","end","end_time"]) field(key).value = "";
     const geometry = correction?.geometry || (!row?.approximate && row?.geometry);
     field("geometry").placeholder = geometry ? geometry.map(p=>p.join(", ")).join("; ") : "latitud,longitud; latitud,longitud";
     field("title").placeholder = correction?.title || row?.street || "";
@@ -107,9 +107,17 @@ window.SollerMobility = function(api) {
     if (!id || busy) return;
     const body={ notice_id:id, action };
     if (action==="editar") {
-      for(const key of ["geometry","title","description","notice_type","start","end"]){
+      for(const key of ["geometry","title","description","notice_type"]){
         const value=field(key).value.trim();
         if(value) body[key]=value.replace(/\s*\n\s*/g,"");
+      }
+      for (const [key,label] of [["start","inicio"],["end","fin"]]){
+        const date=field(key).value, time=field(key+"_time").value;
+        if(time && !date){
+          saveStatus.textContent="Si indicas la hora de "+label+", rellena también su fecha.";
+          return;
+        }
+        if(date) body[key]=date+(time?"T"+time:"");
       }
       if(Object.keys(body).length===2){
         saveStatus.textContent="No has rellenado ningún campo. Añade, por ejemplo, unas coordenadas, un título o una fecha de inicio.";
@@ -119,7 +127,9 @@ window.SollerMobility = function(api) {
         saveStatus.textContent="Para fijar una fecha de fin, rellena también la fecha de inicio.";
         return;
       }
-      if(body.start && body.end && body.end<=body.start){
+      if(body.start && body.end && (body.end.includes("T")
+        ? body.end<=(body.start.includes("T")?body.start:body.start+"T00:00")
+        : body.end<body.start.slice(0,10))){
         saveStatus.textContent="La fecha de fin debe ser posterior a la de inicio.";
         return;
       }
