@@ -415,6 +415,8 @@
   }
 
 
+  const openMobility = window.SollerMobility?.(api);
+
   function openModule(viewId) {
     document.querySelectorAll(".nav-button").forEach((item) => {
       item.classList.toggle("active", item.dataset.view === viewId);
@@ -422,6 +424,7 @@
     document.querySelectorAll(".module").forEach((item) => {
       item.classList.toggle("active", item.id === viewId);
     });
+    if (viewId === "mobility") openMobility?.();
   }
 
   function resetEditMode(resetForm = false) {
