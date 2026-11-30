@@ -1,26 +1,26 @@
 {
   "version": 1,
   "enabled": true,
-  "generated_at": "2026-11-30T16:52:17.724333+00:00",
+  "generated_at": "2026-11-30T18:06:29.223405+00:00",
   "entries": [
     {
-      "post_id": "32f212952dbd70563ff6",
-      "title": "Les activitats de Nadal arranquen amb la Fira de la Il.lusió i l’encesa de llums",
+      "post_id": "49913205005641698442",
+      "title": "El Parlament debat dimarts les responsabilitats pel rescat del túnel de Sóller",
       "summary": "",
       "source": "Sa Veu de Sóller",
       "source_id": "sa-veu-soller",
       "source_type": "media",
-      "category": "culture",
+      "category": "news",
       "language": "ca",
-      "published_at": "2026-11-30T14:55:39+00:00",
-      "original_url": "https://saveu.cat/noticies/les-activitats-de-nadal-arranquen-amb-la-fira-de-la-il-lusio-i-lencesa-de-llums/",
+      "published_at": "2026-11-30T14:43:51+00:00",
+      "original_url": "https://saveu.cat/noticies/el-parlament-debat-dimarts-les-responsabilitats-pel-rescat-del-tunel-de-soller/",
       "content_policy": "headline_date_link_only",
       "rights_status": "permission_pending",
       "platforms": [
         "facebook",
         "instagram"
       ],
-      "image_url": "https://soller-ara.github.io/soller-ara/assets/generated/social/32f212952dbd70563ff6.jpg"
+      "image_url": "https://soller-ara.github.io/soller-ara/assets/generated/social/49913205005641698442.jpg"
     }
   ]
 }
