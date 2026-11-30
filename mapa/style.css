@@ -55,5 +55,5 @@ footer{border-top:1px solid var(--line);display:grid;grid-template-columns:1fr a
 .filter .glyph:has(.parking-sign){display:inline-block;vertical-align:middle;width:1.15rem;height:1.15rem}
 .date-filter{display:flex;align-items:center;gap:.35rem}.date-filter input{min-width:0;flex:1}
 .date-filter button{font-size:.8rem;min-height:2.55rem}
-.leaflet-tooltip.notice-hover{max-width:min(17rem,75vw);white-space:normal;pointer-events:none;padding:.55rem .7rem}
-.notice-hover p{margin:.28rem 0}.notice-hover .approx-label{color:#714900;background:#fff3d9;padding:.2rem}
+/* The pointer can leave the marker even when the preview overlaps it. */
+.leaflet-popup.notice-hover,.leaflet-popup.notice-hover *{pointer-events:none}

@@ -77,8 +77,10 @@ function addNotice(item,status) {
   const coords=item.geometry, pos=coords[Math.floor(coords.length/2)];
   const icon=L.divIcon({className:'notice-icon'+(item.approximate?' is-approximate':''),html:'<div class="pin pin-'+type+'" style="--symbol:'+color+'"><span aria-hidden="true">'+sign(type,glyph)+'</span></div>',iconSize:[36,40],iconAnchor:[18,34],popupAnchor:[0,-27]});
   const marker=L.marker(pos,{icon,alt:item.street+' · '+item.types.map(t).join(' · ')}).addTo(pins).bindPopup(()=>details(item,status));
-  const hoverCard=L.tooltip({direction:'top',offset:[0,-28],opacity:1,interactive:false,className:'notice-hover'})
-    .setLatLng(pos).setContent(details(item,status,false));
+  const hoverCard=L.popup({
+    className:'notice-hover',closeButton:false,closeOnClick:false,closeOnEscapeKey:false,
+    autoPan:false,autoClose:false,minWidth:160,maxWidth:240,offset:[0,-30]
+  }).setLatLng(pos).setContent(details(item,status,false));
   const closeHover=()=>hoverCard.remove();
   const arm = layer => layer
     .on('mouseover',()=>{if(!marker.isPopupOpen()) hoverCard.addTo(map);})
