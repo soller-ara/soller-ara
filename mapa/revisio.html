@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="ca">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Revisió d’avisos · Sóller Ara</title>
+<link rel="stylesheet" href="style.css">
+<script defer src="review.js"></script>
+<style>
+.reviewer{max-width:760px}.review-list{padding:0;list-style:none}.review-list li{margin:.5rem 0}.review-list button{width:100%;text-align:left}.review-form label{display:block;margin:.6rem 0}.review-form input,.review-form textarea{width:100%;padding:.5rem;color:inherit;border:1px solid #8ba69e;border-radius:.4rem}.review-form textarea{min-height:6rem}.reviewer h1{font-size:clamp(1.9rem,5vw,3rem)}
+</style>
+</head>
+<body>
+<main class="reviewer">
+<p><a href="./">Torna al mapa de mobilitat</a></p>
+<h1>Revisió d’avisos</h1>
+<p>Tria un avís i anota les dades verificades. El formulari només prepara un text: copia’l i envia’l al xat de treball de Sóller Ara. No es desa ni es publica res des d’aquesta pàgina.</p>
+<p>Al <a href="https://www.google.com/maps" target="_blank" rel="noopener noreferrer">Google Maps</a>, activa la capa de satèl·lit si et va bé. Fes clic amb el botó dret sobre el punt i copia les coordenades. Si és un tram, dona les dels dos extrems i indica si el traçat fa un revolt.</p>
+<p><a href="https://www.policialocaldesoller.com/OCUPACIOVIAPUBLICA/LlistatOcupacioPublic.php">Consulta el llistat oficial de la Policia Local</a></p>
+<p id="review-status" role="status">Carregant avisos pendents…</p>
+<section id="selected" class="panel review-form" hidden aria-labelledby="selected-title">
+  <h2 id="selected-title" tabindex="-1"></h2><p id="selected-details"></p>
+  <form id="review-form">
+    <label>Coordenades del primer punt <input id="first" placeholder="39.766000, 2.714000"></label>
+    <label>Coordenades del segon extrem, si és un tram <input id="second" placeholder="39.767000, 2.715000"></label>
+    <label>Dates, horaris o aclariments verificats <textarea id="details" placeholder="Per exemple: fins dia 9 de desembre a les 14 h"></textarea></label>
+    <button type="submit">Prepara el text de correcció</button>
+  </form>
+  <div id="output" hidden>
+    <label>Text per enviar al xat <textarea id="review-text" readonly></textarea></label>
+    <button type="button" id="copy">Copia el text</button>
+  </div>
+  <p id="review-message" role="status"></p>
+</section>
+<ul id="reviews" class="review-list"></ul>
+</main>
+</body>
+</html>

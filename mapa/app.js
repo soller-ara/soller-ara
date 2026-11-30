@@ -1,0 +1,181 @@
+'use strict';
+const $ = id => document.getElementById(id);
+const mapURL = document.querySelector('link[rel=canonical]').href;
+const policeURL = $('police').href;
+const options = {
+  closure:['⛔','#b5273a'], parking:['P̸','#1f62ad'], works:['⚒','#9d510a'],
+  occupation:['◩','#7540a4'], other:['!','#455968']
+};
+const CA = 'ca', CENTER = [39.776,2.711];
+const getPref = k => { try { return localStorage.getItem(k); } catch { return null; } };
+const putPref = (k,v) => { try { localStorage.setItem(k,v); } catch {} };
+let lang = getPref('soller-mobility-language') || CA;
+if (!Object.hasOwn(messages,lang)) lang = CA;
+const t = k => messages[lang][k];
+const make = (tag,value) => {const node=document.createElement(tag);if(value!=null) node.textContent=value;return node;};
+const normalize = value => value.toLowerCase().normalize('NFD').replace(/\p{Diacritic}/gu,'').replace(/[^a-z0-9]+/g,' ').trim();
+const streetKey = value => normalize(value).replace(/^(carrer|calle|c|avinguda|av|placa|pl) +(?:(?:de la|de l|d|de|des|del) +)?/,'');
+const format = value => new Intl.DateTimeFormat(lang,{dateStyle:'medium',timeStyle:'short',timeZone:'Europe/Madrid'}).format(new Date(value));
+const matches = new Set(Object.keys(options));
+let dataset = null, streetIndex = [], displayed = '', personal = null, loadError = false, note = '';
+let map, tileLayer, pins, pointer, personLayer;
+try {
+  map = L.map('map',{scrollWheelZoom:false}).setView(CENTER,14);
+  tileLayer = L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{
+    attribution:'© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>',
+    maxZoom:19
+  }).addTo(map);
+  pins=L.layerGroup().addTo(map);
+  pointer=L.layerGroup().addTo(map);
+  personLayer=L.layerGroup().addTo(map);
+} catch {
+  loadError = true;
+}
+function setMessage(key) { note=key; $('message').textContent=key?t(key):''; }
+function state(item,now) {
+  if(item.intervals.some(([a,b])=>Date.parse(a)<=now && now<Date.parse(b))) return 'active';
+  return item.intervals.some(([a])=>Date.parse(a)>now) ? 'upcoming' : null;
+}
+function details(item, status) {
+  const content=make('div');
+  content.append(make('strong',item.street),make('p',item.types.map(t).join(' · ')+' — '+t(status)));
+  const tramo=[item.from_,item.to].filter(Boolean);
+  if(tramo.length) content.append(make('p',t('range')+': '+[...new Set(tramo)].join(' → ')));
+  const from=item.intervals[0][0], to=item.intervals.at(-1)[1];
+  content.append(make('p',format(from)+' – '+format(to)),make('p',t('schedule')+': '+item.hours));
+  const link=make('a',t('official'));link.href=policeURL;content.append(link);
+  return content;
+}
+function addNotice(item,status) {
+  const li=make('li'), button=make('button'), label=make('small',item.types.map(t).join(' · ')+' • '+t(status));
+  button.type='button';button.append(make('span',item.street),label);li.append(button);$('results').append(li);
+  if (!map) return;
+  const [glyph,color]=options[item.types[0]];
+  const coords=item.geometry, pos=coords[Math.floor(coords.length/2)];
+  const icon=L.divIcon({className:'notice-icon',html:'<div class="pin" style="--symbol:'+color+'"><span aria-hidden="true">'+glyph+'</span></div>',iconSize:[36,40],iconAnchor:[18,34],popupAnchor:[0,-27]});
+  const marker=L.marker(pos,{icon,alt:item.street+' · '+item.types.map(t).join(' · ')}).addTo(pins).bindPopup(()=>details(item,status));
+  const arm = layer => layer.on('mouseover',()=>marker.openPopup()).on('click',()=>marker.openPopup());
+  arm(marker);
+  marker.getElement()?.setAttribute('aria-label',item.street+' · '+item.types.map(t).join(' · '));
+  marker.getElement()?.addEventListener('focus',()=>marker.openPopup());
+  if(coords.length>1) arm(L.polyline(coords,{color,weight:7,opacity:.82,dashArray:status==='upcoming'?'9 8':null}).addTo(pins));
+  button.addEventListener('click',()=>{
+    if(coords.length>1) map.fitBounds(L.latLngBounds(coords),{maxZoom:18,padding:[36,36]});
+    else map.setView(pos,18);
+    marker.openPopup();
+  });
+}
+function render(force=false) {
+  const now=Date.now(), period=$('period').value, query=streetKey($('query').value);
+  const visible=(dataset?.items||[]).flatMap(item=>{
+    const status=state(item,now);
+    if(!status || (period!=='all' && status!==period) || !item.types.some(tag=>matches.has(tag)) || !streetKey(item.street).includes(query)) return [];
+    return [[item,status]];
+  }).sort((a,b)=>a[1].localeCompare(b[1])||a[0].street.localeCompare(b[0].street,'ca'));
+  const key=JSON.stringify(visible.map(([item,status])=>[item.id,status]));
+  if(force||key!==displayed) {
+    displayed=key;
+    $('results').replaceChildren();
+    pins?.clearLayers();
+    visible.forEach(([item,status])=>addNotice(item,status));
+    $('summary').textContent=visible.length?String(visible.length):t('noNotices');
+  }
+  $('updated').textContent=dataset?.checkedAt?t('updated')+' '+format(dataset.checkedAt):'';
+  const last=Date.parse(dataset?.checkedAt);
+  if(Number.isFinite(last) && now-last>4*86400000) $('updated').append(' · '+t('stale'));
+  $('coverage').textContent=dataset?.pending?t('coverage')+' '+dataset.pending:'';
+}
+function renderFilters() {
+  $('filters').replaceChildren(...Object.entries(options).map(([key,[glyph,color]])=>{
+    const button=make('button');button.className='filter';button.type='button';
+    button.setAttribute('aria-pressed',matches.has(key));
+    const symbol=make('span',glyph);symbol.className='glyph';symbol.style.setProperty('--symbol',color);symbol.setAttribute('aria-hidden','true');
+    button.append(symbol,t(key));
+    button.addEventListener('click',()=>{
+      if(matches.has(key)) matches.delete(key); else matches.add(key);
+      button.setAttribute('aria-pressed',matches.has(key)); render();
+    });
+    return button;
+  }));
+}
+function renderLanguage() {
+  document.documentElement.lang=lang;
+  document.title=t('title')+' · Sóller Ara';
+  document.querySelectorAll('[data-t]').forEach(el=>{el.textContent=t(el.dataset.t);});
+  $('query').placeholder=t('placeholder');
+  if (personal) personLayer.eachLayer(l=>{if(l.getTooltip()) l.setTooltipContent(t('locationName'));});
+  renderFilters();setMessage(note || (loadError?'loadFail':''));
+  render(true);
+}
+function streetLookup(selectFirst=false) {
+  const q=streetKey($('query').value);
+  const choices=q.length>=2?streetIndex.filter(([name])=>streetKey(name).includes(q)).sort((a,b)=>Number(streetKey(b[0]).startsWith(q))-Number(streetKey(a[0]).startsWith(q))).slice(0,8):[];
+  function choose([name,coords]) {
+    $('query').value=name;
+    $('suggestions').hidden=true;render();
+    if(!map) return;
+    pointer.clearLayers();
+    const label=make('span',name);
+    L.circleMarker(coords,{radius:8,color:'#105441',weight:3,fillColor:'#fff',fillOpacity:1}).addTo(pointer).bindTooltip(label).openTooltip();
+    map.setView(coords,17);
+  }
+  $('suggestions').hidden=!choices.length;
+  $('suggestions').replaceChildren(...choices.map(entry=>{
+    const li=make('li'),button=make('button',entry[0]);button.type='button';li.append(button);
+    button.addEventListener('click',()=>choose(entry));
+    return li;
+  }));
+  if(selectFirst && choices.length) choose(choices[0]);
+}
+$('query').addEventListener('input',()=>{streetLookup();render();});
+$('query').addEventListener('keydown',event=>{
+  if(event.key==='Enter') {event.preventDefault();streetLookup(true);}
+  if(event.key==='Escape') $('suggestions').hidden=true;
+});
+$('period').addEventListener('change',()=>render());
+$('lang').value=lang;
+$('lang').addEventListener('change',()=>{lang=$('lang').value;putPref('soller-mobility-language',lang);renderLanguage();});
+$('share').addEventListener('click',async()=>{
+  try {
+    if(navigator.share) {await navigator.share({title:document.title,url:mapURL});return;}
+    await navigator.clipboard.writeText(mapURL);setMessage('copied');
+  } catch(error) {if(error.name!=='AbortError')setMessage('shareFail');}
+});
+function locate() {
+  $('welcome').hidden=true;putPref('soller-mobility-welcome','yes');
+  if(!map||!navigator.geolocation){setMessage('geoFail');return;}
+  const button=$('enable');button.disabled=true;
+  navigator.geolocation.getCurrentPosition(({coords})=>{
+    button.disabled=false;
+    personal=[coords.latitude,coords.longitude];
+    personLayer.clearLayers();
+    L.circle(personal,{radius:coords.accuracy,weight:1,color:'#0878bc',fillOpacity:.12,interactive:false}).addTo(personLayer);
+    L.circleMarker(personal,{radius:8,color:'white',weight:3,fillColor:'#0878bc',fillOpacity:1}).addTo(personLayer).bindTooltip(t('locationName'));
+    $('recenter').hidden=false;button.hidden=true; setMessage('');
+    map.setView(personal,16);
+  },()=>{button.disabled=false;setMessage('geoFail');},{timeout:12000,maximumAge:30000});
+}
+$('allow').addEventListener('click',locate);
+$('enable').addEventListener('click',locate);
+$('skip').addEventListener('click',()=>{$('welcome').hidden=true;putPref('soller-mobility-welcome','yes');});
+$('recenter').addEventListener('click',()=>{if(personal)map.setView(personal,Math.max(16,map.getZoom()));});
+$('welcome').hidden=Boolean(getPref('soller-mobility-welcome'));
+async function getJSON(path) {
+  const response=await fetch(path,{cache:'no-cache'});
+  if(!response.ok) throw new Error(path);
+  return response.json();
+}
+async function refresh(initial=false) {
+  const paths=initial?['notices.json','street-index.json']:['notices.json'];
+  const results=await Promise.allSettled(paths.map(getJSON));
+  if(results[0].status==='fulfilled') dataset=results[0].value;
+  if(results[1]?.status==='fulfilled') streetIndex=results[1].value;
+  if(results.some(r=>r.status==='rejected')){loadError=true;setMessage('loadFail');}
+  else if(note==='loadFail'&&map){loadError=false;setMessage('');}
+  render(true);
+}
+renderLanguage();
+refresh(true);
+setInterval(()=>render(),15000);
+setInterval(()=>{if(!document.hidden)refresh();},5*60*1000);
+document.addEventListener('visibilitychange',()=>{if(!document.hidden){render();refresh();}});

@@ -1,0 +1,249 @@
+"""Import public traffic notices; unresolved notices stay out of the map."""
+import calendar
+import os
+from collections import deque
+from datetime import date, datetime, time, timedelta, timezone
+import hashlib
+from html.parser import HTMLParser
+import json
+from pathlib import Path
+import re
+import sys
+import unicodedata
+from urllib.request import Request, urlopen
+from zoneinfo import ZoneInfo
+
+ROOT = Path(__file__).resolve().parents[1] / 'mapa'
+SOURCE = 'https://www.policialocaldesoller.com/OCUPACIOVIAPUBLICA/LlistatOcupacioPublic.php'
+TZ = ZoneInfo('Europe/Madrid')
+HEAD = ['CARRER', 'DES DE', 'FINS', 'TIPUS', 'OBSERVACIONS', 'DATAINICI', 'HORARI', 'TEMPS DURADA']
+
+class Table(HTMLParser):
+    def __init__(self):
+        super().__init__()
+        self.rows, self.row, self.cell = [], None, None
+
+    def handle_starttag(self, tag, attrs):
+        if tag == 'tr':
+            self.row = []
+        elif tag in ('td', 'th') and self.row is not None:
+            self.cell = []
+        elif tag == 'img' and self.cell is not None:
+            self.cell.append(dict(attrs).get('src', '').rsplit('/', 1)[-1])
+
+    def handle_data(self, text):
+        if self.cell is not None:
+            self.cell.append(text)
+
+    def handle_endtag(self, tag):
+        if tag in ('td', 'th') and self.cell is not None:
+            self.row.append(' '.join(''.join(self.cell).split()))
+            self.cell = None
+        elif tag == 'tr' and self.row is not None:
+            self.rows.append(self.row)
+            self.row = None
+
+def normalize(text):
+    clean = ''.join(c for c in unicodedata.normalize('NFKD', text.lower()) if not unicodedata.combining(c))
+    return ' '.join(re.findall(r'[a-z0-9]+', clean))
+
+def street_key(text):
+    return re.sub(r"^(carrer|calle|c|avinguda|av|placa|pl)\s+(?:(?:de la|de l|d|de|des|del)\s+)?", '', normalize(text))
+
+def day(text):
+    for fmt in ('%Y-%m-%d', '%d/%m/%Y', '%d/%m/%y'):
+        try:
+            return datetime.strptime(text, fmt).date()
+        except ValueError:
+            continue
+    raise ValueError('data')
+
+def clock(d, hours, minutes=0):
+    return datetime.combine(d, time(), TZ) + timedelta(hours=hours, minutes=minutes)
+
+def timing(start, hours, duration):
+    first = day(start)
+    h, length = hours.lower(), normalize(duration)
+    daily = re.fullmatch(r'(?:de\s*)?(\d{1,2})(?:[:.,](\d{2}))?\s*h?\s*(?:a|[-–])\s*(\d{1,2})(?:[:.,](\d{2}))?\s*(?:h|hores|horas)?', h)
+    opened = re.fullmatch(r'(\d{1,2})[:.,](\d{2})', h)
+    hourly = re.fullmatch(r'(\d{1,2})\s*(?:hores?|horas?)', length)
+    if daily:
+        a, b, c, e = [int(x or 0) for x in daily.groups()]
+        lo, hi = a*60+b, c*60+e
+        if a > 23 or c > 24 or b > 59 or e > 59 or hi <= lo or hi > 1440:
+            raise ValueError('horari')
+    elif normalize(h) in ('tot el dia', '24 hores', '24 horas', '24h', '24 h', '24'):
+        lo, hi = 0, 1440
+    elif opened and hourly:
+        a,b = map(int, opened.groups())
+        lo, hi = a*60+b, a*60+b+int(hourly[1])*60
+        if a > 23 or b > 59 or hi > 1440 or hi <= lo:
+            raise ValueError('horari')
+    else:
+        raise ValueError('horari')
+    explicit = re.fullmatch(r'(?:fins(?: a)?(?: dia)?\s+)?(\d{1,2}/\d{1,2}/\d{2,4})', duration.lower())
+    days = re.fullmatch(r'(\d+)\s*(?:dia|dies|dias)', length)
+    months = re.fullmatch(r'(\d+)\s*(?:mes|mesos|meses)', length)
+    if explicit:
+        last = day(explicit[1])
+    elif days:
+        last = first + timedelta(days=int(days[1])-1)
+    elif months:
+        year, month = divmod(first.year*12+first.month-1+int(months[1]),12)
+        month += 1
+        last = date(year,month,min(first.day,calendar.monthrange(year,month)[1])) - timedelta(days=1)
+    elif hourly and hi-lo == int(hourly[1])*60 or length == 'tot el dia' and hi-lo == 1440:
+        last = first
+    else:
+        raise ValueError('data de fi')
+    if not 0 <= (last-first).days <= 730:
+        raise ValueError('durada')
+    def at(d, minute):
+        return clock(d, minute//60, minute%60).isoformat(timespec='minutes')
+    if (lo,hi) == (0,1440):
+        return [[at(first,lo),at(last,hi)]]
+    return [[at(first+timedelta(days=i),lo),at(first+timedelta(days=i),hi)] for i in range((last-first).days+1)]
+
+def geom(coords):
+    if not isinstance(coords,list) or not 1 <= len(coords) <= 400:
+        raise ValueError('ubicació')
+    for p in coords:
+        if not isinstance(p,list) or len(p)!=2 or any(type(n) not in (int,float) for n in p) or not (39.735 <= p[0] <= 39.831 and 2.645 <= p[1] <= 2.775):
+            raise ValueError('ubicació')
+    return coords
+
+def route(graph, first, last):
+    todo = deque([first])
+    prev = {first: None}
+    while todo:
+        n = todo.popleft()
+        if n == last:
+            nodes = []
+            while n is not None:
+                nodes.append(n)
+                n = prev[n]
+            return [list(map(float,node.split(','))) for node in reversed(nodes)]
+        for neighbour in graph.get(n, []):
+            if neighbour not in prev:
+                prev[neighbour] = n
+                todo.append(neighbour)
+    raise ValueError('tram sense connexió')
+
+def locate(street, a, b, streets, addresses):
+    key = street_key(street)
+    graph = streets.get(key, {})
+    if not graph:
+        raise ValueError('carrer sense coincidència')
+    def point(label):
+        if re.fullmatch(r'\d+[a-z]?',label.strip().lower()):
+            matches = addresses.get(key, {}).get(label.strip().lower(), [])
+            if len(matches) == 1:
+                return matches[0]
+        raise ValueError('portal o referència sense confirmar')
+    if a == b and a:
+        return geom([point(a)])
+    ga, gb = streets.get(street_key(a),{}), streets.get(street_key(b),{})
+    sa, sb = set(graph) & set(ga), set(graph) & set(gb)
+    def nearby_junction(points):
+        positions = [list(map(float,p.split(','))) for p in points]
+        return bool(positions) and all(sum((x-y)**2 for x,y in zip(p,q)) <= 0.00020**2 for p in positions for q in positions)
+    if not sa & sb and nearby_junction(sa) and nearby_junction(sb):
+        paths = [route(graph,x,y) for x in sorted(sa) for y in sorted(sb)]
+        return geom(min(paths,key=lambda path:sum(sum((a-b)**2 for a,b in zip(p,q))**.5 for p,q in zip(path,path[1:]))))
+    raise ValueError('extrems del tram sense confirmar')
+
+def categories(icon, notes):
+    flags = {'tancament carrer png':['closure'], 'reserva estacionament png':['parking'],
+             'reserva d estacionament png':['parking'], 'tancament reserva png':['closure','parking']}
+    if icon in flags:
+        return flags[icon]
+    if icon != 'altres png':
+        raise ValueError('tipus desconegut')
+    if re.search(r'\b(?:ocupacio|ocupacion|estretament|estrechamiento|ovp)\b', notes):
+        return ['occupation']
+    if re.search(r'\b(?:obres|obras|bastida|bastides|bastiment|bastiments|andamio)\b', notes):
+        return ['works']
+    return ['other']
+
+def load(name):
+    return json.loads((ROOT/name).read_text())
+
+def save(name, obj):
+    (ROOT/name).write_text(json.dumps(obj, ensure_ascii=False, separators=(',', ':'))+'\n')
+
+def convert(raw, catalogue, overrides, now):
+    parser = Table()
+    parser.feed(raw)
+    if HEAD not in parser.rows:
+        raise ValueError('Capçalera original no trobada')
+    rows = parser.rows[parser.rows.index(HEAD)+1:]
+    if not rows or any(len(r) != len(HEAD) or not r[0] for r in rows):
+        raise ValueError('Llistat buit o estructura inesperada; revisar la font abans de substituir les dades')
+    notices, review, seen = [], [], set()
+    for street, a, b, icon, note, start, hours, duration in rows:
+        # Include observations in the fingerprint so a changed restriction invalidates older corrections.
+        fields = [street,a,b,icon,note,start,hours,duration]
+        key = hashlib.sha256(json.dumps(fields,ensure_ascii=False).encode()).hexdigest()[:16]
+        if key in seen:
+            continue
+        seen.add(key)
+        override = overrides.get(key, {})
+        if override.get('hidden'):
+            continue
+        record = dict(id=key, street=street, from_=a, to=b, date=start, hours=hours, duration=duration)
+        errors = []
+        intervals = []
+        try:
+            if not override.get('start') and re.search(r'\b(?:nomes sera un dia|forma intermitent|forma intermitente)\b',normalize(note)):
+                raise ValueError('vigència intermitent o condicional')
+            if 'start' in override or 'end' in override:
+                begin, end = (datetime.fromisoformat(override[x]) for x in ('start','end'))
+                if not begin.tzinfo or not end.tzinfo or begin >= end:
+                    raise ValueError('dates de correcció')
+                intervals = [[begin.isoformat(),end.isoformat()]]
+            else:
+                intervals = timing(start,hours,duration)
+        except (ValueError, KeyError, OverflowError) as err:
+            errors.append('Vigència: '+str(err))
+        if intervals and datetime.fromisoformat(intervals[-1][1]) <= now:
+            continue
+        try:
+            tags = override.get('types') or categories(normalize(icon),normalize(note))
+            if not isinstance(tags,list) or not set(tags) <= {'closure','parking','works','occupation','other'}:
+                raise ValueError('tipus de correcció')
+        except ValueError as err:
+            errors.append('Tipus: '+str(err))
+        try:
+            coords = geom(override['geometry']) if 'geometry' in override else locate(street,a,b,catalogue['nodes'],catalogue['addresses'])
+        except ValueError as err:
+            errors.append('Ubicació: '+str(err))
+        if errors:
+            review.append(dict(record, errors=errors))
+        else:
+            notices.append(dict(record, types=tags, geometry=coords, intervals=intervals))
+    return notices, review
+
+def main():
+    if len(sys.argv) > 1:
+        binary = Path(sys.argv[1]).read_bytes()
+    else:
+        request = Request(SOURCE,headers={'User-Agent':'SollerAra-Mobilitat/1.0 (+https://soller-ara.github.io/soller-ara/mapa/; infosollerara@gmail.com)'})
+        with urlopen(request,timeout=30) as response:
+            binary = response.read(512_001)
+    if len(binary) > 512_000:
+        raise ValueError('Resposta massa gran')
+    try:
+        html = binary.decode('utf-8')
+    except UnicodeDecodeError:
+        html = binary.decode('cp1252')
+    now = datetime.now(timezone.utc)
+    items, pending = convert(html,load('streets.json'),load('corrections.json'),now)
+    save('notices.json',dict(checkedAt=now.isoformat(timespec='seconds'),items=items,pending=len(pending)))
+    save('review.json',pending)
+    print(f'{len(items)} avisos publicables · {len(pending)} pendents de revisar')
+    if summary_path := os.environ.get('GITHUB_STEP_SUMMARY'):
+        with open(summary_path,'a') as summary:
+            print(f'### Mobilitat de Sóller\n{len(items)} avisos publicables · {len(pending)} pendents de revisar. [Llista de revisió](https://soller-ara.github.io/soller-ara/mapa/revisio.html)',file=summary)
+
+if __name__ == '__main__':
+    main()

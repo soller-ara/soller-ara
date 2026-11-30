@@ -1,0 +1,56 @@
+name: Actualitzar el mapa de mobilitat
+
+on:
+  schedule:
+    - cron: '0 15 * * 1-5'
+      timezone: Europe/Madrid
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: soller-ara-social-publish
+  queue: max
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          fetch-depth: 0
+          ref: main
+      - name: Comprovar el llistat de la Policia Local
+        run: python3 scripts/update_mobility.py
+      - name: Desar les dades revisades
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add mapa/notices.json mapa/review.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Actualitza els avisos de mobilitat"
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi
+      - uses: actions/configure-pages@v5
+      - name: Preparar la publicació completa
+        run: python3 scripts/build_seo.py --output-dir "$RUNNER_TEMP/soller-ara-site"
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          name: github-pages-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/soller-ara-site
+          retention-days: 1
+      - name: Publicar a GitHub Pages
+        id: deployment
+        uses: ./.github/actions/deploy-pages-reliable
+        with:
+          artifact_name: github-pages-${{ github.run_attempt }}
