@@ -40,3 +40,5 @@ de:'Keine Uhrzeiten angegeben',fr:'Horaires non précisés'
 }).forEach(([locale,label])=>{messages[locale].noHours=label;});
 
 Object.entries({ca:['Observacions','Durada oficial'],es:['Observaciones','Duración oficial'],en:['Observations','Official duration'],de:['Bemerkungen','Offizielle Dauer'],fr:['Observations','Durée officielle']}).forEach(([locale,[observations,duration]])=>Object.assign(messages[locale],{observations,duration}));
+
+Object.entries({ca:'fi estimada',es:'fin estimado',en:'estimated end',de:'geschätztes Ende',fr:'fin estimée'}).forEach(([locale,label])=>{messages[locale].estimatedEnd=label;});

@@ -145,6 +145,9 @@ def open_works_timing(start, hours, duration):
         raise ValueError('horari')
     return [[clock(first,lo//60,lo%60).isoformat(timespec='minutes'),None]], ([lo,hi] if (lo,hi)!=(0,1440) else None)
 
+def half_month_duration(duration):
+    return re.fullmatch(r'(\d+)\s+(?:1\s*/\s*2|½)\s*(?:mes|mesos|meses)', duration.strip().lower())
+
 def timing(start, hours, duration):
     first = day(start)
     h, length = hours.lower(), normalize(duration)
@@ -173,6 +176,7 @@ def timing(start, hours, duration):
     explicit = re.fullmatch(r'(?:fins(?: a)?(?: dia)?\s+)?(\d{1,2}/\d{1,2}/\d{2,4})', duration.lower())
     days = re.fullmatch(r'(\d+)\s*(?:dia|dies|dias)', length)
     months = re.fullmatch(r'(\d+)\s*(?:mes|mesos|meses)', length)
+    half_months = half_month_duration(duration)
     named = re.fullmatch(r"fins(?: a)?(?: dia)?(?: l)? (\d{1,2})(?: de)? ([a-z]+)",length)
     month_names = 'gener febrer marc abril maig juny juliol agost setembre octubre novembre desembre'.split()
     if explicit:
@@ -186,10 +190,14 @@ def timing(start, hours, duration):
         last = first
     elif days:
         last = first + timedelta(days=int(days[1])-1)
-    elif months:
-        year, month = divmod(first.year*12+first.month-1+int(months[1]),12)
+    elif months or half_months:
+        year, month = divmod(first.year*12+first.month-1+int((months or half_months)[1]),12)
         month += 1
         last = date(year,month,min(first.day,calendar.monthrange(year,month)[1])) - timedelta(days=1)
+        # A half-month in the source is not an explicit end date. Use 15 days
+        # as a display estimate, while continuing to remove cancelled source rows.
+        if half_months:
+            last += timedelta(days=15)
     elif hourly and hi-lo == int(hourly[1])*60 or length == 'tot el dia' and hi-lo == 1440:
         last = first
     else:
@@ -342,6 +350,8 @@ def convert(raw, catalogue, overrides, now, centres=None):
         if coords and (not errors or approximate and len(errors)==1):
             match = centres.get(match_street(street))
             notice = dict(record, types=tags, geometry=coords, intervals=intervals, approximate=approximate, matchedStreet=match[0] if match else street)
+            if 'start' not in override and half_month_duration(duration):
+                notice['estimatedEnd'] = True
             if daily_window is not None:
                 notice['dailyWindow'] = daily_window
             if date_only_start:

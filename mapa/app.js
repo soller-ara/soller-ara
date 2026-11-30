@@ -77,7 +77,7 @@ function details(item, status, interactive=true) {
   const startLabel=item.dateOnlyStart ? formatDay(from) : format(from);
   const endLabel=to===null ? t('noEndDate') : item.dateOnlyEnd ? formatDay(Date.parse(to)-1) : format(to);
   const missingHours=['','no indicat','no indicado','sense horari','sin horario','no consta'].includes(normalize(item.hours));
-  content.append(make('p',startLabel+' – '+endLabel),make('p',missingHours?t('noHours'):t('schedule')+': '+item.hours));
+  content.append(make('p',startLabel+' – '+endLabel+(item.estimatedEnd?' ('+t('estimatedEnd')+')':'')),make('p',missingHours?t('noHours'):t('schedule')+': '+item.hours));
   if(interactive){const link=make('a',t('official'));link.href=policeURL;content.append(link);}
   return content;
 }

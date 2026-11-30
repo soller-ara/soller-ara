@@ -106,6 +106,23 @@ class MobilityTests(unittest.TestCase):
             self.assertFalse(self.convert(sheet(self.row[:-2]+(hours,duration)))[0])
         self.assertFalse(self.convert(sheet(timed[:4]+('Forma intermitent',)+timed[5:]))[0])
 
+    def test_half_month_duration_and_manual_corrections(self):
+        for start, finish in [('2026-11-02','2026-12-17T00:00+01:00'),('2026-11-16','2026-12-31T00:00+01:00')]:
+            row = self.row[:5]+(start,'tot el dia','1 1/2 mesos')
+            source = sheet(row)
+            items, _ = self.convert(source)
+            self.assertEqual(items[0]['intervals'][-1][1],finish)
+            self.assertTrue(items[0]['estimatedEnd'])
+            key = items[0]['id']
+            corrections = {}
+            apply_manual_correction(source,corrections,dict(MOBILITY_ACTION='editar',MOBILITY_ID=key,MOBILITY_GEOMETRY='39.77,2.71',MOBILITY_TYPE='occupation'))
+            item = self.convert(source,corrections)[0][0]
+            self.assertEqual(item['types'],['occupation'])
+            self.assertFalse(item['approximate'])
+            self.assertEqual(self.convert(sheet(),corrections),([],[]))
+            apply_manual_correction(source,corrections,dict(MOBILITY_ACTION='editar',MOBILITY_ID=key,MOBILITY_START=start,MOBILITY_END='2026-12-05'))
+            self.assertNotIn('estimatedEnd',self.convert(source,corrections)[0][0])
+
     def test_time_formats_found_in_source(self):
         self.assertEqual(timing('2026-11-26','12 del 26 a 12 del 28','48 hores')[0][1],'2026-11-28T12:00+01:00')
         self.assertEqual(timing('2026-09-28','tot el dia',"fins l’11 de desembre")[0][1],'2026-12-12T00:00+01:00')
