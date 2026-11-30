@@ -23,4 +23,4 @@ Font d'avisos: [Policia Local de Sóller](https://www.policialocaldesoller.com/O
 
 Cartografia i directori de carrers: © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), ODbL. El directori es pot reconstruir amb scripts/build_mobility_catalogue.py, passant extractes XML del nucli de Sóller (2.697,39.759,2.727,39.780) i del Port (2.675,39.784,2.712,39.810). Leaflet es distribueix amb la llicència a vendor/leaflet/LICENSE. © Sóller Ara 2026.
 
-La capa local de producció reprodueix la vista aprovada. Les dades vectorials estan disponibles a cartografia.json.gz sota ODbL (llicència i atribució incloses); la capa general d’OpenStreetMap es pot seleccionar a la informació del mapa.
+El mapa obre amb la capa general d’OpenStreetMap. Si la capa no es pot carregar, s’utilitza la cartografia local de Sóller i el Port, també disponible al selector de la informació del mapa. Les dades vectorials locals es distribueixen a cartografia.json.gz sota ODbL.

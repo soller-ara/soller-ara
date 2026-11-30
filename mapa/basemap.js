@@ -1,5 +1,5 @@
 'use strict';
-async function loadLocalBasemap(map, online) {
+async function buildLocalBasemap(map) {
   const response=await fetch('cartografia.json.gz',{cache:'no-cache'});
   if(!response.ok) throw new Error('cartografia');
   let bytes=await response.arrayBuffer();
@@ -40,17 +40,48 @@ async function loadLocalBasemap(map, online) {
   };
   local.on('add',()=>{map.on('moveend resize',drawLabels);drawLabels();});
   local.on('remove',()=>map.off('moveend resize',drawLabels));
-  const toggle=document.getElementById('base-map');
-  function switchMap(){
-    const useLocal=toggle.value==='local';
-    map.removeLayer(useLocal ? online : local);
-    (useLocal ? local : online).addTo(map);
-    document.getElementById('map').classList.toggle('local-cartography',useLocal);
-  }
   local.on('add',()=>map.attributionControl.addAttribution(attribution));
   local.on('remove',()=>map.attributionControl.removeAttribution(attribution));
-  toggle.value='local';
+  return local;
+}
+
+function setupBasemap(map, online) {
+  const toggle=document.getElementById('base-map');
+  let local, localRequest, receivedTile=false, tileFailed=false;
+
+  async function switchMap(){
+    if(toggle.value==='local'){
+      try {
+        localRequest ??= buildLocalBasemap(map);
+        local=await localRequest;
+      } catch {
+        localRequest=undefined;
+        toggle.value='online';
+        return;
+      }
+      if(toggle.value!=='local') return;
+      map.removeLayer(online);
+      local.addTo(map);
+      map.getContainer().classList.add('local-cartography');
+    } else {
+      if(local) map.removeLayer(local);
+      online.addTo(map);
+      map.getContainer().classList.remove('local-cartography');
+    }
+  }
+
+  online.on('loading',()=>{receivedTile=false;tileFailed=false;});
+  online.on('tileload',()=>{receivedTile=true;});
+  online.on('tileerror',()=>{tileFailed=true;});
+  online.on('load',()=>{
+    if(toggle.value==='online' && tileFailed && !receivedTile &&
+      !online.getContainer().querySelector('.leaflet-tile-loaded')){
+      toggle.value='local';
+      switchMap();
+    }
+  });
+  toggle.value='online';
   toggle.addEventListener('change',switchMap);
   document.getElementById('base-map-options').hidden=false;
-  switchMap();
+  online.addTo(map);
 }
