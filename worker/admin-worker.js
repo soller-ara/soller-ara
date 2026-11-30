@@ -35,7 +35,7 @@ export default {
 
     try {
       if (url.pathname === "/health") {
-        return json({ ok: true, service: "soller-ara-admin", version: "0.76", watchdog_stale_after_minutes: 60, capabilities: ["social_settings", "web_analytics", "manual_social_links", "manual_collection", "collection_watchdog", "social_watch"] }, 200, cors);
+        return json({ ok: true, service: "soller-ara-admin", version: "0.76", watchdog_stale_after_minutes: 60, capabilities: ["social_settings", "web_analytics", "manual_social_links", "manual_collection", "collection_watchdog", "social_watch", "mobility_editor"] }, 200, cors);
       }
 
       if (url.pathname === "/api/login" && request.method === "POST") {
@@ -45,6 +45,7 @@ export default {
       const session = await requireSession(request, env);
       if (!session) return json({ error: "Sesión no válida o caducada." }, 401, cors);
 
+      if (url.pathname === "/api/mobility") return await mobilityApi(request, env, cors);
       if (url.pathname === "/api/social-watch") return await watchApi(request, env, cors);
       if (url.pathname === "/api/analytics" && request.method === "GET") {
         return await webAnalytics(url, env, cors);
@@ -388,6 +389,75 @@ async function collectionWatchdog(env) {
   watchdogDispatches.set(key, now);
   await githubDispatch(env, "update-sources.yml", { watchdog: true }, AbortSignal.timeout(20000));
   return { action: "dispatched", sources_checked_at: data.sources_checked_at };
+}
+
+const MOBILITY_WORKFLOW = "update-mobility.yml";
+
+async function mobilityApi(request, env, cors) {
+  const { owner, repo, branch } = repoParts(env);
+  const url = new URL(request.url);
+  const run = url.searchParams.get("run");
+  if (request.method === "GET" && !run) {
+    const [notices, review, corrections] = await Promise.all(
+      ["notices.json", "review.json", "corrections.json"].map(name =>
+        rawJson(owner, repo, branch, "mapa/" + name, null)));
+    if (!Array.isArray(notices?.items) || !Array.isArray(review) ||
+        !corrections || typeof corrections !== "object" || Array.isArray(corrections)) {
+      return json({ error: "No se pudo cargar la lista de avisos." }, 502, cors);
+    }
+    return json({ notices: notices.items, review, corrections }, 200, cors);
+  }
+  if (!env.GITHUB_TOKEN) return json({ error: "La publicación de avisos no está configurada." }, 503, cors);
+  const base = `https://api.github.com/repos/${owner}/${repo}/actions`;
+  const headers = { Authorization: `Bearer ${env.GITHUB_TOKEN}`, Accept: "application/vnd.github+json",
+    "Content-Type": "application/json", "X-GitHub-Api-Version": "2022-11-28", "User-Agent": "SollerAra-Admin" };
+  if (request.method === "GET") {
+    if (!/^\d{1,18}$/.test(run)) return json({ error: "Referencia no válida." }, 400, cors);
+    const response = await fetch(`${base}/runs/${run}`, { headers, signal: AbortSignal.timeout(12000) });
+    if (!response.ok) return json({ error: "No se pudo comprobar la publicación." }, 502, cors);
+    const result = await response.json();
+    if (result.path?.split("@")[0] !== ".github/workflows/" + MOBILITY_WORKFLOW || result.head_branch !== branch) {
+      return json({ error: "Referencia no válida." }, 404, cors);
+    }
+    const wrongActor = result.actor?.login?.toLowerCase() !== owner.toLowerCase() ||
+      result.triggering_actor?.login?.toLowerCase() !== owner.toLowerCase();
+    return json({ status: result.status, conclusion: wrongActor ? "skipped" : result.conclusion }, 200, cors);
+  }
+  if (request.method !== "POST") return json({ error: "Método no permitido." }, 405, cors);
+  const body = await request.json().catch(() => null);
+  const action = body?.action;
+  if (!["editar", "ocultar", "restaurar"].includes(action) || !/^[a-f0-9]{16}$/.test(body?.notice_id ?? "")) {
+    return json({ error: "Selecciona un aviso y una operación válida." }, 400, cors);
+  }
+  const inputs = { action, notice_id: body.notice_id };
+  if (action === "editar") {
+    for (const [key, max] of Object.entries({ geometry: 6000, title: 100, description: 450, notice_type: 80, start: 32, end: 32 })) {
+      const value = body[key];
+      if (value == null || value === "") continue;
+      if (typeof value !== "string" || value.length > max || /[\u0000-\u001f]/.test(value)) {
+        return json({ error: "Uno de los campos no es válido." }, 400, cors);
+      }
+      inputs[key] = value.trim();
+    }
+    if (Boolean(inputs.start) !== Boolean(inputs.end) || Object.keys(inputs).length < 3) {
+      return json({ error: "Indica al menos un cambio y, para cambiar la vigencia, las dos fechas." }, 400, cors);
+    }
+    if (inputs.geometry && !inputs.geometry.split(";").every(point => {
+      const m = point.trim().match(/^([+-]?\d+(?:\.\d+)?)\s*,\s*([+-]?\d+(?:\.\d+)?)$/);
+      return m && +m[1] >= 39.735 && +m[1] <= 39.831 && +m[2] >= 2.645 && +m[2] <= 2.775;
+    })) return json({ error: "Las coordenadas deben estar en Sóller." }, 400, cors);
+    if (inputs.notice_type && !inputs.notice_type.split(",").every(t =>
+      ["closure", "parking", "works", "occupation", "other"].includes(t.trim()))) {
+      return json({ error: "Tipo de aviso no válido." }, 400, cors);
+    }
+  }
+  const response = await fetch(`${base}/workflows/${MOBILITY_WORKFLOW}/dispatches`, {
+    method: "POST", headers, signal: AbortSignal.timeout(15000),
+    body: JSON.stringify({ ref: branch, inputs, return_run_details: true }),
+  });
+  if (!response.ok) return json({ error: "No se pudo iniciar la publicación. El mapa no se ha modificado desde este formulario." }, 502, cors);
+  const result = response.status === 204 ? {} : await response.json();
+  return json({ queued: true, run: result.workflow_run_id || null }, 202, cors);
 }
 
 async function githubDispatch(env, workflow, inputs, signal) {
