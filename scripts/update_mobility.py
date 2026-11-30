@@ -148,6 +148,14 @@ def open_works_timing(start, hours, duration):
 def half_month_duration(duration):
     return re.fullmatch(r'(\d+)\s+(?:1\s*/\s*2|½)\s*(?:mes|mesos|meses)', duration.strip().lower())
 
+def duration_from_observations(duration, note):
+    # A bare number is only interpreted if the same number is explicitly
+    # followed by a day unit in the official observations. Preserve raw fields.
+    number = duration.strip()
+    if re.fullmatch(r'\d+', number) and re.search(r'\b'+re.escape(number)+r'\s+(?:dia|dies|dias)\b', normalize(note)):
+        return number+' dies'
+    return duration
+
 def timing(start, hours, duration):
     first = day(start)
     h, length = hours.lower(), normalize(duration)
@@ -322,7 +330,7 @@ def convert(raw, catalogue, overrides, now, centres=None):
                 if open_works:
                     intervals, daily_window = open_works
                 else:
-                    intervals = timing(start,hours,duration)
+                    intervals = timing(start,hours,duration_from_observations(duration,note))
                 if normalize(hours) in UNSPECIFIED_HOURS:
                     date_only_start = True
                     date_only_end = intervals[-1][1] is not None
@@ -350,7 +358,7 @@ def convert(raw, catalogue, overrides, now, centres=None):
         if coords and (not errors or approximate and len(errors)==1):
             match = centres.get(match_street(street))
             notice = dict(record, types=tags, geometry=coords, intervals=intervals, approximate=approximate, matchedStreet=match[0] if match else street)
-            if 'start' not in override and half_month_duration(duration):
+            if 'start' not in override and (half_month_duration(duration) or duration_from_observations(duration,note) != duration):
                 notice['estimatedEnd'] = True
             if daily_window is not None:
                 notice['dailyWindow'] = daily_window

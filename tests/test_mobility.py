@@ -123,6 +123,18 @@ class MobilityTests(unittest.TestCase):
             apply_manual_correction(source,corrections,dict(MOBILITY_ACTION='editar',MOBILITY_ID=key,MOBILITY_START=start,MOBILITY_END='2026-12-05'))
             self.assertNotIn('estimatedEnd',self.convert(source,corrections)[0][0])
 
+    def test_numeric_duration_confirmed_by_official_observations(self):
+        row = self.row[:4]+('Renovació Registre 6136 A PARTIR DE DIA 4 DE JUNY DE 2026 120 DIES MÉS','2026-10-03','24H','120')
+        source = sheet(row)
+        item = self.convert(source)[0][0]
+        self.assertEqual(item['duration'],'120')
+        self.assertEqual(item['sourceObservations'],row[4])
+        self.assertEqual(item['intervals'],[['2026-10-03T00:00+02:00','2027-01-31T00:00+01:00']])
+        self.assertTrue(item['estimatedEnd'])
+        ambiguous = row[:4]+('Renovació Registre 6136',)+row[5:]
+        self.assertFalse(self.convert(sheet(ambiguous))[0])
+        self.assertEqual(self.convert(sheet()),([],[]))
+
     def test_time_formats_found_in_source(self):
         self.assertEqual(timing('2026-11-26','12 del 26 a 12 del 28','48 hores')[0][1],'2026-11-28T12:00+01:00')
         self.assertEqual(timing('2026-09-28','tot el dia',"fins l’11 de desembre")[0][1],'2026-12-12T00:00+01:00')
