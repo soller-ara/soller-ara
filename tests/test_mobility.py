@@ -25,7 +25,7 @@ class MobilityTests(unittest.TestCase):
         self.assertEqual(items[0]['geometry'], [[39.76,2.71]])
         self.assertTrue(items[0]['approximate'])
         self.assertTrue(review[0]['publishedApproximately'])
-        self.assertFalse(self.convert(sheet(self.row[:-1]+("fi d'obres",)))[0])
+        self.assertFalse(self.convert(sheet(self.row[:-1]+("Inici de temporada",)))[0])
         self.assertFalse(self.convert(sheet(('Carrer Desconegut',)+self.row[1:]))[0])
 
     def test_manual_update_and_source_cancellation(self):
@@ -73,6 +73,22 @@ class MobilityTests(unittest.TestCase):
         self.assertEqual(self.convert(sheet(),corrections),([],[]))
         apply_manual_correction(source,corrections,dict(values,MOBILITY_END='2026-11-30T11:00'))
         self.assertEqual(self.convert(source,corrections),([],[]))
+
+    def test_source_open_end_without_guessing_missing_information(self):
+        for duration in ("fi d'obres", "final d'obres", "FINAL OBRES"):
+            with self.subTest(duration=duration):
+                row = self.row[:-1]+(duration,)
+                items, review = self.convert(sheet(row))
+                self.assertIsNone(items[0]['intervals'][0][1])
+                self.assertTrue(review[0]['publishedApproximately'])
+                self.assertNotIn('dailyWindow',items[0])
+        timed = self.row[:-2]+('DE 7 A 17 HORES',"FINAL D'OBRES")
+        items, _ = self.convert(sheet(timed))
+        self.assertEqual(items[0]['intervals'],[['2026-11-30T07:00+01:00',None]])
+        self.assertEqual(items[0]['dailyWindow'],[420,1020])
+        for hours, duration in [('Tot el dia',''),('Segons obres',"fi d'obres")]:
+            self.assertFalse(self.convert(sheet(self.row[:-2]+(hours,duration)))[0])
+        self.assertFalse(self.convert(sheet(timed[:4]+('Forma intermitent',)+timed[5:]))[0])
 
     def test_time_formats_found_in_source(self):
         self.assertEqual(timing('2026-11-26','12 del 26 a 12 del 28','48 hores')[0][1],'2026-11-28T12:00+01:00')

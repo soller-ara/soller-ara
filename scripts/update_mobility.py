@@ -120,6 +120,29 @@ def expired_conditional_window(note, start, now):
         return False
     return clock(first.replace(day=c),24) <= now
 
+DAILY_HOURS = re.compile(r'(?:de\s*)?(\d{1,2})(?:[:.,](\d{2}))?\s*h?\s*(?:a|[-–])\s*(\d{1,2})(?:[:.,](\d{2}))?\s*(?:h|hores|horas)?')
+ALL_DAY_HOURS = ('tot el dia', '24 hores', '24 horas', '24h', '24 h', '24')
+
+def daily_minutes(match):
+    a, b, c, e = [int(x or 0) for x in match.groups()]
+    lo, hi = a*60+b, c*60+e
+    if a > 23 or c > 24 or b > 59 or e > 59 or hi <= lo or hi > 1440:
+        raise ValueError('horari')
+    return lo, hi
+
+def open_works_timing(start, hours, duration):
+    # Do not infer an open end from a blank or ambiguous duration.
+    if not re.fullmatch(r'(?:(?:fins|hasta)(?: a)?(?: la| el)? )?(?:fi|final|fin)(?: d| de)? (?:obres|obras)', normalize(duration)):
+        return None
+    first = day(start)
+    if normalize(hours) in ALL_DAY_HOURS:
+        lo, hi = 0, 1440
+    elif daily := DAILY_HOURS.fullmatch(hours.lower()):
+        lo, hi = daily_minutes(daily)
+    else:
+        raise ValueError('horari')
+    return [[clock(first,lo//60,lo%60).isoformat(timespec='minutes'),None]], ([lo,hi] if (lo,hi)!=(0,1440) else None)
+
 def timing(start, hours, duration):
     first = day(start)
     h, length = hours.lower(), normalize(duration)
@@ -131,15 +154,12 @@ def timing(start, hours, duration):
         if from_day != first.day or max(a,c)>23 or max(b,e)>59 or not begin < end:
             raise ValueError('horari')
         return [[begin.isoformat(timespec='minutes'),end.isoformat(timespec='minutes')]]
-    daily = re.fullmatch(r'(?:de\s*)?(\d{1,2})(?:[:.,](\d{2}))?\s*h?\s*(?:a|[-–])\s*(\d{1,2})(?:[:.,](\d{2}))?\s*(?:h|hores|horas)?', h)
+    daily = DAILY_HOURS.fullmatch(h)
     opened = re.fullmatch(r'(\d{1,2})[:.,](\d{2})', h)
     hourly = re.fullmatch(r'(\d{1,2})\s*(?:hores?|horas?)', length)
     if daily:
-        a, b, c, e = [int(x or 0) for x in daily.groups()]
-        lo, hi = a*60+b, c*60+e
-        if a > 23 or c > 24 or b > 59 or e > 59 or hi <= lo or hi > 1440:
-            raise ValueError('horari')
-    elif normalize(h) in ('tot el dia', '24 hores', '24 horas', '24h', '24 h', '24'):
+        lo, hi = daily_minutes(daily)
+    elif normalize(h) in ALL_DAY_HOURS:
         lo, hi = 0, 1440
     elif opened and hourly:
         a,b = map(int, opened.groups())
@@ -272,6 +292,7 @@ def convert(raw, catalogue, overrides, now, centres=None):
                 record[field] = override[field]
         errors = []
         intervals = []
+        daily_window = None
         try:
             if not override.get('start') and re.search(r'\b(?:nomes sera un dia|forma intermitent|forma intermitente)\b',normalize(note)):
                 if expired_conditional_window(note,start,now):
@@ -285,7 +306,11 @@ def convert(raw, catalogue, overrides, now, centres=None):
                     raise ValueError('dates de correcció')
                 intervals = [[begin.isoformat(),end.isoformat() if end is not None else None]]
             else:
-                intervals = timing(start,hours,duration)
+                open_works = open_works_timing(start,hours,duration)
+                if open_works:
+                    intervals, daily_window = open_works
+                else:
+                    intervals = timing(start,hours,duration)
         except (ValueError, KeyError, OverflowError) as err:
             errors.append('Vigència: '+str(err))
         if intervals and intervals[-1][1] is not None and datetime.fromisoformat(intervals[-1][1]) <= now:
@@ -309,7 +334,10 @@ def convert(raw, catalogue, overrides, now, centres=None):
             review.append(dict(record, errors=errors, publishedApproximately=approximate and len(errors)==1))
         if coords and (not errors or approximate and len(errors)==1):
             match = centres.get(match_street(street))
-            notices.append(dict(record, types=tags, geometry=coords, intervals=intervals, approximate=approximate, matchedStreet=match[0] if match else street))
+            notice = dict(record, types=tags, geometry=coords, intervals=intervals, approximate=approximate, matchedStreet=match[0] if match else street)
+            if daily_window is not None:
+                notice['dailyWindow'] = daily_window
+            notices.append(notice)
     return notices, review
 
 def correction_time(value):

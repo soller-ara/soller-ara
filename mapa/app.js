@@ -17,10 +17,10 @@ const t = k => messages[lang][k];
 const make = (tag,value) => {const node=document.createElement(tag);if(value!=null) node.textContent=value;return node;};
 const normalize = value => value.toLowerCase().normalize('NFD').replace(/\p{Diacritic}/gu,'').replace(/[^a-z0-9]+/g,' ').trim();
 const streetKey = value => normalize(value).replace(/^(carrer|calle|c|avinguda|av|placa|pl) +(?:(?:de la|de l|d|de|des|del) +)?/,'');
-const madridDay = new Intl.DateTimeFormat('en-GB',{timeZone:'Europe/Madrid',year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',hourCycle:'h23'});
+const madridDay = new Intl.DateTimeFormat('en-GB',{timeZone:'Europe/Madrid',year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit',hourCycle:'h23'});
 function localParts(value) {
   const p=Object.fromEntries(madridDay.formatToParts(new Date(value)).map(({type,value})=>[type,Number(value)]));
-  return [Date.UTC(p.year,p.month-1,p.day),p.hour];
+  return [Date.UTC(p.year,p.month-1,p.day),p.hour,p.minute];
 }
 function lateCheck(last,now) {
   if(!Number.isFinite(last)) return false;
@@ -51,6 +51,12 @@ try {
 }
 function setMessage(key) { note=key; $('message').textContent=key?t(key):''; }
 function state(item,now) {
+  if(item.dailyWindow){
+    const [lo,hi]=item.dailyWindow;
+    const [,hour,minute]=localParts(now);
+    const time=hour*60+minute;
+    return Date.parse(item.intervals[0][0])<=now && lo<=time && time<hi ? 'active' : 'upcoming';
+  }
   if(item.intervals.some(([a,b])=>Date.parse(a)<=now && (b===null || now<Date.parse(b)))) return 'active';
   return item.intervals.some(([a])=>Date.parse(a)>now) ? 'upcoming' : null;
 }

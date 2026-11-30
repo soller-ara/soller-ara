@@ -15,6 +15,8 @@ Les correccions autoritzades es mantenen a corrections.json, amb l'ID de revisi�
 
 Si canvia la fila original, l'identificador canvia i es revisa de nou. Si es confirma el carrer i la vigència, però no el tram, es mostra un punt aproximat al centre del carrer i l’avís queda pendent de corregir. Quan el carrer o les dates no són clars, l’avís queda fora del mapa. Les observacions lliures poden contenir matrícules i altres dades alienes a l'avís: es consulten al web oficial i no es republicen.
 
+Quan la font indica explícitament «fi d’obres» o «final d’obres» i l’horari és clar, l’avís es pot publicar sense data de fi. Es respecta l’horari diari de la font i es retira l’avís quan desapareix del llistat oficial. Una durada buida o ambigua encara requereix revisió.
+
 Per actualitzar les dades amb una còpia local de l'HTML, executa python3 scripts/update_mobility.py fitxer.html. Cada consulta correcta substitueix la llista anterior sencera: si la Policia retira un avís, deixa d'aparèixer encara que el termini no hagi acabat o tengui una correcció manual. Una taula oficial completa amb capçalera i sense avisos buida el mapa. Si falla la consulta o la taula és incompleta, es conserva la darrera còpia correcta.
 
 ## Crèdits
