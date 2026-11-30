@@ -1,6 +1,45 @@
 {
   "version": 1,
   "enabled": true,
-  "generated_at": null,
-  "entries": []
+  "generated_at": "2026-11-30T15:37:19.464405+00:00",
+  "entries": [
+    {
+      "post_id": "d8122b1cc7118d0c4adf",
+      "title": "Els estudiants s’aproximen al procés d’elaboració de l’oli d’oliva de la Serra de Tramuntana",
+      "summary": "",
+      "source": "Fora Vila",
+      "source_id": "fora-vila-soller",
+      "source_type": "media",
+      "category": "culture",
+      "language": "ca",
+      "published_at": "2026-11-30T15:09:06+00:00",
+      "original_url": "https://www.foravila.net/area/serra-de-tramuntana/els-estudiants-saproximen-al-proces-delaboracio-de-loli-doliva-de-la-serra-de-tramuntana/",
+      "content_policy": "headline_date_link_only",
+      "rights_status": "permission_pending",
+      "platforms": [
+        "facebook",
+        "instagram"
+      ],
+      "image_url": "https://soller-ara.github.io/soller-ara/assets/generated/social/d8122b1cc7118d0c4adf.jpg"
+    },
+    {
+      "post_id": "c1c15e8526c8a4e4a0f5",
+      "title": "El tancament nocturn del túnel s’allarga fins dia 4",
+      "summary": "",
+      "source": "Sa Veu de Sóller",
+      "source_id": "sa-veu-soller",
+      "source_type": "media",
+      "category": "alerts",
+      "language": "ca",
+      "published_at": "2026-11-30T15:00:30+00:00",
+      "original_url": "https://saveu.cat/noticies/el-tancament-nocturn-del-tunel-sallarga-fins-dia-4/",
+      "content_policy": "headline_date_link_only",
+      "rights_status": "permission_pending",
+      "platforms": [
+        "facebook",
+        "instagram"
+      ],
+      "image_url": "https://soller-ara.github.io/soller-ara/assets/generated/social/c1c15e8526c8a4e4a0f5.jpg"
+    }
+  ]
 }
