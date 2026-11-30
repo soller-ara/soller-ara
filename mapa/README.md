@@ -4,7 +4,7 @@ El mapa és independent de les publicacions i xarxes, i comparteix el desplegame
 
 ## Corregir avisos
 
-Obre /mapa/revisio.html directament. És una pàgina de consulta no indexada i separada del mapa; els avisos pendents són públics i les entrades del formulari són locals. Selecciona un avís, copia el punt o els dos extrems amb latitud i longitud, afegeix aclariments i enganxa el text de correcció al xat de treball.
+El web públic només permet consultar. La llista de revisió és a review.json al repositori; com que el repositori és públic, es pot llegir. Les correccions es fan amb una sessió de GitHub amb permisos d’escriptura. No es despleguen cap formulari de revisió ni fitxers de correcció a GitHub Pages.
 
 Les correccions autoritzades es mantenen a corrections.json, amb l'ID de revisió com a clau. Cada entrada pot incloure:
 - geometry: llista de coordenades [latitud, longitud]; un punt o tots els vèrtexs d'un tram verificat.

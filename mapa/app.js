@@ -34,7 +34,8 @@ const matches = new Set(Object.keys(options));
 let dataset = null, streetIndex = [], displayed = '', personal = null, loadError = false, note = '';
 let map, tileLayer, pins, pointer, personLayer;
 try {
-  map = L.map('map',{scrollWheelZoom:false}).fitBounds(TOWNS,{padding:[28,28],maxZoom:14});
+  map = L.map('map',{zoomControl:false}).fitBounds(TOWNS,{paddingTopLeft:[44,95],paddingBottomRight:[44,65],maxZoom:14});
+  L.control.zoom({position:'bottomright'}).addTo(map);
   tileLayer = L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{
     attribution:'© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>',
     maxZoom:19
@@ -92,6 +93,7 @@ function render(force=false) {
     $('results').replaceChildren();
     pins?.clearLayers();
     visible.forEach(([item,status])=>addNotice(item,status));
+    $('notice-count').textContent=String(visible.length);
     $('summary').textContent=visible.length?String(visible.length):t('noNotices');
   }
   $('updated').textContent=dataset?.checkedAt?t('updated')+' '+format(dataset.checkedAt):'';
@@ -117,6 +119,7 @@ function renderLanguage() {
   document.title=t('title')+' · Sóller Ara';
   document.querySelectorAll('[data-t]').forEach(el=>{el.textContent=t(el.dataset.t);});
   $('query').placeholder=t('placeholder');
+  document.querySelectorAll('[data-a]').forEach(el=>el.title=t(el.dataset.a));
   if (personal) personLayer.eachLayer(l=>{if(l.getTooltip()) l.setTooltipContent(t('locationName'));});
   renderFilters();setMessage(note || (loadError?'loadFail':''));
   render(true);

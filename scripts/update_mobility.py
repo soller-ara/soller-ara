@@ -266,7 +266,7 @@ def main():
     print(f'{len(items)} avisos publicables · {len(pending)} pendents de revisar')
     if summary_path := os.environ.get('GITHUB_STEP_SUMMARY'):
         with open(summary_path,'a') as summary:
-            print(f'### Mobilitat de Sóller\n{len(items)} avisos publicables · {len(pending)} pendents de revisar. [Llista de revisió](https://soller-ara.github.io/soller-ara/mapa/revisio.html)',file=summary)
+            print(f'### Mobilitat de Sóller\n{len(items)} avisos publicables · {len(pending)} pendents de revisar. [Llista de revisió](https://github.com/soller-ara/soller-ara/blob/main/mapa/review.json)',file=summary)
 
 if __name__ == '__main__':
     main()

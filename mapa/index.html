@@ -17,47 +17,49 @@
 <script defer src="i18n.js"></script>
 <script defer src="app.js"></script>
 </head>
-<body>
-<header class="bar">
-  <a href="../" class="brand"><span class="logo">SA</span><span>Sóller Ara<small data-t="mobility">Mobilitat</small></span></a>
-  <label class="language"><span data-t="language">Idioma</span> <select id="lang"><option value="ca">Català</option><option value="es">Español</option><option value="en">English</option><option value="de">Deutsch</option><option value="fr">Français</option></select></label>
-</header>
-<main>
-  <section class="intro">
-    <div><p class="eyebrow">SÓLLER I ES PORT</p><h1 data-t="title">Mapa de mobilitat</h1><p data-t="lead">Talls, reserves d’estacionament, obres i ocupacions de la via pública.</p></div>
-    <button id="share" type="button" class="secondary" data-t="share">Comparteix el mapa</button>
-  </section>
-  <p class="advisory"><strong data-t="disclaimer">Aquest mapa és orientatiu. Consulta el llistat oficial i, quan siguis al lloc afectat, consulta els plafons informatius i respecta la senyalització.</strong> <a href="https://www.policialocaldesoller.com/OCUPACIOVIAPUBLICA/LlistatOcupacioPublic.php" data-t="official">Consulta el llistat oficial</a></p>
-  <section class="location" id="welcome"><strong data-t="geoQuestion">Vols veure la teva ubicació?</strong><div><button type="button" id="allow" data-t="allow">Activa la ubicació</button> <button type="button" id="skip" class="secondary" data-t="skip">Continua sense ubicació</button></div></section>
-  <div class="workspace">
-    <aside class="panel">
-      <label for="query" class="label" data-t="search">Cerca un carrer</label>
-      <input id="query" type="search" autocomplete="off" placeholder="Carrer, plaça…" data-placeholder="placeholder" aria-controls="suggestions">
+<body class="map-page">
+<main class="map-shell">
+  <section class="map-frame" aria-labelledby="map-title"><div id="map"></div></section>
+  <header class="map-top">
+    <a href="../" class="brand" aria-label="Sóller Ara"><span class="logo">SA</span><span>Sóller Ara</span></a>
+    <h1 id="map-title" data-t="title">Mapa de mobilitat</h1>
+    <label class="language"><span class="sr" data-t="language">Idioma</span><span aria-hidden="true">◎</span><select id="lang"><option value="ca">Català</option><option value="es">Español</option><option value="en">English</option><option value="de">Deutsch</option><option value="fr">Français</option></select></label>
+  </header>
+  <aside class="map-tools">
+    <div class="tool-card search-card">
+      <label for="query" class="sr" data-t="search">Cerca un carrer</label>
+      <input id="query" type="search" autocomplete="off" placeholder="Carrer, plaça…" aria-controls="suggestions">
       <ul id="suggestions" class="suggestions" hidden></ul>
-      <h2 data-t="filters">Tipus d’avís</h2>
-      <div id="filters" class="filters" role="group" aria-labelledby="filters-label"></div>
-      <h2 id="filters-label" class="sr" data-t="filters">Tipus d’avís</h2>
-      <label for="period" class="label" data-t="period">Quan</label>
-      <select id="period"><option value="all" data-t="all">Vigents i pròxims</option><option value="active" data-t="active">Actius ara</option><option value="upcoming" data-t="upcoming">Pròximament</option></select>
-      <h2 data-t="notices">Avisos al mapa</h2>
-      <p id="summary" class="muted" role="status"></p>
-      <ul id="results" class="results"></ul>
-    </aside>
-    <section class="map-frame" aria-label="Mapa · Sóller">
-      <div id="map"></div>
-      <div class="map-actions">
-        <button id="recenter" class="secondary" type="button" hidden data-t="recenter">Centra la meva posició</button>
-        <button id="enable" class="secondary" type="button" data-t="allow">Activa la ubicació</button>
+    </div>
+    <details class="tool-card notice-card">
+      <summary><span data-t="notices">Avisos al mapa</span><span id="notice-count" aria-hidden="true"></span></summary>
+      <div class="panel">
+        <h2 id="filters-label" data-t="filters">Tipus d’avís</h2>
+        <div id="filters" class="filters" role="group" aria-labelledby="filters-label"></div>
+        <label for="period" class="label" data-t="period">Quan</label>
+        <select id="period"><option value="all" data-t="all">Vigents i pròxims</option><option value="active" data-t="active">Actius ara</option><option value="upcoming" data-t="upcoming">Pròximament</option></select>
+        <p id="summary" class="muted" role="status"></p>
+        <ul id="results" class="results"></ul>
       </div>
-    </section>
+    </details>
+    <section class="tool-card map-welcome" id="welcome"><strong data-t="geoQuestion">Vols veure la teva ubicació?</strong><div><button type="button" id="allow" data-t="allow">Activa la ubicació</button> <button type="button" id="skip" class="secondary" data-t="skip">Continua sense ubicació</button></div></section>
+  </aside>
+  <div class="map-actions">
+    <button id="share" type="button" class="secondary" data-a="share"><span aria-hidden="true">↗</span><span class="sr" data-t="share">Comparteix el mapa</span></button>
+    <button id="recenter" class="secondary" type="button" hidden data-a="recenter"><span aria-hidden="true">⊙</span><span class="sr" data-t="recenter">Centra la meva posició</span></button>
+    <button id="enable" class="secondary" type="button" data-a="allow"><span aria-hidden="true">⊙</span><span class="sr" data-t="allow">Activa la ubicació</span></button>
   </div>
-  <p id="message" class="status" role="status"></p>
-  <p id="updated" class="muted"></p>
-  <p id="coverage" class="muted"></p>
+  <div class="map-status">
+    <p id="message" class="tool-card status" role="status"></p>
+    <details class="tool-card map-info">
+      <summary><span aria-hidden="true">ⓘ</span> <span data-t="guidance">Mapa orientatiu</span> · <a id="police" href="https://www.policialocaldesoller.com/OCUPACIOVIAPUBLICA/LlistatOcupacioPublic.php">Policia Local de Sóller</a></summary>
+      <div>
+        <p data-t="disclaimer">Aquest mapa és orientatiu. Consulta el llistat oficial i, quan siguis al lloc afectat, consulta els plafons informatius i respecta la senyalització.</p>
+        <p id="updated" class="muted"></p><p id="coverage" class="muted"></p>
+        <nav aria-label="Sóller Ara"><a href="../">Sóller Ara</a> · <a href="https://www.instagram.com/soller.ara/">Instagram</a> · <a href="https://www.facebook.com/profile.php?id=1384755221378998">Facebook</a></nav>
+        <small>© Sóller Ara 2026</small>
+      </div>
+    </details>
+  </div>
 </main>
-<footer>
-  <div><strong data-t="source">Font dels avisos:</strong> <a id="police" href="https://www.policialocaldesoller.com/OCUPACIOVIAPUBLICA/LlistatOcupacioPublic.php">Policia Local de Sóller</a></div>
-  <nav aria-label="Sóller Ara"><a href="../">Sóller Ara</a><a href="https://www.instagram.com/soller.ara/">Instagram</a><a href="https://www.facebook.com/profile.php?id=1384755221378998">Facebook</a></nav>
-  <small>© Sóller Ara 2026</small>
-</footer>
 </body></html>
