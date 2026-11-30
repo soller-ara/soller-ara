@@ -1,26 +1,6 @@
 {
   "version": 1,
   "enabled": true,
-  "generated_at": "2026-11-30T21:18:13.275876+00:00",
-  "entries": [
-    {
-      "post_id": "c0145e10cb6320e192d7",
-      "title": "Navidad en Sóller 2026: programa, Fira de la Il·lusió y Reyes Magos",
-      "summary": "",
-      "source": "Ocio Mallorca · Sóller",
-      "source_id": "ocio-mallorca-soller",
-      "source_type": "media",
-      "category": "agenda",
-      "language": "es",
-      "published_at": "2026-11-30T19:28:25+00:00",
-      "original_url": "https://ociomallorca.com/navidad-soller/",
-      "content_policy": "headline_date_link_only",
-      "rights_status": "link_only_no_media_license",
-      "platforms": [
-        "facebook",
-        "instagram"
-      ],
-      "image_url": "https://soller-ara.github.io/soller-ara/assets/generated/social/c0145e10cb6320e192d7.jpg"
-    }
-  ]
+  "generated_at": null,
+  "entries": []
 }
