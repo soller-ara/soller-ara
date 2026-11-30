@@ -79,7 +79,7 @@
         <p id="mobilityListStatus" class="message" role="status"></p>
         <form id="mobilityEditor" class="form-card" hidden>
           <div class="form-row">
-            <label>Mostrar<select id="mobilityFilter"><option value="all">Todos</option><option value="confirmed">Publicados · ubicación confirmada</option><option value="approximate">Publicados · ubicación por revisar</option><option value="unpublished">Sin publicar · por revisar</option><option value="expired">Finalizados · fuera del mapa</option><option value="hidden">Ocultos</option></select></label>
+            <label>Mostrar<select id="mobilityFilter"><option value="all">Todos</option><option value="confirmed">Publicados · ubicación confirmada</option><option value="approximate">Publicados · ubicación por revisar</option><option value="unpublished">Sin publicar · por revisar</option><option value="forced">Publicados manualmente · por verificar</option><option value="expired">Finalizados · fuera del mapa</option><option value="hidden">Ocultos</option></select></label>
             <label>Buscar calle<input id="mobilityQuery" type="search"></label>
           </div>
           <label>Aviso<select id="mobilityNotice" required></select></label>
@@ -102,6 +102,8 @@
           <button id="mobilitySave" type="submit">Guardar cambio pendiente</button>
           <button id="mobilityPublish" type="button" class="button-secondary">Publicar pendientes</button>
           <button id="mobilityUrgent" type="button" class="button-secondary">Publicar aviso seleccionado</button>
+          <button id="mobilityForce" type="button" class="button-secondary">Forzar publicación</button>
+          <p class="hint">Publica los datos disponibles sin inventar fechas ni ubicaciones. Los avisos sin ubicación se mostrarán solo en el listado público.</p>
           <button id="mobilityRecover" type="button" class="button-secondary" hidden>Recuperar envío sin referencia</button>
           <button id="mobilityDiscard" type="button" class="button-secondary">Quitar pendientes del aviso seleccionado</button>
           <p id="mobilityQueue" class="hint" role="status"></p>
@@ -283,7 +285,7 @@
   <script src="./collection-health.js?v=0.93.3"></script>
   <script src="./editorial-guide.js?v=0.94.4"></script>
   <script src="./web-discovery.js?v=0.94.4"></script>
-  <script src="./mobility.js?v=6"></script>
+  <script src="./mobility.js?v=7"></script>
   <script src="./admin.js?v=0.94.4.1"></script>
   <script src="./social-watch.js?v=0.94.4"></script>
 </body>

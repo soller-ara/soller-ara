@@ -13,7 +13,7 @@ window.SollerMobility = function(api) {
   let timer;
   const refreshMap=el("mobilityRefreshMap"), refreshStatus=el("mobilityRefreshStatus");
   let dirty=false;
-  form.addEventListener("input",()=>{dirty=true;});
+  form.addEventListener("input",()=>{dirty=true;queueView();});
   function persist(){try{localStorage.setItem(storageKey,JSON.stringify(state));}catch{saveStatus.textContent="No se ha podido guardar la cola en este dispositivo.";} }
   function queueView(){
     const flight=state.flight;
@@ -26,6 +26,9 @@ window.SollerMobility = function(api) {
     publish.disabled=busy||!!flight||!state.pending.length;
     discard.disabled=!state.pending.some(c=>c.notice_id===picker.value);
     el("mobilityUrgent").disabled=busy||!!flight||discard.disabled;
+    const force=el("mobilityForce"), row=rows.find(r=>r.id===picker.value);
+    force.textContent=data?.corrections?.[picker.value]?.forced?"Desactivar publicación forzada":"Forzar publicación";
+    force.disabled=busy||!!flight||!row||dirty||!discard.disabled||row.state==="hidden";
     el("mobilityRecover").hidden=!flight||!!flight.run||busy;
     check.hidden=!flight?.run;
     save.disabled=!picker.value;
@@ -46,7 +49,7 @@ window.SollerMobility = function(api) {
     field("description").placeholder = correction?.description || "";
     field("observations").placeholder = row?.observations || "";
     const queued=state.pending.filter(c=>c.notice_id===picker.value).at(-1);
-    field("action").value=queued?.action||"editar";
+    field("action").value=["editar","ocultar","restaurar"].includes(queued?.action)?queued.action:"editar";
     el("mobilityFields").hidden=field("action").value!=="editar";
     if(queued?.action==="editar") {for(const k of ["geometry","title","description","observations","notice_type"]) field(k).value=queued[k]||""; for(const k of ["start","end"]){const v=queued[k];if(v&&v!=="sin-fecha"){field(k).value=v.slice(0,10);field(k+"_time").value=v.includes("T")?v.slice(11,16):"";}}}
     queueView();
@@ -57,6 +60,7 @@ window.SollerMobility = function(api) {
       approximate:"Publicado · ubicación por revisar",
       unpublished:"Sin publicar · por revisar",
       expired:"Finalizado · fuera del mapa",
+      forced:"Publicado manualmente · por verificar",
       hidden:"Oculto"
     };
     const published = new Map(data.notices.map(r=>[r.id,r]));
@@ -70,17 +74,18 @@ window.SollerMobility = function(api) {
       const notice = published.get(row.id);
       const expired = notice?.intervals?.length && notice.intervals.every(([,end])=>end!==null && Date.parse(end)<=now);
       const state = data.corrections[row.id]?.hidden ? "hidden" :
-        expired ? "expired" : notice ? (notice.approximate ? "approximate" : "confirmed") : "unpublished";
+        expired ? "expired" : notice ? (notice.forced ? "forced" : notice.approximate ? "approximate" : "confirmed") : "unpublished";
       return { ...row, state, stateLabel:labels[state] };
     });
-    const counts = {confirmed:0,approximate:0,unpublished:0,expired:0,hidden:0};
+    const counts = {confirmed:0,approximate:0,unpublished:0,expired:0,hidden:0,forced:0};
     for(const row of entries) counts[row.state]++;
     listStatus.textContent = [
       counts.confirmed+" publicados con ubicación confirmada",
       counts.approximate+" publicados con ubicación por revisar",
       counts.unpublished+" sin publicar, por revisar",
       counts.expired ? counts.expired+" finalizados" : "",
-      counts.hidden ? counts.hidden+" ocultos" : ""
+      counts.hidden ? counts.hidden+" ocultos" : "",
+      counts.forced ? counts.forced+" publicados manualmente" : ""
     ].filter(Boolean).join(" · ");
     const filter = el("mobilityFilter").value, q = search(el("mobilityQuery").value.trim());
     const selected = picker.value;
@@ -153,6 +158,13 @@ window.SollerMobility = function(api) {
     finally{busy=false;queueView();retryLater();}
   });
   publish.addEventListener("click",()=>dispatch(state.pending.slice(0,20)));
+  el("mobilityForce").addEventListener("click",()=>{
+    const row=rows.find(r=>r.id===picker.value); if(!row||el("mobilityForce").disabled)return;
+    const undo=!!data.corrections[row.id]?.forced;
+    if(!confirm(undo?"¿Volver a la validación normal?":"¿Publicar los datos existentes de "+row.street+"? Si falta la ubicación, solo aparecerá en el listado; si falta la vigencia, se indicará que no está confirmada."))return;
+    const change={notice_id:row.id,action:undo?"desforzar":"forzar",label:row.street};
+    dispatch([change],true);
+  });
   el("mobilityUrgent").addEventListener("click",()=>{const c=state.pending.find(c=>c.notice_id===picker.value);if(c)dispatch([c],true);});
   el("mobilityRecover").addEventListener("click",()=>{if(state.flight&&!state.flight.run&&confirm("Comprueba primero si el envío anterior se ha publicado. ¿Recuperar los cambios como pendientes?")){state.pending=[...state.flight.changes,...state.pending];state.flight=null;persist();queueView();}});
   discard.addEventListener("click",()=>{state.pending=state.pending.filter(c=>c.notice_id!==picker.value);persist();pick();});

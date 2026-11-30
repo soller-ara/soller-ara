@@ -123,6 +123,21 @@ class MobilityTests(unittest.TestCase):
             apply_manual_correction(source,corrections,dict(MOBILITY_ACTION='editar',MOBILITY_ID=key,MOBILITY_START=start,MOBILITY_END='2026-12-05'))
             self.assertNotIn('estimatedEnd',self.convert(source,corrections)[0][0])
 
+    def test_force_preserves_unknowns_and_source_removal(self):
+        row = ('Carrer Desconegut',)+self.row[1:-1]+('120',)
+        source = sheet(row)
+        key = self.convert(source)[1][0]['id']
+        corrections = {}
+        apply_manual_correction(source,corrections,dict(MOBILITY_ACTION='forzar',MOBILITY_ID=key))
+        item = self.convert(source,corrections)[0][0]
+        self.assertTrue(item['forced'] and item['unlocated'] and item['uncertainTiming'])
+        self.assertIsNone(item['geometry'])
+        self.assertEqual(item['intervals'],[])
+        self.assertEqual(item['duration'],'120')
+        self.assertEqual(self.convert(sheet(),corrections),([],[]))
+        apply_manual_correction(source,corrections,dict(MOBILITY_ACTION='desforzar',MOBILITY_ID=key))
+        self.assertFalse(self.convert(source,corrections)[0])
+
     def test_numeric_duration_confirmed_by_official_observations(self):
         row = self.row[:4]+('Renovació Registre 6136 A PARTIR DE DIA 4 DE JUNY DE 2026 120 DIES MÉS','2026-10-03','24H','120')
         source = sheet(row)

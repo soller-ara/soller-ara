@@ -9,7 +9,7 @@ on:
       action:
         description: Operación
         type: choice
-        options: [actualizar, editar, ocultar, restaurar]
+        options: [actualizar, editar, ocultar, restaurar, forzar, desforzar]
         default: actualizar
       batch:
         description: Lote de correcciones validado por Administración (JSON)

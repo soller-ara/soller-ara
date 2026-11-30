@@ -309,6 +309,7 @@ def convert(raw, catalogue, overrides, now, centres=None):
         for field in ('title','description'):
             if override.get(field):
                 record[field] = override[field]
+        forced = override.get('forced') is True
         errors = []
         intervals = []
         daily_window = None
@@ -343,6 +344,7 @@ def convert(raw, catalogue, overrides, now, centres=None):
             if not isinstance(tags,list) or not set(tags) <= {'closure','parking','works','occupation','other'}:
                 raise ValueError('tipus de correcció')
         except ValueError as err:
+            tags = ['other']
             errors.append('Tipus: '+str(err))
         coords = None
         approximate = False
@@ -354,11 +356,16 @@ def convert(raw, catalogue, overrides, now, centres=None):
                 approximate = coords is not None
             errors.append('Ubicació: '+str(err))
         if errors:
-            review.append(dict(record, errors=errors, publishedApproximately=approximate and len(errors)==1))
-        if coords and (not errors or approximate and len(errors)==1):
+            review.append(dict(record, errors=errors, publishedApproximately=bool(coords and approximate and len(errors)==1), forced=forced))
+        if forced or coords and (not errors or approximate and len(errors)==1):
             match = centres.get(match_street(street))
             notice = dict(record, types=tags, geometry=coords, intervals=intervals, approximate=approximate, matchedStreet=match[0] if match else street)
-            if 'start' not in override and (half_month_duration(duration) or duration_from_observations(duration,note) != duration):
+            if forced:
+                notice['forced'] = True
+                notice['uncertainTiming'] = not bool(intervals)
+                notice['unlocated'] = not bool(coords)
+                notice['uncertainType'] = any(e.startswith('Tipus:') for e in errors)
+            if 'start' not in override and intervals and (half_month_duration(duration) or duration_from_observations(duration,note) != duration):
                 notice['estimatedEnd'] = True
             if daily_window is not None:
                 notice['dailyWindow'] = daily_window
@@ -406,6 +413,11 @@ def apply_manual_correction(raw, overrides, env):
     entry = dict(overrides.get(key, {}))
     if action == 'ocultar':
         entry['hidden'] = True
+    elif action == 'forzar':
+        entry.pop('hidden', None)
+        entry['forced'] = True
+    elif action == 'desforzar':
+        entry.pop('forced', None)
     elif action == 'editar':
         entry.pop('hidden', None)
         geometry = env.get('MOBILITY_GEOMETRY', '').strip()
@@ -451,7 +463,7 @@ def apply_manual_batch(raw, overrides, encoded):
             'description':'DESCRIPTION','observations':'OBSERVATIONS','notice_type':'TYPE',
             'start':'START','end':'END'}
     for change in changes:
-        if not isinstance(change, dict) or set(change) - set(keys) or change.get('action') not in ('editar','ocultar','restaurar') or any(not isinstance(v,str) for v in change.values()):
+        if not isinstance(change, dict) or set(change) - set(keys) or change.get('action') not in ('editar','ocultar','restaurar','forzar','desforzar') or any(not isinstance(v,str) for v in change.values()):
             raise ValueError('Correcció no vàlida')
         apply_manual_correction(raw, staged, {'MOBILITY_'+keys[k]:v for k,v in change.items()})
     overrides.clear()

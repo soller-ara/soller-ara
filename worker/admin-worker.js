@@ -35,7 +35,7 @@ export default {
 
     try {
       if (url.pathname === "/health") {
-        return json({ ok: true, service: "soller-ara-admin", version: "0.78", watchdog_stale_after_minutes: 60, capabilities: ["social_settings", "web_analytics", "manual_social_links", "manual_collection", "collection_watchdog", "social_watch", "mobility_editor", "mobility_batch", "mobility_refresh"] }, 200, cors);
+        return json({ ok: true, service: "soller-ara-admin", version: "0.79", watchdog_stale_after_minutes: 60, capabilities: ["social_settings", "web_analytics", "manual_social_links", "manual_collection", "collection_watchdog", "social_watch", "mobility_editor", "mobility_batch", "mobility_refresh", "mobility_force"] }, 200, cors);
       }
 
       if (url.pathname === "/api/login" && request.method === "POST") {
@@ -432,7 +432,7 @@ async function mobilityApi(request, env, cors) {
   const validated=[];
   for(const body of changes){
   const action = body?.action;
-  if (!["editar", "ocultar", "restaurar"].includes(action) || !/^[a-f0-9]{16}$/.test(body?.notice_id ?? "")) {
+  if (!["editar", "ocultar", "restaurar", "forzar", "desforzar"].includes(action) || !/^[a-f0-9]{16}$/.test(body?.notice_id ?? "")) {
     return json({ error: "Selecciona un aviso y una operación válida." }, 400, cors);
   }
   const inputs = { action, notice_id: body.notice_id };

@@ -52,6 +52,7 @@ try {
 }
 function setMessage(key) { note=key; $('message').textContent=key?t(key):''; }
 function state(item,now) {
+  if(item.uncertainTiming) return 'unverified';
   if(item.dailyWindow){
     const [lo,hi]=item.dailyWindow;
     const [,hour,minute]=localParts(now);
@@ -73,11 +74,18 @@ function details(item, status, interactive=true) {
   }
   const tramo=[item.from_,item.to].filter(Boolean);
   if(tramo.length) content.append(make('p',t('range')+': '+[...new Set(tramo)].join(' → ')));
+  if(item.forced){const warning=make('p',t('forcedNotice'));warning.className='approx-label';content.append(warning);}
+  if(item.unlocated) content.append(make('p',t('unknownLocation')));
+  if(item.uncertainTiming) content.append(make('p',t('unverified')+' · '+t('sourceDate')+': '+(item.date||'—')));
+  if(item.intervals.length){
   const from=item.intervals[0][0], to=item.intervals.at(-1)[1];
   const startLabel=item.dateOnlyStart ? formatDay(from) : format(from);
   const endLabel=to===null ? t('noEndDate') : item.dateOnlyEnd ? formatDay(Date.parse(to)-1) : format(to);
   const missingHours=['','no indicat','no indicado','sense horari','sin horario','no consta'].includes(normalize(item.hours));
-  content.append(make('p',startLabel+' – '+endLabel+(item.estimatedEnd?' ('+t('estimatedEnd')+')':'')),make('p',missingHours?t('noHours'):t('schedule')+': '+item.hours));
+  content.append(make('p',startLabel+' – '+endLabel+(item.estimatedEnd?' ('+t('estimatedEnd')+')':'')));
+  }
+  const rawHours=['','no indicat','no indicado','sense horari','sin horario','no consta'].includes(normalize(item.hours||''));
+  content.append(make('p',rawHours?t('noHours'):t('schedule')+': '+item.hours));
   if(interactive){const link=make('a',t('official'));link.href=policeURL;content.append(link);}
   return content;
 }
@@ -85,6 +93,11 @@ function addNotice(item,status) {
   const li=make('li'), button=make('button'), label=make('small',item.types.map(t).join(' · ')+' • '+t(status));
   if(item.approximate) label.append(' · '+t('approxShort'));
   button.type='button';button.append(make('span',item.title||item.street),label);li.append(button);$('results').append(li);
+  if(item.unlocated||!item.geometry?.length){
+    label.append(' · '+t('unknownLocation'));
+    button.addEventListener('click',()=>{const existing=li.querySelector('.unlocated-details');if(existing){existing.remove();return;}const info=details(item,status);info.className='unlocated-details';li.append(info);});
+    return;
+  }
   if (!map) return;
   const type=item.types[0], [glyph,color]=options[type];
   const coords=item.geometry, pos=coords[Math.floor(coords.length/2)];
@@ -118,8 +131,8 @@ function render(force=false) {
   const visible=(dataset?.items||[]).flatMap(item=>{
     const status=state(item,now);
     if(!status || (period!=='all' && status!==period) || !item.types.some(tag=>matches.has(tag)) || !streetKey(item.street).includes(query) && !streetKey(item.matchedStreet||'').includes(query)) return [];
-    if(selectedDay!==null && !item.intervals.some(([start,end])=>
-      localParts(Date.parse(start))[0]<=selectedDay && (end===null || selectedDay<=localParts(Date.parse(end)-1)[0]))) return [];
+    if(selectedDay!==null && (item.uncertainTiming || !item.intervals.some(([start,end])=>
+      localParts(Date.parse(start))[0]<=selectedDay && (end===null || selectedDay<=localParts(Date.parse(end)-1)[0])))) return [];
     return [[item,status]];
   }).sort((a,b)=>a[1].localeCompare(b[1])||a[0].street.localeCompare(b[0].street,'ca'));
   const key=JSON.stringify(visible.map(([item,status])=>[item.id,status]));
