@@ -3,9 +3,11 @@ const $ = id => document.getElementById(id);
 const mapURL = document.querySelector('link[rel=canonical]').href;
 const policeURL = $('police').href;
 const options = {
-  closure:['⛔','#b5273a'], parking:['P̸','#1f62ad'], works:['⚒','#9d510a'],
+  closure:['⛔','#b5273a'], parking:['','#bb252c'], works:['⚒','#9d510a'],
   occupation:['◩','#7540a4'], other:['!','#455968']
 };
+const parkingSign = '<svg class="parking-sign" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="13.5" fill="#1756a0" stroke="#d62430" stroke-width="4.5"/><path d="M7 7l18 18" stroke="#d62430" stroke-width="4.5"/></svg>';
+const sign = (key, glyph) => key==='parking' ? parkingSign : glyph;
 const CA = 'ca', TOWNS = [[39.759,2.684],[39.805,2.731]];
 const getPref = k => { try { return localStorage.getItem(k); } catch { return null; } };
 const putPref = (k,v) => { try { localStorage.setItem(k,v); } catch {} };
@@ -51,7 +53,7 @@ function state(item,now) {
   if(item.intervals.some(([a,b])=>Date.parse(a)<=now && now<Date.parse(b))) return 'active';
   return item.intervals.some(([a])=>Date.parse(a)>now) ? 'upcoming' : null;
 }
-function details(item, status) {
+function details(item, status, interactive=true) {
   const content=make('div');
   content.append(make('strong',item.title||item.street),make('p',item.types.map(t).join(' · ')+' — '+t(status)));
   if(item.title) content.append(make('p',item.street));
@@ -63,7 +65,7 @@ function details(item, status) {
   if(tramo.length) content.append(make('p',t('range')+': '+[...new Set(tramo)].join(' → ')));
   const from=item.intervals[0][0], to=item.intervals.at(-1)[1];
   content.append(make('p',format(from)+' – '+format(to)),make('p',t('schedule')+': '+item.hours));
-  const link=make('a',t('official'));link.href=policeURL;content.append(link);
+  if(interactive){const link=make('a',t('official'));link.href=policeURL;content.append(link);}
   return content;
 }
 function addNotice(item,status) {
@@ -71,14 +73,20 @@ function addNotice(item,status) {
   if(item.approximate) label.append(' · '+t('approxShort'));
   button.type='button';button.append(make('span',item.title||item.street),label);li.append(button);$('results').append(li);
   if (!map) return;
-  const [glyph,color]=options[item.types[0]];
+  const type=item.types[0], [glyph,color]=options[type];
   const coords=item.geometry, pos=coords[Math.floor(coords.length/2)];
-  const icon=L.divIcon({className:'notice-icon'+(item.approximate?' is-approximate':''),html:'<div class="pin" style="--symbol:'+color+'"><span aria-hidden="true">'+glyph+'</span></div>',iconSize:[36,40],iconAnchor:[18,34],popupAnchor:[0,-27]});
+  const icon=L.divIcon({className:'notice-icon'+(item.approximate?' is-approximate':''),html:'<div class="pin pin-'+type+'" style="--symbol:'+color+'"><span aria-hidden="true">'+sign(type,glyph)+'</span></div>',iconSize:[36,40],iconAnchor:[18,34],popupAnchor:[0,-27]});
   const marker=L.marker(pos,{icon,alt:item.street+' · '+item.types.map(t).join(' · ')}).addTo(pins).bindPopup(()=>details(item,status));
-  const arm = layer => layer.on('mouseover',()=>marker.openPopup()).on('click',()=>marker.openPopup());
+  const hoverCard=L.tooltip({direction:'top',offset:[0,-28],opacity:1,interactive:false,className:'notice-hover'})
+    .setLatLng(pos).setContent(details(item,status,false));
+  const closeHover=()=>hoverCard.remove();
+  const arm = layer => layer
+    .on('mouseover',()=>{if(!marker.isPopupOpen()) hoverCard.addTo(map);})
+    .on('mouseout',closeHover)
+    .on('click',()=>{closeHover();marker.openPopup();});
   arm(marker);
+  marker.on('popupopen remove',closeHover);
   marker.getElement()?.setAttribute('aria-label',item.street+' · '+item.types.map(t).join(' · '));
-  marker.getElement()?.addEventListener('focus',()=>marker.openPopup());
   if(coords.length>1) arm(L.polyline(coords,{color,weight:7,opacity:.82,dashArray:status==='upcoming'?'9 8':null}).addTo(pins));
   button.addEventListener('click',()=>{
     document.querySelector('.notice-card').open=false;
@@ -89,9 +97,14 @@ function addNotice(item,status) {
 }
 function render(force=false) {
   const now=Date.now(), period=$('period').value, query=streetKey($('query').value);
+  const date=$('notice-date').value;
+  const selectedDay=date ? Date.parse(date+'T00:00:00Z') : null;
+  $('clear-date').hidden=!date;
   const visible=(dataset?.items||[]).flatMap(item=>{
     const status=state(item,now);
     if(!status || (period!=='all' && status!==period) || !item.types.some(tag=>matches.has(tag)) || !streetKey(item.street).includes(query) && !streetKey(item.matchedStreet||'').includes(query)) return [];
+    if(selectedDay!==null && !item.intervals.some(([start,end])=>
+      localParts(Date.parse(start))[0]<=selectedDay && selectedDay<=localParts(Date.parse(end)-1)[0])) return [];
     return [[item,status]];
   }).sort((a,b)=>a[1].localeCompare(b[1])||a[0].street.localeCompare(b[0].street,'ca'));
   const key=JSON.stringify(visible.map(([item,status])=>[item.id,status]));
@@ -113,6 +126,7 @@ function renderFilters() {
     const button=make('button');button.className='filter';button.type='button';
     button.setAttribute('aria-pressed',matches.has(key));
     const symbol=make('span',glyph);symbol.className='glyph';symbol.style.setProperty('--symbol',color);symbol.setAttribute('aria-hidden','true');
+    if(key==='parking') symbol.innerHTML=parkingSign;
     button.append(symbol,t(key));
     button.addEventListener('click',()=>{
       if(matches.has(key)) matches.delete(key); else matches.add(key);
@@ -157,6 +171,12 @@ $('query').addEventListener('keydown',event=>{
   if(event.key==='Escape') $('suggestions').hidden=true;
 });
 $('period').addEventListener('change',()=>render());
+$('notice-date').addEventListener('input',()=>render());
+$('clear-date').addEventListener('click',()=>{
+  $('notice-date').value='';
+  $('notice-date').focus();
+  render();
+});
 $('lang').value=lang;
 $('lang').addEventListener('change',()=>{lang=$('lang').value;putPref('soller-mobility-language',lang);renderLanguage();});
 $('share').addEventListener('click',async()=>{

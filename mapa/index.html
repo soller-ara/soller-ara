@@ -39,6 +39,11 @@
         <div id="filters" class="filters" role="group" aria-labelledby="filters-label"></div>
         <label for="period" class="label" data-t="period">Quan</label>
         <select id="period"><option value="all" data-t="all">Vigents i pròxims</option><option value="active" data-t="active">Actius ara</option><option value="upcoming" data-t="upcoming">Pròximament</option></select>
+        <label for="notice-date" class="label" data-t="filterDate">Filtra per data</label>
+        <div class="date-filter">
+          <input id="notice-date" type="date">
+          <button id="clear-date" class="secondary" type="button" data-t="clearDate" hidden>Esborra</button>
+        </div>
         <p id="summary" class="muted" role="status"></p>
         <ul id="results" class="results"></ul>
       </div>
@@ -46,9 +51,9 @@
     <section class="tool-card map-welcome" id="welcome"><strong data-t="geoQuestion">Vols veure la teva ubicació?</strong><div><button type="button" id="allow" data-t="allow">Activa la ubicació</button> <button type="button" id="skip" class="secondary" data-t="skip">Continua sense ubicació</button></div></section>
   </aside>
   <div class="map-actions">
-    <button id="share" type="button" class="secondary" data-a="share"><span aria-hidden="true">↗</span><span class="sr" data-t="share">Comparteix el mapa</span></button>
-    <button id="recenter" class="secondary" type="button" hidden data-a="recenter"><span aria-hidden="true">⊙</span><span class="sr" data-t="recenter">Centra la meva posició</span></button>
-    <button id="enable" class="secondary" type="button" data-a="allow"><span aria-hidden="true">⊙</span><span class="sr" data-t="allow">Activa la ubicació</span></button>
+    <button id="share" type="button" class="secondary" data-a="share"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="m8 10.5 8-4.6M8 13.5l8 4.6"/><circle cx="5.5" cy="12" r="2.7"/><circle cx="18.5" cy="4.5" r="2.7"/><circle cx="18.5" cy="19.5" r="2.7"/></svg><span class="sr" data-t="share">Comparteix el mapa</span></button>
+    <button id="recenter" class="secondary" type="button" hidden data-a="recenter"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="7"/><circle cx="12" cy="12" r="2.6"/><path d="M12 2v3m0 14v3M2 12h3m14 0h3"/></svg><span class="sr" data-t="recenter">Centra la meva posició</span></button>
+    <button id="enable" class="secondary" type="button" data-a="allow"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="7"/><circle cx="12" cy="12" r="2.6"/><path d="M12 2v3m0 14v3M2 12h3m14 0h3"/></svg><span class="sr" data-t="allow">Activa la ubicació</span></button>
   </div>
   <div class="map-status">
     <p id="message" class="tool-card status" role="status"></p>

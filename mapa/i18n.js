@@ -18,3 +18,8 @@ en:['Approximate point','Approximate point in the middle of the street. The exac
 de:['Ungefährer Punkt','Ungefährer Punkt in der Straßenmitte. Der genaue Abschnitt ist noch nicht bestätigt.','Hinweise in Prüfung:'],
 fr:['Point approximatif','Point approximatif au milieu de la rue. Le tronçon exact reste à confirmer.','Avis à vérifier :']
 }).forEach(([locale,[approxShort,approximate,reviewCount]])=>Object.assign(messages[locale],{approxShort,approximate,reviewCount}));
+
+Object.entries({
+ca:['Filtra per data','Esborra'],es:['Filtrar por fecha','Borrar'],en:['Filter by date','Clear'],
+de:['Nach Datum filtern','Löschen'],fr:['Filtrer par date','Effacer']
+}).forEach(([locale,[filterDate,clearDate]])=>Object.assign(messages[locale],{filterDate,clearDate}));

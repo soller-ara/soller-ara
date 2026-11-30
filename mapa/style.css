@@ -46,3 +46,14 @@ footer{border-top:1px solid var(--line);display:grid;grid-template-columns:1fr a
 .map-shell .leaflet-control-zoom{border:0!important;border-radius:.65rem;box-shadow:0 1px 6px #20212438;overflow:hidden}
 .is-approximate .pin span{outline:2px dashed var(--symbol);outline-offset:2px}.leaflet-popup-content .approx-label{color:#714900;background:#fff3d9;border-radius:.35rem;padding:.3rem .45rem}
 @media(max-width:640px){.map-top{top:.6rem;right:.5rem}.map-top .brand>span:nth-child(2){display:none}.map-tools{top:.6rem;left:.5rem;width:calc(100% - 9.4rem)}.map-welcome{min-width:min(16rem,calc(100vw - 4.4rem))}.notice-card[open]{min-width:min(17rem,calc(100vw - 4.4rem))}}
+
+/* Keep utilities apart from the zoom control at the bottom of the map. */
+.map-shell .map-actions{top:clamp(5rem,28dvh,14rem);bottom:auto;gap:.75rem}
+.map-shell .map-actions button{display:grid;place-items:center}
+.parking-sign{display:block;width:100%;height:100%}
+.pin-parking span{background:white}
+.filter .glyph:has(.parking-sign){display:inline-block;vertical-align:middle;width:1.15rem;height:1.15rem}
+.date-filter{display:flex;align-items:center;gap:.35rem}.date-filter input{min-width:0;flex:1}
+.date-filter button{font-size:.8rem;min-height:2.55rem}
+.leaflet-tooltip.notice-hover{max-width:min(17rem,75vw);white-space:normal;pointer-events:none;padding:.55rem .7rem}
+.notice-hover p{margin:.28rem 0}.notice-hover .approx-label{color:#714900;background:#fff3d9;padding:.2rem}
