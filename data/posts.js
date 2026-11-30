@@ -683,7 +683,7 @@ window.SOLLER_ARA_DATA = {
     }
   ],
   "social_integration_status": [],
-  "post_count": 398,
+  "post_count": 397,
   "related_pair_count": 0,
   "errors": [
     {
@@ -718,25 +718,6 @@ window.SOLLER_ARA_DATA = {
       "rights_status": "no_reuse_reference_only",
       "image_allowed": false,
       "original_url": "https://www.instagram.com/reel/DgX7_aes91M/?lqvp=MTZ4ZzVwcjA3NXMyag=="
-    },
-    {
-      "id": "soller-ara-b8dc573aef87b452",
-      "category": "agenda",
-      "source_id": "manual-4f2150783ce9",
-      "source": "Poliesportiu Son Angelats",
-      "source_type": "own",
-      "language": "ca",
-      "locality": "Sóller",
-      "published_at": "2026-11-30T17:02:26.327731+00:00",
-      "show_in_now": true,
-      "content_type": "social_link",
-      "title": "",
-      "summary": "",
-      "url": "https://soller-ara.github.io/soller-ara/noticies/soller-ara-b8dc573aef87b452.html",
-      "content_policy": "manual_link_reference",
-      "rights_status": "no_reuse_reference_only",
-      "image_allowed": false,
-      "original_url": "https://www.instagram.com/p/DgXdRjJO8uq/"
     },
     {
       "id": "d8122b1cc7118d0c4adf",
@@ -9040,5 +9021,5 @@ window.SOLLER_ARA_DATA = {
     }
   ],
   "sources_checked_at": "2026-11-30T16:52:17.568102+00:00",
-  "fetched_at": "2026-11-30T17:29:49.995240+00:00"
+  "fetched_at": "2026-11-30T17:33:49.760251+00:00"
 };

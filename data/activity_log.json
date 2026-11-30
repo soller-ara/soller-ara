@@ -2,6 +2,16 @@
   "version": 1,
   "entries": [
     {
+      "id": "0f224037688539af",
+      "timestamp": "2026-11-30T17:33:49.824303+00:00",
+      "action": "delete-own",
+      "area": "moderation",
+      "target_id": "soller-ara-b8dc573aef87b452",
+      "title": "soller-ara-b8dc573aef87b452",
+      "detail": "Acción de moderación completada desde Administración",
+      "status": "success"
+    },
+    {
       "id": "ca60d7981c51e85d",
       "timestamp": "2026-11-30T17:29:50.036027+00:00",
       "action": "publish",
