@@ -12,7 +12,7 @@
 <meta property="og:url" content="https://soller-ara.github.io/soller-ara/mapa/">
 <meta property="og:image" content="https://soller-ara.github.io/soller-ara/assets/brand/logo-soller-ara.png">
 <link rel="stylesheet" href="vendor/leaflet/leaflet.css">
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style.css?v=2">
 <script defer src="vendor/leaflet/leaflet.js"></script>
 <script defer src="i18n.js?v=3"></script>
 <script defer src="basemap.js?v=2"></script>
@@ -27,15 +27,15 @@
     <label class="language"><span class="sr" data-t="language">Idioma</span><span aria-hidden="true">◎</span><select id="lang"><option value="ca">Català</option><option value="es">Español</option><option value="en">English</option><option value="de">Deutsch</option><option value="fr">Français</option></select></label>
   </header>
   <aside class="map-tools">
-    <div class="tool-card search-card">
-      <svg class="search-icon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.3"/><path d="m15.2 15.2 4.4 4.4"/></svg>
-      <label for="query" class="sr" data-t="search">Cerca un carrer</label>
-      <input id="query" type="search" autocomplete="off" placeholder="Carrer, plaça…" aria-controls="suggestions">
-      <ul id="suggestions" class="suggestions" hidden></ul>
-    </div>
     <details class="tool-card notice-card">
-      <summary><span data-t="notices">Avisos al mapa</span><span id="notice-count" aria-hidden="true"></span></summary>
-      <div class="panel">
+      <summary><span id="notices-label" data-t="notices">Avisos al mapa</span><span id="notice-count" aria-hidden="true"></span></summary>
+      <div class="panel" role="region" aria-labelledby="notices-label" tabindex="0">
+        <div class="search-card">
+          <svg class="search-icon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.3"/><path d="m15.2 15.2 4.4 4.4"/></svg>
+          <label for="query" class="sr" data-t="search">Cerca un carrer</label>
+          <input id="query" type="search" autocomplete="off" placeholder="Carrer, plaça…" aria-controls="suggestions">
+          <ul id="suggestions" class="suggestions" hidden></ul>
+        </div>
         <h2 id="filters-label" data-t="filters">Tipus d’avís</h2>
         <div id="filters" class="filters" role="group" aria-labelledby="filters-label"></div>
         <label for="period" class="label" data-t="period">Quan</label>
@@ -65,9 +65,9 @@
         <label id="base-map-options" hidden><span data-t="baseMap">Cartografia</span> <select id="base-map"><option value="online">OpenStreetMap</option><option value="local" data-t="localMap">Sóller i el Port</option></select></label>
         <p id="updated" class="muted"></p><p id="coverage" class="muted"></p>
         <nav aria-label="Sóller Ara"><a href="../">Sóller Ara</a> · <a href="https://www.instagram.com/soller.ara/">Instagram</a> · <a href="https://www.facebook.com/profile.php?id=1384755221378998">Facebook</a></nav>
-        <small>© Sóller Ara 2026</small>
       </div>
     </details>
+    <small class="map-copyright">© - Sóller Ara - 2026</small>
   </div>
 </main>
 </body></html>
