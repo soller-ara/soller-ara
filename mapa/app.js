@@ -42,6 +42,7 @@ try {
     attribution:'© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>',
     maxZoom:19
   }).addTo(map);
+  loadLocalBasemap(map,tileLayer).catch(()=>{});
   pins=L.layerGroup().addTo(map);
   pointer=L.layerGroup().addTo(map);
   personLayer=L.layerGroup().addTo(map);

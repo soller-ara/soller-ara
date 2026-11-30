@@ -57,3 +57,7 @@ footer{border-top:1px solid var(--line);display:grid;grid-template-columns:1fr a
 .date-filter button{font-size:.8rem;min-height:2.55rem}
 /* The pointer can leave the marker even when the preview overlaps it. */
 .leaflet-popup.notice-hover,.leaflet-popup.notice-hover *{pointer-events:none}
+
+.map-shell #map.local-cartography{background:#f0eee9}
+.street-name{background:transparent;border:0;box-shadow:none;padding:0;font-weight:650;color:#434b4d;text-shadow:0 0 3px white,0 0 3px white;pointer-events:none}
+#base-map-options{display:flex;gap:.45rem;align-items:center;margin:.4rem 0}

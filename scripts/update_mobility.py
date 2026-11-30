@@ -84,6 +84,8 @@ STREET_ALIASES = {
     'victoria 11 de maig': 'victoria de l 11 de maig',
     'es traves': 'passeig es traves',
     'rentadores': 'ses rentadores',
+    'es mercat': 'mercat',
+    'l ofre': 'ofre',
 }
 
 def match_street(text):
@@ -105,6 +107,18 @@ def day(text):
 
 def clock(d, hours, minutes=0):
     return datetime.combine(d, time(), TZ) + timedelta(hours=hours, minutes=minutes)
+
+def expired_conditional_window(note, start, now):
+    # Exact three-day windows used by the source for some film shoots.
+    match = re.search(r'\bentre el (\d{1,2}) (\d{1,2}) i (\d{1,2}) de ([a-z]+)\b', normalize(note))
+    if not match:
+        return False
+    first = day(start)
+    a,b,c = map(int, match.groups()[:3])
+    months = 'gener febrer marc abril maig juny juliol agost setembre octubre novembre desembre'.split()
+    if match[4] != months[first.month-1] or not a == first.day < b < c:
+        return False
+    return clock(first.replace(day=c),24) <= now
 
 def timing(start, hours, duration):
     first = day(start)
@@ -260,6 +274,8 @@ def convert(raw, catalogue, overrides, now, centres=None):
         intervals = []
         try:
             if not override.get('start') and re.search(r'\b(?:nomes sera un dia|forma intermitent|forma intermitente)\b',normalize(note)):
+                if expired_conditional_window(note,start,now):
+                    continue
                 raise ValueError('vigència intermitent o condicional')
             if 'start' in override or 'end' in override:
                 begin, end = (datetime.fromisoformat(override[x]) for x in ('start','end'))

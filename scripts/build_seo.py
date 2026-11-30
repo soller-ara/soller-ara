@@ -177,7 +177,7 @@ def build(root: Path = ROOT, output: Path | None = None) -> dict:
     if output is not None:
         default_ignore = shutil.ignore_patterns('.git', '__pycache__', '*.pyc')
         public_map = {'index.html', 'style.css', 'app.js', 'i18n.js',
-                      'notices.json', 'street-index.json', 'vendor'}
+                      'notices.json', 'street-index.json', 'vendor', 'basemap.js', 'cartografia.json.gz'}
 
         def ignore_public_copy(path, names):
             if Path(path) == root / 'mapa':

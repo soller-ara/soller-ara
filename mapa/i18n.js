@@ -23,3 +23,8 @@ Object.entries({
 ca:['Filtra per data','Esborra'],es:['Filtrar por fecha','Borrar'],en:['Filter by date','Clear'],
 de:['Nach Datum filtern','Löschen'],fr:['Filtrer par date','Effacer']
 }).forEach(([locale,[filterDate,clearDate]])=>Object.assign(messages[locale],{filterDate,clearDate}));
+
+Object.entries({
+ca:['Cartografia','Sóller i el Port'],es:['Cartografía','Sóller y el Port'],en:['Map layer','Sóller and the Port'],
+de:['Kartenebene','Sóller und der Hafen'],fr:['Fond de carte','Sóller et son port']
+}).forEach(([locale,[baseMap,localMap]])=>Object.assign(messages[locale],{baseMap,localMap}));
