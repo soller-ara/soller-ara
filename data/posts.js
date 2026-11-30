@@ -683,7 +683,7 @@ window.SOLLER_ARA_DATA = {
     }
   ],
   "social_integration_status": [],
-  "post_count": 397,
+  "post_count": 398,
   "related_pair_count": 0,
   "errors": [
     {
@@ -700,6 +700,27 @@ window.SOLLER_ARA_DATA = {
     }
   ],
   "posts": [
+    {
+      "id": "soller-ara-a89c5dec383d8fd3",
+      "category": "alerts",
+      "source_id": "manual-76f4080e9d60",
+      "source": "Sóller Ara",
+      "source_type": "own",
+      "language": "ca",
+      "locality": "Sóller",
+      "published_at": "2026-11-30T17:39:25.070015+00:00",
+      "show_in_now": true,
+      "content_type": "social_link",
+      "title": "Nou Mapa de Mobilitat",
+      "summary": "Abans de sortir de casa, consulta quines afectacions hi ha a Sóller i al Port de Sóller.\n\n🚧 Talls de carrer i obres.\n🅿️ Reserves d’estacionament.\n📍 Ocupacions de la via pública.\n📅 Consulta per carrers, dates i tipus d’avís.\n🔄 Actualització automàtica a partir del llistat oficial.\n\nUna eina gratuïta, accessible i disponible en cinc idiomes.\n\n🗺️ Accés directe al mapa:\nhttps://soller-ara.github.io/soller-ara/mapa/\n\n🌐 La nostra web:\nhttps://soller-ara.github.io/soller-ara/\n\n📲 Segueix-nos a les nostres xarxes socials:\nInstagram: @soller.ara\nFacebook: Sóller Ara\n\nRecorda que el mapa és orientatiu. Consulta el llistat oficial i respecta sempre la senyalització.\n\n💚 Sóller Ara, més informació, més a prop teu.\n\n#SóllerAra #Sóller #PortDeSóller #Mobilitat #Mallorca #InformacióLocal",
+      "url": "https://soller-ara.github.io/soller-ara/noticies/soller-ara-a89c5dec383d8fd3.html",
+      "content_policy": "manual_link_reference",
+      "rights_status": "no_reuse_reference_only",
+      "image_allowed": true,
+      "original_url": "https://www.instagram.com/reel/DgX9LCRBRXE/?hvrq=cm1kMnUwYTZib2wx",
+      "media_url": "https://soller-ara.github.io/soller-ara/assets/generated/soller-ara-a89c5dec383d8fd3.jpg",
+      "media_type": "image"
+    },
     {
       "id": "soller-ara-62b1a993a2457831",
       "category": "alerts",
@@ -9021,5 +9042,5 @@ window.SOLLER_ARA_DATA = {
     }
   ],
   "sources_checked_at": "2026-11-30T16:52:17.568102+00:00",
-  "fetched_at": "2026-11-30T17:33:49.760251+00:00"
+  "fetched_at": "2026-11-30T17:39:25.106986+00:00"
 };
