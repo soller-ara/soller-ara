@@ -2,6 +2,16 @@
   "version": 1,
   "entries": [
     {
+      "id": "ca60d7981c51e85d",
+      "timestamp": "2026-11-30T17:29:50.036027+00:00",
+      "action": "publish",
+      "area": "publications",
+      "target_id": "soller-ara-62b1a993a2457831",
+      "title": "soller-ara-62b1a993a2457831",
+      "detail": "Publicación propia creada desde Administración",
+      "status": "success"
+    },
+    {
       "id": "8302333be40cfd4b",
       "timestamp": "2026-11-30T17:02:26.378859+00:00",
       "action": "publish",
