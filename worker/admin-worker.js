@@ -35,7 +35,7 @@ export default {
 
     try {
       if (url.pathname === "/health") {
-        return json({ ok: true, service: "soller-ara-admin", version: "0.77", watchdog_stale_after_minutes: 60, capabilities: ["social_settings", "web_analytics", "manual_social_links", "manual_collection", "collection_watchdog", "social_watch", "mobility_editor", "mobility_batch"] }, 200, cors);
+        return json({ ok: true, service: "soller-ara-admin", version: "0.78", watchdog_stale_after_minutes: 60, capabilities: ["social_settings", "web_analytics", "manual_social_links", "manual_collection", "collection_watchdog", "social_watch", "mobility_editor", "mobility_batch", "mobility_refresh"] }, 200, cors);
       }
 
       if (url.pathname === "/api/login" && request.method === "POST") {
@@ -425,9 +425,10 @@ async function mobilityApi(request, env, cors) {
   }
   if (request.method !== "POST") return json({ error: "Método no permitido." }, 405, cors);
   const body = await request.json().catch(() => null);
+  const refresh=body?.action==="actualizar";
   const batch=body?.action==="lote";
-  const changes=batch?body.changes:[body];
-  if(!Array.isArray(changes)||changes.length<1||changes.length>20) return json({error:"Lote no válido (máximo 20 avisos)."},400,cors);
+  const changes=refresh?[]:batch?body.changes:[body];
+  if(!Array.isArray(changes)||(!refresh&&changes.length<1)||changes.length>20) return json({error:"Lote no válido (máximo 20 avisos)."},400,cors);
   const validated=[];
   for(const body of changes){
   const action = body?.action;
@@ -458,7 +459,7 @@ async function mobilityApi(request, env, cors) {
   }
   validated.push(inputs);
   }
-  const inputs=batch?{batch:JSON.stringify(validated)}:validated[0];
+  const inputs=refresh?{action:"actualizar"}:batch?{batch:JSON.stringify(validated)}:validated[0];
   const response = await fetch(`${base}/workflows/${MOBILITY_WORKFLOW}/dispatches`, {
     method: "POST", headers, signal: AbortSignal.timeout(15000),
     body: JSON.stringify({ ref: branch, inputs, return_run_details: true }),

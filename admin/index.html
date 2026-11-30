@@ -73,8 +73,9 @@
 
       <section id="mobility" class="module">
         <div class="module-heading"><div><p class="eyebrow">Mobilitat</p><h2>Editar avisos del mapa</h2></div>
-          <button id="mobilityReload" class="button-secondary" type="button">Actualizar lista</button>
+          <div><button id="mobilityReload" class="button-secondary" type="button">Actualizar lista</button> <button id="mobilityRefreshMap" type="button" disabled>Actualizar y publicar mapa</button></div>
         </div>
+        <p id="mobilityRefreshStatus" class="message" role="status"></p>
         <p id="mobilityListStatus" class="message" role="status"></p>
         <form id="mobilityEditor" class="form-card" hidden>
           <div class="form-row">
@@ -282,7 +283,7 @@
   <script src="./collection-health.js?v=0.93.3"></script>
   <script src="./editorial-guide.js?v=0.94.4"></script>
   <script src="./web-discovery.js?v=0.94.4"></script>
-  <script src="./mobility.js?v=5"></script>
+  <script src="./mobility.js?v=6"></script>
   <script src="./admin.js?v=0.94.4.1"></script>
   <script src="./social-watch.js?v=0.94.4"></script>
 </body>

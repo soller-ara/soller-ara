@@ -11,6 +11,9 @@ window.SollerMobility = function(api) {
   let data, rows=[], ready=false, busy=false, state={pending:[],flight:null};
   try { const saved=JSON.parse(localStorage.getItem(storageKey)||"null"); if(saved && Array.isArray(saved.pending)) state=saved; } catch {}
   let timer;
+  const refreshMap=el("mobilityRefreshMap"), refreshStatus=el("mobilityRefreshStatus");
+  let dirty=false;
+  form.addEventListener("input",()=>{dirty=true;});
   function persist(){try{localStorage.setItem(storageKey,JSON.stringify(state));}catch{saveStatus.textContent="No se ha podido guardar la cola en este dispositivo.";} }
   function queueView(){
     const flight=state.flight;
@@ -18,6 +21,8 @@ window.SollerMobility = function(api) {
     el("mobilityPending").replaceChildren(...state.pending.map(change=>{
       const li=document.createElement("li");li.textContent=(change.label||change.notice_id)+" · "+change.action;return li;
     }));
+    refreshMap.disabled=!ready||busy||!!flight;
+    if(flight?.refresh) refreshStatus.textContent=flight.run?"Actualización del mapa en curso…":"Actualización enviada; pendiente de referencia.";
     publish.disabled=busy||!!flight||!state.pending.length;
     discard.disabled=!state.pending.some(c=>c.notice_id===picker.value);
     el("mobilityUrgent").disabled=busy||!!flight||discard.disabled;
@@ -29,6 +34,7 @@ window.SollerMobility = function(api) {
 
   const search = s => s.normalize("NFD").replace(/\p{Diacritic}/gu,"").toLowerCase();
   function pick() {
+    dirty=false;
     const row = rows.find(r=>r.id===picker.value);
     const correction = row && data.corrections[row.id];
     el("mobilityDetails").textContent = row ? [row.stateLabel,correction?.end===null?"Sin fecha de fin":"",...(row.errors||[])].filter(Boolean).join(" · ") : "";
@@ -105,13 +111,14 @@ window.SollerMobility = function(api) {
     check.disabled=true;
     try{
       const result=await api("/api/mobility?run="+encodeURIComponent(flight.run));
-      if(result.status!=="completed"){saveStatus.textContent="Publicación en cola o en proceso. Puedes seguir editando.";return;}
+      const status=flight.refresh?refreshStatus:saveStatus;
+      if(result.status!=="completed"){status.textContent="Publicación en cola o en proceso. Puedes seguir editando.";return;}
       if(result.conclusion!=="success"){
         state.pending=[...flight.changes,...state.pending];
-        saveStatus.textContent="No se confirmó la publicación. Revisa los cambios pendientes antes de reenviar.";
-      } else saveStatus.textContent="Publicación confirmada.";
-      state.flight=null;persist();queueView();await load();
-    }catch(error){saveStatus.textContent=error.message;}
+        status.textContent=flight.refresh?"No se confirmó la actualización del mapa. Puedes reintentarlo.":"No se confirmó la publicación. Revisa los cambios pendientes antes de reenviar.";
+      } else status.textContent=flight.refresh?"Mapa actualizado y publicado.":"Publicación confirmada.";
+      state.flight=null;persist();queueView();if(!dirty)await load();
+    }catch(error){(flight.refresh?refreshStatus:saveStatus).textContent=error.message;}
     finally{check.disabled=false;queueView();retryLater();}
   }
   async function dispatch(changes, individual=false){
@@ -133,6 +140,18 @@ window.SollerMobility = function(api) {
       saveStatus.textContent=error.message+" · Los cambios siguen pendientes.";
     }finally{busy=false;queueView();retryLater();}
   }
+  refreshMap.addEventListener("click",async()=>{
+    if(!ready||busy||state.flight)return;
+    busy=true;state.flight={changes:[],run:null,refresh:true};persist();queueView();
+    refreshStatus.textContent="Solicitando actualización del listado oficial…";
+    try{
+      const result=await api("/api/mobility",{method:"POST",body:JSON.stringify({action:"actualizar"})});
+      state.flight.run=result.run||null;
+      persist();
+      refreshStatus.textContent=result.run?"Actualización en curso. Puedes seguir editando.":"Solicitud aceptada sin referencia. Comprueba el mapa antes de reintentar.";
+    }catch(error){state.flight=null;persist();refreshStatus.textContent=error.message;}
+    finally{busy=false;queueView();retryLater();}
+  });
   publish.addEventListener("click",()=>dispatch(state.pending.slice(0,20)));
   el("mobilityUrgent").addEventListener("click",()=>{const c=state.pending.find(c=>c.notice_id===picker.value);if(c)dispatch([c],true);});
   el("mobilityRecover").addEventListener("click",()=>{if(state.flight&&!state.flight.run&&confirm("Comprueba primero si el envío anterior se ha publicado. ¿Recuperar los cambios como pendientes?")){state.pending=[...state.flight.changes,...state.pending];state.flight=null;persist();queueView();}});
@@ -181,7 +200,7 @@ window.SollerMobility = function(api) {
     body.label=rows.find(r=>r.id===id)?.street||id;
     const previous=state.pending.findIndex(c=>c.notice_id===id);
     if(previous>=0)state.pending.splice(previous,1,body);else state.pending.push(body);
-    persist();queueView();saveStatus.textContent="Cambio guardado en pendientes. Puedes editar otro aviso.";
+    dirty=false;persist();queueView();saveStatus.textContent="Cambio guardado en pendientes. Puedes editar otro aviso.";
   });
   return ()=>{if (!ready) {load();retryLater();}};
 };
