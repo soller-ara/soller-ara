@@ -35,7 +35,7 @@ export default {
 
     try {
       if (url.pathname === "/health") {
-        return json({ ok: true, service: "soller-ara-admin", version: "0.76", watchdog_stale_after_minutes: 60, capabilities: ["social_settings", "web_analytics", "manual_social_links", "manual_collection", "collection_watchdog", "social_watch", "mobility_editor"] }, 200, cors);
+        return json({ ok: true, service: "soller-ara-admin", version: "0.77", watchdog_stale_after_minutes: 60, capabilities: ["social_settings", "web_analytics", "manual_social_links", "manual_collection", "collection_watchdog", "social_watch", "mobility_editor", "mobility_batch"] }, 200, cors);
       }
 
       if (url.pathname === "/api/login" && request.method === "POST") {
@@ -425,13 +425,18 @@ async function mobilityApi(request, env, cors) {
   }
   if (request.method !== "POST") return json({ error: "Método no permitido." }, 405, cors);
   const body = await request.json().catch(() => null);
+  const batch=body?.action==="lote";
+  const changes=batch?body.changes:[body];
+  if(!Array.isArray(changes)||changes.length<1||changes.length>20) return json({error:"Lote no válido (máximo 20 avisos)."},400,cors);
+  const validated=[];
+  for(const body of changes){
   const action = body?.action;
   if (!["editar", "ocultar", "restaurar"].includes(action) || !/^[a-f0-9]{16}$/.test(body?.notice_id ?? "")) {
     return json({ error: "Selecciona un aviso y una operación válida." }, 400, cors);
   }
   const inputs = { action, notice_id: body.notice_id };
   if (action === "editar") {
-    for (const [key, max] of Object.entries({ geometry: 6000, title: 100, description: 450, notice_type: 80, start: 32, end: 32 })) {
+    for (const [key, max] of Object.entries({ geometry: 6000, title: 100, description: 450, observations: 1000, notice_type: 80, start: 32, end: 32 })) {
       const value = body[key];
       if (value == null || value === "") continue;
       if (typeof value !== "string" || value.length > max || /[\u0000-\u001f]/.test(value)) {
@@ -451,6 +456,9 @@ async function mobilityApi(request, env, cors) {
       return json({ error: "Tipo de aviso no válido." }, 400, cors);
     }
   }
+  validated.push(inputs);
+  }
+  const inputs=batch?{batch:JSON.stringify(validated)}:validated[0];
   const response = await fetch(`${base}/workflows/${MOBILITY_WORKFLOW}/dispatches`, {
     method: "POST", headers, signal: AbortSignal.timeout(15000),
     body: JSON.stringify({ ref: branch, inputs, return_run_details: true }),

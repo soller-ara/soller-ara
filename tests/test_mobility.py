@@ -5,7 +5,8 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
-from update_mobility import HEAD, apply_manual_correction, convert, timing
+from update_mobility import HEAD, apply_manual_correction, apply_manual_batch, convert, timing
+import json
 
 def sheet(*rows):
     return '<table>'+''.join('<tr>'+''.join('<td>'+html.escape(c)+'</td>' for c in row)+'</tr>' for row in (HEAD,*rows))+'</table>'
@@ -45,6 +46,21 @@ class MobilityTests(unittest.TestCase):
         self.assertEqual(self.convert(sheet(),corrections),([],[]))
         with self.assertRaises(ValueError):
             apply_manual_correction(sheet(),corrections,values)
+
+    def test_observations_and_atomic_batch(self):
+        row = self.row[:4]+('Reserva per mudança',)+self.row[5:]
+        source = sheet(row)
+        key = self.convert(source)[0][0]['id']
+        self.assertEqual(self.convert(source)[0][0]['observations'],'Reserva per mudança')
+        corrections = {}
+        apply_manual_batch(source,corrections,json.dumps([{'notice_id':key,'action':'editar','observations':'Accés limitat'}]))
+        item=self.convert(source,corrections)[0][0]
+        self.assertEqual(item['sourceObservations'],'Reserva per mudança')
+        self.assertEqual(item['observations'],'Accés limitat')
+        original=dict(corrections)
+        with self.assertRaises(ValueError):
+            apply_manual_batch(source,corrections,json.dumps([{'notice_id':key,'action':'ocultar'},{'notice_id':'0000000000000000','action':'editar','title':'Error'}]))
+        self.assertEqual(corrections,original)
 
     def test_invalid_coordinates_leave_existing_correction_intact(self):
         source = sheet(self.row)

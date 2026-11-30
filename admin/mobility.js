@@ -6,18 +6,44 @@ window.SollerMobility = function(api) {
   const field = name => form.elements.namedItem(name);
   const listStatus = el("mobilityListStatus"), saveStatus = el("mobilitySaveStatus");
   const save = el("mobilitySave"), reload = el("mobilityReload"), check = el("mobilityCheck");
-  let data, rows = [], ready = false, run = null, busy = false;
+  const publish=el("mobilityPublish"), discard=el("mobilityDiscard");
+  const storageKey="soller-ara-mobility-queue-v1";
+  let data, rows=[], ready=false, busy=false, state={pending:[],flight:null};
+  try { const saved=JSON.parse(localStorage.getItem(storageKey)||"null"); if(saved && Array.isArray(saved.pending)) state=saved; } catch {}
+  let timer;
+  function persist(){try{localStorage.setItem(storageKey,JSON.stringify(state));}catch{saveStatus.textContent="No se ha podido guardar la cola en este dispositivo.";} }
+  function queueView(){
+    const flight=state.flight;
+    el("mobilityQueue").textContent=state.pending.length+" pendientes"+(flight?" · "+flight.changes.length+" en publicación":"");
+    el("mobilityPending").replaceChildren(...state.pending.map(change=>{
+      const li=document.createElement("li");li.textContent=(change.label||change.notice_id)+" · "+change.action;return li;
+    }));
+    publish.disabled=busy||!!flight||!state.pending.length;
+    discard.disabled=!state.pending.some(c=>c.notice_id===picker.value);
+    el("mobilityUrgent").disabled=busy||!!flight||discard.disabled;
+    el("mobilityRecover").hidden=!flight||!!flight.run||busy;
+    check.hidden=!flight?.run;
+    save.disabled=!picker.value;
+  }
+  function retryLater(){clearTimeout(timer); if(state.flight?.run) timer=setTimeout(verify,10000);}
+
   const search = s => s.normalize("NFD").replace(/\p{Diacritic}/gu,"").toLowerCase();
   function pick() {
     const row = rows.find(r=>r.id===picker.value);
     const correction = row && data.corrections[row.id];
-    el("mobilityDetails").textContent = row ? [row.stateLabel,correction?.end===null?"Sin fecha de fin":"",row.date,row.hours,row.duration,...(row.errors||[])].filter(Boolean).join(" · ") : "";
-    for (const key of ["geometry","title","description","notice_type","start","start_time","end","end_time"]) field(key).value = "";
+    el("mobilityDetails").textContent = row ? [row.stateLabel,correction?.end===null?"Sin fecha de fin":"",...(row.errors||[])].filter(Boolean).join(" · ") : "";
+    el("mobilityOfficial").textContent = row ? [["Carrer",row.street],["Des de",row.from_],["Fins",row.to],["Tipus",row.sourceType||row.types?.join(", ")],["Observacions",row.sourceObservations ?? "Pendiente de nueva importación"],["Data inici",row.date],["Horari",row.hours],["Temps durada",row.duration]].map(([k,v])=>k+": "+(v||"—")).join("\n") : "";
+    for (const key of ["geometry","title","description","observations","notice_type","start","start_time","end","end_time"]) field(key).value = "";
     const geometry = correction?.geometry || (!row?.approximate && row?.geometry);
     field("geometry").placeholder = geometry ? geometry.map(p=>p.join(", ")).join("; ") : "latitud,longitud; latitud,longitud";
     field("title").placeholder = correction?.title || row?.street || "";
     field("description").placeholder = correction?.description || "";
-    save.disabled = !row || busy;
+    field("observations").placeholder = row?.observations || "";
+    const queued=state.pending.filter(c=>c.notice_id===picker.value).at(-1);
+    field("action").value=queued?.action||"editar";
+    el("mobilityFields").hidden=field("action").value!=="editar";
+    if(queued?.action==="editar") {for(const k of ["geometry","title","description","observations","notice_type"]) field(k).value=queued[k]||""; for(const k of ["start","end"]){const v=queued[k];if(v&&v!=="sin-fecha"){field(k).value=v.slice(0,10);field(k+"_time").value=v.includes("T")?v.slice(11,16):"";}}}
+    queueView();
   }
   function showRows() {
     const labels = {
@@ -73,28 +99,44 @@ window.SollerMobility = function(api) {
       listStatus.textContent = error.message==="Ruta no encontrada." ? "El editor aún no está activo en producción." : error.message;
     } finally { reload.disabled = false; }
   }
-  async function verify() {
-    if (!run) return;
-    check.disabled = true;
-    try {
-      const result = await api("/api/mobility?run="+encodeURIComponent(run));
-      if (result.status!=="completed") {
-        saveStatus.textContent = "El cambio está en cola o en proceso.";
-        return;
-      }
-      run = null;
-      busy = false;
-      check.hidden = true;
-      save.disabled = !picker.value;
-      if (result.conclusion==="success") {
-        saveStatus.textContent = "Cambio publicado.";
-        await load();
-      } else {
-        saveStatus.textContent = "No se confirmó la publicación. Comprueba la lista antes de volver a guardar.";
-      }
-    } catch (error) { saveStatus.textContent = error.message; }
-    finally { check.disabled = false; }
+  async function verify(){
+    const flight=state.flight;
+    if(!flight?.run||check.disabled)return;
+    check.disabled=true;
+    try{
+      const result=await api("/api/mobility?run="+encodeURIComponent(flight.run));
+      if(result.status!=="completed"){saveStatus.textContent="Publicación en cola o en proceso. Puedes seguir editando.";return;}
+      if(result.conclusion!=="success"){
+        state.pending=[...flight.changes,...state.pending];
+        saveStatus.textContent="No se confirmó la publicación. Revisa los cambios pendientes antes de reenviar.";
+      } else saveStatus.textContent="Publicación confirmada.";
+      state.flight=null;persist();queueView();await load();
+    }catch(error){saveStatus.textContent=error.message;}
+    finally{check.disabled=false;queueView();retryLater();}
   }
+  async function dispatch(changes, individual=false){
+    if(busy||state.flight||!changes.length)return;
+    if(individual&&changes[0].observations){individual=false;}
+    busy=true;
+    // Reserve the snapshot before making a request; edits made while waiting remain separate.
+    state.pending=state.pending.filter(c=>!changes.includes(c));
+    state.flight={changes,run:null};persist();queueView();
+    saveStatus.textContent="Enviando cambios…";
+    try{
+      const payload=changes.map(({label,...body})=>body);
+      const result=await api("/api/mobility",{method:"POST",body:JSON.stringify(individual?payload[0]:{action:"lote",changes:payload})});
+      state.flight.run=result.run||null;
+      saveStatus.textContent=result.run?"Publicación en proceso. Puedes seguir editando.":"Envío aceptado sin referencia. Comprueba la lista antes de continuar.";
+      persist();
+    }catch(error){
+      state.pending=[...changes,...state.pending];state.flight=null;persist();
+      saveStatus.textContent=error.message+" · Los cambios siguen pendientes.";
+    }finally{busy=false;queueView();retryLater();}
+  }
+  publish.addEventListener("click",()=>dispatch(state.pending.slice(0,20)));
+  el("mobilityUrgent").addEventListener("click",()=>{const c=state.pending.find(c=>c.notice_id===picker.value);if(c)dispatch([c],true);});
+  el("mobilityRecover").addEventListener("click",()=>{if(state.flight&&!state.flight.run&&confirm("Comprueba primero si el envío anterior se ha publicado. ¿Recuperar los cambios como pendientes?")){state.pending=[...state.flight.changes,...state.pending];state.flight=null;persist();queueView();}});
+  discard.addEventListener("click",()=>{state.pending=state.pending.filter(c=>c.notice_id!==picker.value);persist();pick();});
   picker.addEventListener("change",pick);
   el("mobilityFilter").addEventListener("change",showRows);
   el("mobilityQuery").addEventListener("input",showRows);
@@ -104,10 +146,10 @@ window.SollerMobility = function(api) {
   form.addEventListener("submit",async e=>{
     e.preventDefault();
     const id=picker.value, action=field("action").value;
-    if (!id || busy) return;
+    if (!id) return;
     const body={ notice_id:id, action };
     if (action==="editar") {
-      for(const key of ["geometry","title","description","notice_type"]){
+      for(const key of ["geometry","title","description","observations","notice_type"]){
         const value=field(key).value.trim();
         if(value) body[key]=value.replace(/\s*\n\s*/g,"");
       }
@@ -136,16 +178,10 @@ window.SollerMobility = function(api) {
       // The deployed Worker forwards date edits as a pair; use an explicit value for an open end.
       if(body.start && !body.end) body.end="sin-fecha";
     }
-    busy=true; save.disabled=true; saveStatus.textContent="Enviando el cambio…";
-    try {
-      const result=await api("/api/mobility",{method:"POST",body:JSON.stringify(body)});
-      run=result.run;
-      saveStatus.textContent=run ? "Cambio en cola. Pulsa «Comprobar publicación» para ver el resultado." :
-        "Cambio en cola. Actualiza la lista en unos minutos para comprobarlo.";
-      check.hidden=!run;
-      if (run) setTimeout(()=>{if(run===result.run && !check.disabled) verify();},5000);
-    } catch (error) { saveStatus.textContent=error.message; }
-    finally { if(!run){busy=false;save.disabled=!picker.value;} }
+    body.label=rows.find(r=>r.id===id)?.street||id;
+    const previous=state.pending.findIndex(c=>c.notice_id===id);
+    if(previous>=0)state.pending.splice(previous,1,body);else state.pending.push(body);
+    persist();queueView();saveStatus.textContent="Cambio guardado en pendientes. Puedes editar otro aviso.";
   });
-  return ()=>{if (!ready) load();};
+  return ()=>{if (!ready) {load();retryLater();}};
 };

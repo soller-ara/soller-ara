@@ -288,7 +288,8 @@ def convert(raw, catalogue, overrides, now, centres=None):
         override = overrides.get(key, {})
         if override.get('hidden'):
             continue
-        record = dict(id=key, street=street, from_=a, to=b, date=start, hours=hours, duration=duration)
+        record = dict(id=key, street=street, from_=a, to=b, date=start, hours=hours, duration=duration,
+                      sourceType=icon, sourceObservations=note, observations=override.get('observations', note))
         for field in ('title','description'):
             if override.get(field):
                 record[field] = override[field]
@@ -400,7 +401,7 @@ def apply_manual_correction(raw, overrides, env):
             if not set(types) <= {'closure','parking','works','occupation','other'}:
                 raise ValueError('Tipus incorrecte')
             entry['types'] = sorted(set(types),key=types.index)
-        for field,limit in [('title',100),('description',450)]:
+        for field,limit in [('title',100),('description',450),('observations',1000)]:
             value = env.get('MOBILITY_'+field.upper(), '').strip()
             if value == '-':
                 entry.pop(field, None)
@@ -423,6 +424,22 @@ def apply_manual_correction(raw, overrides, env):
     overrides[key] = entry
     return True
 
+def apply_manual_batch(raw, overrides, encoded):
+    changes = json.loads(encoded)
+    if not isinstance(changes, list) or not 1 <= len(changes) <= 20:
+        raise ValueError('Lot de correccions no vàlid')
+    staged = dict(overrides)
+    keys = {'notice_id':'ID','action':'ACTION','geometry':'GEOMETRY','title':'TITLE',
+            'description':'DESCRIPTION','observations':'OBSERVATIONS','notice_type':'TYPE',
+            'start':'START','end':'END'}
+    for change in changes:
+        if not isinstance(change, dict) or set(change) - set(keys) or change.get('action') not in ('editar','ocultar','restaurar') or any(not isinstance(v,str) for v in change.values()):
+            raise ValueError('Correcció no vàlida')
+        apply_manual_correction(raw, staged, {'MOBILITY_'+keys[k]:v for k,v in change.items()})
+    overrides.clear()
+    overrides.update(staged)
+    return True
+
 def main():
     if len(sys.argv) > 1:
         binary = Path(sys.argv[1]).read_bytes()
@@ -438,7 +455,8 @@ def main():
         html = binary.decode('cp1252')
     now = datetime.now(timezone.utc)
     overrides = load('corrections.json')
-    changed = apply_manual_correction(html,overrides,os.environ)
+    changed = (apply_manual_batch(html,overrides,os.environ['MOBILITY_BATCH'])
+               if os.environ.get('MOBILITY_BATCH') else apply_manual_correction(html,overrides,os.environ))
     catalog = load('streets.json')
     centres = {street_key(name): (name,point) for name,point in load('street-index.json')}
     items, pending = convert(html,catalog,overrides,now,centres)

@@ -11,6 +11,12 @@ on:
         type: choice
         options: [actualizar, editar, ocultar, restaurar]
         default: actualizar
+      batch:
+        description: Lote de correcciones validado por Administración (JSON)
+        type: string
+      observations:
+        description: Observaciones públicas (opcional; - restaura las originales)
+        type: string
       notice_id:
         description: ID del aviso (16 caracteres)
         type: string
@@ -58,6 +64,8 @@ jobs:
           ref: main
       - name: Comprovar el llistat de la Policia Local
         env:
+          MOBILITY_BATCH: ${{ inputs.batch }}
+          MOBILITY_OBSERVATIONS: ${{ inputs.observations }}
           MOBILITY_ACTION: ${{ inputs.action }}
           MOBILITY_ID: ${{ inputs.notice_id }}
           MOBILITY_GEOMETRY: ${{ inputs.geometry }}

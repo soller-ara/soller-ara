@@ -65,7 +65,9 @@ function details(item, status, interactive=true) {
   const content=make('div');
   content.append(make('strong',item.title||item.street),make('p',item.types.map(t).join(' · ')+' — '+t(status)));
   if(item.title) content.append(make('p',item.street));
+  if(item.observations) content.append(make('p',t('observations')+': '+item.observations));
   if(item.description) content.append(make('p',item.description));
+  if(item.duration) content.append(make('p',t('duration')+': '+item.duration));
   if(item.approximate){
     const precision=make('p',t('approximate'));precision.className='approx-label';content.append(precision);
   }

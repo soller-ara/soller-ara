@@ -38,3 +38,5 @@ Object.entries({
 ca:'Horari no indicat',es:'Horario no indicado',en:'Hours not specified',
 de:'Keine Uhrzeiten angegeben',fr:'Horaires non précisés'
 }).forEach(([locale,label])=>{messages[locale].noHours=label;});
+
+Object.entries({ca:['Observacions','Durada oficial'],es:['Observaciones','Duración oficial'],en:['Observations','Official duration'],de:['Bemerkungen','Offizielle Dauer'],fr:['Observations','Durée officielle']}).forEach(([locale,[observations,duration]])=>Object.assign(messages[locale],{observations,duration}));
