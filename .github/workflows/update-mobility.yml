@@ -1,0 +1,92 @@
+name: Actualitzar el mapa de mobilitat
+
+on:
+  schedule:
+    - cron: '0 15 * * 1-5'
+      timezone: Europe/Madrid
+  workflow_dispatch:
+    inputs:
+      action:
+        description: Operación
+        type: choice
+        options: [actualizar, editar, ocultar, restaurar]
+        default: actualizar
+      notice_id:
+        description: ID del aviso (16 caracteres)
+        type: string
+      geometry:
+        description: 'Coordenadas: latitud,longitud; latitud,longitud. Un punto o varios.'
+        type: string
+      title:
+        description: 'Título público (opcional; escribe - para quitarlo)'
+        type: string
+      description:
+        description: 'Texto público adicional (opcional; escribe - para quitarlo)'
+        type: string
+      notice_type:
+        description: 'Tipo: closure, parking, works, occupation u other'
+        type: string
+      start:
+        description: 'Inicio en hora local: AAAA-MM-DDTHH:MM. Completa ambos campos para cambiar la vigencia.'
+        type: string
+      end:
+        description: 'Fin en hora local: AAAA-MM-DDTHH:MM'
+        type: string
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: soller-ara-social-publish
+  queue: max
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    if: github.ref == 'refs/heads/main' && (github.event_name == 'schedule' || (github.actor == github.repository_owner && github.triggering_actor == github.repository_owner))
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          fetch-depth: 0
+          ref: main
+      - name: Comprovar el llistat de la Policia Local
+        env:
+          MOBILITY_ACTION: ${{ inputs.action }}
+          MOBILITY_ID: ${{ inputs.notice_id }}
+          MOBILITY_GEOMETRY: ${{ inputs.geometry }}
+          MOBILITY_TITLE: ${{ inputs.title }}
+          MOBILITY_DESCRIPTION: ${{ inputs.description }}
+          MOBILITY_TYPE: ${{ inputs.notice_type }}
+          MOBILITY_START: ${{ inputs.start }}
+          MOBILITY_END: ${{ inputs.end }}
+        run: python3 scripts/update_mobility.py
+      - name: Desar les dades revisades
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add mapa/notices.json mapa/review.json mapa/corrections.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Actualitza els avisos de mobilitat"
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi
+      - uses: actions/configure-pages@v5
+      - name: Preparar la publicació completa
+        run: python3 scripts/build_seo.py --output-dir "$RUNNER_TEMP/soller-ara-site"
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          name: github-pages-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/soller-ara-site
+          retention-days: 1
+      - name: Publicar a GitHub Pages
+        id: deployment
+        uses: ./.github/actions/deploy-pages-reliable
+        with:
+          artifact_name: github-pages-${{ github.run_attempt }}

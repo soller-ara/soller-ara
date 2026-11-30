@@ -175,7 +175,16 @@ def build(root: Path = ROOT, output: Path | None = None) -> dict:
     # Keep the checkout clean: later social receipt commits must still be able
     # to pull --rebase. Only the separate upload copy receives generated SEO.
     if output is not None:
-        shutil.copytree(root, output, ignore=shutil.ignore_patterns('.git', '__pycache__', '*.pyc'))
+        default_ignore = shutil.ignore_patterns('.git', '__pycache__', '*.pyc')
+        public_map = {'index.html', 'style.css', 'app.js', 'i18n.js',
+                      'notices.json', 'street-index.json', 'vendor', 'basemap.js', 'cartografia.json.gz'}
+
+        def ignore_public_copy(path, names):
+            if Path(path) == root / 'mapa':
+                return set(names) - public_map
+            return default_ignore(path, names)
+
+        shutil.copytree(root, output, ignore=ignore_public_copy)
     for path, content in writes.items():
         target = output / path.relative_to(root) if output is not None else path
         target.write_text(content, encoding='utf-8')
