@@ -39,7 +39,7 @@ permissions:
   id-token: write
 
 concurrency:
-  group: soller-ara-social-publish
+  group: "soller-ara-social-publish"
   queue: max
   cancel-in-progress: false
 
