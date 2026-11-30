@@ -213,8 +213,13 @@ $('share').addEventListener('click',async()=>{
     await navigator.clipboard.writeText(mapURL);setMessage('copied');
   } catch(error) {if(error.name!=='AbortError')setMessage('shareFail');}
 });
+const welcome = $('welcome');
+function dismissWelcome(){
+  if(welcome.open) welcome.close();
+  putPref('soller-mobility-welcome','yes');
+}
 function locate() {
-  $('welcome').hidden=true;putPref('soller-mobility-welcome','yes');
+  dismissWelcome();
   if(!map||!navigator.geolocation){setMessage('geoFail');return;}
   const button=$('enable');button.disabled=true;
   navigator.geolocation.getCurrentPosition(({coords})=>{
@@ -229,9 +234,10 @@ function locate() {
 }
 $('allow').addEventListener('click',locate);
 $('enable').addEventListener('click',locate);
-$('skip').addEventListener('click',()=>{$('welcome').hidden=true;putPref('soller-mobility-welcome','yes');});
+$('skip').addEventListener('click',dismissWelcome);
+welcome.addEventListener('cancel',event=>{event.preventDefault();dismissWelcome();});
 $('recenter').addEventListener('click',()=>{if(personal)map.setView(personal,Math.max(16,map.getZoom()));});
-$('welcome').hidden=Boolean(getPref('soller-mobility-welcome'));
+if(!getPref('soller-mobility-welcome')) welcome.showModal();
 async function getJSON(path) {
   const response=await fetch(path,{cache:'no-cache'});
   if(!response.ok) throw new Error(path);

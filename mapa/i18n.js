@@ -44,3 +44,11 @@ Object.entries({ca:['Observacions','Durada oficial'],es:['Observaciones','Duraci
 Object.entries({ca:'fi estimada',es:'fin estimado',en:'estimated end',de:'geschätztes Ende',fr:'fin estimée'}).forEach(([locale,label])=>{messages[locale].estimatedEnd=label;});
 
 Object.entries({ca:['Vigència no confirmada','Avís publicat manualment. Consulta el llistat oficial.','Ubicació no confirmada','Data del llistat'],es:['Vigencia no confirmada','Aviso publicado manualmente. Consulta el listado oficial.','Ubicación no confirmada','Fecha del listado'],en:['Validity unconfirmed','Manually published notice. Check the official list.','Location unconfirmed','Source date'],de:['Gültigkeit unbestätigt','Manuell veröffentlichter Hinweis. Offizielle Liste prüfen.','Standort unbestätigt','Datum der Liste'],fr:['Validité non confirmée','Avis publié manuellement. Consultez la liste officielle.','Emplacement non confirmé','Date du registre']}).forEach(([locale,[unverified,forcedNotice,unknownLocation,sourceDate]])=>Object.assign(messages[locale],{unverified,forcedNotice,unknownLocation,sourceDate}));
+
+Object.entries({
+ca:['Consulta els avisos de mobilitat prop de la teva posició. També pots utilitzar el mapa sense compartir-la.','Compartir la ubicació és opcional.'],
+es:['Consulta los avisos de movilidad cerca de tu posición. También puedes utilizar el mapa sin compartirla.','Compartir la ubicación es opcional.'],
+en:['Check traffic notices near your position. You can also use the map without sharing it.','Sharing your location is optional.'],
+de:['Sieh dir Verkehrshinweise in deiner Nähe an. Du kannst die Karte auch ohne Standortfreigabe nutzen.','Die Standortfreigabe ist freiwillig.'],
+fr:['Consultez les avis de mobilité à proximité. Vous pouvez aussi utiliser la carte sans partager votre position.','Le partage de votre position est facultatif.']
+}).forEach(([locale,[geoDescription,geoOptional]])=>Object.assign(messages[locale],{geoDescription,geoOptional}));
