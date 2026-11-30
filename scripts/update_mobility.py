@@ -21,12 +21,21 @@ HEAD = ['CARRER', 'DES DE', 'FINS', 'TIPUS', 'OBSERVACIONS', 'DATAINICI', 'HORAR
 class Table(HTMLParser):
     def __init__(self):
         super().__init__()
-        self.rows, self.row, self.cell = [], None, None
+        self.tables, self.stack = [], []
+        self.row = self.cell = None
 
     def handle_starttag(self, tag, attrs):
-        if tag == 'tr':
+        if tag == 'table':
+            if self.row is not None:
+                raise ValueError('Taula imbricada dins un avís')
+            self.stack.append([])
+        elif tag == 'tr' and self.stack:
+            if self.row is not None:
+                raise ValueError('Fila sense tancar')
             self.row = []
         elif tag in ('td', 'th') and self.row is not None:
+            if self.cell is not None:
+                raise ValueError('Cel·la sense tancar')
             self.cell = []
         elif tag == 'img' and self.cell is not None:
             self.cell.append(dict(attrs).get('src', '').rsplit('/', 1)[-1])
@@ -40,8 +49,23 @@ class Table(HTMLParser):
             self.row.append(' '.join(''.join(self.cell).split()))
             self.cell = None
         elif tag == 'tr' and self.row is not None:
-            self.rows.append(self.row)
+            if self.cell is not None:
+                raise ValueError('Cel·la sense tancar')
+            self.stack[-1].append(self.row)
             self.row = None
+        elif tag == 'table' and self.stack:
+            if self.row is not None:
+                raise ValueError('Fila sense tancar')
+            self.tables.append(self.stack.pop())
+
+    def source_rows(self):
+        candidates = [rows for rows in self.tables if rows and rows[0] == HEAD]
+        if self.stack or len(candidates) != 1:
+            raise ValueError('Taula original no trobada, duplicada o incompleta')
+        rows = candidates[0][1:]
+        if any(len(row) != len(HEAD) or not row[0] for row in rows):
+            raise ValueError('Estructura inesperada; es conserva la darrera consulta correcta')
+        return rows
 
 def normalize(text):
     clean = ''.join(c for c in unicodedata.normalize('NFKD', text.lower()) if not unicodedata.combining(c))
@@ -174,11 +198,10 @@ def save(name, obj):
 def convert(raw, catalogue, overrides, now):
     parser = Table()
     parser.feed(raw)
-    if HEAD not in parser.rows:
-        raise ValueError('Capçalera original no trobada')
-    rows = parser.rows[parser.rows.index(HEAD)+1:]
-    if not rows or any(len(r) != len(HEAD) or not r[0] for r in rows):
-        raise ValueError('Llistat buit o estructura inesperada; revisar la font abans de substituir les dades')
+    parser.close()
+    # The source is a complete snapshot. A correction only applies to a row
+    # present in this snapshot, and a complete header-only table clears the map.
+    rows = parser.source_rows()
     notices, review, seen = [], [], set()
     for street, a, b, icon, note, start, hours, duration in rows:
         # Include observations in the fingerprint so a changed restriction invalidates older corrections.

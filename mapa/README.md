@@ -14,7 +14,7 @@ Les correccions autoritzades es mantenen a corrections.json, amb l'ID de revisi�
 
 Si canvia la fila original, l'identificador canvia i es revisa de nou. Els portals no cartografiats, els trams amb extrems ambigus i les vigències sense data resolta s'ometen del mapa. Les observacions lliures poden contenir matrícules i altres dades alienes a l'avís: es consulten al web oficial i no es republicen.
 
-Per actualitzar les dades amb una còpia local de l'HTML, executa python3 scripts/update_mobility.py fitxer.html. L'absència de la capçalera esperada o una resposta sense files aturen la importació i preserven la darrera còpia.
+Per actualitzar les dades amb una còpia local de l'HTML, executa python3 scripts/update_mobility.py fitxer.html. Cada consulta correcta substitueix la llista anterior sencera: si la Policia retira un avís, deixa d'aparèixer encara que el termini no hagi acabat o tengui una correcció manual. Una taula oficial completa amb capçalera i sense avisos buida el mapa. Si falla la consulta o la taula és incompleta, es conserva la darrera còpia correcta.
 
 ## Crèdits
 

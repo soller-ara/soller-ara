@@ -15,6 +15,20 @@ const t = k => messages[lang][k];
 const make = (tag,value) => {const node=document.createElement(tag);if(value!=null) node.textContent=value;return node;};
 const normalize = value => value.toLowerCase().normalize('NFD').replace(/\p{Diacritic}/gu,'').replace(/[^a-z0-9]+/g,' ').trim();
 const streetKey = value => normalize(value).replace(/^(carrer|calle|c|avinguda|av|placa|pl) +(?:(?:de la|de l|d|de|des|del) +)?/,'');
+const madridDay = new Intl.DateTimeFormat('en-GB',{timeZone:'Europe/Madrid',year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',hourCycle:'h23'});
+function localParts(value) {
+  const p=Object.fromEntries(madridDay.formatToParts(new Date(value)).map(({type,value})=>[type,Number(value)]));
+  return [Date.UTC(p.year,p.month-1,p.day),p.hour];
+}
+function lateCheck(last,now) {
+  if(!Number.isFinite(last)) return false;
+  const [today,hour]=localParts(now);
+  const [checkedDay,checkedHour]=localParts(last);
+  const oneDay=86400000;
+  let expected=today-(hour<16?oneDay:0);
+  while([0,6].includes(new Date(expected).getUTCDay())) expected-=oneDay;
+  return checkedDay<expected || (checkedDay===expected && checkedHour<15);
+}
 const format = value => new Intl.DateTimeFormat(lang,{dateStyle:'medium',timeStyle:'short',timeZone:'Europe/Madrid'}).format(new Date(value));
 const matches = new Set(Object.keys(options));
 let dataset = null, streetIndex = [], displayed = '', personal = null, loadError = false, note = '';
@@ -82,7 +96,7 @@ function render(force=false) {
   }
   $('updated').textContent=dataset?.checkedAt?t('updated')+' '+format(dataset.checkedAt):'';
   const last=Date.parse(dataset?.checkedAt);
-  if(Number.isFinite(last) && now-last>4*86400000) $('updated').append(' · '+t('stale'));
+  if(lateCheck(last,now)) $('updated').append(' · '+t('stale'));
   $('coverage').textContent=dataset?.pending?t('coverage')+' '+dataset.pending:'';
 }
 function renderFilters() {
