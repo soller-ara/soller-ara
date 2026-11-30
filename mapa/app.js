@@ -6,7 +6,7 @@ const options = {
   closure:['⛔','#b5273a'], parking:['P̸','#1f62ad'], works:['⚒','#9d510a'],
   occupation:['◩','#7540a4'], other:['!','#455968']
 };
-const CA = 'ca', CENTER = [39.776,2.711];
+const CA = 'ca', TOWNS = [[39.759,2.684],[39.805,2.731]];
 const getPref = k => { try { return localStorage.getItem(k); } catch { return null; } };
 const putPref = (k,v) => { try { localStorage.setItem(k,v); } catch {} };
 let lang = getPref('soller-mobility-language') || CA;
@@ -20,7 +20,7 @@ const matches = new Set(Object.keys(options));
 let dataset = null, streetIndex = [], displayed = '', personal = null, loadError = false, note = '';
 let map, tileLayer, pins, pointer, personLayer;
 try {
-  map = L.map('map',{scrollWheelZoom:false}).setView(CENTER,14);
+  map = L.map('map',{scrollWheelZoom:false}).fitBounds(TOWNS,{padding:[28,28],maxZoom:14});
   tileLayer = L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{
     attribution:'© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>',
     maxZoom:19
