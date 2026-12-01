@@ -683,7 +683,7 @@ window.SOLLER_ARA_DATA = {
     }
   ],
   "social_integration_status": [],
-  "post_count": 413,
+  "post_count": 414,
   "related_pair_count": 0,
   "errors": [
     {
@@ -700,6 +700,25 @@ window.SOLLER_ARA_DATA = {
     }
   ],
   "posts": [
+    {
+      "id": "soller-ara-7fc1c6c326ceeef1",
+      "category": "services",
+      "source_id": "manual-1dfd089021d9",
+      "source": "IES Guillem Colom Casasnovas",
+      "source_type": "own",
+      "language": "ca",
+      "locality": "Sóller",
+      "published_at": "2026-12-01T19:45:54.399988+00:00",
+      "show_in_now": true,
+      "content_type": "social_link",
+      "title": "",
+      "summary": "",
+      "url": "https://soller-ara.github.io/soller-ara/noticies/soller-ara-7fc1c6c326ceeef1.html",
+      "content_policy": "manual_link_reference",
+      "rights_status": "no_reuse_reference_only",
+      "image_allowed": false,
+      "original_url": "https://www.instagram.com/p/DgaussPCLIK/"
+    },
     {
       "id": "soller-ara-75c49903cff15b5b",
       "category": "services",
@@ -9342,5 +9361,5 @@ window.SOLLER_ARA_DATA = {
     }
   ],
   "sources_checked_at": "2026-12-01T19:45:13.713233+00:00",
-  "fetched_at": "2026-12-01T19:45:13.713233+00:00"
+  "fetched_at": "2026-12-01T19:45:54.407329+00:00"
 };
