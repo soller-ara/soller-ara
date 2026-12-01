@@ -1,12 +1,12 @@
 {
   "version": 1,
   "month": "2026-12",
-  "requests_this_month": 45,
-  "credits": 0.25389194750000676,
-  "refilled_at": "2026-12-01T14:31:18.147650+00:00",
+  "requests_this_month": 48,
+  "credits": 0.9985206491666729,
+  "refilled_at": "2026-12-01T15:46:11.702092+00:00",
   "queries": {
     "Sóller": {
-      "checked_at": "2026-12-01T14:31:18.147650+00:00",
+      "checked_at": "2026-12-01T15:46:11.702092+00:00",
       "results": []
     },
     "Port de Sóller": {
@@ -14,7 +14,7 @@
       "results": []
     },
     "Fornalutx": {
-      "checked_at": "2026-12-01T13:16:05.170326+00:00",
+      "checked_at": "2026-12-01T15:46:11.702092+00:00",
       "results": []
     },
     "Biniaraix": {
@@ -26,7 +26,7 @@
       "results": []
     },
     "Deia": {
-      "checked_at": "2026-12-01T13:16:05.170326+00:00",
+      "checked_at": "2026-12-01T15:46:11.702092+00:00",
       "results": []
     }
   }

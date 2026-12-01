@@ -1,26 +1,26 @@
 {
   "version": 1,
   "enabled": true,
-  "generated_at": "2026-12-01T14:37:32.141828+00:00",
+  "generated_at": "2026-12-01T15:52:10.978863+00:00",
   "entries": [
     {
-      "post_id": "a91037b942dc731cc6b6",
-      "title": "El Monument a l’Emigrant recupera la seva imatge després d’una restauració integral",
+      "post_id": "ca449fb554c81e194b23",
+      "title": "Mor als 95 anys el pintor Masaya Nishimoto",
       "summary": "",
       "source": "Sa Veu de Sóller",
       "source_id": "sa-veu-soller",
       "source_type": "media",
-      "category": "commerce",
+      "category": "news",
       "language": "ca",
-      "published_at": "2026-12-01T13:48:58+00:00",
-      "original_url": "https://saveu.cat/noticies/el-monument-a-lemigrant-recupera-la-seva-imatge-despres-duna-restauracio-integral/",
+      "published_at": "2026-12-01T14:59:47+00:00",
+      "original_url": "https://saveu.cat/noticies/mor-als-95-anys-masaya-nichimoto/",
       "content_policy": "headline_date_link_only",
       "rights_status": "permission_pending",
       "platforms": [
         "facebook",
         "instagram"
       ],
-      "image_url": "https://soller-ara.github.io/soller-ara/assets/generated/social/a91037b942dc731cc6b6.jpg"
+      "image_url": "https://soller-ara.github.io/soller-ara/assets/generated/social/ca449fb554c81e194b23.jpg"
     }
   ]
 }
