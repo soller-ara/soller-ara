@@ -1,26 +1,6 @@
 {
   "version": 1,
   "enabled": true,
-  "generated_at": "2026-12-01T10:46:29.119739+00:00",
-  "entries": [
-    {
-      "post_id": "15af0ddabd71d9e8dc14",
-      "title": "Tres años de cárcel por intentar matar a su compañero de piso a puñaladas en Sóller",
-      "summary": "",
-      "source": "Mallorcadiario · Sóller",
-      "source_id": "mallorcadiario-soller",
-      "source_type": "media",
-      "category": "news",
-      "language": "es",
-      "published_at": "2026-12-01T10:04:59+00:00",
-      "original_url": "https://www.mallorcadiario.com/tres-anos-carcel-intentar-matar-companero-piso-punaladas-soller",
-      "content_policy": "headline_date_link_only",
-      "rights_status": "link_only_no_media_license",
-      "platforms": [
-        "facebook",
-        "instagram"
-      ],
-      "image_url": "https://soller-ara.github.io/soller-ara/assets/generated/social/15af0ddabd71d9e8dc14.jpg"
-    }
-  ]
+  "generated_at": null,
+  "entries": []
 }
