@@ -3016,6 +3016,25 @@
       "rights_status": "no_reuse_reference_only",
       "image_allowed": false,
       "original_url": "https://www.instagram.com/p/DgauPwliIDf/"
+    },
+    {
+      "id": "soller-ara-aeddb30e48051b77",
+      "category": "news",
+      "source_id": "manual-1dfd089021d9",
+      "source": "IES Guillem Colom Casasnovas",
+      "source_type": "own",
+      "language": "ca",
+      "locality": "Sóller",
+      "published_at": "2026-12-01T19:47:29.128224+00:00",
+      "show_in_now": true,
+      "content_type": "social_link",
+      "title": "",
+      "summary": "",
+      "url": "https://soller-ara.github.io/soller-ara/noticies/soller-ara-aeddb30e48051b77.html",
+      "content_policy": "manual_link_reference",
+      "rights_status": "no_reuse_reference_only",
+      "image_allowed": false,
+      "original_url": "https://www.instagram.com/p/DgatyqwCDw_/"
     }
   ]
 }
