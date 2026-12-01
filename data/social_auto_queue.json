@@ -1,45 +1,26 @@
 {
   "version": 1,
   "enabled": true,
-  "generated_at": "2026-12-01T09:06:29.509112+00:00",
+  "generated_at": "2026-12-01T10:22:35.602616+00:00",
   "entries": [
     {
-      "post_id": "5fb7c3c15b409a693ab2",
-      "title": "La Fiscalia demana set anys de presó per intentar matar a ganivetades el seu company de pis a Sóller",
+      "post_id": "6c34d65f03b2d4aa62cc",
+      "title": "Condenado a tres años de cárcel por tratar de matar a su compañero de piso en Sóller",
       "summary": "",
-      "source": "Setmanari Sóller",
-      "source_id": "setmanari-soller",
+      "source": "Europa Press Illes Balears · Sóller",
+      "source_id": "europa-press-balears-soller",
       "source_type": "media",
       "category": "news",
-      "language": "ca",
-      "published_at": "2026-12-01T09:52:00+01:00",
-      "original_url": "https://www.elsoller.cat/soller/local/2026/12/01/354883/fiscalia-demana-set-anys-preso-per-intentar-matar-ganivetades-seu-company-pis-soller.html",
-      "content_policy": "headline_date_link_only",
-      "rights_status": "permission_pending",
-      "platforms": [
-        "facebook",
-        "instagram"
-      ],
-      "image_url": "https://soller-ara.github.io/soller-ara/assets/generated/social/5fb7c3c15b409a693ab2.jpg"
-    },
-    {
-      "post_id": "2724d3c1c1f942649e16",
-      "title": "La col·lecció d’orquídies del Jardí Botànic: passió, coneixement i conservació",
-      "summary": "",
-      "source": "MUCBO · Jardí Botànic i Museu de Ciències Naturals",
-      "source_id": "mucbo-noticies",
-      "source_type": "institution",
-      "category": "culture",
-      "language": "ca",
-      "published_at": "2026-12-01T08:12:51+00:00",
-      "original_url": "https://mucbo.org/la-colleccio-dorquidies-del-jardi-botanic-passio-coneixement-i-conservacio/",
+      "language": "es",
+      "published_at": "2026-12-01T09:41:24+00:00",
+      "original_url": "https://www.europapress.es/illes-balears/noticia-condenado-tres-anos-carcel-tratar-matar-companero-piso-soller-20261201104124.html",
       "content_policy": "headline_date_link_only",
       "rights_status": "link_only_no_media_license",
       "platforms": [
         "facebook",
         "instagram"
       ],
-      "image_url": "https://soller-ara.github.io/soller-ara/assets/generated/social/2724d3c1c1f942649e16.jpg"
+      "image_url": "https://soller-ara.github.io/soller-ara/assets/generated/social/6c34d65f03b2d4aa62cc.jpg"
     }
   ]
 }
