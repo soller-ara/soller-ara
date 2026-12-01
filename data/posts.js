@@ -683,7 +683,7 @@ window.SOLLER_ARA_DATA = {
     }
   ],
   "social_integration_status": [],
-  "post_count": 412,
+  "post_count": 413,
   "related_pair_count": 0,
   "errors": [
     {
@@ -700,6 +700,25 @@ window.SOLLER_ARA_DATA = {
     }
   ],
   "posts": [
+    {
+      "id": "soller-ara-75c49903cff15b5b",
+      "category": "services",
+      "source_id": "soller-ara",
+      "source": "Publicació de xarxa",
+      "source_type": "own",
+      "language": "ca",
+      "locality": "Sóller",
+      "published_at": "2026-12-01T16:55:58.662128+00:00",
+      "show_in_now": true,
+      "content_type": "social_link",
+      "title": "",
+      "summary": "",
+      "url": "https://soller-ara.github.io/soller-ara/noticies/soller-ara-75c49903cff15b5b.html",
+      "content_policy": "manual_link_reference",
+      "rights_status": "no_reuse_reference_only",
+      "image_allowed": false,
+      "original_url": "https://www.facebook.com/story.php?story_fbid=1590875586414163&id=100064752094509&hpir=1#"
+    },
     {
       "id": "soller-ara-960943aef952a7c1",
       "category": "politics",
@@ -9321,5 +9340,5 @@ window.SOLLER_ARA_DATA = {
     }
   ],
   "sources_checked_at": "2026-12-01T15:52:10.852817+00:00",
-  "fetched_at": "2026-12-01T16:44:55.593665+00:00"
+  "fetched_at": "2026-12-01T16:55:58.670115+00:00"
 };
