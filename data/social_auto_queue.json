@@ -1,26 +1,26 @@
 {
   "version": 1,
   "enabled": true,
-  "generated_at": "2026-12-01T13:21:52.836646+00:00",
+  "generated_at": "2026-12-01T14:37:32.141828+00:00",
   "entries": [
     {
-      "post_id": "85c2077768bdb52fdf8d",
-      "title": "L'home que va intentar matar a ganivetades el seu company de pis a Sóller accepta tres anys de presó",
+      "post_id": "a91037b942dc731cc6b6",
+      "title": "El Monument a l’Emigrant recupera la seva imatge després d’una restauració integral",
       "summary": "",
-      "source": "Setmanari Sóller",
-      "source_id": "setmanari-soller",
+      "source": "Sa Veu de Sóller",
+      "source_id": "sa-veu-soller",
       "source_type": "media",
-      "category": "news",
+      "category": "commerce",
       "language": "ca",
-      "published_at": "2026-12-01T13:41:00+01:00",
-      "original_url": "https://www.elsoller.cat/soller/local/2026/12/01/354885/home-intentar-matar-ganivetades-seu-company-pis-soller-accepta-tres-anys-preso.html",
+      "published_at": "2026-12-01T13:48:58+00:00",
+      "original_url": "https://saveu.cat/noticies/el-monument-a-lemigrant-recupera-la-seva-imatge-despres-duna-restauracio-integral/",
       "content_policy": "headline_date_link_only",
       "rights_status": "permission_pending",
       "platforms": [
         "facebook",
         "instagram"
       ],
-      "image_url": "https://soller-ara.github.io/soller-ara/assets/generated/social/85c2077768bdb52fdf8d.jpg"
+      "image_url": "https://soller-ara.github.io/soller-ara/assets/generated/social/a91037b942dc731cc6b6.jpg"
     }
   ]
 }
