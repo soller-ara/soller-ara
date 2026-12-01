@@ -683,7 +683,7 @@
     }
   ],
   "social_integration_status": [],
-  "post_count": 411,
+  "post_count": 412,
   "related_pair_count": 0,
   "errors": [
     {
@@ -700,6 +700,25 @@
     }
   ],
   "posts": [
+    {
+      "id": "soller-ara-960943aef952a7c1",
+      "category": "politics",
+      "source_id": "manual-c62ef24c28f4",
+      "source": "Mes per Sóller Instagram",
+      "source_type": "own",
+      "language": "ca",
+      "locality": "Sóller",
+      "published_at": "2026-12-01T16:44:55.584641+00:00",
+      "show_in_now": true,
+      "content_type": "social_link",
+      "title": "",
+      "summary": "",
+      "url": "https://soller-ara.github.io/soller-ara/noticies/soller-ara-960943aef952a7c1.html",
+      "content_policy": "manual_link_reference",
+      "rights_status": "no_reuse_reference_only",
+      "image_allowed": false,
+      "original_url": "https://www.instagram.com/p/DgabjpsxfCh/"
+    },
     {
       "id": "ca449fb554c81e194b23",
       "category": "news",
@@ -9302,5 +9321,5 @@
     }
   ],
   "sources_checked_at": "2026-12-01T15:52:10.852817+00:00",
-  "fetched_at": "2026-12-01T15:52:10.852817+00:00"
+  "fetched_at": "2026-12-01T16:44:55.593665+00:00"
 }
