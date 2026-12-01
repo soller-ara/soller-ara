@@ -2693,6 +2693,25 @@
       "rights_status": "no_reuse_reference_only",
       "image_allowed": false,
       "original_url": "https://www.facebook.com/story.php?story_fbid=1838784468258097&id=100063796849441&hpir=1"
+    },
+    {
+      "id": "soller-ara-cb22e7469975e745",
+      "category": "agenda",
+      "source_id": "manual-56de20f96ed6",
+      "source": "Policia Local Sóller Instagram",
+      "source_type": "own",
+      "language": "ca",
+      "locality": "Sóller",
+      "published_at": "2026-12-01T07:22:33.335914+00:00",
+      "show_in_now": true,
+      "content_type": "social_link",
+      "title": "",
+      "summary": "",
+      "url": "https://soller-ara.github.io/soller-ara/noticies/soller-ara-cb22e7469975e745.html",
+      "content_policy": "manual_link_reference",
+      "rights_status": "no_reuse_reference_only",
+      "image_allowed": false,
+      "original_url": "https://www.instagram.com/p/DgZS7ZrAiIx/"
     }
   ]
 }
