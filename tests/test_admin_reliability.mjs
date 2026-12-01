@@ -3,7 +3,8 @@ import fs from 'node:fs/promises';
 import vm from 'node:vm';
 
 const source = await fs.readFile('admin/admin.js', 'utf8');
-function scenario({healthDelay = false, healthError = false, readFails = false, invalidRead = false, storedPost = null, approve = true} = {}) {
+function scenario({healthDelay = false, healthError = false, readFails = false, invalidRead = false, storedPost = null,
+  approve = true, saveImmediately = true, publishStatus = 202, storage = new Map()} = {}) {
   const nodes = new Map();
   const defaults = {category: 'agenda', language: 'ca', content_type: 'social_link',
     title: 'Título', body: 'Resumen', source_name: 'Fuente', original_url: 'https://example.test/post',
@@ -27,11 +28,15 @@ function scenario({healthDelay = false, healthError = false, readFails = false, 
     return nodes.get(id);
   };
   let healthCalls = 0, dispatches = 0, releaseHealth;
-  const submitted = [], prompts = [];
+  const submitted = [], prompts = [], socialChecks = [];
   const healthReady = new Promise(resolve => {releaseHealth = resolve;});
   const state = {posts: {posts: storedPost ? [storedPost] : []}, moderation: {hidden_post_ids: []}};
-  const context = vm.createContext({console, URL, Headers, Date, Intl,
-    sessionStorage: {getItem: () => '', setItem() {}, removeItem() {}},
+  function savedPost(payload, id) {
+    return {...payload, id, source_type: 'own', summary: payload.body,
+      source: payload.original_url ? payload.source_name || 'Publicació de xarxa' : 'Sóller Ara'};
+  }
+  const context = vm.createContext({console, URL, Headers, Date, Intl, AbortSignal,
+    sessionStorage: {getItem: key => storage.get(key), setItem: (key, value) => storage.set(key, value), removeItem: key => storage.delete(key)},
     document: {getElementById: getNode, querySelectorAll: () => []},
     window: {SOLLER_ARA_ADMIN_API: 'https://admin.test', scrollTo() {},
       SOLLER_ARA_READ_JSON: async path => {
@@ -43,7 +48,11 @@ function scenario({healthDelay = false, healthError = false, readFails = false, 
       constructor(form) {this.form = form;}
       get(name) {const field = this.form.elements[name]; return name in defaults && typeof defaults[name] === 'boolean' ? (field.checked ? 'on' : null) : field.value;}
     },
-    confirm: message => {prompts.push(message);return approve;}, setTimeout: callback => callback(),
+    confirm: message => {prompts.push(message);return approve;},
+    setTimeout(callback, delay) {
+      if (delay === 10000) return socialChecks.push(callback);
+      return callback();
+    },
     fetch: async (url, options = {}) => {
       if (url.endsWith('/health')) {
         healthCalls++;
@@ -55,18 +64,24 @@ function scenario({healthDelay = false, healthError = false, readFails = false, 
         dispatches++;
         const payload = JSON.parse(options.body);
         submitted.push({url, payload});
-        state.posts.posts = [{...payload, id: payload.post_id || 'saved', source_type: 'own',
-          summary: payload.body, source: payload.original_url ? payload.source_name || 'Publicació de xarxa' : 'Sóller Ara'}];
+        if (url.endsWith('/api/publish')) {
+          if (publishStatus === 0) throw new Error('Connection interrupted after dispatch');
+          if (publishStatus !== 202) return {ok:false, status:publishStatus, json:async () => ({error:'Publicación rechazada'})};
+          if (saveImmediately) state.posts.posts.push(savedPost(payload, 'saved-' + dispatches));
+          return {ok:true, status:202, json:async () => ({ok:true})};
+        }
+        state.posts.posts = [savedPost(payload, payload.post_id)];
       }
       return {ok: true, status: 200, json: async () => structuredClone(state)};
     },
   });
   vm.runInContext(source.replace(/\}\)\(\);\s*$/, `
-    window.test = {startEdit, startSocialLinkEdit, waitForModeration, loadStatus, renderPosts, ownPostMatches,
+    window.test = {startEdit, startSocialLinkEdit, waitForModeration, loadStatus, renderPosts, ownPostMatches, showAdmin,
       getState() {return statusPayload;}, setState(value) {statusPayload = value;}};
   })();`), context);
   context.window.test.setState(structuredClone(state));
   return {nodes, getNode, context, releaseHealth, submitted, prompts, counts: () => ({healthCalls, dispatches}),
+    socialChecks, state, storage, savedPost,
     submit: id => getNode(id).listeners.submit({preventDefault() {}})};
 }
 
@@ -86,6 +101,51 @@ assert.equal(s.submitted[0].payload.facebook, true);
 assert.equal(s.submitted[0].payload.instagram, false);
 assert.equal(s.getNode('socialLinkSubmitButton').disabled, false);
 assert.equal(s.getNode('cancelSocialLinkEditButton').disabled, false);
+
+// Two distinct requests can reach GitHub before either has appeared in the feed.
+s = scenario({saveImmediately:false});
+s.context.window.test.showAdmin();
+await s.submit('socialLinkForm');
+assert.equal(s.getNode('socialLinkSubmitButton').disabled, false);
+assert.match(s.getNode('socialLinkMessage').textContent, /Ya puedes preparar y enviar otro/);
+assert.match(s.getNode('socialLinkPendingList').innerHTML, /En cola o guardándose/);
+await s.submit('socialLinkForm');
+assert.equal(s.counts().dispatches, 1, 'A pending link cannot be submitted twice');
+s.getNode('socialLinkForm').elements.original_url.value = 'https://example.test/second';
+s.getNode('socialLinkForm').elements.title.value = 'Otra noticia';
+await s.submit('socialLinkForm');
+assert.equal(s.counts().dispatches, 2);
+assert.equal(s.socialChecks.length, 1, 'Pending publications share a single check');
+assert.equal(s.state.posts.posts.length, 0);
+
+// A reload restores both requests. Confirming one leaves the other pending.
+const reloaded = scenario({storage:s.storage, saveImmediately:false});
+reloaded.context.window.test.showAdmin();
+const pending = reloaded.getNode('socialLinkPendingList');
+assert.match(pending.innerHTML, /Título/);
+assert.match(pending.innerHTML, /Otra noticia/);
+reloaded.state.posts.posts.push(reloaded.savedPost(s.submitted[0].payload, 'first'));
+await reloaded.socialChecks.shift()();
+assert.doesNotMatch(pending.innerHTML, /Título/);
+assert.match(pending.innerHTML, /Otra noticia/);
+assert.match(reloaded.getNode('socialLinkList').innerHTML, /Título/);
+reloaded.state.posts.posts.push(reloaded.savedPost(s.submitted[1].payload, 'second'));
+await reloaded.context.window.test.loadStatus();
+assert.equal(pending.hidden, true);
+assert.match(reloaded.getNode('socialLinkList').innerHTML, /Otra noticia/);
+
+s = scenario({publishStatus:400});
+await s.submit('socialLinkForm');
+assert.match(s.getNode('socialLinkMessage').textContent, /rechazada/);
+assert.equal(s.getNode('socialLinkPendingList').hidden, true);
+assert.equal(s.getNode('socialLinkForm').elements.title.value, 'Título');
+
+s = scenario({publishStatus:0});
+await s.submit('socialLinkForm');
+assert.match(s.getNode('socialLinkMessage').textContent, /confirmar la recepción/);
+assert.match(s.getNode('socialLinkPendingList').innerHTML, /Sin confirmar/);
+await s.submit('socialLinkForm');
+assert.equal(s.counts().dispatches, 1, 'An uncertain response must not trigger a repeat dispatch');
 
 s = scenario({healthError: true});
 await s.submit('socialLinkForm');

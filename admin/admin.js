@@ -1,6 +1,9 @@
 (() => {
   const API = String(window.SOLLER_ARA_ADMIN_API || "").replace(/\/$/, "");
   const TOKEN_KEY = "sollerAraAdminSession";
+  const SOCIAL_LINKS_KEY = "sollerAraPendingSocialLinks";
+  const SOCIAL_LINK_POLL_INTERVAL = 10000;
+  const SOCIAL_LINK_CHECK_WINDOW = 10 * 60 * 1000;
 
   const loginView = document.getElementById("loginView");
   const adminView = document.getElementById("adminView");
@@ -31,6 +34,7 @@
   const socialLinkSubmitButton = document.getElementById("socialLinkSubmitButton");
   const cancelSocialLinkEditButton = document.getElementById("cancelSocialLinkEditButton");
   const socialLinkList = document.getElementById("socialLinkList");
+  const socialLinkPendingList = document.getElementById("socialLinkPendingList");
   const socialLinkActionMessage = document.getElementById("socialLinkActionMessage");
   const refreshSocialLinkListButton = document.getElementById("refreshSocialLinkListButton");
 
@@ -38,6 +42,9 @@
   let editPostId = "";
   let socialLinkEditPostId = "";
   const pendingModerations = new Map();
+  const pendingSocialLinks = restorePendingSocialLinks();
+  let socialLinkPoll = null;
+  let moderationPostsNeedRefresh = false;
 
   function getToken() {
     return sessionStorage.getItem(TOKEN_KEY) || "";
@@ -120,11 +127,12 @@
     if (response.status === 401) {
       setToken("");
       showLogin();
-      throw new Error(payload.error || "La sesión ha caducado.");
+      throw Object.assign(new Error(payload.error || "La sesión ha caducado."), { status: 401 });
     }
 
     if (!response.ok) {
-      throw new Error(payload.error || "Error de Administración (" + response.status + ").");
+      throw Object.assign(new Error(payload.error || "Error de Administración (" + response.status + ")."),
+        { status: response.status });
     }
 
     return payload;
@@ -138,6 +146,8 @@
   function showAdmin() {
     loginView.hidden = true;
     adminView.hidden = false;
+    renderPendingSocialLinks();
+    scheduleSocialLinkCheck();
   }
 
   function escapeHtml(value) {
@@ -264,6 +274,7 @@
   }
 
   function renderPosts() {
+    moderationPostsNeedRefresh = false;
     window.SOLLER_ARA_EDITORIAL_GUIDE?.setPosts?.(statusPayload?.posts?.posts || []);
     const target = document.getElementById("postList");
     const posts = filteredPosts().slice(0, 120);
@@ -425,6 +436,7 @@
       item.classList.toggle("active", item.id === viewId);
     });
     if (viewId === "mobility") openMobility?.();
+    if (viewId === "moderation" && moderationPostsNeedRefresh) renderPosts();
   }
 
   function resetEditMode(resetForm = false) {
@@ -588,6 +600,74 @@
       (!expected.content_type || post.content_type === expected.content_type));
   }
 
+  function restorePendingSocialLinks() {
+    try {
+      return new Map(JSON.parse(sessionStorage.getItem(SOCIAL_LINKS_KEY) || "[]"));
+    } catch (_) {
+      return new Map();
+    }
+  }
+
+  function updatePendingSocialLinks() {
+    try {
+      sessionStorage.setItem(SOCIAL_LINKS_KEY, JSON.stringify([...pendingSocialLinks]));
+    } catch (_) {
+      // The current page can still track accepted links if storage is unavailable.
+    }
+    renderPendingSocialLinks();
+  }
+
+  function renderPendingSocialLinks() {
+    socialLinkPendingList.hidden = pendingSocialLinks.size === 0;
+    socialLinkPendingList.innerHTML = [...pendingSocialLinks].map(([key, entry]) => {
+      const needsReview = socialLinkNeedsReview(entry);
+      const status = entry.accepted && !needsReview
+        ? "En cola o guardándose"
+        : "Sin confirmar · consulta la lista antes de reenviar";
+      return `<li><strong>${escapeHtml(entry.payload.title || entry.payload.original_url)}</strong>
+        <span class="hint"> · ${status}</span>
+        ${needsReview ? `<button class="button-secondary" type="button" data-stop-tracking="${escapeHtml(key)}">Dejar de seguir</button>` : ""}</li>`;
+    }).join("");
+  }
+
+  function socialLinkNeedsReview(entry) {
+    return Date.now() - entry.sentAt >= SOCIAL_LINK_CHECK_WINDOW;
+  }
+
+  function reconcilePendingSocialLinks(posts) {
+    let saved = 0;
+    for (const [key, entry] of pendingSocialLinks) {
+      if (posts.some(post => !entry.previousIds.includes(post.id) && ownPostMatches(post, entry.payload))) {
+        pendingSocialLinks.delete(key);
+        saved++;
+      }
+    }
+    if (saved) updatePendingSocialLinks();
+    return saved;
+  }
+
+  function scheduleSocialLinkCheck() {
+    if (socialLinkPoll !== null || ![...pendingSocialLinks.values()].some(entry => !socialLinkNeedsReview(entry))) return;
+    socialLinkPoll = setTimeout(async () => {
+      try {
+        const { posts, moderation } = await readRepositoryState();
+        if (reconcilePendingSocialLinks(posts.posts)) {
+          statusPayload = { ...statusPayload, posts, moderation };
+          moderationPostsNeedRefresh = true;
+          window.SOLLER_ARA_EDITORIAL_GUIDE?.setPosts?.(posts.posts);
+          renderSocialLinkPosts();
+          renderModerationProgress();
+        }
+      } catch (_) {
+        // A temporary read error proves neither success nor failure.
+      } finally {
+        socialLinkPoll = null;
+        renderPendingSocialLinks();
+        if (!adminView.hidden) scheduleSocialLinkCheck();
+      }
+    }, SOCIAL_LINK_POLL_INTERVAL);
+  }
+
   async function waitForOwnPublication(expected, previousIds, messageElement) {
     for (let attempt = 1; attempt <= 120; attempt++) {
       await new Promise((resolve) => setTimeout(resolve, 5000));
@@ -663,6 +743,7 @@
     try {
       const data = await api("/api/status");
       statusPayload = await mergePublicState(data);
+      reconcilePendingSocialLinks(statusPayload.posts.posts);
       renderMetrics(statusPayload);
       renderSources(statusPayload);
       renderSocial(statusPayload);
@@ -824,6 +905,15 @@
     resetSocialLinkEditMode(true);
   });
 
+  socialLinkPendingList.addEventListener("click", (event) => {
+    const key = event.target.closest("[data-stop-tracking]")?.dataset.stopTracking;
+    const entry = pendingSocialLinks.get(key);
+    if (!entry || !socialLinkNeedsReview(entry)) return;
+    if (!confirm("El envío original aún podría completarse. ¿Dejar de seguirlo en esta pestaña? Comprueba la lista y el estado de GitHub antes de volver a publicar.")) return;
+    pendingSocialLinks.delete(key);
+    updatePendingSocialLinks();
+  });
+
   async function manualLinksReady() {
     try {
       const response = await fetch(API + "/health", { cache: "no-store", mode: "cors" });
@@ -835,11 +925,9 @@
     }
   }
 
-  socialLinkForm.addEventListener("submit", async (event) => {
-    event.preventDefault();
-    if (socialLinkSubmitButton.disabled) return;
+  function readSocialLinkPayload() {
     const data = new FormData(socialLinkForm);
-    const payload = {
+    return {
       source_name: String(data.get("source_name") || "").trim(),
       original_url: String(data.get("original_url") || "").trim(),
       title: String(data.get("title") || "").trim(),
@@ -853,6 +941,50 @@
       facebook: data.get("facebook") === "on",
       instagram: data.get("instagram") === "on",
     };
+  }
+
+  async function queueSocialLink(payload) {
+    const key = safeLinkUrl(payload.original_url);
+    const { posts } = await readRepositoryState();
+    const entry = {
+      payload,
+      previousIds: posts.posts.filter(post => ownPostMatches(post, payload)).map(post => post.id),
+      sentAt: Date.now(),
+      accepted: false,
+    };
+    pendingSocialLinks.set(key, entry);
+    updatePendingSocialLinks();
+    try {
+      await api("/api/publish", {
+        method: "POST",
+        body: JSON.stringify(payload),
+        signal: AbortSignal.timeout(20000),
+      });
+      entry.accepted = true;
+    } catch (error) {
+      if (error.status >= 400 && error.status < 500) {
+        pendingSocialLinks.delete(key);
+        throw error;
+      }
+      setMessage(socialLinkMessage, "No se ha podido confirmar la recepción del envío. Comprueba su estado antes de reenviar este enlace.", "error");
+      return;
+    } finally {
+      updatePendingSocialLinks();
+      scheduleSocialLinkCheck();
+    }
+
+    if (JSON.stringify(readSocialLinkPayload()) === JSON.stringify(payload)) {
+      socialLinkForm.reset();
+      updateSocialPosterFields();
+      window.SOLLER_ARA_EDITORIAL_GUIDE?.refresh();
+    }
+    setMessage(socialLinkMessage, "Enlace enviado. Ya puedes preparar y enviar otro.", "success");
+  }
+
+  socialLinkForm.addEventListener("submit", async (event) => {
+    event.preventDefault();
+    if (socialLinkSubmitButton.disabled) return;
+    const payload = readSocialLinkPayload();
     if (!payload.original_url) {
       setMessage(socialLinkMessage, "Indica el enlace original de la publicación.", "error");
       return;
@@ -872,9 +1004,13 @@
       payload.facebook = false;
       payload.instagram = false;
       if (!confirm("¿Guardar los cambios de este enlace en Sóller Ara?")) return;
-    } else if (!confirm("¿Publicar esta propuesta revisada en Sóller Ara" +
-      (payload.facebook ? ", Facebook" : "") + (payload.instagram ? " e Instagram" : "") + "?")) {
-      return;
+    } else {
+      if (pendingSocialLinks.has(safeLinkUrl(payload.original_url))) {
+        setMessage(socialLinkMessage, "Ya hay un envío pendiente para este enlace. Consulta su estado en la lista.", "error");
+        return;
+      }
+      if (!confirm("¿Publicar esta propuesta revisada en Sóller Ara" +
+        (payload.facebook ? ", Facebook" : "") + (payload.instagram ? " e Instagram" : "") + "?")) return;
     }
 
     socialLinkSubmitButton.disabled = true;
@@ -896,19 +1032,7 @@
         await loadStatus();
         setMessage(socialLinkMessage, "Enlace actualizado correctamente en Sóller Ara.", "success");
       } else {
-        const before = await readRepositoryState();
-        const previousIds = new Set((before.posts?.posts || []).map((post) => post.id));
-        await api("/api/publish", { method: "POST", body: JSON.stringify(payload) });
-        setMessage(socialLinkMessage, "Publicación enviada. Esperando a que termine el guardado… No vuelvas a enviarla.");
-        if (!await waitForOwnPublication(payload, previousIds, socialLinkMessage)) {
-          setMessage(socialLinkMessage, "La solicitud sigue sin confirmarse. Pulsa Actualizar lista para comprobarla antes de volver a enviarla.", "error");
-          return;
-        }
-        socialLinkForm.reset();
-        updateSocialPosterFields();
-        window.SOLLER_ARA_EDITORIAL_GUIDE?.refresh();
-        await loadStatus();
-        setMessage(socialLinkMessage, "Enlace guardado y disponible para editar. La web y los destinos seleccionados se actualizarán al terminar el proceso.", "success");
+        await queueSocialLink(payload);
       }
     } catch (error) {
       setMessage(socialLinkMessage, error.message, "error");
