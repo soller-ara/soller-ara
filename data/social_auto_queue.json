@@ -1,6 +1,26 @@
 {
   "version": 1,
   "enabled": true,
-  "generated_at": null,
-  "entries": []
+  "generated_at": "2026-12-01T07:56:13.118715+00:00",
+  "entries": [
+    {
+      "post_id": "fc9111c66fc014b3c650",
+      "title": "Recuperar, conservar i transmetre: el valor de les varietats locals",
+      "summary": "",
+      "source": "MUCBO · Jardí Botànic i Museu de Ciències Naturals",
+      "source_id": "mucbo-noticies",
+      "source_type": "institution",
+      "category": "culture",
+      "language": "ca",
+      "published_at": "2026-12-01T07:50:21+00:00",
+      "original_url": "https://mucbo.org/recuperar-conservar-i-transmetre-el-valor-de-les-varietats-locals/",
+      "content_policy": "headline_date_link_only",
+      "rights_status": "link_only_no_media_license",
+      "platforms": [
+        "facebook",
+        "instagram"
+      ],
+      "image_url": "https://soller-ara.github.io/soller-ara/assets/generated/social/fc9111c66fc014b3c650.jpg"
+    }
+  ]
 }
