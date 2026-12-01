@@ -12,11 +12,11 @@
 <meta property="og:url" content="https://soller-ara.github.io/soller-ara/mapa/">
 <meta property="og:image" content="https://soller-ara.github.io/soller-ara/assets/brand/logo-soller-ara.png">
 <link rel="stylesheet" href="vendor/leaflet/leaflet.css">
-<link rel="stylesheet" href="style.css?v=3">
+<link rel="stylesheet" href="style.css?v=4">
 <script defer src="vendor/leaflet/leaflet.js"></script>
-<script defer src="i18n.js?v=7"></script>
+<script defer src="i18n.js?v=8"></script>
 <script defer src="basemap.js?v=2"></script>
-<script defer src="app.js?v=9"></script>
+<script defer src="app.js?v=10"></script>
 </head>
 <body class="map-page">
 <main class="map-shell">
@@ -51,6 +51,7 @@
     </details>
   </aside>
   <div class="map-actions">
+    <button id="refresh-map" type="button" class="secondary" data-a="refreshMap"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 7v5h-5M20 12a8 8 0 1 0-2.35 5.65"/></svg><span class="sr" data-t="refreshMap">Actualitza el mapa</span></button>
     <button id="share" type="button" class="secondary" data-a="share"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="m8 10.5 8-4.6M8 13.5l8 4.6"/><circle cx="5.5" cy="12" r="2.7"/><circle cx="18.5" cy="4.5" r="2.7"/><circle cx="18.5" cy="19.5" r="2.7"/></svg><span class="sr" data-t="share">Comparteix el mapa</span></button>
     <button id="recenter" class="secondary" type="button" hidden data-a="recenter"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="7"/><circle cx="12" cy="12" r="2.6"/><path d="M12 2v3m0 14v3M2 12h3m14 0h3"/></svg><span class="sr" data-t="recenter">Centra la meva posició</span></button>
     <button id="enable" class="secondary" type="button" data-a="allow"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="7"/><circle cx="12" cy="12" r="2.6"/><path d="M12 2v3m0 14v3M2 12h3m14 0h3"/></svg><span class="sr" data-t="allow">Activa la ubicació</span></button>

@@ -75,3 +75,10 @@ footer{border-top:1px solid var(--line);display:grid;grid-template-columns:1fr a
 .welcome-actions button{width:100%;min-height:2.8rem;white-space:normal}
 .map-welcome #welcome-privacy{margin:.9rem 0 0;font-size:.8rem}
 @media(max-height:420px){.map-welcome .welcome-icon{display:none}.map-welcome{padding:.85rem}.map-welcome p{margin:.35rem 0 .65rem}.welcome-actions{gap:.35rem}.map-welcome #welcome-privacy{margin:.45rem 0 0}}
+
+/* Keep the third map utility clear of zoom even on short screens. */
+#refresh-map[aria-busy="true"] svg{animation:map-refresh-spin 1s linear infinite}
+#refresh-map:disabled{opacity:.65;cursor:wait}
+@keyframes map-refresh-spin{to{transform:rotate(360deg)}}
+@media(prefers-reduced-motion:reduce){#refresh-map[aria-busy="true"] svg{animation:none}}
+@media(max-height:500px){.map-shell .map-actions{top:3.75rem;gap:.35rem}}

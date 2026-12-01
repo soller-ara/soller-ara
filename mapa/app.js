@@ -214,45 +214,91 @@ $('share').addEventListener('click',async()=>{
   } catch(error) {if(error.name!=='AbortError')setMessage('shareFail');}
 });
 const welcome = $('welcome');
-function dismissWelcome(){
+const locationKey='soller-mobility-location-choice-v2';
+let locating=false;
+function showWelcome(){
+  if(!welcome.open) welcome.showModal();
+}
+function dismissWelcome(choice){
   if(welcome.open) welcome.close();
-  putPref('soller-mobility-welcome','yes');
+  if(choice) putPref(locationKey,choice);
 }
-function locate() {
-  dismissWelcome();
+function locate(interactive=true) {
+  if(locating)return;
+  dismissWelcome(interactive?'allow':null);
   if(!map||!navigator.geolocation){setMessage('geoFail');return;}
-  const button=$('enable');button.disabled=true;
-  navigator.geolocation.getCurrentPosition(({coords})=>{
-    button.disabled=false;
-    personal=[coords.latitude,coords.longitude];
-    personLayer.clearLayers();
-    L.circle(personal,{radius:coords.accuracy,weight:1,color:'#0878bc',fillOpacity:.12,interactive:false}).addTo(personLayer);
-    L.circleMarker(personal,{radius:8,color:'white',weight:3,fillColor:'#0878bc',fillOpacity:1}).addTo(personLayer).bindTooltip(t('locationName'));
-    $('recenter').hidden=false;button.hidden=true; setMessage('');
-    map.setView(personal,16);
-  },()=>{button.disabled=false;setMessage('geoFail');},{timeout:12000,maximumAge:30000});
+  const button=$('enable');
+  locating=true;button.disabled=true;
+  function failed(){
+    locating=false;button.disabled=false;
+    setMessage('geoFail');
+    if(!interactive&&!document.hidden)showWelcome();
+  }
+  try{
+    navigator.geolocation.getCurrentPosition(({coords})=>{
+      locating=false;button.disabled=false;
+      personal=[coords.latitude,coords.longitude];
+      personLayer.clearLayers();
+      L.circle(personal,{radius:coords.accuracy,weight:1,color:'#0878bc',fillOpacity:.12,interactive:false}).addTo(personLayer);
+      L.circleMarker(personal,{radius:8,color:'white',weight:3,fillColor:'#0878bc',fillOpacity:1}).addTo(personLayer).bindTooltip(t('locationName'));
+      $('recenter').hidden=false;button.hidden=true;setMessage('');
+      map.setView(personal,16);
+    },failed,{timeout:12000,maximumAge:30000});
+  }catch{failed();}
 }
-$('allow').addEventListener('click',locate);
-$('enable').addEventListener('click',locate);
-$('skip').addEventListener('click',dismissWelcome);
-welcome.addEventListener('cancel',event=>{event.preventDefault();dismissWelcome();});
+$('allow').addEventListener('click',()=>locate());
+$('enable').addEventListener('click',()=>locate());
+$('skip').addEventListener('click',()=>dismissWelcome('skip'));
+welcome.addEventListener('cancel',event=>{event.preventDefault();dismissWelcome('skip');});
 $('recenter').addEventListener('click',()=>{if(personal)map.setView(personal,Math.max(16,map.getZoom()));});
-if(!getPref('soller-mobility-welcome')) welcome.showModal();
-async function getJSON(path) {
-  const response=await fetch(path,{cache:'no-cache'});
+async function restoreLocation(){
+  const choice=getPref(locationKey);
+  if(choice==='skip')return;
+  if(choice==='allow'&&map&&navigator.geolocation){
+    // Only resume silently when the browser confirms an existing permission.
+    // Safari and other browsers may not implement the permissions query.
+    try{
+      const permission=await navigator.permissions?.query({name:'geolocation'});
+      if(permission?.state==='granted'){locate(false);return;}
+    }catch{}
+  }
+  showWelcome();
+}
+async function getJSON(path,manual=false) {
+  const response=await fetch(manual?path+'?refresh='+Date.now():path,{cache:manual?'no-store':'no-cache'});
   if(!response.ok) throw new Error(path);
   return response.json();
 }
-async function refresh(initial=false) {
-  const paths=initial?['notices.json','street-index.json']:['notices.json'];
-  const results=await Promise.allSettled(paths.map(getJSON));
-  if(results[0].status==='fulfilled') dataset=results[0].value;
-  if(results[1]?.status==='fulfilled') streetIndex=results[1].value;
-  if(results.some(r=>r.status==='rejected')){loadError=true;setMessage('loadFail');}
-  else if(note==='loadFail'&&map){loadError=false;setMessage('');}
-  render(true);
+let refreshing=null;
+function refresh(initial=false,manual=false){
+  if(refreshing)return refreshing;
+  refreshing=(async()=>{
+    const paths=initial?['notices.json','street-index.json']:['notices.json'];
+    const results=await Promise.allSettled(paths.map(path=>getJSON(path,manual)));
+    if(results[0].status==='fulfilled') dataset=results[0].value;
+    if(results[1]?.status==='fulfilled') streetIndex=results[1].value;
+    const ok=results.every(r=>r.status==='fulfilled');
+    if(!ok){loadError=true;setMessage('loadFail');}
+    else if(note==='loadFail'&&map){loadError=false;setMessage('');}
+    render(true);
+    return ok;
+  })().finally(()=>{refreshing=null;});
+  return refreshing;
 }
+$('refresh-map').addEventListener('click',async()=>{
+  const button=$('refresh-map');
+  if(button.disabled)return;
+  button.disabled=true;button.setAttribute('aria-busy','true');setMessage('refreshingMap');
+  try{
+    if(refreshing)await refreshing;
+    const ok=await refresh(true,true);
+    if(ok)setMessage('mapRefreshed');
+    else setMessage('refreshMapFail');
+  }catch{setMessage('refreshMapFail');}
+  finally{button.disabled=false;button.removeAttribute('aria-busy');}
+});
 renderLanguage();
+restoreLocation();
 refresh(true);
 setInterval(()=>render(),15000);
 setInterval(()=>{if(!document.hidden)refresh();},5*60*1000);

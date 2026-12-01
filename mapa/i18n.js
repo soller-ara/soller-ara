@@ -52,3 +52,11 @@ en:['Check traffic notices near your position. You can also use the map without 
 de:['Sieh dir Verkehrshinweise in deiner Nähe an. Du kannst die Karte auch ohne Standortfreigabe nutzen.','Die Standortfreigabe ist freiwillig.'],
 fr:['Consultez les avis de mobilité à proximité. Vous pouvez aussi utiliser la carte sans partager votre position.','Le partage de votre position est facultatif.']
 }).forEach(([locale,[geoDescription,geoOptional]])=>Object.assign(messages[locale],{geoDescription,geoOptional}));
+
+Object.entries({
+ca:['Actualitza el mapa','Actualitzant el mapa…','Mapa actualitzat.','No s’ha pogut actualitzar el mapa. Es conserven les darreres dades disponibles.'],
+es:['Actualizar mapa','Actualizando el mapa…','Mapa actualizado.','No se ha podido actualizar el mapa. Se conservan los últimos datos disponibles.'],
+en:['Refresh map','Refreshing map…','Map refreshed.','Could not refresh the map. The last available data are retained.'],
+de:['Karte aktualisieren','Karte wird aktualisiert…','Karte aktualisiert.','Die Karte konnte nicht aktualisiert werden. Die letzten verfügbaren Daten bleiben erhalten.'],
+fr:['Actualiser la carte','Actualisation de la carte…','Carte actualisée.','Impossible d’actualiser la carte. Les dernières données disponibles sont conservées.']
+}).forEach(([locale,[refreshMap,refreshingMap,mapRefreshed,refreshMapFail]])=>Object.assign(messages[locale],{refreshMap,refreshingMap,mapRefreshed,refreshMapFail}));
