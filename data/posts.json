@@ -683,7 +683,7 @@
     }
   ],
   "social_integration_status": [],
-  "post_count": 403,
+  "post_count": 404,
   "related_pair_count": 0,
   "errors": [
     {
@@ -700,6 +700,25 @@
     }
   ],
   "posts": [
+    {
+      "id": "soller-ara-144c93dd8190c2b6",
+      "category": "commerce",
+      "source_id": "manual-795674c84301",
+      "source": "Tren de Sóller",
+      "source_type": "own",
+      "language": "ca",
+      "locality": "Sóller",
+      "published_at": "2026-12-01T09:56:33.655627+00:00",
+      "show_in_now": true,
+      "content_type": "social_link",
+      "title": "",
+      "summary": "",
+      "url": "https://soller-ara.github.io/soller-ara/noticies/soller-ara-144c93dd8190c2b6.html",
+      "content_policy": "manual_link_reference",
+      "rights_status": "no_reuse_reference_only",
+      "image_allowed": false,
+      "original_url": "https://www.instagram.com/p/DgZm5vkvZxt/"
+    },
     {
       "id": "soller-ara-791cd4ea3fde6f81",
       "category": "culture",
@@ -9144,5 +9163,5 @@
     }
   ],
   "sources_checked_at": "2026-12-01T09:06:29.354692+00:00",
-  "fetched_at": "2026-12-01T09:06:29.354692+00:00"
+  "fetched_at": "2026-12-01T09:56:33.664833+00:00"
 }
