@@ -1,26 +1,6 @@
 {
   "version": 1,
   "enabled": true,
-  "generated_at": "2026-12-01T04:51:49.935376+00:00",
-  "entries": [
-    {
-      "post_id": "602526f7d254d1576ff0",
-      "title": "El Govern avala la legalización de la vivienda tutelada de Estel Nou en Sóller",
-      "summary": "",
-      "source": "Última Hora",
-      "source_id": "ultima-hora-soller",
-      "source_type": "media",
-      "category": "news",
-      "language": "es",
-      "published_at": "2026-12-01T04:48:01+01:00",
-      "original_url": "https://www.ultimahora.es/noticias/part-forana/2026/12/01/2760963/govern-avala-legalizacion-vivienda-tutelada-estel-nou-soller.html",
-      "content_policy": "headline_date_link_only",
-      "rights_status": "permission_pending",
-      "platforms": [
-        "facebook",
-        "instagram"
-      ],
-      "image_url": "https://soller-ara.github.io/soller-ara/assets/generated/social/602526f7d254d1576ff0.jpg"
-    }
-  ]
+  "generated_at": null,
+  "entries": []
 }
