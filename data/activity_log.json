@@ -2,6 +2,16 @@
   "version": 1,
   "entries": [
     {
+      "id": "a8dfaa85e6ebdbd5",
+      "timestamp": "2026-12-02T22:49:34.078778+00:00",
+      "action": "publish",
+      "area": "publications",
+      "target_id": "soller-ara-043c0a40e5ffd028",
+      "title": "soller-ara-043c0a40e5ffd028",
+      "detail": "Publicación propia creada desde Administración",
+      "status": "success"
+    },
+    {
       "id": "57ae07562d5542b2",
       "timestamp": "2026-12-02T22:47:46.661774+00:00",
       "action": "publish",
@@ -2488,16 +2498,6 @@
       "area": "publications",
       "target_id": "soller-ara-bf76dec3afa594b8",
       "title": "Nou servei de reciclatge - Gràcies per l’acollida.",
-      "detail": "Publicación propia creada desde Administración",
-      "status": "success"
-    },
-    {
-      "id": "6e3db9fd1a6470fd",
-      "timestamp": "2026-09-24T09:39:19.182511+00:00",
-      "action": "publish",
-      "area": "publications",
-      "target_id": "soller-ara-4b240950c08e60ba",
-      "title": "Escola Oficial d’Idiomes - Sóller",
       "detail": "Publicación propia creada desde Administración",
       "status": "success"
     }
