@@ -1,26 +1,6 @@
 {
   "version": 1,
   "enabled": true,
-  "generated_at": "2026-12-02T19:51:47.659010+00:00",
-  "entries": [
-    {
-      "post_id": "1302c2dbab52765526bf",
-      "title": "Masaya Nishimoto trató de fijar la eternidad en un instante",
-      "summary": "",
-      "source": "Can Prunera · Actualitat",
-      "source_id": "can-prunera-noticies",
-      "source_type": "institution",
-      "category": "culture",
-      "language": "es",
-      "published_at": "2026-12-02T18:04:05+00:00",
-      "original_url": "https://canprunera.com/masaya-nishimoto-trato-de-fijar-la-eternidad-en-un-instante/?utm_source=rss&utm_medium=rss&utm_campaign=masaya-nishimoto-trato-de-fijar-la-eternidad-en-un-instante",
-      "content_policy": "headline_date_link_only",
-      "rights_status": "link_only_no_media_license",
-      "platforms": [
-        "facebook",
-        "instagram"
-      ],
-      "image_url": "https://soller-ara.github.io/soller-ara/assets/generated/social/1302c2dbab52765526bf.jpg"
-    }
-  ]
+  "generated_at": null,
+  "entries": []
 }
