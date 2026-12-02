@@ -2,6 +2,16 @@
   "version": 1,
   "entries": [
     {
+      "id": "57ae07562d5542b2",
+      "timestamp": "2026-12-02T22:47:46.661774+00:00",
+      "action": "publish",
+      "area": "publications",
+      "target_id": "soller-ara-e1c24b65bddebe31",
+      "title": "soller-ara-e1c24b65bddebe31",
+      "detail": "Publicación propia creada desde Administración",
+      "status": "success"
+    },
+    {
       "id": "71e6864dfa0f6c9b",
       "timestamp": "2026-12-02T19:31:07.248508+00:00",
       "action": "publish",
@@ -2489,16 +2499,6 @@
       "target_id": "soller-ara-4b240950c08e60ba",
       "title": "Escola Oficial d’Idiomes - Sóller",
       "detail": "Publicación propia creada desde Administración",
-      "status": "success"
-    },
-    {
-      "id": "0a6b9b62afb7057b",
-      "timestamp": "2026-09-21T14:46:20.907320+00:00",
-      "action": "reclassify",
-      "area": "moderation",
-      "target_id": "c1dbe207375a2dad523c",
-      "title": "Educació renova el concert per mantenir la gratuïtat a cinc escoletes de Sóller",
-      "detail": "Acción de moderación completada desde Administración",
       "status": "success"
     }
   ]

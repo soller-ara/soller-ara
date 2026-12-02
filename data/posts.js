@@ -683,7 +683,7 @@ window.SOLLER_ARA_DATA = {
     }
   ],
   "social_integration_status": [],
-  "post_count": 424,
+  "post_count": 425,
   "related_pair_count": 0,
   "errors": [
     {
@@ -700,6 +700,25 @@ window.SOLLER_ARA_DATA = {
     }
   ],
   "posts": [
+    {
+      "id": "soller-ara-e1c24b65bddebe31",
+      "category": "agenda",
+      "source_id": "manual-a696e3f3db07",
+      "source": "Ajuntament de Sóller Instagram",
+      "source_type": "own",
+      "language": "ca",
+      "locality": "Sóller",
+      "published_at": "2026-12-02T22:47:46.584843+00:00",
+      "show_in_now": true,
+      "content_type": "social_link",
+      "title": "",
+      "summary": "",
+      "url": "https://soller-ara.github.io/soller-ara/noticies/soller-ara-e1c24b65bddebe31.html",
+      "content_policy": "manual_link_reference",
+      "rights_status": "no_reuse_reference_only",
+      "image_allowed": false,
+      "original_url": "https://www.instagram.com/p/Dgdg9U_ByGn/"
+    },
     {
       "id": "soller-ara-d34da7997286c59b",
       "category": "agenda",
@@ -9564,5 +9583,5 @@ window.SOLLER_ARA_DATA = {
     }
   ],
   "sources_checked_at": "2026-12-02T22:21:52.429297+00:00",
-  "fetched_at": "2026-12-02T22:21:52.429297+00:00"
+  "fetched_at": "2026-12-02T22:47:46.596451+00:00"
 };
