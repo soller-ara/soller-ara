@@ -2,6 +2,16 @@
   "version": 1,
   "entries": [
     {
+      "id": "b26020f55f6e20df",
+      "timestamp": "2026-12-02T11:44:25.066505+00:00",
+      "action": "publish",
+      "area": "publications",
+      "target_id": "soller-ara-7e827401067b99c4",
+      "title": "soller-ara-7e827401067b99c4",
+      "detail": "Publicación propia creada desde Administración",
+      "status": "success"
+    },
+    {
       "id": "f057f55d2337e63d",
       "timestamp": "2026-12-02T11:43:28.935345+00:00",
       "action": "publish",
@@ -2485,16 +2495,6 @@
       "id": "f7e890beac1ccd16",
       "timestamp": "2026-09-17T08:21:45.417098+00:00",
       "action": "source-enable",
-      "area": "sources",
-      "target_id": "youtube-ajuntament-soller",
-      "title": "Ajuntament de Sóller · YouTube",
-      "detail": "Cambio de fuente completado desde Administración",
-      "status": "success"
-    },
-    {
-      "id": "800a1f2d613e0bf5",
-      "timestamp": "2026-09-17T08:21:21.591818+00:00",
-      "action": "source-disable",
       "area": "sources",
       "target_id": "youtube-ajuntament-soller",
       "title": "Ajuntament de Sóller · YouTube",
