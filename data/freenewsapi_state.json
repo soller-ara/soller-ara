@@ -1,9 +1,9 @@
 {
   "version": 1,
   "month": "2026-12",
-  "requests_this_month": 107,
-  "credits": 0.4972772358333426,
-  "refilled_at": "2026-12-02T11:16:10.209996+00:00",
+  "requests_this_month": 108,
+  "credits": 0.46189104083334254,
+  "refilled_at": "2026-12-02T11:35:27.746562+00:00",
   "queries": {
     "Sóller": {
       "checked_at": "2026-12-02T11:16:10.209996+00:00",
@@ -14,7 +14,7 @@
       "results": []
     },
     "Fornalutx": {
-      "checked_at": "2026-12-02T10:01:08.273930+00:00",
+      "checked_at": "2026-12-02T11:35:27.746562+00:00",
       "results": []
     },
     "Biniaraix": {
