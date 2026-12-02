@@ -1,26 +1,26 @@
 {
   "version": 1,
   "enabled": true,
-  "generated_at": "2026-12-02T16:03:34.411790+00:00",
+  "generated_at": "2026-12-02T17:21:59.080428+00:00",
   "entries": [
     {
-      "post_id": "9d4d62f688e4fd203f80",
-      "title": "La Vila sortejarà set paneres entre els clients del comerç local",
+      "post_id": "e7095c9b5fb9594bff44",
+      "title": "Seny qüestiona que l’Ajuntament assumeixi el cost de reparar el carrer de Bauzà",
       "summary": "",
       "source": "Sa Veu de Sóller",
       "source_id": "sa-veu-soller",
       "source_type": "media",
-      "category": "commerce",
+      "category": "services",
       "language": "ca",
-      "published_at": "2026-12-02T15:43:19+00:00",
-      "original_url": "https://saveu.cat/noticies/la-vila-sortejara-set-paneres-entre-els-clients-del-comerc-local/",
+      "published_at": "2026-12-02T15:33:41+00:00",
+      "original_url": "https://saveu.cat/noticies/seny-questiona-que-lajuntament-assumeixi-el-cost-de-reparar-el-carrer-de-bauza/",
       "content_policy": "headline_date_link_only",
       "rights_status": "permission_pending",
       "platforms": [
         "facebook",
         "instagram"
       ],
-      "image_url": "https://soller-ara.github.io/soller-ara/assets/generated/social/9d4d62f688e4fd203f80.jpg"
+      "image_url": "https://soller-ara.github.io/soller-ara/assets/generated/social/e7095c9b5fb9594bff44.jpg"
     }
   ]
 }
