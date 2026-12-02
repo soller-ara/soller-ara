@@ -683,7 +683,7 @@
     }
   ],
   "social_integration_status": [],
-  "post_count": 418,
+  "post_count": 419,
   "related_pair_count": 0,
   "errors": [
     {
@@ -700,6 +700,25 @@
     }
   ],
   "posts": [
+    {
+      "id": "soller-ara-4f415008268fa7e0",
+      "category": "news",
+      "source_id": "manual-779547318bc3",
+      "source": "CC Sant Vicenç de Paül Instagram",
+      "source_type": "own",
+      "language": "ca",
+      "locality": "Sóller",
+      "published_at": "2026-12-02T15:54:49.881024+00:00",
+      "show_in_now": true,
+      "content_type": "social_link",
+      "title": "",
+      "summary": "",
+      "url": "https://soller-ara.github.io/soller-ara/noticies/soller-ara-4f415008268fa7e0.html",
+      "content_policy": "manual_link_reference",
+      "rights_status": "no_reuse_reference_only",
+      "image_allowed": false,
+      "original_url": "https://www.instagram.com/reel/Dgc29xUIVHm/"
+    },
     {
       "id": "soller-ara-d24a73a47843df6e",
       "category": "agenda",
@@ -9440,5 +9459,5 @@
     }
   ],
   "sources_checked_at": "2026-12-02T15:21:33.825005+00:00",
-  "fetched_at": "2026-12-02T15:21:33.825005+00:00"
+  "fetched_at": "2026-12-02T15:54:49.891201+00:00"
 }
