@@ -1,45 +1,26 @@
 {
   "version": 1,
   "enabled": true,
-  "generated_at": "2026-12-02T18:42:41.455446+00:00",
+  "generated_at": "2026-12-02T19:51:47.659010+00:00",
   "entries": [
     {
-      "post_id": "feb1b0ca4fac67a5e8c8",
-      "title": "Variaciones sobre un domingo",
+      "post_id": "1302c2dbab52765526bf",
+      "title": "Masaya Nishimoto trató de fijar la eternidad en un instante",
       "summary": "",
       "source": "Can Prunera · Actualitat",
       "source_id": "can-prunera-noticies",
       "source_type": "institution",
       "category": "culture",
       "language": "es",
-      "published_at": "2026-12-02T18:21:27+00:00",
-      "original_url": "https://canprunera.com/variaciones-sobre-un-domingo/?utm_source=rss&utm_medium=rss&utm_campaign=variaciones-sobre-un-domingo",
+      "published_at": "2026-12-02T18:04:05+00:00",
+      "original_url": "https://canprunera.com/masaya-nishimoto-trato-de-fijar-la-eternidad-en-un-instante/?utm_source=rss&utm_medium=rss&utm_campaign=masaya-nishimoto-trato-de-fijar-la-eternidad-en-un-instante",
       "content_policy": "headline_date_link_only",
       "rights_status": "link_only_no_media_license",
       "platforms": [
         "facebook",
         "instagram"
       ],
-      "image_url": "https://soller-ara.github.io/soller-ara/assets/generated/social/feb1b0ca4fac67a5e8c8.jpg"
-    },
-    {
-      "post_id": "b0564d4fdd81ed757c17",
-      "title": "Un arbre de ganxet vestirà de Nadal l’Ajuntament de Sóller",
-      "summary": "",
-      "source": "Sa Veu de Sóller",
-      "source_id": "sa-veu-soller",
-      "source_type": "media",
-      "category": "news",
-      "language": "ca",
-      "published_at": "2026-12-02T15:28:20+00:00",
-      "original_url": "https://saveu.cat/noticies/un-arbre-de-ganxet-vestira-de-nadal-lajuntament-de-soller/",
-      "content_policy": "headline_date_link_only",
-      "rights_status": "permission_pending",
-      "platforms": [
-        "facebook",
-        "instagram"
-      ],
-      "image_url": "https://soller-ara.github.io/soller-ara/assets/generated/social/b0564d4fdd81ed757c17.jpg"
+      "image_url": "https://soller-ara.github.io/soller-ara/assets/generated/social/1302c2dbab52765526bf.jpg"
     }
   ]
 }
