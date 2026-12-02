@@ -683,7 +683,7 @@
     }
   ],
   "social_integration_status": [],
-  "post_count": 413,
+  "post_count": 414,
   "related_pair_count": 0,
   "errors": [
     {
@@ -700,6 +700,25 @@
     }
   ],
   "posts": [
+    {
+      "id": "soller-ara-69a7d999ac23024c",
+      "category": "news",
+      "source_id": "manual-bcfd5799a31d",
+      "source": "Can Prunera",
+      "source_type": "own",
+      "language": "ca",
+      "locality": "Sóller",
+      "published_at": "2026-12-02T11:41:28.067100+00:00",
+      "show_in_now": true,
+      "content_type": "social_link",
+      "title": "",
+      "summary": "",
+      "url": "https://soller-ara.github.io/soller-ara/noticies/soller-ara-69a7d999ac23024c.html",
+      "content_policy": "manual_link_reference",
+      "rights_status": "no_reuse_reference_only",
+      "image_allowed": false,
+      "original_url": "https://www.instagram.com/p/DgcbJtwjY7G/"
+    },
     {
       "id": "soller-ara-aeddb30e48051b77",
       "category": "news",
@@ -9340,5 +9359,5 @@
     }
   ],
   "sources_checked_at": "2026-12-02T11:40:51.888972+00:00",
-  "fetched_at": "2026-12-02T11:40:51.888972+00:00"
+  "fetched_at": "2026-12-02T11:41:28.077266+00:00"
 }
