@@ -683,7 +683,7 @@ window.SOLLER_ARA_DATA = {
     }
   ],
   "social_integration_status": [],
-  "post_count": 414,
+  "post_count": 415,
   "related_pair_count": 0,
   "errors": [
     {
@@ -700,6 +700,25 @@ window.SOLLER_ARA_DATA = {
     }
   ],
   "posts": [
+    {
+      "id": "soller-ara-a8286f422c59a576",
+      "category": "sports",
+      "source_id": "manual-bac9b5263a74",
+      "source": "CF Sóller",
+      "source_type": "own",
+      "language": "ca",
+      "locality": "Sóller",
+      "published_at": "2026-12-02T11:41:58.428572+00:00",
+      "show_in_now": true,
+      "content_type": "social_link",
+      "title": "",
+      "summary": "",
+      "url": "https://soller-ara.github.io/soller-ara/noticies/soller-ara-a8286f422c59a576.html",
+      "content_policy": "manual_link_reference",
+      "rights_status": "no_reuse_reference_only",
+      "image_allowed": false,
+      "original_url": "https://www.instagram.com/p/DgcT1pMoV63/"
+    },
     {
       "id": "soller-ara-69a7d999ac23024c",
       "category": "news",
@@ -9359,5 +9378,5 @@ window.SOLLER_ARA_DATA = {
     }
   ],
   "sources_checked_at": "2026-12-02T11:40:51.888972+00:00",
-  "fetched_at": "2026-12-02T11:41:28.077266+00:00"
+  "fetched_at": "2026-12-02T11:41:58.435142+00:00"
 };
