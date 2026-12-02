@@ -60,3 +60,5 @@ en:['Refresh map','Refreshing map…','Map refreshed.','Could not refresh the ma
 de:['Karte aktualisieren','Karte wird aktualisiert…','Karte aktualisiert.','Die Karte konnte nicht aktualisiert werden. Die letzten verfügbaren Daten bleiben erhalten.'],
 fr:['Actualiser la carte','Actualisation de la carte…','Carte actualisée.','Impossible d’actualiser la carte. Les dernières données disponibles sont conservées.']
 }).forEach(([locale,[refreshMap,refreshingMap,mapRefreshed,refreshMapFail]])=>Object.assign(messages[locale],{refreshMap,refreshingMap,mapRefreshed,refreshMapFail}));
+
+Object.entries({ca:'Tanca',es:'Cerrar',en:'Close',de:'Schließen',fr:'Fermer'}).forEach(([locale,label])=>{messages[locale].closeNotice=label;});

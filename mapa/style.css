@@ -43,6 +43,8 @@ footer{border-top:1px solid var(--line);display:grid;grid-template-columns:1fr a
 .search-card{position:relative}.search-card input{padding:.6rem .75rem .6rem 2.35rem;min-height:2.75rem;font-size:1rem;border-color:var(--line);background:#f8f9fa}.search-icon{position:absolute;top:.75rem;left:.7rem;color:var(--muted);pointer-events:none}
 .notice-card{justify-self:start;max-width:100%;border-radius:1rem}.notice-card[open]{width:100%}
 .map-status{bottom:.3rem;width:min(22rem,calc(100% - 4.4rem))}
+.map-status #message{position:absolute;bottom:calc(100% + .4rem);width:100%;pointer-events:none}
+.map-status #message:empty{width:1px;height:1px;padding:0;border:0;overflow:hidden;clip-path:inset(50%)}
 .map-copyright{justify-self:start;margin-left:.15rem;padding:.1rem .35rem;border-radius:.25rem;background:#fffffff0;color:var(--muted);font-size:.68rem;white-space:nowrap}
 
 .map-shell .map-actions button{border-radius:50%;border-color:#dce0e4;box-shadow:0 1px 6px #20212438}
@@ -60,6 +62,8 @@ footer{border-top:1px solid var(--line);display:grid;grid-template-columns:1fr a
 .date-filter button{font-size:.8rem;min-height:2.55rem}
 /* The pointer can leave the marker even when the preview overlaps it. */
 .leaflet-popup.notice-hover,.leaflet-popup.notice-hover *{pointer-events:none}
+.notice-popup .leaflet-popup-content{max-height:65vh;max-height:65dvh;overflow-y:auto;overscroll-behavior-y:contain}
+.notice-popup-close{display:block;width:100%;min-height:44px;margin-top:.7rem}
 
 .map-shell #map.local-cartography{background:#f0eee9}
 .street-name{background:transparent;border:0;box-shadow:none;padding:0;font-weight:650;color:#434b4d;text-shadow:0 0 3px white,0 0 3px white;pointer-events:none}

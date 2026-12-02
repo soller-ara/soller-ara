@@ -54,7 +54,13 @@ try {
 } catch {
   loadError = true;
 }
-function setMessage(key) { note=key; $('message').textContent=key?t(key):''; }
+let messageTimer;
+function setMessage(key) {
+  clearTimeout(messageTimer);
+  note=key;
+  $('message').textContent=key?t(key):'';
+  if(key==='mapRefreshed')messageTimer=setTimeout(()=>setMessage(''),3500);
+}
 function state(item,now) {
   if(item.uncertainTiming) return 'unverified';
   if(item.dailyWindow){
@@ -106,7 +112,19 @@ function addNotice(item,status) {
   const type=item.types[0], [glyph,color]=options[type];
   const coords=item.geometry, pos=coords[Math.floor(coords.length/2)];
   const icon=L.divIcon({className:'notice-icon'+(item.approximate?' is-approximate':''),html:'<div class="pin pin-'+type+'" style="--symbol:'+color+'"><span aria-hidden="true">'+sign(type,glyph)+'</span></div>',iconSize:[36,40],iconAnchor:[18,34],popupAnchor:[0,-27]});
-  const marker=L.marker(pos,{icon,alt:item.street+' · '+item.types.map(t).join(' · ')}).addTo(pins).bindPopup(()=>details(item,status));
+  const marker=L.marker(pos,{icon,alt:item.street+' · '+item.types.map(t).join(' · ')}).addTo(pins);
+  marker.bindPopup(()=>{
+    const content=details(item,status);
+    const closeButton=make('button',t('closeNotice'));
+    closeButton.type='button';
+    closeButton.className='secondary notice-popup-close';
+    closeButton.addEventListener('click',()=>{
+      marker.closePopup();
+      marker.getElement()?.focus({preventScroll:true});
+    });
+    content.append(closeButton);
+    return content;
+  },{className:'notice-popup'});
   const hoverCard=L.popup({
     className:'notice-hover',closeButton:false,closeOnClick:false,closeOnEscapeKey:false,
     autoPan:false,autoClose:false,minWidth:160,maxWidth:240,offset:[0,-30]
@@ -313,12 +331,29 @@ function recoverMapViewport(){
     retryBasemap?.();
   }));
 }
+function resetOverview(){
+  $('period').value='all';
+  $('query').value='';
+  $('notice-date').value='';
+  streetLookup();
+  document.querySelector('.notice-card').open=false;
+  Object.keys(options).forEach(key=>matches.add(key));
+  renderFilters();
+  pointer?.clearLayers();
+  if(map){
+    map.closePopup();
+    resizeMap();
+    fitOverview();
+    recoverMapViewport();
+  }
+  render();
+}
 $('refresh-map').addEventListener('click',async()=>{
   const button=$('refresh-map');
   if(button.disabled)return;
   button.disabled=true;button.setAttribute('aria-busy','true');setMessage('refreshingMap');
-  recoverMapViewport();
   try{
+    resetOverview();
     if(refreshing)await refreshing;
     const ok=await refresh(true,true);
     if(ok)setMessage('mapRefreshed');
