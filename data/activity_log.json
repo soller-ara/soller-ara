@@ -2,6 +2,16 @@
   "version": 1,
   "entries": [
     {
+      "id": "fca99669bedf7fb2",
+      "timestamp": "2026-12-02T18:03:07.038614+00:00",
+      "action": "publish",
+      "area": "publications",
+      "target_id": "soller-ara-6085299a496a7994",
+      "title": "soller-ara-6085299a496a7994",
+      "detail": "Publicación propia creada desde Administración",
+      "status": "success"
+    },
+    {
       "id": "a23a591735675fbf",
       "timestamp": "2026-12-02T15:54:49.944004+00:00",
       "action": "publish",
@@ -2488,16 +2498,6 @@
       "area": "moderation",
       "target_id": "e9e1a681e86d016ad611",
       "title": "Sóller encarrega la redacció d’un pla per fer front a les emergències",
-      "detail": "Acción de moderación completada desde Administración",
-      "status": "success"
-    },
-    {
-      "id": "64197e8ec4f7a2ba",
-      "timestamp": "2026-09-21T14:44:06.626989+00:00",
-      "action": "reclassify",
-      "area": "moderation",
-      "target_id": "08fd8546b7a184c76040",
-      "title": "Sóller 2010 deixa l’Hospital i es reparteix entre l’Ajuntament i Son Angelats",
       "detail": "Acción de moderación completada desde Administración",
       "status": "success"
     }
