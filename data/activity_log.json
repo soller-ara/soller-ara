@@ -2,6 +2,16 @@
   "version": 1,
   "entries": [
     {
+      "id": "71e6864dfa0f6c9b",
+      "timestamp": "2026-12-02T19:31:07.248508+00:00",
+      "action": "publish",
+      "area": "publications",
+      "target_id": "soller-ara-d34da7997286c59b",
+      "title": "soller-ara-d34da7997286c59b",
+      "detail": "Publicación propia creada desde Administración",
+      "status": "success"
+    },
+    {
       "id": "e2e96d0f89a31876",
       "timestamp": "2026-12-02T18:21:00.396092+00:00",
       "action": "publish",
@@ -2488,16 +2498,6 @@
       "area": "moderation",
       "target_id": "c1dbe207375a2dad523c",
       "title": "Educació renova el concert per mantenir la gratuïtat a cinc escoletes de Sóller",
-      "detail": "Acción de moderación completada desde Administración",
-      "status": "success"
-    },
-    {
-      "id": "642c332bbadd3752",
-      "timestamp": "2026-09-21T14:46:07.084045+00:00",
-      "action": "reclassify",
-      "area": "moderation",
-      "target_id": "e9e1a681e86d016ad611",
-      "title": "Sóller encarrega la redacció d’un pla per fer front a les emergències",
       "detail": "Acción de moderación completada desde Administración",
       "status": "success"
     }

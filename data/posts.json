@@ -683,7 +683,7 @@
     }
   ],
   "social_integration_status": [],
-  "post_count": 423,
+  "post_count": 424,
   "related_pair_count": 0,
   "errors": [
     {
@@ -712,6 +712,25 @@
     }
   ],
   "posts": [
+    {
+      "id": "soller-ara-d34da7997286c59b",
+      "category": "agenda",
+      "source_id": "manual-3eb3efba316f",
+      "source": "ASCP Can Dulce",
+      "source_type": "own",
+      "language": "ca",
+      "locality": "Sóller",
+      "published_at": "2026-12-02T19:31:07.178787+00:00",
+      "show_in_now": true,
+      "content_type": "social_link",
+      "title": "",
+      "summary": "",
+      "url": "https://soller-ara.github.io/soller-ara/noticies/soller-ara-d34da7997286c59b.html",
+      "content_policy": "manual_link_reference",
+      "rights_status": "no_reuse_reference_only",
+      "image_allowed": false,
+      "original_url": "https://www.instagram.com/p/DgdSyPePvAr/"
+    },
     {
       "id": "feb1b0ca4fac67a5e8c8",
       "category": "culture",
@@ -9556,5 +9575,5 @@
     }
   ],
   "sources_checked_at": "2026-12-02T18:42:41.320567+00:00",
-  "fetched_at": "2026-12-02T18:42:41.320567+00:00"
+  "fetched_at": "2026-12-02T19:31:07.190089+00:00"
 }
