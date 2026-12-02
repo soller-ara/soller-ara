@@ -12,12 +12,12 @@ const messages = Object.fromEntries(Object.entries(text).map(([locale, values]) 
 Object.entries({ca:'Mapa orientatiu',es:'Mapa orientativo',en:'Map for guidance',de:'Karte zur Orientierung',fr:'Carte indicative'}).forEach(([locale,label])=>{messages[locale].guidance=label;});
 
 Object.entries({
-ca:['Punt aproximat','Punt aproximat al centre del carrer. El tram exacte està pendent de confirmar.','Avisos pendents de revisar:'],
-es:['Punto aproximado','Punto aproximado en el centro de la calle. El tramo exacto está pendiente de confirmar.','Avisos pendientes de revisión:'],
-en:['Approximate point','Approximate point in the middle of the street. The exact section is pending confirmation.','Notices pending review:'],
-de:['Ungefährer Punkt','Ungefährer Punkt in der Straßenmitte. Der genaue Abschnitt ist noch nicht bestätigt.','Hinweise in Prüfung:'],
-fr:['Point approximatif','Point approximatif au milieu de la rue. Le tronçon exact reste à confirmer.','Avis à vérifier :']
-}).forEach(([locale,[approxShort,approximate,reviewCount]])=>Object.assign(messages[locale],{approxShort,approximate,reviewCount}));
+ca:['Punt aproximat','Avisos pendents de revisar:'],
+es:['Punto aproximado','Avisos pendientes de revisión:'],
+en:['Approximate point','Notices pending review:'],
+de:['Ungefährer Punkt','Hinweise in Prüfung:'],
+fr:['Point approximatif','Avis à vérifier :']
+}).forEach(([locale,[approxShort,reviewCount]])=>Object.assign(messages[locale],{approxShort,approximate:approxShort,reviewCount}));
 
 Object.entries({
 ca:['Filtra per data','Esborra'],es:['Filtrar por fecha','Borrar'],en:['Filter by date','Clear'],
