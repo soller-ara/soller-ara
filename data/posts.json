@@ -683,7 +683,7 @@
     }
   ],
   "social_integration_status": [],
-  "post_count": 420,
+  "post_count": 421,
   "related_pair_count": 0,
   "errors": [
     {
@@ -700,6 +700,25 @@
     }
   ],
   "posts": [
+    {
+      "id": "soller-ara-7a0e687b5fea2dbd",
+      "category": "sports",
+      "source_id": "manual-7dd79209981c",
+      "source": "CF Port de Sóller",
+      "source_type": "own",
+      "language": "ca",
+      "locality": "Sóller",
+      "published_at": "2026-12-02T18:21:00.323651+00:00",
+      "show_in_now": true,
+      "content_type": "social_link",
+      "title": "",
+      "summary": "",
+      "url": "https://soller-ara.github.io/soller-ara/noticies/soller-ara-7a0e687b5fea2dbd.html",
+      "content_policy": "manual_link_reference",
+      "rights_status": "no_reuse_reference_only",
+      "image_allowed": false,
+      "original_url": "https://www.instagram.com/p/DgdIkd_ADv4/"
+    },
     {
       "id": "soller-ara-6085299a496a7994",
       "category": "agenda",
@@ -9479,5 +9498,5 @@
     }
   ],
   "sources_checked_at": "2026-12-02T17:21:58.989137+00:00",
-  "fetched_at": "2026-12-02T18:03:06.997801+00:00"
+  "fetched_at": "2026-12-02T18:21:00.334850+00:00"
 }
