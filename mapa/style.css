@@ -36,7 +36,7 @@ footer{border-top:1px solid var(--line);display:grid;grid-template-columns:1fr a
 
 /* Floating map controls. */
 .map-page{--ink:#202124;--muted:#5f6368;--line:#e1e4e7;--green:#1759a9;background:#edf0ed}
-.map-shell #map{background:#edf0ed}.map-shell .leaflet-tile-pane{filter:saturate(.76) contrast(.94) brightness(1.035)}
+.map-shell #map{background:#edf0ed}
 .map-top{left:auto;right:.75rem;top:.75rem;min-height:0;padding:.25rem .5rem;gap:.6rem;border:1px solid var(--line);border-radius:1.5rem;box-shadow:0 2px 9px #20212424;background:#fff}
 .map-top .logo{background:#167461;width:1.75rem}.map-top .brand{font-size:.85rem}.map-top .language select{border:0;min-height:2rem;padding:.2rem .35rem}
 .map-tools{top:.75rem;width:min(22rem,calc(100% - 17rem))}.tool-card{box-shadow:0 2px 9px #2021242b}

@@ -84,4 +84,19 @@ function setupBasemap(map, online) {
   toggle.addEventListener('change',switchMap);
   document.getElementById('base-map-options').hidden=false;
   online.addTo(map);
+
+  let retryTimer=null;
+  return ()=>{
+    if(retryTimer!==null||!map.hasLayer(online))return;
+    retryTimer=setTimeout(()=>{
+      retryTimer=null;
+      if(document.hidden||!map.hasLayer(online))return;
+      const view=map.getContainer().getBoundingClientRect();
+      const tiles=Array.from(online.getContainer()?.querySelectorAll('img.leaflet-tile')||[]).filter(tile=>{
+        const rect=tile.getBoundingClientRect();
+        return rect.left<view.right&&rect.right>view.left&&rect.top<view.bottom&&rect.bottom>view.top;
+      });
+      if(!tiles.length||tiles.some(tile=>!tile.classList.contains('leaflet-tile-loaded')))online.redraw();
+    },1800);
+  };
 }

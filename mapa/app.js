@@ -35,15 +35,19 @@ const format = value => new Intl.DateTimeFormat(lang,{dateStyle:'medium',timeSty
 const formatDay = value => new Intl.DateTimeFormat(lang,{dateStyle:'medium',timeZone:'Europe/Madrid'}).format(new Date(value));
 const matches = new Set(Object.keys(options));
 let dataset = null, streetIndex = [], displayed = '', personal = null, loadError = false, note = '';
-let map, tileLayer, pins, pointer, personLayer;
+let map, pins, pointer, personLayer, retryBasemap;
+function fitOverview() {
+  map.fitBounds(TOWNS,{paddingTopLeft:[44,95],paddingBottomRight:[44,65],maxZoom:14,animate:false});
+}
 try {
-  map = L.map('map',{zoomControl:false}).fitBounds(TOWNS,{paddingTopLeft:[44,95],paddingBottomRight:[44,65],maxZoom:14});
+  map = L.map('map',{zoomControl:false});
+  fitOverview();
   L.control.zoom({position:'bottomright'}).addTo(map);
-  tileLayer = L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{
+  const tileLayer = L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{
     attribution:'© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>',
     maxZoom:19
   });
-  setupBasemap(map,tileLayer);
+  retryBasemap=setupBasemap(map,tileLayer);
   pins=L.layerGroup().addTo(map);
   pointer=L.layerGroup().addTo(map);
   personLayer=L.layerGroup().addTo(map);
@@ -241,8 +245,11 @@ function locate(interactive=true) {
       personLayer.clearLayers();
       L.circle(personal,{radius:coords.accuracy,weight:1,color:'#0878bc',fillOpacity:.12,interactive:false}).addTo(personLayer);
       L.circleMarker(personal,{radius:8,color:'white',weight:3,fillColor:'#0878bc',fillOpacity:1}).addTo(personLayer).bindTooltip(t('locationName'));
-      $('recenter').hidden=false;button.hidden=true;setMessage('');
-      map.setView(personal,16);
+      $('recenter').hidden=false;button.hidden=true;
+      if(interactive){
+        setMessage('');
+        if(!document.hidden)map.setView(personal,16);
+      }
     },failed,{timeout:12000,maximumAge:30000});
   }catch{failed();}
 }
@@ -275,20 +282,42 @@ function refresh(initial=false,manual=false){
   refreshing=(async()=>{
     const paths=initial?['notices.json','street-index.json']:['notices.json'];
     const results=await Promise.allSettled(paths.map(path=>getJSON(path,manual)));
-    if(results[0].status==='fulfilled') dataset=results[0].value;
+    let noticesChanged=false;
+    if(results[0].status==='fulfilled'){
+      const next=results[0].value;
+      noticesChanged=JSON.stringify(next?.items)!==JSON.stringify(dataset?.items);
+      dataset=next;
+    }
     if(results[1]?.status==='fulfilled') streetIndex=results[1].value;
     const ok=results.every(r=>r.status==='fulfilled');
     if(!ok){loadError=true;setMessage('loadFail');}
     else if(note==='loadFail'&&map){loadError=false;setMessage('');}
-    render(true);
+    render(noticesChanged);
     return ok;
   })().finally(()=>{refreshing=null;});
   return refreshing;
+}
+function resizeMap(){
+  if(map&&!document.hidden)map.invalidateSize({animate:false,debounceMoveend:true});
+}
+let viewportRecoveryPending=false;
+function recoverMapViewport(){
+  if(!map||document.hidden||viewportRecoveryPending)return;
+  viewportRecoveryPending=true;
+  // Give Safari time to apply the foreground viewport before measuring the map.
+  requestAnimationFrame(()=>requestAnimationFrame(()=>{
+    viewportRecoveryPending=false;
+    if(document.hidden)return;
+    resizeMap();
+    if(!map.getBounds().intersects(TOWNS))fitOverview();
+    retryBasemap?.();
+  }));
 }
 $('refresh-map').addEventListener('click',async()=>{
   const button=$('refresh-map');
   if(button.disabled)return;
   button.disabled=true;button.setAttribute('aria-busy','true');setMessage('refreshingMap');
+  recoverMapViewport();
   try{
     if(refreshing)await refreshing;
     const ok=await refresh(true,true);
@@ -302,4 +331,14 @@ restoreLocation();
 refresh(true);
 setInterval(()=>render(),15000);
 setInterval(()=>{if(!document.hidden)refresh();},5*60*1000);
-document.addEventListener('visibilitychange',()=>{if(!document.hidden){render();refresh();}});
+if(map&&typeof ResizeObserver==='function')new ResizeObserver(resizeMap).observe(map.getContainer());
+function resumeMap(){
+  if(document.hidden)return;
+  recoverMapViewport();
+  render();
+  refresh();
+}
+document.addEventListener('visibilitychange',resumeMap);
+window.addEventListener('pageshow',event=>{if(event.persisted)resumeMap();});
+window.addEventListener('focus',recoverMapViewport);
+window.addEventListener('online',()=>{if(!document.hidden)retryBasemap?.();});
