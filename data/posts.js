@@ -683,7 +683,7 @@ window.SOLLER_ARA_DATA = {
     }
   ],
   "social_integration_status": [],
-  "post_count": 415,
+  "post_count": 416,
   "related_pair_count": 0,
   "errors": [
     {
@@ -700,6 +700,25 @@ window.SOLLER_ARA_DATA = {
     }
   ],
   "posts": [
+    {
+      "id": "soller-ara-81de4283de2477bd",
+      "category": "news",
+      "source_id": "manual-119261dc5b7c",
+      "source": "Col.lectiu de Pageses",
+      "source_type": "own",
+      "language": "ca",
+      "locality": "Sóller",
+      "published_at": "2026-12-02T11:43:28.885214+00:00",
+      "show_in_now": true,
+      "content_type": "social_link",
+      "title": "",
+      "summary": "",
+      "url": "https://soller-ara.github.io/soller-ara/noticies/soller-ara-81de4283de2477bd.html",
+      "content_policy": "manual_link_reference",
+      "rights_status": "no_reuse_reference_only",
+      "image_allowed": false,
+      "original_url": "https://www.instagram.com/p/DgcAfbSDd63/"
+    },
     {
       "id": "soller-ara-a8286f422c59a576",
       "category": "sports",
@@ -9378,5 +9397,5 @@ window.SOLLER_ARA_DATA = {
     }
   ],
   "sources_checked_at": "2026-12-02T11:40:51.888972+00:00",
-  "fetched_at": "2026-12-02T11:41:58.435142+00:00"
+  "fetched_at": "2026-12-02T11:43:28.892308+00:00"
 };
