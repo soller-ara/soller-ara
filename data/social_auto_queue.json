@@ -1,26 +1,45 @@
 {
   "version": 1,
   "enabled": true,
-  "generated_at": "2026-12-02T17:21:59.080428+00:00",
+  "generated_at": "2026-12-02T18:42:41.455446+00:00",
   "entries": [
     {
-      "post_id": "e7095c9b5fb9594bff44",
-      "title": "Seny qüestiona que l’Ajuntament assumeixi el cost de reparar el carrer de Bauzà",
+      "post_id": "feb1b0ca4fac67a5e8c8",
+      "title": "Variaciones sobre un domingo",
+      "summary": "",
+      "source": "Can Prunera · Actualitat",
+      "source_id": "can-prunera-noticies",
+      "source_type": "institution",
+      "category": "culture",
+      "language": "es",
+      "published_at": "2026-12-02T18:21:27+00:00",
+      "original_url": "https://canprunera.com/variaciones-sobre-un-domingo/?utm_source=rss&utm_medium=rss&utm_campaign=variaciones-sobre-un-domingo",
+      "content_policy": "headline_date_link_only",
+      "rights_status": "link_only_no_media_license",
+      "platforms": [
+        "facebook",
+        "instagram"
+      ],
+      "image_url": "https://soller-ara.github.io/soller-ara/assets/generated/social/feb1b0ca4fac67a5e8c8.jpg"
+    },
+    {
+      "post_id": "b0564d4fdd81ed757c17",
+      "title": "Un arbre de ganxet vestirà de Nadal l’Ajuntament de Sóller",
       "summary": "",
       "source": "Sa Veu de Sóller",
       "source_id": "sa-veu-soller",
       "source_type": "media",
-      "category": "services",
+      "category": "news",
       "language": "ca",
-      "published_at": "2026-12-02T15:33:41+00:00",
-      "original_url": "https://saveu.cat/noticies/seny-questiona-que-lajuntament-assumeixi-el-cost-de-reparar-el-carrer-de-bauza/",
+      "published_at": "2026-12-02T15:28:20+00:00",
+      "original_url": "https://saveu.cat/noticies/un-arbre-de-ganxet-vestira-de-nadal-lajuntament-de-soller/",
       "content_policy": "headline_date_link_only",
       "rights_status": "permission_pending",
       "platforms": [
         "facebook",
         "instagram"
       ],
-      "image_url": "https://soller-ara.github.io/soller-ara/assets/generated/social/e7095c9b5fb9594bff44.jpg"
+      "image_url": "https://soller-ara.github.io/soller-ara/assets/generated/social/b0564d4fdd81ed757c17.jpg"
     }
   ]
 }
