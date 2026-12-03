@@ -683,7 +683,7 @@ window.SOLLER_ARA_DATA = {
     }
   ],
   "social_integration_status": [],
-  "post_count": 436,
+  "post_count": 437,
   "related_pair_count": 0,
   "errors": [
     {
@@ -700,6 +700,25 @@ window.SOLLER_ARA_DATA = {
     }
   ],
   "posts": [
+    {
+      "id": "soller-ara-464c088b9ffe7816",
+      "category": "agenda",
+      "source_id": "soller-ara",
+      "source": "Publicació de xarxa",
+      "source_type": "own",
+      "language": "ca",
+      "locality": "Sóller",
+      "published_at": "2026-12-03T13:34:13.309675+00:00",
+      "show_in_now": true,
+      "content_type": "social_link",
+      "title": "",
+      "summary": "",
+      "url": "https://soller-ara.github.io/soller-ara/noticies/soller-ara-464c088b9ffe7816.html",
+      "content_policy": "manual_link_reference",
+      "rights_status": "no_reuse_reference_only",
+      "image_allowed": false,
+      "original_url": "https://www.instagram.com/p/DgfNweeDQ1F/?dmpr=bWJhZGNwbXMzcXRt"
+    },
     {
       "id": "soller-ara-3240aad2e18515d6",
       "category": "sports",
@@ -9798,5 +9817,5 @@ window.SOLLER_ARA_DATA = {
     }
   ],
   "sources_checked_at": "2026-12-03T12:37:39.733015+00:00",
-  "fetched_at": "2026-12-03T13:14:04.166770+00:00"
+  "fetched_at": "2026-12-03T13:34:13.318929+00:00"
 };
