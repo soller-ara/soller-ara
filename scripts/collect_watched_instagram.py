@@ -23,4 +23,7 @@ def save_snapshot(raw, output):
 
 
 if __name__ == "__main__":
-    save_snapshot(os.environ.get("WATCH_SNAPSHOT_INPUT"), Path(os.environ["WATCH_SNAPSHOT"]))
+    # GitHub prints step environment variables in the public run log. Read the
+    # input from the runner's event file and log only the entry counts.
+    event = json.loads(Path(os.environ["GITHUB_EVENT_PATH"]).read_text(encoding="utf-8"))
+    save_snapshot((event.get("inputs") or {}).get("watch_snapshot"), Path(os.environ["WATCH_SNAPSHOT"]))

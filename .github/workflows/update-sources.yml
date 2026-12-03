@@ -93,7 +93,6 @@ jobs:
         if: ${{ vars.WATCH_INSTAGRAM_AUTOMATION != 'false' }}
         env:
           WATCH_SNAPSHOT: ${{ runner.temp }}/watched-instagram.json
-          WATCH_SNAPSHOT_INPUT: ${{ inputs.watch_snapshot }}
         run: python scripts/collect_watched_instagram.py
 
       - name: Actualitzar fonts
