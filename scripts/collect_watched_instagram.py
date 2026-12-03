@@ -69,12 +69,35 @@ def read_archive(token):
     try:
         return read(WORKER, token)
     except HTTPError as error:
+        body = error.read(2048)
         try:
-            denied = json.loads(error.read(1024)).get("error") == "Workflow no autorizado."
+            denied = json.loads(body).get("error") == "Workflow no autorizado."
         except (ValueError, AttributeError):
             denied = False
         if error.code == 403:
             report_identity(token)
+            markers = []
+            lower = body.lower()
+            for label, fragments in {
+                "proxy": (b"proxy", b"egress", b"mitmproxy", b"blocked by policy"),
+                "cloudflare_access": (b"cloudflare access", b"cloudflareaccess.com"),
+                "cloudflare_challenge": (b"just a moment", b"/cdn-cgi/challenge-platform", b"cf-chl-"),
+                "unavailable": (b"site unavailable", b"unable to access"),
+            }.items():
+                if any(fragment in lower for fragment in fragments):
+                    markers.append(label)
+            mime = error.headers.get_content_type()
+            print(f"SEGUIMENT: formato={mime}; cf-ray={'sí' if error.headers.get('CF-Ray') else 'no'}; "
+                  f"desafío={'sí' if error.headers.get('cf-mitigated') else 'no'}; señales={','.join(markers) or 'ninguna'}.")
+            try:
+                # The public health endpoint distinguishes a service-wide denial from a rejected credential.
+                health_url = WORKER.split("/api/", 1)[0] + "/health"
+                with build_opener(NoRedirect).open(Request(health_url), timeout=10) as response:
+                    health = json.load(response)
+                print("SEGUIMENT: /health accesible; capacidad="
+                      + ("sí" if "social_watch_publication" in health.get("capabilities", []) else "no") + ".")
+            except (OSError, ValueError) as health_error:
+                print(f"SEGUIMENT: /health no disponible, HTTP {getattr(health_error, 'code', '-')}.")
         origin = "validador OIDC del Worker" if denied else "respuesta HTTP de Cloudflare"
         raise RuntimeError(f"{origin}, HTTP {error.code}") from error
 
