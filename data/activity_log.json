@@ -2,6 +2,16 @@
   "version": 1,
   "entries": [
     {
+      "id": "307bfdfcd1d1209a",
+      "timestamp": "2026-12-03T07:40:28.954383+00:00",
+      "action": "publish",
+      "area": "publications",
+      "target_id": "soller-ara-32715250a65db8ee",
+      "title": "soller-ara-32715250a65db8ee",
+      "detail": "Publicación propia creada desde Administración",
+      "status": "success"
+    },
+    {
       "id": "86860cd3f9de1e03",
       "timestamp": "2026-12-03T07:23:56.019378+00:00",
       "action": "publish",
@@ -2488,16 +2498,6 @@
       "area": "publications",
       "target_id": "soller-ara-fc4fe4f496360768",
       "title": "Article setmanal",
-      "detail": "Publicación propia creada desde Administración",
-      "status": "success"
-    },
-    {
-      "id": "f3f1f075e5188810",
-      "timestamp": "2026-09-24T11:20:11.605156+00:00",
-      "action": "publish",
-      "area": "publications",
-      "target_id": "soller-ara-eedac3561ab09732",
-      "title": "Oferta de feina - Sóller",
       "detail": "Publicación propia creada desde Administración",
       "status": "success"
     }
