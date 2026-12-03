@@ -2,6 +2,16 @@
   "version": 1,
   "entries": [
     {
+      "id": "7fcc5c4ceab298c7",
+      "timestamp": "2026-12-03T13:12:51.806507+00:00",
+      "action": "publish",
+      "area": "publications",
+      "target_id": "soller-ara-adb2b0a30448e008",
+      "title": "soller-ara-adb2b0a30448e008",
+      "detail": "Publicación propia creada desde Administración",
+      "status": "success"
+    },
+    {
       "id": "5ad5bf75fb8b428b",
       "timestamp": "2026-12-03T13:11:39.299925+00:00",
       "action": "publish",
@@ -2489,16 +2499,6 @@
       "target_id": "soller-ara-934624476dd3043e",
       "title": "Ofertes de feina a Sóller: Oportunitats al sector administratiu i hoteler.",
       "detail": "Publicación propia creada desde Administración",
-      "status": "success"
-    },
-    {
-      "id": "dc60ef567843ad17",
-      "timestamp": "2026-09-25T08:29:22.217385+00:00",
-      "action": "reclassify",
-      "area": "moderation",
-      "target_id": "f75bf4db4bc88aff7b5e",
-      "title": "L’oposició denuncia un suposat ús irregular de les targetes d’aparcament",
-      "detail": "Acción de moderación completada desde Administración",
       "status": "success"
     }
   ]
