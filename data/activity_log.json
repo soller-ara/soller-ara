@@ -2,6 +2,16 @@
   "version": 1,
   "entries": [
     {
+      "id": "9a83dfcb14b1996a",
+      "timestamp": "2026-12-03T13:10:25.163432+00:00",
+      "action": "publish",
+      "area": "publications",
+      "target_id": "soller-ara-e7250169cf5c58b2",
+      "title": "soller-ara-e7250169cf5c58b2",
+      "detail": "Publicación propia creada desde Administración",
+      "status": "success"
+    },
+    {
       "id": "ab0be03bd17fcf39",
       "timestamp": "2026-12-03T13:08:42.372976+00:00",
       "action": "publish",
@@ -2488,16 +2498,6 @@
       "area": "moderation",
       "target_id": "9711b8046a70de46726b",
       "title": "Cati Sánchez: “No vaig al Mundial amb cap pretensió concreta més que acabar bé i estar contenta”",
-      "detail": "Acción de moderación completada desde Administración",
-      "status": "success"
-    },
-    {
-      "id": "76bd0b973b9380a0",
-      "timestamp": "2026-09-25T08:28:11.809197+00:00",
-      "action": "reclassify",
-      "area": "moderation",
-      "target_id": "e702a58fb5a0664e57dc",
-      "title": "Presentada la quarta edició de la Tramuntanya Winter",
       "detail": "Acción de moderación completada desde Administración",
       "status": "success"
     }
