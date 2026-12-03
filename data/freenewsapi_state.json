@@ -1,13 +1,19 @@
 {
   "version": 1,
   "month": "2026-12",
-  "requests_this_month": 192,
-  "credits": 0.12209010166667422,
-  "refilled_at": "2026-12-03T15:28:39.985435+00:00",
+  "requests_this_month": 194,
+  "credits": 0.4868463958333411,
+  "refilled_at": "2026-12-03T16:15:57.692988+00:00",
   "queries": {
     "Sóller": {
-      "checked_at": "2026-12-03T15:01:19.650666+00:00",
+      "checked_at": "2026-12-03T16:15:57.692988+00:00",
       "results": [
+        {
+          "title": "El puerto de la Colònia de Sant Jordi se adapta al cambio climático: más de un millón de euros para elevar sus pantalanes",
+          "url": "https://www.diariodemallorca.es/part-forana/2026/12/03/puerto-colonia-sant-jordi-adapta-137150753.html",
+          "published_at": "2026-12-03T15:55:13Z",
+          "lang": "es"
+        },
         {
           "title": "El Parlament pide excluir a Balears de la retirada obligatoria del 12% de la producción de aceite de oliva",
           "url": "https://www.diariodemallorca.es/part-forana/2026/12/03/parlament-pide-excluir-balears-retirada-137149850.html",
@@ -38,7 +44,7 @@
       ]
     },
     "Biniaraix": {
-      "checked_at": "2026-12-03T15:01:19.650666+00:00",
+      "checked_at": "2026-12-03T16:15:57.692988+00:00",
       "results": []
     },
     "Deià": {
