@@ -2,6 +2,16 @@
   "version": 1,
   "entries": [
     {
+      "id": "ca85dfe8217c3cdf",
+      "timestamp": "2026-12-03T13:57:49.112837+00:00",
+      "action": "publish",
+      "area": "publications",
+      "target_id": "soller-ara-8207f457b0cd1dfe",
+      "title": "soller-ara-8207f457b0cd1dfe",
+      "detail": "Publicación propia creada desde Administración",
+      "status": "success"
+    },
+    {
       "id": "7b3368be396f1a37",
       "timestamp": "2026-12-03T13:44:25.907826+00:00",
       "action": "publish",
@@ -2489,16 +2499,6 @@
       "target_id": "soller-ara-fc4fe4f496360768",
       "title": "Crítiques a la inversió en cultura a Sóller",
       "detail": "Publicación propia editada desde Administración",
-      "status": "success"
-    },
-    {
-      "id": "456226bb5b177746",
-      "timestamp": "2026-09-25T14:36:36.257894+00:00",
-      "action": "publish",
-      "area": "publications",
-      "target_id": "soller-ara-c2459797403a7627",
-      "title": "Els Socialistes de Sóller convoquen una trobada oberta per iniciar el nou curs polític el pròxim 1 d'octubre.",
-      "detail": "Publicación propia creada desde Administración",
       "status": "success"
     }
   ]

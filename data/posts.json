@@ -683,7 +683,7 @@
     }
   ],
   "social_integration_status": [],
-  "post_count": 439,
+  "post_count": 440,
   "related_pair_count": 0,
   "errors": [
     {
@@ -700,6 +700,25 @@
     }
   ],
   "posts": [
+    {
+      "id": "soller-ara-8207f457b0cd1dfe",
+      "category": "social",
+      "source_id": "manual-b648147cf65c",
+      "source": "Col.legi Sagrats Cors Sóller",
+      "source_type": "own",
+      "language": "ca",
+      "locality": "Sóller",
+      "published_at": "2026-12-03T13:57:49.039550+00:00",
+      "show_in_now": true,
+      "content_type": "social_link",
+      "title": "",
+      "summary": "",
+      "url": "https://soller-ara.github.io/soller-ara/noticies/soller-ara-8207f457b0cd1dfe.html",
+      "content_policy": "manual_link_reference",
+      "rights_status": "no_reuse_reference_only",
+      "image_allowed": false,
+      "original_url": "https://www.instagram.com/p/DgfR6XsCEum/"
+    },
     {
       "id": "soller-ara-ff41350641f7f52f",
       "category": "agenda",
@@ -9866,5 +9885,5 @@
     }
   ],
   "sources_checked_at": "2026-12-03T13:51:27.111412+00:00",
-  "fetched_at": "2026-12-03T13:51:27.111412+00:00"
+  "fetched_at": "2026-12-03T13:57:49.051367+00:00"
 }
