@@ -683,7 +683,7 @@
     }
   ],
   "social_integration_status": [],
-  "post_count": 426,
+  "post_count": 427,
   "related_pair_count": 0,
   "errors": [
     {
@@ -700,6 +700,25 @@
     }
   ],
   "posts": [
+    {
+      "id": "soller-ara-d9d8b0bcc99b96d2",
+      "category": "culture",
+      "source_id": "manual-56de20f96ed6",
+      "source": "Policia Local Sóller Instagram",
+      "source_type": "own",
+      "language": "ca",
+      "locality": "Sóller",
+      "published_at": "2026-12-03T07:22:14.280004+00:00",
+      "show_in_now": true,
+      "content_type": "social_link",
+      "title": "",
+      "summary": "",
+      "url": "https://soller-ara.github.io/soller-ara/noticies/soller-ara-d9d8b0bcc99b96d2.html",
+      "content_policy": "manual_link_reference",
+      "rights_status": "no_reuse_reference_only",
+      "image_allowed": false,
+      "original_url": "https://www.instagram.com/p/DgekduQAtOD/"
+    },
     {
       "id": "soller-ara-043c0a40e5ffd028",
       "category": "agenda",
@@ -9604,5 +9623,5 @@
     }
   ],
   "sources_checked_at": "2026-12-03T07:07:11.945923+00:00",
-  "fetched_at": "2026-12-03T07:07:11.945923+00:00"
+  "fetched_at": "2026-12-03T07:22:14.288420+00:00"
 }

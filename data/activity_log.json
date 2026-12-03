@@ -2,6 +2,16 @@
   "version": 1,
   "entries": [
     {
+      "id": "27b0a71f9af2e3af",
+      "timestamp": "2026-12-03T07:22:14.333538+00:00",
+      "action": "publish",
+      "area": "publications",
+      "target_id": "soller-ara-d9d8b0bcc99b96d2",
+      "title": "soller-ara-d9d8b0bcc99b96d2",
+      "detail": "Publicación propia creada desde Administración",
+      "status": "success"
+    },
+    {
       "id": "a8dfaa85e6ebdbd5",
       "timestamp": "2026-12-02T22:49:34.078778+00:00",
       "action": "publish",
@@ -2488,16 +2498,6 @@
       "area": "publications",
       "target_id": "soller-ara-dfa49977934563c2",
       "title": "Oferta de feina",
-      "detail": "Publicación propia creada desde Administración",
-      "status": "success"
-    },
-    {
-      "id": "1e2784ee9ea3d88f",
-      "timestamp": "2026-09-24T10:01:43.126083+00:00",
-      "action": "publish",
-      "area": "publications",
-      "target_id": "soller-ara-bf76dec3afa594b8",
-      "title": "Nou servei de reciclatge - Gràcies per l’acollida.",
       "detail": "Publicación propia creada desde Administración",
       "status": "success"
     }
