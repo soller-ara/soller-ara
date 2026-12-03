@@ -683,7 +683,7 @@ window.SOLLER_ARA_DATA = {
     }
   ],
   "social_integration_status": [],
-  "post_count": 430,
+  "post_count": 431,
   "related_pair_count": 0,
   "errors": [
     {
@@ -700,6 +700,25 @@ window.SOLLER_ARA_DATA = {
     }
   ],
   "posts": [
+    {
+      "id": "soller-ara-4ab36b57cee883b7",
+      "category": "culture",
+      "source_id": "manual-b972e0519a53",
+      "source": "Aj Fornalutx Instagram",
+      "source_type": "own",
+      "language": "ca",
+      "locality": "Sóller",
+      "published_at": "2026-12-03T13:07:36.840565+00:00",
+      "show_in_now": true,
+      "content_type": "social_link",
+      "title": "",
+      "summary": "",
+      "url": "https://soller-ara.github.io/soller-ara/noticies/soller-ara-4ab36b57cee883b7.html",
+      "content_policy": "manual_link_reference",
+      "rights_status": "no_reuse_reference_only",
+      "image_allowed": false,
+      "original_url": "https://www.instagram.com/p/DgfEPPAjalH/"
+    },
     {
       "id": "c19d4d8a1db0ab5514a0",
       "category": "culture",
@@ -9684,5 +9703,5 @@ window.SOLLER_ARA_DATA = {
     }
   ],
   "sources_checked_at": "2026-12-03T12:37:39.733015+00:00",
-  "fetched_at": "2026-12-03T12:37:39.733015+00:00"
+  "fetched_at": "2026-12-03T13:07:36.849812+00:00"
 };

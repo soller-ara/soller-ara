@@ -2,6 +2,16 @@
   "version": 1,
   "entries": [
     {
+      "id": "b24faf5afa70c9e4",
+      "timestamp": "2026-12-03T13:07:36.903323+00:00",
+      "action": "publish",
+      "area": "publications",
+      "target_id": "soller-ara-4ab36b57cee883b7",
+      "title": "soller-ara-4ab36b57cee883b7",
+      "detail": "Publicación propia creada desde Administración",
+      "status": "success"
+    },
+    {
       "id": "307bfdfcd1d1209a",
       "timestamp": "2026-12-03T07:40:28.954383+00:00",
       "action": "publish",
@@ -2489,16 +2499,6 @@
       "target_id": "99bcb22349b2e8ff5d18",
       "title": "AVÍS IMPORTANT",
       "detail": "Acción de moderación completada desde Administración",
-      "status": "success"
-    },
-    {
-      "id": "f027cd5fa4c8dd37",
-      "timestamp": "2026-09-25T07:26:21.768906+00:00",
-      "action": "publish",
-      "area": "publications",
-      "target_id": "soller-ara-fc4fe4f496360768",
-      "title": "Article setmanal",
-      "detail": "Publicación propia creada desde Administración",
       "status": "success"
     }
   ]
