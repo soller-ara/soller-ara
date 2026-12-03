@@ -23852,6 +23852,34 @@
       "mode": "automatic_collected",
       "recorded_at": "2026-12-03T21:07:14.573225+00:00",
       "error": ""
+    },
+    {
+      "post_id": "watch-ig-066a2be6304dba7aecb5",
+      "platform": "facebook",
+      "status": "review_required",
+      "remote_id": "",
+      "remote_url": "",
+      "title": "Publicación de Policia Local Sóller Instagram",
+      "post_url": "https://www.instagram.com/p/DggITMzuX4p/",
+      "source": "Policia Local Sóller Instagram",
+      "source_id": "watched-instagram-policialocaldesoller",
+      "mode": "automatic_collected",
+      "recorded_at": "2026-12-03T22:07:01.857790+00:00",
+      "error": "Facebook no ha confirmado una vista previa con imagen. Consulta el enlace original."
+    },
+    {
+      "post_id": "watch-ig-93ff9a0a4ce16e20ea64",
+      "platform": "facebook",
+      "status": "review_required",
+      "remote_id": "",
+      "remote_url": "",
+      "title": "Publicación de IES Guillem Colom Casasnovas",
+      "post_url": "https://www.instagram.com/p/DgfziDmiNIH/",
+      "source": "IES Guillem Colom Casasnovas",
+      "source_id": "watched-instagram-iesguillemcolomcasasnoves",
+      "mode": "automatic_collected",
+      "recorded_at": "2026-12-03T22:07:02.044515+00:00",
+      "error": "Facebook no ha confirmado una vista previa con imagen. Consulta el enlace original."
     }
   ],
   "cooldowns": {
