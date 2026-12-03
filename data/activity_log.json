@@ -2,6 +2,16 @@
   "version": 1,
   "entries": [
     {
+      "id": "7b3368be396f1a37",
+      "timestamp": "2026-12-03T13:44:25.907826+00:00",
+      "action": "publish",
+      "area": "publications",
+      "target_id": "soller-ara-ff41350641f7f52f",
+      "title": "soller-ara-ff41350641f7f52f",
+      "detail": "Publicación propia creada desde Administración",
+      "status": "success"
+    },
+    {
       "id": "f48de5383d754291",
       "timestamp": "2026-12-03T13:34:13.368913+00:00",
       "action": "publish",
@@ -2488,16 +2498,6 @@
       "area": "publications",
       "target_id": "soller-ara-c2459797403a7627",
       "title": "Els Socialistes de Sóller convoquen una trobada oberta per iniciar el nou curs polític el pròxim 1 d'octubre.",
-      "detail": "Publicación propia creada desde Administración",
-      "status": "success"
-    },
-    {
-      "id": "95fe6d0b38fccd1b",
-      "timestamp": "2026-09-25T13:30:36.103294+00:00",
-      "action": "publish",
-      "area": "publications",
-      "target_id": "soller-ara-ac551e3062285427",
-      "title": "VOX Sóller anuncia una mesa informativa en la Plaza de la Constitución para este sábado",
       "detail": "Publicación propia creada desde Administración",
       "status": "success"
     }
