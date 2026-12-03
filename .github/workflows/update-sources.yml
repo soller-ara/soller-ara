@@ -40,6 +40,15 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  watch-access:
+    if: ${{ github.event_name == 'push' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@v6
+      - name: Diagnóstico de solo lectura de Cuentas que sigo
+        run: python3 scripts/collect_watched_instagram.py --probe
+
   watchdog-guard:
     if: ${{ inputs.watchdog == true }}
     runs-on: ubuntu-latest
