@@ -1,6 +1,26 @@
 {
   "version": 1,
   "enabled": true,
-  "generated_at": null,
-  "entries": []
+  "generated_at": "2026-12-03T08:22:10.307237+00:00",
+  "entries": [
+    {
+      "post_id": "c19d4d8a1db0ab5514a0",
+      "title": "JOVES AMB LA NATURA: Taller de dibuix naturalista a color",
+      "summary": "",
+      "source": "MUCBO · Jardí Botànic i Museu de Ciències Naturals",
+      "source_id": "mucbo-noticies",
+      "source_type": "institution",
+      "category": "culture",
+      "language": "ca",
+      "published_at": "2026-12-03T08:14:40+00:00",
+      "original_url": "https://mucbo.org/joves-amb-la-natura-taller-de-dibuix-naturalista-a-color/",
+      "content_policy": "headline_date_link_only",
+      "rights_status": "link_only_no_media_license",
+      "platforms": [
+        "facebook",
+        "instagram"
+      ],
+      "image_url": "https://soller-ara.github.io/soller-ara/assets/generated/social/c19d4d8a1db0ab5514a0.jpg"
+    }
+  ]
 }
