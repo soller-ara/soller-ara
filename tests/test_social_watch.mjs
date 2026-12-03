@@ -27,7 +27,11 @@ let watchedFeed;
 let socialLog = {entries:[]};
 const diagnosticLogs=[];
 const context=vm.createContext({URL,URLSearchParams,Date:Clock,Intl,Request,Response,Headers,AbortSignal,TextEncoder,TextDecoder,crypto:webcrypto,btoa,atob,env,console:{...console,warn:value=>diagnosticLogs.push(String(value))},fetch:async(url,opts)=>{
-  if(url.includes('/data/posts.json?')) return Response.json(watchedFeed || {sources_checked_at:'2026-11-25T14:00:00Z'});
+  if(url.includes('/contents/data/watched_instagram.json?')) {
+    assert.equal(opts.headers.Accept,'application/vnd.github.raw+json');
+    return Response.json(watchedFeed);
+  }
+  if(url.includes('/data/posts.json?')) return Response.json({sources_checked_at:'2026-11-25T14:00:00Z'});
   if(url.includes('/data/moderation.json?')) return Response.json({hidden_post_ids:[]});
   if(url.includes('/data/social_publish_log.json?')) return Response.json(socialLog);
   if(url.startsWith('https://raw.githubusercontent.com/')) return Response.json({seen:['P1']});

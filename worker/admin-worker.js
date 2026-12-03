@@ -34,7 +34,7 @@ export default {
 
     try {
       if (url.pathname === "/health") {
-        return json({ ok: true, service: "soller-ara-admin", version: "0.84", watchdog_stale_after_minutes: 60, capabilities: ["social_settings", "web_analytics", "manual_social_links", "manual_collection", "collection_watchdog", "social_watch", "social_watch_publication", "social_watch_push", "social_watch_pending", "mobility_editor", "mobility_batch", "mobility_refresh", "mobility_force"] }, 200, cors);
+        return json({ ok: true, service: "soller-ara-admin", version: "0.85", watchdog_stale_after_minutes: 60, capabilities: ["social_settings", "web_analytics", "manual_social_links", "manual_collection", "collection_watchdog", "social_watch", "social_watch_publication", "social_watch_push", "social_watch_pending", "mobility_editor", "mobility_batch", "mobility_refresh", "mobility_force"] }, 200, cors);
       }
 
       if (url.pathname === "/api/login" && request.method === "POST") {
@@ -932,13 +932,22 @@ async function watchPending(db, env) {
     watchSharedInit.add(db);
   }
   const { owner, repo, branch } = repoParts(env);
-  const [feed, moderation, log, marks] = await Promise.all([
-    rawJson(owner, repo, branch, "data/posts.json", null),
-    rawJson(owner, repo, branch, "data/moderation.json", null),
-    rawJson(owner, repo, branch, "data/social_publish_log.json", null),
+  const read = async (path) => {
+    const response = await fetch(`https://api.github.com/repos/${owner}/${repo}/contents/data/${path}?ref=${encodeURIComponent(branch)}`, {
+      headers: {Accept:"application/vnd.github.raw+json", Authorization:"Bearer "+env.GITHUB_TOKEN,
+        "User-Agent":"SollerAra-Admin", "Cache-Control":"no-cache"},
+      signal:AbortSignal.timeout(12000),
+    });
+    if (!response.ok) throw watchFail("pending");
+    return response.json();
+  };
+  const [archive, moderation, log, marks] = await Promise.all([
+    read("watched_instagram.json"),
+    read("moderation.json"),
+    read("social_publish_log.json"),
     db.prepare("SELECT post_id, platform FROM watch_shared").all(),
   ]);
-  if (!Array.isArray(feed?.posts) || !Array.isArray(log?.entries) || !Array.isArray(moderation?.hidden_post_ids)) {
+  if (!Array.isArray(archive?.posts) || !Array.isArray(log?.entries) || !Array.isArray(moderation?.hidden_post_ids)) {
     throw watchFail("pending");
   }
   const completed = new Set(marks.results.map(mark => mark.platform + ":" + mark.post_id));
@@ -955,7 +964,7 @@ async function watchPending(db, env) {
     }
   }
   const now = Date.now(), pending = [];
-  for (const post of feed.posts) {
+  for (const post of archive.posts) {
     if (post.watch_instagram !== true || hidden.has(post.id)) continue;
     const url = watchOriginal(post.url, "instagram");
     const stamp = Date.parse(post.published_at);
