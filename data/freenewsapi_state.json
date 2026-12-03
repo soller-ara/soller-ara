@@ -1,13 +1,19 @@
 {
   "version": 1,
   "month": "2026-12",
-  "requests_this_month": 186,
-  "credits": 0.9946850375000071,
-  "refilled_at": "2026-12-03T13:46:07.099358+00:00",
+  "requests_this_month": 190,
+  "credits": 0.7551444608333409,
+  "refilled_at": "2026-12-03T15:01:19.650666+00:00",
   "queries": {
     "Sóller": {
-      "checked_at": "2026-12-03T13:46:07.099358+00:00",
+      "checked_at": "2026-12-03T15:01:19.650666+00:00",
       "results": [
+        {
+          "title": "El Parlament pide excluir a Balears de la retirada obligatoria del 12% de la producción de aceite de oliva",
+          "url": "https://www.diariodemallorca.es/part-forana/2026/12/03/parlament-pide-excluir-balears-retirada-137149850.html",
+          "published_at": "2026-12-03T14:50:14Z",
+          "lang": "es"
+        },
         {
           "title": "Todos los mercados y mercadillos de Navidad de los pueblos de Mallorca en 2026: fechas, horarios y dónde se celebran",
           "url": "https://www.diariodemallorca.es/part-forana/2026/12/03/mercados-mercadillos-navidad-pueblos-mallorca-dvl-137140653.html",
@@ -32,15 +38,15 @@
       ]
     },
     "Biniaraix": {
-      "checked_at": "2026-12-03T12:31:11.753349+00:00",
+      "checked_at": "2026-12-03T15:01:19.650666+00:00",
       "results": []
     },
     "Deià": {
-      "checked_at": "2026-12-03T12:31:11.753349+00:00",
+      "checked_at": "2026-12-03T15:01:19.650666+00:00",
       "results": []
     },
     "Deia": {
-      "checked_at": "2026-12-03T12:31:11.753349+00:00",
+      "checked_at": "2026-12-03T15:01:19.650666+00:00",
       "results": []
     }
   }
