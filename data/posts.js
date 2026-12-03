@@ -683,7 +683,7 @@ window.SOLLER_ARA_DATA = {
     }
   ],
   "social_integration_status": [],
-  "post_count": 428,
+  "post_count": 429,
   "related_pair_count": 0,
   "errors": [
     {
@@ -700,6 +700,25 @@ window.SOLLER_ARA_DATA = {
     }
   ],
   "posts": [
+    {
+      "id": "soller-ara-56c267f104881194",
+      "category": "sports",
+      "source_id": "manual-26f2e85f9f98",
+      "source": "Club Basquest Juventut Mariana",
+      "source_type": "own",
+      "language": "ca",
+      "locality": "Sóller",
+      "published_at": "2026-12-03T07:23:55.957833+00:00",
+      "show_in_now": true,
+      "content_type": "social_link",
+      "title": "",
+      "summary": "",
+      "url": "https://soller-ara.github.io/soller-ara/noticies/soller-ara-56c267f104881194.html",
+      "content_policy": "manual_link_reference",
+      "rights_status": "no_reuse_reference_only",
+      "image_allowed": false,
+      "original_url": "https://www.instagram.com/p/DgegV4OlXZM/"
+    },
     {
       "id": "soller-ara-52004f8c95ee69ad",
       "category": "sports",
@@ -9642,5 +9661,5 @@ window.SOLLER_ARA_DATA = {
     }
   ],
   "sources_checked_at": "2026-12-03T07:07:11.945923+00:00",
-  "fetched_at": "2026-12-03T07:22:56.940227+00:00"
+  "fetched_at": "2026-12-03T07:23:55.967128+00:00"
 };

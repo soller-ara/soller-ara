@@ -2,6 +2,16 @@
   "version": 1,
   "entries": [
     {
+      "id": "86860cd3f9de1e03",
+      "timestamp": "2026-12-03T07:23:56.019378+00:00",
+      "action": "publish",
+      "area": "publications",
+      "target_id": "soller-ara-56c267f104881194",
+      "title": "soller-ara-56c267f104881194",
+      "detail": "Publicación propia creada desde Administración",
+      "status": "success"
+    },
+    {
       "id": "57cad2acdc24067c",
       "timestamp": "2026-12-03T07:22:56.993340+00:00",
       "action": "publish",
@@ -2488,16 +2498,6 @@
       "area": "publications",
       "target_id": "soller-ara-eedac3561ab09732",
       "title": "Oferta de feina - Sóller",
-      "detail": "Publicación propia creada desde Administración",
-      "status": "success"
-    },
-    {
-      "id": "0284f27a5a734d6b",
-      "timestamp": "2026-09-24T10:58:16.331233+00:00",
-      "action": "publish",
-      "area": "publications",
-      "target_id": "soller-ara-372b93382573b5a8",
-      "title": "Oferta de feina a l’administració pública.",
       "detail": "Publicación propia creada desde Administración",
       "status": "success"
     }
