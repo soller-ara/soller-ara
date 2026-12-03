@@ -71,17 +71,19 @@ class SocialDistributionTests(unittest.TestCase):
         self.assertEqual(selected[0]["platforms"], ["instagram"])
         self.assertTrue(self.publish.already_published(log, "a1", "facebook"))
 
-    def test_watched_account_shares_limits_and_uses_own_card(self):
+    def test_watched_account_uses_only_facebook_including_stale_queue(self):
         post = self.post("watch-ig-test", "watched-instagram-local", age=8, watch_instagram=True,
                          watch_active=True)
         post["url"] = "https://www.instagram.com/reel/ABC/"
         queue = self.prepare_posts([post])
-        self.assertEqual(queue[0]["platforms"], ["facebook", "instagram"])
-        self.assertEqual(queue[0]["image_url"], "https://example.test/card.jpg")
+        self.assertEqual(queue[0]["platforms"], ["facebook"])
+        self.assertEqual(queue[0]["image_url"], "")
+        stale = [{**queue[0], "platforms": ["facebook", "instagram"]}]
+        self.assertEqual(self.publish.eligible_entries(self.config, stale, {})[0]["platforms"], ["facebook"])
         log = {"entries": [{"post_id": post["id"], "platform": "facebook", "status": "review_required"}]}
-        self.assertEqual(self.publish.eligible_entries(self.config, queue, log)[0]["platforms"], ["instagram"])
+        self.assertEqual(self.publish.eligible_entries(self.config, stale, log), [])
         self.write(self.prepare.LOG_FILE, log)
-        self.assertEqual(self.prepare_posts([post])[0]["platforms"], ["instagram"])
+        self.assertEqual(self.prepare_posts([post]), [])
         self.assertEqual(self.prepare_posts([{**post, "watch_active": False}]), [])
         self.assertEqual(self.publish.eligible_entries(self.config, queue, log), [])
 

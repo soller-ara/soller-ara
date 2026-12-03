@@ -34,7 +34,7 @@ export default {
 
     try {
       if (url.pathname === "/health") {
-        return json({ ok: true, service: "soller-ara-admin", version: "0.82", watchdog_stale_after_minutes: 60, capabilities: ["social_settings", "web_analytics", "manual_social_links", "manual_collection", "collection_watchdog", "social_watch", "social_watch_publication", "social_watch_push", "mobility_editor", "mobility_batch", "mobility_refresh", "mobility_force"] }, 200, cors);
+        return json({ ok: true, service: "soller-ara-admin", version: "0.83", watchdog_stale_after_minutes: 60, capabilities: ["social_settings", "web_analytics", "manual_social_links", "manual_collection", "collection_watchdog", "social_watch", "social_watch_publication", "social_watch_push", "social_watch_pending", "mobility_editor", "mobility_batch", "mobility_refresh", "mobility_force"] }, 200, cors);
       }
 
       if (url.pathname === "/api/login" && request.method === "POST") {
@@ -820,6 +820,8 @@ function watchSchema(db) {
       account TEXT NOT NULL REFERENCES watch_accounts(id) ON DELETE CASCADE, k TEXT PRIMARY KEY,
       stamp INTEGER NOT NULL, day TEXT NOT NULL, url TEXT NOT NULL, brief TEXT NOT NULL)`),
     db.prepare('CREATE INDEX IF NOT EXISTS watch_dates ON watch_posts(day,stamp,k)'),
+    db.prepare(`CREATE TABLE IF NOT EXISTS watch_shared (
+      post_id TEXT NOT NULL, platform TEXT NOT NULL, PRIMARY KEY (post_id, platform))`),
   ]).catch(error => { watchInit.delete(db); throw error; }));
   return watchInit.get(db);
 }
@@ -922,11 +924,53 @@ function watchBrief(text, kind) {
 function watchValidDay(day) {
   return typeof day==="string"&&/^\d{4}-\d{2}-\d{2}$/.test(day)&&Number.isFinite(Date.parse(day+"T12:00:00Z"))&&new Date(day+"T12:00:00Z").toISOString().slice(0,10)===day;
 }
+async function watchPending(db, env) {
+  const { owner, repo, branch } = repoParts(env);
+  const [feed, moderation, log, marks] = await Promise.all([
+    rawJson(owner, repo, branch, "data/posts.json", null),
+    rawJson(owner, repo, branch, "data/moderation.json", null),
+    rawJson(owner, repo, branch, "data/social_publish_log.json", null),
+    db.prepare("SELECT post_id, platform FROM watch_shared").all(),
+  ]);
+  if (!Array.isArray(feed?.posts) || !Array.isArray(log?.entries) || !Array.isArray(moderation?.hidden_post_ids)) {
+    throw watchFail("pending");
+  }
+  const completed = new Set(marks.results.map(mark => mark.platform + ":" + mark.post_id));
+  const hidden = new Set(moderation.hidden_post_ids);
+  const facebookIds = new Set(), facebookOriginals = new Set(), needsReview = new Set();
+  for (const entry of log.entries) {
+    if (entry.platform !== "facebook") continue;
+    if (entry.status === "success") {
+      facebookIds.add(entry.post_id);
+      const original = watchOriginal(entry.post_url, "instagram");
+      if (original) facebookOriginals.add(original.split("/")[4]);
+    } else if (entry.status === "review_required") {
+      needsReview.add(entry.post_id);
+    }
+  }
+  const now = Date.now(), pending = [];
+  for (const post of feed.posts) {
+    if (post.watch_instagram !== true || hidden.has(post.id)) continue;
+    const url = watchOriginal(post.url, "instagram");
+    const stamp = Date.parse(post.published_at);
+    if (!url || !Number.isFinite(stamp)) continue;
+    const facebook = completed.has("facebook:" + post.id) || facebookIds.has(post.id) || facebookOriginals.has(url.split("/")[4])
+      ? "done" : needsReview.has(post.id) || now - stamp > WATCH_DAY ? "manual" : "automatic";
+    const instagram = completed.has("instagram:" + post.id) ? "done" : "manual";
+    if (facebook !== "done" || instagram !== "done") {
+      pending.push({id:post.id, label:post.source, summary:post.summary, url, stamp, facebook, instagram});
+    }
+  }
+  return pending.sort((a,b) => b.stamp - a.stamp);
+}
 async function watchApi(req,env,cors) {
   const db=env.SOCIAL_WATCH_DB;
   if(!db)return json({code:"watch_storage_setup",error:"El archivo de cuentas compartido aún no está conectado."},503,cors);
   try {
     await watchSchema(db);
+    if (req.method === "GET" && new URL(req.url).searchParams.get("pending") === "1") {
+      return json({ pending: await watchPending(db, env) }, 200, cors);
+    }
     if(req.method==="GET") {
       const u=new URL(req.url),from=u.searchParams.get("from")||"",to=u.searchParams.get("to")||"";
       if(!watchValidDay(from)||!watchValidDay(to)||from>to||Date.parse(to)-Date.parse(from)>6*WATCH_DAY)throw watchFail("dates");
@@ -943,6 +987,19 @@ async function watchApi(req,env,cors) {
     }
     if(req.method!=="POST")return json({error:"Método no permitido."},405,cors);
     let b; try{b=await req.json();}catch{throw watchFail("profile");}if(!b||typeof b!=="object"||Array.isArray(b))throw watchFail("profile");
+    if (b.action === "mark_shared") {
+      if (typeof b.id !== "string" || !/^watch-ig-[a-f0-9]{20}$/.test(b.id) ||
+          !["facebook", "instagram"].includes(b.platform)) throw watchFail("action");
+      const pending = (await watchPending(db, env)).find(post => post.id === b.id);
+      if (pending?.[b.platform] === "automatic") {
+        return json({error:"El enlace todavía puede enviarse automáticamente a Facebook."},409,cors);
+      }
+      if (pending?.[b.platform] === "manual") {
+        await db.prepare("INSERT OR IGNORE INTO watch_shared (post_id, platform) VALUES (?, ?)")
+          .bind(b.id, b.platform).run();
+      }
+      return json({ok:true},200,cors);
+    }
     if(b.action==="add"){
       const p=watchProfile(b);
       const r=await db.prepare(`INSERT OR IGNORE INTO watch_accounts (id,profile_key,network,handle,page_id,label,profile,added)
@@ -962,7 +1019,7 @@ async function watchApi(req,env,cors) {
     return json({ok:true,state},200,cors);
   }catch(e){
     const messages={profile:"Pega la dirección del perfil de Instagram o de la página de Facebook, no la de una publicación o grupo.",page_id:"El ID de página debe ser numérico y corresponder a ese perfil.",dates:"Elige un día o una semana válidos.",action:"Acción no válida."};
-    return json({error:messages[e.watchCode]||"No se ha podido consultar el archivo de seguimiento."},messages[e.watchCode]?400:503,cors);
+    return json({error:messages[e.watchCode]||(e.watchCode==="pending"?"No se han podido comprobar los pendientes de publicación.":"No se ha podido consultar el archivo de seguimiento.")},messages[e.watchCode]?400:503,cors);
   }
 }
 async function watchGraph(env,path,params) {

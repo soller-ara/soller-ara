@@ -23,9 +23,13 @@ class Clock extends Date{static now(){return now;}}
 const calls=[],env={SOCIAL_WATCH_DB:db,SESSION_SECRET:'isolated-test-session',WATCH_META_READ_TOKEN:'offline-only',WATCH_INSTAGRAM_ID:'123'};
 let reply;
 let sentSnapshot;
+let watchedFeed;
+let socialLog = {entries:[]};
 const diagnosticLogs=[];
 const context=vm.createContext({URL,URLSearchParams,Date:Clock,Intl,Request,Response,Headers,AbortSignal,TextEncoder,TextDecoder,crypto:webcrypto,btoa,atob,env,console:{...console,warn:value=>diagnosticLogs.push(String(value))},fetch:async(url,opts)=>{
-  if(url.includes('/data/posts.json?')) return Response.json({sources_checked_at:'2026-11-25T14:00:00Z'});
+  if(url.includes('/data/posts.json?')) return Response.json(watchedFeed || {sources_checked_at:'2026-11-25T14:00:00Z'});
+  if(url.includes('/data/moderation.json?')) return Response.json({hidden_post_ids:[]});
+  if(url.includes('/data/social_publish_log.json?')) return Response.json(socialLog);
   if(url.startsWith('https://raw.githubusercontent.com/')) return Response.json({seen:['P1']});
   if(url.includes('/actions/workflows/update-sources.yml/runs?')) return Response.json({workflow_runs:[]});
   if(url.endsWith('/actions/workflows/update-sources.yml/dispatches')){
@@ -155,6 +159,25 @@ await run('worker.scheduled({scheduledTime:Date.parse("2026-11-25T16:30:00Z")},e
 assert.equal(sentSnapshot,dispatchWas);
 const unpublished=await request(undefined,{url:'https://worker.test/api/social-watch/collect',noAuth:true});
 assert.equal(unpublished[0],401,'The archive no longer exposes a workflow export endpoint');
+const inboxUrl='https://worker.test/api/social-watch?pending=1';
+const inboxId='watch-ig-aaaaaaaaaaaaaaaaaaaa', autoId='watch-ig-bbbbbbbbbbbbbbbbbbbb';
+const inboxPost={id:inboxId,source:'Museu',summary:'Ceràmica',url:'https://www.instagram.com/p/P3/',
+  watch_instagram:true,published_at:'2026-11-25T10:00:00Z'};
+watchedFeed={posts:[inboxPost,{...inboxPost,id:autoId,url:'https://www.instagram.com/p/P4/'}]};
+socialLog={entries:[
+  {post_id:inboxId,platform:'facebook',status:'review_required'},
+  {post_id:inboxId,platform:'instagram',status:'success'}
+]};
+assert.equal((await request(undefined,{url:inboxUrl,noAuth:true}))[0],401);
+const pending=async()=> (await request(undefined,{url:inboxUrl}))[1].pending;
+assert.deepEqual((await pending()).map(({facebook,instagram})=>[facebook,instagram]),
+  [['manual','manual'],['automatic','manual']],'An Instagram card is separate from a repost');
+assert.equal((await request({action:'mark_shared',id:autoId,platform:'facebook'}))[0],409);
+assert.equal((await request({action:'mark_shared',id:inboxId,platform:'instagram'}))[0],200);
+assert.deepEqual((await pending()).map(({facebook,instagram})=>[facebook,instagram]),
+  [['manual','done'],['automatic','manual']]);
+assert.equal((await request({action:'mark_shared',id:inboxId,platform:'facebook'}))[0],200);
+assert.deepEqual((await pending()).map(post=>post.id),[autoId]);
 await request({action:'remove',id});data=(await request())[1];assert.equal(data.accounts.length,1);assert.equal(data.posts.length,1);
 delete env.SOCIAL_WATCH_DB;assert.equal((await request())[1].code,'watch_storage_setup');
 assert.equal((await run('watchTick(env)')).action,'watch_not_configured');

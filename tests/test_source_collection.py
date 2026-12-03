@@ -24,7 +24,8 @@ class SourceCollectionTests(unittest.TestCase):
             with patch.multiple(collector, SOURCES_FILE=folder / "sources.json",
                                 OUTPUT_FILE=folder / "posts.json", JS_OUTPUT_FILE=folder / "posts.js",
                                 MANUAL_POSTS_FILE=folder / "manual.json", MODERATION_FILE=folder / "moderation.json",
-                                FREENEWSAPI_STATE_FILE=folder / "api-state.json"), \
+                                FREENEWSAPI_STATE_FILE=folder / "api-state.json",
+                                WATCH_ARCHIVE_FILE=folder / "watched_instagram.json"), \
                  patch.object(collector, "fetch_source", return_value=[]) as fetch, \
                  patch.object(collector, "fetch_optional_meta_social_sources", return_value=([], [], [])):
                 self.assertEqual(collector.main(), 0)
@@ -55,7 +56,8 @@ class SourceCollectionTests(unittest.TestCase):
             with patch.multiple(collector, SOURCES_FILE=folder / "sources.json",
                                 OUTPUT_FILE=folder / "posts.json", JS_OUTPUT_FILE=folder / "posts.js",
                                 MANUAL_POSTS_FILE=folder / "manual.json", MODERATION_FILE=folder / "moderation.json",
-                                FREENEWSAPI_STATE_FILE=folder / "api-state.json"), \
+                                FREENEWSAPI_STATE_FILE=folder / "api-state.json",
+                                WATCH_ARCHIVE_FILE=folder / "watched_instagram.json"), \
                  patch.dict("os.environ", {"FREENEWSAPI_KEY": "unit-test-key"}), \
                  patch.object(collector.FreeNewsAPIClient, "_request", return_value=items) as request, \
                  patch.object(collector, "fetch_optional_meta_social_sources", return_value=([], [], [])):
@@ -104,7 +106,8 @@ class SourceCollectionTests(unittest.TestCase):
             with patch.multiple(collector, MANUAL_POSTS_FILE=manual,
                                 SOURCES_FILE=sources, OUTPUT_FILE=output,
                                 JS_OUTPUT_FILE=folder / "posts.js",
-                                MODERATION_FILE=folder / "moderation.json"), \
+                                MODERATION_FILE=folder / "moderation.json",
+                                WATCH_ARCHIVE_FILE=folder / "watched_instagram.json"), \
                  patch.object(collector, "fetch_optional_meta_social_sources",
                               return_value=([], [], [])):
                 self.assertEqual(collector.main(), 0)
@@ -449,7 +452,7 @@ class SourceLifecycleTests(unittest.TestCase):
         self.temp = tempfile.TemporaryDirectory()
         self.addCleanup(self.temp.cleanup)
         self.root = Path(self.temp.name)
-        for name in ["SOURCES_FILE", "OUTPUT_FILE", "JS_OUTPUT_FILE", "MANUAL_POSTS_FILE", "MODERATION_FILE"]:
+        for name in ["SOURCES_FILE", "OUTPUT_FILE", "JS_OUTPUT_FILE", "MANUAL_POSTS_FILE", "MODERATION_FILE", "WATCH_ARCHIVE_FILE"]:
             self.enterContext(patch.object(collector, name, self.root / name))
         self.enterContext(patch.object(collector, "fetch_optional_meta_social_sources", return_value=([], [], [])))
         self.paused = {"id": "paused", "name": "Font pausada", "type": "rss", "enabled": False, "max_age_days": 60}

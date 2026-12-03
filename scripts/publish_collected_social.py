@@ -400,7 +400,7 @@ def eligible_entries(config: dict, entries: list[dict], log: dict) -> list[dict]
             continue
         if not (now - timedelta(hours=24) if watched else threshold) <= published_at <= now:
             continue
-        rules = {"facebook": True, "instagram": True} if watched else config.get("sources", {}).get(source_id) or {}
+        rules = {"facebook": True} if watched else config.get("sources", {}).get(source_id) or {}
         platforms = [p for p in ("facebook", "instagram") if p in entry.get("platforms", [])
                      and config.get("platforms", {}).get(p) and rules.get(p)
                      and not (watched and p == "facebook" and facebook_preview_needs_review(log, post_id))
