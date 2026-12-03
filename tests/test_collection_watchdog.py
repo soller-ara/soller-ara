@@ -33,12 +33,19 @@ class CollectionWatchdogTests(unittest.TestCase):
         payload['sources_checked_at'] = '2026-10-19T11:59:00Z'
         self.assertFalse(watchdog.should_collect(payload, self.now))
 
-    def test_workflow_gates_only_watchdog_requests_under_the_same_existing_lock(self):
+    def test_hourly_fallback_skips_a_recent_worker_cycle(self):
+        self.assertTrue(watchdog.should_run_scheduled_fallback({}, self.now))
+        self.assertFalse(watchdog.should_run_scheduled_fallback({'watch_scheduled_at': '2026-10-19T11:50:00Z'}, self.now))
+        self.assertTrue(watchdog.should_run_scheduled_fallback({'watch_scheduled_at': '2026-10-19T11:20:00Z'}, self.now))
+        self.assertTrue(watchdog.should_run_scheduled_fallback({'watch_scheduled_at': '2026-10-19T12:06:00Z'}, self.now))
+
+    def test_rechecks_watchdog_and_schedule_under_same_existing_lock(self):
         workflow = (ROOT / '.github/workflows/update-sources.yml').read_text()
         self.assertIn('cron: "7 * * * *"', workflow)
         self.assertIn('group: "soller-ara-social-publish"', workflow)
         self.assertIn('default: false', workflow)
-        self.assertIn('if: ${{ inputs.watchdog == true }}', workflow)
+        self.assertIn("inputs.watchdog == true || (github.event_name == 'schedule'", workflow)
+        self.assertIn("WATCH_SNAPSHOT_INPUT: ${{ inputs.watch_snapshot }}", workflow)
         self.assertIn('needs: watchdog-guard', workflow)
         self.assertIn("needs['watchdog-guard'].result == 'skipped'", workflow)
         self.assertIn("needs['watchdog-guard'].outputs.collect == 'true'", workflow)

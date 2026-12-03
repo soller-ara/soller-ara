@@ -8,6 +8,15 @@ on:
         type: boolean
         required: false
         default: false
+      watch_snapshot:
+        description: Archivo de Instagram enviado por el Worker de Administración
+        type: string
+        required: false
+      watch_scheduled:
+        description: Revisión horaria iniciada por el Worker
+        type: boolean
+        required: false
+        default: false
   schedule:
     - cron: "7 * * * *"
   push:
@@ -40,17 +49,8 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  watch-access:
-    if: ${{ github.event_name == 'push' }}
-    runs-on: ubuntu-latest
-    timeout-minutes: 3
-    steps:
-      - uses: actions/checkout@v6
-      - name: Diagnóstico de solo lectura de Cuentas que sigo
-        run: python3 scripts/collect_watched_instagram.py --probe
-
   watchdog-guard:
-    if: ${{ inputs.watchdog == true }}
+    if: ${{ inputs.watchdog == true || (github.event_name == 'schedule' && vars.WATCH_INSTAGRAM_AUTOMATION != 'false') }}
     runs-on: ubuntu-latest
     timeout-minutes: 3
     outputs:
@@ -62,11 +62,13 @@ jobs:
           ref: main
       - name: Volver a comprobar la última revisión real
         id: freshness
+        env:
+          WATCH_SCHEDULE_FALLBACK: ${{ github.event_name == 'schedule' }}
         run: python3 scripts/check_collection_watchdog.py
 
   update:
     needs: watchdog-guard
-    if: ${{ !cancelled() && (needs['watchdog-guard'].result == 'skipped' || (needs['watchdog-guard'].result == 'success' && needs['watchdog-guard'].outputs.collect == 'true')) }}
+    if: ${{ !cancelled() && (inputs.watch_scheduled != true || vars.WATCH_INSTAGRAM_AUTOMATION != 'false') && (needs['watchdog-guard'].result == 'skipped' || (needs['watchdog-guard'].result == 'success' && needs['watchdog-guard'].outputs.collect == 'true')) }}
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
@@ -91,11 +93,13 @@ jobs:
         if: ${{ vars.WATCH_INSTAGRAM_AUTOMATION != 'false' }}
         env:
           WATCH_SNAPSHOT: ${{ runner.temp }}/watched-instagram.json
+          WATCH_SNAPSHOT_INPUT: ${{ inputs.watch_snapshot }}
         run: python scripts/collect_watched_instagram.py
 
       - name: Actualitzar fonts
         env:
           WATCH_SNAPSHOT: ${{ runner.temp }}/watched-instagram.json
+          WATCH_SCHEDULED: ${{ inputs.watch_scheduled }}
           FREENEWSAPI_KEY: ${{ secrets.FREENEWSAPI_KEY }}
           META_ACCESS_TOKEN: ${{ secrets.META_ACCESS_TOKEN }}
           META_IG_USER_ID: ${{ secrets.META_IG_USER_ID }}

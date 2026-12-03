@@ -10,7 +10,17 @@ let watchdogInFlight = null;
 
 export default {
   async scheduled(controller, env) {
-    if (controller?.cron === WATCH_CRON) return watchTick(env);
+    if (controller?.cron === WATCH_CRON) {
+      const result = await watchTick(env);
+      if (new Date(controller.scheduledTime ?? Date.now()).getUTCMinutes() === 52) {
+        const inputs = await watchPublicationInputs(env, true);
+        if (inputs.watch_snapshot) {
+          await githubDispatch(env, "update-sources.yml", inputs, AbortSignal.timeout(12000));
+          console.log("SOCIAL_WATCH_PUBLICATION: revisión horaria enviada a GitHub.");
+        }
+      }
+      return result;
+    }
     // The workflow checks freshness again under its existing global lock.
     // That second check also protects against separate Worker instances racing.
     if (watchdogInFlight) return watchdogInFlight;
@@ -35,14 +45,12 @@ export default {
 
     try {
       if (url.pathname === "/health") {
-        return json({ ok: true, service: "soller-ara-admin", version: "0.80", watchdog_stale_after_minutes: 60, capabilities: ["social_settings", "web_analytics", "manual_social_links", "manual_collection", "collection_watchdog", "social_watch", "social_watch_publication", "mobility_editor", "mobility_batch", "mobility_refresh", "mobility_force"] }, 200, cors);
+        return json({ ok: true, service: "soller-ara-admin", version: "0.81", watchdog_stale_after_minutes: 60, capabilities: ["social_settings", "web_analytics", "manual_social_links", "manual_collection", "collection_watchdog", "social_watch", "social_watch_publication", "social_watch_push", "mobility_editor", "mobility_batch", "mobility_refresh", "mobility_force"] }, 200, cors);
       }
 
       if (url.pathname === "/api/login" && request.method === "POST") {
         return await login(request, env, cors);
       }
-
-      if (url.pathname === "/api/social-watch/collect") return await watchCollectForPublication(request, env, cors);
 
       const session = await requireSession(request, env);
       if (!session) return json({ error: "Sesión no válida o caducada." }, 401, cors);
@@ -178,14 +186,11 @@ function base64urlText(value) {
   return base64urlBytes(new TextEncoder().encode(value));
 }
 
-function decodeBase64urlBytes(value) {
+function decodeBase64urlText(value) {
   const padded = value.replaceAll("-", "+").replaceAll("_", "/") + "===".slice((value.length + 3) % 4);
   const binary = atob(padded);
-  return Uint8Array.from(binary, (char) => char.charCodeAt(0));
-}
-
-function decodeBase64urlText(value) {
-  return new TextDecoder().decode(decodeBase64urlBytes(value));
+  const bytes = Uint8Array.from(binary, (char) => char.charCodeAt(0));
+  return new TextDecoder().decode(bytes);
 }
 
 async function hmac(secret, value) {
@@ -495,8 +500,8 @@ async function githubDispatch(env, workflow, inputs, signal) {
   );
 
   if (response.status !== 204) {
-    const text = await response.text();
-    console.error("GitHub dispatch error", response.status, text);
+    if (inputs.watch_snapshot) console.error("SOCIAL_WATCH_PUBLICATION: GitHub HTTP", response.status);
+    else console.error("GitHub dispatch error", response.status, await response.text());
     throw new Error("GitHub no ha aceptado el workflow");
   }
 }
@@ -525,7 +530,7 @@ async function collectNow(request, env, cors) {
   const run = current ? { id: current.id, status: current.status, conclusion: current.conclusion, url: current.html_url } : null;
   if (request.method === "GET") return json({ ok: true, run }, 200, cors);
   if (active) return json({ ok: true, already_running: true, run }, 202, cors);
-  await githubDispatch(env, "update-sources.yml", {});
+  await githubDispatch(env, "update-sources.yml", await watchPublicationInputs(env));
   return json({ ok: true, already_running: false, previous_run_id: current?.id || null }, 202, cors);
 }
 
@@ -1053,72 +1058,42 @@ async function watchTick(env) {
   return {action:"social_watch",accounts:results.length};
 }
 
-const WATCH_GITHUB_ISSUER = "https://token.actions.githubusercontent.com";
-const WATCH_GITHUB_AUDIENCE = "soller-ara:seguiment-instagram";
-let watchSigningKeys;
-
-async function watchWorkflowAuthorized(request, env) {
-  const match = (request.headers.get("Authorization") || "").match(/^Bearer ([\w-]+)\.([\w-]+)\.([\w-]+)$/);
-  if (!match || match[0].length > 12000) return false;
-  try {
-    const [, head, body, signature] = match;
-    const header = JSON.parse(decodeBase64urlText(head));
-    const claims = JSON.parse(decodeBase64urlText(body));
-    const { owner, repo, branch } = repoParts(env);
-    const repository = owner + "/" + repo;
-    const ref = "refs/heads/" + branch;
-    const now = Math.floor(Date.now() / 1000);
-    if (header.alg !== "RS256" || typeof header.kid !== "string" ||
-        claims.iss !== WATCH_GITHUB_ISSUER || claims.aud !== WATCH_GITHUB_AUDIENCE ||
-        claims.repository !== repository || claims.repository_id !== "1370101921" || claims.ref !== ref ||
-        claims.workflow_ref !== repository + "/.github/workflows/update-sources.yml@" + ref ||
-        !["schedule", "workflow_dispatch", "push"].includes(claims.event_name) ||
-        !Number.isInteger(claims.exp) || claims.exp <= now ||
-        !Number.isInteger(claims.nbf) || claims.nbf > now + 30) return false;
-
-    if (!watchSigningKeys || watchSigningKeys.expires < now || !watchSigningKeys.keys.some(key => key.kid === header.kid)) {
-      const response = await fetch(WATCH_GITHUB_ISSUER + "/.well-known/jwks", {
-        redirect: "manual", signal: AbortSignal.timeout(6000),
-      });
-      if (!response.ok) return false;
-      const { keys } = await response.json();
-      if (!Array.isArray(keys)) return false;
-      watchSigningKeys = { keys, expires: now + 3600 };
-    }
-    const jwk = watchSigningKeys.keys.find(key => key.kid === header.kid && key.kty === "RSA");
-    if (!jwk) return false;
-    const algorithm = { name: "RSASSA-PKCS1-v1_5", hash: "SHA-256" };
-    const key = await crypto.subtle.importKey("jwk", jwk, algorithm, false, ["verify"]);
-    return await crypto.subtle.verify(algorithm, key, decodeBase64urlBytes(signature),
-      new TextEncoder().encode(head + "." + body));
-  } catch {
-    return false;
-  }
-}
-
-async function watchCollectForPublication(request, env, cors) {
-  const headers = {...cors, "Cache-Control":"no-store"};
-  if (!await watchWorkflowAuthorized(request, env)) return json({error:"Workflow no autorizado."},403,headers);
+// Web publication receives a bounded snapshot as an input of the existing authenticated dispatch.
+async function watchPublicationInputs(env, scheduled=false) {
   const db = env.SOCIAL_WATCH_DB;
-  if (!db) return json({error:"Archivo no disponible."},503,headers);
-  await watchSchema(db);
-  const now = Date.now();
-  if (request.method === "POST") {
-    const id = new URL(request.url).searchParams.get("account") || "";
-    if (!/^[\da-f-]{36}$/i.test(id)) return json({error:"Cuenta no válida."},400,headers);
-    const account = await db.prepare("SELECT * FROM watch_accounts WHERE id=? AND network='instagram' AND handle<>'soller.ara' AND due<=?")
-      .bind(id,now).first();
-    const state = account ? await watchReadAccount(db,env,account) : "not_due";
-    return json({state},200,headers);
+  if (!db || !env.GITHUB_TOKEN) return {};
+  try {
+    await watchSchema(db);
+    const now = Date.now();
+    const { owner, repo, branch } = repoParts(env);
+    const [archive, [accounts, posts]] = await Promise.all([
+      rawJson(owner, repo, branch, "data/watched_instagram.json", {}).catch(()=>({})),
+      db.batch([
+      db.prepare("SELECT handle FROM watch_accounts WHERE network='instagram' AND handle<>'soller.ara' ORDER BY handle"),
+      db.prepare(`SELECT p.stamp,p.url,p.brief,a.label,a.handle FROM watch_posts p
+        JOIN watch_accounts a ON a.id=p.account
+        WHERE a.network='instagram' AND a.handle<>'soller.ara' AND p.stamp>=? AND p.stamp<=? AND p.stamp>=a.added
+        ORDER BY p.stamp,p.k`).bind(now-36*3600000,now),
+      ]),
+    ]);
+    const handles = accounts.results.map(row=>row.handle);
+    if (!handles.length && scheduled) return {};
+    const snapshot = {handles,posts:[]};
+    const seen = new Set(Array.isArray(archive?.seen) ? archive.seen : []);
+    const encoder = new TextEncoder();
+    let size = encoder.encode(JSON.stringify(snapshot)).length;
+    // Leave room for escaped strings and the other GitHub dispatch inputs.
+    for (const post of posts.results) {
+      if (seen.has(new URL(post.url).pathname.split("/")[2])) continue;
+      const cost = encoder.encode(JSON.stringify(post)).length + 1;
+      if (size + cost > 45000) break;
+      snapshot.posts.push(post);
+      size += cost;
+    }
+    return {watch_snapshot:JSON.stringify(snapshot), ...(scheduled ? {watch_scheduled:true} : {})};
+  } catch {
+    // A watch archive failure must not stop a manually requested review of the normal sources.
+    console.warn("SOCIAL_WATCH_PUBLICATION: archivo no disponible.");
+    return {};
   }
-  if (request.method !== "GET") return json({error:"Método no permitido."},405,headers);
-  const [accounts, posts] = await db.batch([
-    db.prepare("SELECT id,handle,due FROM watch_accounts WHERE network='instagram' AND handle<>'soller.ara' ORDER BY due,id"),
-    db.prepare(`SELECT p.stamp,p.url,p.brief,a.label,a.handle FROM watch_posts p
-      JOIN watch_accounts a ON a.id=p.account
-      WHERE a.network='instagram' AND a.handle<>'soller.ara' AND p.stamp>=? AND p.stamp<=?
-      ORDER BY p.stamp,p.k`).bind(now-36*3600000,now),
-  ]);
-  return json({due:accounts.results.filter(row=>row.due<=now).map(row=>row.id),
-    handles:accounts.results.map(row=>row.handle),posts:posts.results},200,headers);
 }

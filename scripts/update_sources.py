@@ -1715,15 +1715,20 @@ def main() -> int:
     source_status.extend(status for status in meta_source_status if status.get("ok"))
 
     snapshot_path = os.environ.get("WATCH_SNAPSHOT")
+    watch_scheduled_at = None
     if snapshot_path or WATCH_ARCHIVE_FILE.exists():
         snapshot = Path(snapshot_path) if snapshot_path else None
-        previous_feed = json.loads(OUTPUT_FILE.read_text(encoding="utf-8")).get("posts", []) if OUTPUT_FILE.exists() else []
+        previous_payload = json.loads(OUTPUT_FILE.read_text(encoding="utf-8")) if OUTPUT_FILE.exists() else {}
+        previous_feed = previous_payload.get("posts", [])
+        watch_scheduled_at = previous_payload.get("watch_scheduled_at")
         social_log = json.loads(SOCIAL_LOG_FILE.read_text(encoding="utf-8")).get("entries", []) if SOCIAL_LOG_FILE.exists() else []
         def watch_description(label, summary):
             return f"Publicación de {label}", categorize(summary, "")
         try:
             watched = update_watch_archive(WATCH_ARCHIVE_FILE, snapshot, posts, previous_feed, social_log,
                                            datetime.now(timezone.utc), watch_description)
+            if snapshot and snapshot.is_file() and os.environ.get("WATCH_SCHEDULED") == "true":
+                watch_scheduled_at = datetime.now(timezone.utc).isoformat()
         except (OSError, ValueError, TypeError, KeyError) as error:
             print(f"::warning::No se ha podido incorporar el seguimiento de Instagram ({type(error).__name__}).")
             watched = [{**post, "watch_active": False} for post in previous_feed if post.get("watch_instagram") is True]
@@ -1755,6 +1760,8 @@ def main() -> int:
     }
 
     mark_feed_updated(payload, source_review=True)
+    if watch_scheduled_at:
+        payload["watch_scheduled_at"] = watch_scheduled_at
     for status in source_status:
         status["checked_at"] = payload["sources_checked_at"]
     OUTPUT_FILE.parent.mkdir(parents=True, exist_ok=True)
