@@ -1,26 +1,26 @@
 {
   "version": 1,
   "enabled": true,
-  "generated_at": "2026-12-03T09:36:52.021310+00:00",
+  "generated_at": "2026-12-03T10:51:28.627763+00:00",
   "entries": [
     {
-      "post_id": "bcd5b251cea6d65b10fa",
-      "title": "Nadal i Natura al MUCBO!",
+      "post_id": "0d0a6599a98fe3d69f5b",
+      "title": "Taller de l’hort a la cuina: Colflori",
       "summary": "",
       "source": "MUCBO · Jardí Botànic i Museu de Ciències Naturals",
       "source_id": "mucbo-noticies",
       "source_type": "institution",
       "category": "culture",
       "language": "ca",
-      "published_at": "2026-12-03T07:57:27+00:00",
-      "original_url": "https://mucbo.org/nadal-i-natura-al-mucbo-2/",
+      "published_at": "2026-12-03T07:39:33+00:00",
+      "original_url": "https://mucbo.org/taller-de-lhort-a-la-cuina-colflori/",
       "content_policy": "headline_date_link_only",
       "rights_status": "link_only_no_media_license",
       "platforms": [
         "facebook",
         "instagram"
       ],
-      "image_url": "https://soller-ara.github.io/soller-ara/assets/generated/social/bcd5b251cea6d65b10fa.jpg"
+      "image_url": "https://soller-ara.github.io/soller-ara/assets/generated/social/0d0a6599a98fe3d69f5b.jpg"
     }
   ]
 }
