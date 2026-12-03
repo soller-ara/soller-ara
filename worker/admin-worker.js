@@ -35,12 +35,14 @@ export default {
 
     try {
       if (url.pathname === "/health") {
-        return json({ ok: true, service: "soller-ara-admin", version: "0.79", watchdog_stale_after_minutes: 60, capabilities: ["social_settings", "web_analytics", "manual_social_links", "manual_collection", "collection_watchdog", "social_watch", "mobility_editor", "mobility_batch", "mobility_refresh", "mobility_force"] }, 200, cors);
+        return json({ ok: true, service: "soller-ara-admin", version: "0.80", watchdog_stale_after_minutes: 60, capabilities: ["social_settings", "web_analytics", "manual_social_links", "manual_collection", "collection_watchdog", "social_watch", "social_watch_publication", "mobility_editor", "mobility_batch", "mobility_refresh", "mobility_force"] }, 200, cors);
       }
 
       if (url.pathname === "/api/login" && request.method === "POST") {
         return await login(request, env, cors);
       }
+
+      if (url.pathname === "/api/social-watch/collect") return await watchCollectForPublication(request, env, cors);
 
       const session = await requireSession(request, env);
       if (!session) return json({ error: "Sesión no válida o caducada." }, 401, cors);
@@ -176,11 +178,14 @@ function base64urlText(value) {
   return base64urlBytes(new TextEncoder().encode(value));
 }
 
-function decodeBase64urlText(value) {
+function decodeBase64urlBytes(value) {
   const padded = value.replaceAll("-", "+").replaceAll("_", "/") + "===".slice((value.length + 3) % 4);
   const binary = atob(padded);
-  const bytes = Uint8Array.from(binary, (char) => char.charCodeAt(0));
-  return new TextDecoder().decode(bytes);
+  return Uint8Array.from(binary, (char) => char.charCodeAt(0));
+}
+
+function decodeBase64urlText(value) {
+  return new TextDecoder().decode(decodeBase64urlBytes(value));
 }
 
 async function hmac(secret, value) {
@@ -788,7 +793,7 @@ async function webAnalytics(url, env, cors) {
   }
 }
 
-// Private social watch. It owns only the watch_* tables and has no publication or GitHub path.
+// The watch archive remains private. The hourly workflow can read its recent Instagram entries.
 const WATCH_CRON = "7,22,37,52 * * * *";
 const WATCH_DAY = 86400000;
 const watchInit = new WeakMap();
@@ -1046,4 +1051,74 @@ async function watchTick(env) {
   const {results}=await db.prepare("SELECT * FROM watch_accounts WHERE due<=? ORDER BY due,id LIMIT 3").bind(Date.now()).all();
   for(const a of results)await watchReadAccount(db,env,a);
   return {action:"social_watch",accounts:results.length};
+}
+
+const WATCH_GITHUB_ISSUER = "https://token.actions.githubusercontent.com";
+const WATCH_GITHUB_AUDIENCE = "soller-ara:seguiment-instagram";
+let watchSigningKeys;
+
+async function watchWorkflowAuthorized(request, env) {
+  const match = (request.headers.get("Authorization") || "").match(/^Bearer ([\w-]+)\.([\w-]+)\.([\w-]+)$/);
+  if (!match || match[0].length > 12000) return false;
+  try {
+    const [, head, body, signature] = match;
+    const header = JSON.parse(decodeBase64urlText(head));
+    const claims = JSON.parse(decodeBase64urlText(body));
+    const { owner, repo, branch } = repoParts(env);
+    const repository = owner + "/" + repo;
+    const ref = "refs/heads/" + branch;
+    const now = Math.floor(Date.now() / 1000);
+    if (header.alg !== "RS256" || typeof header.kid !== "string" ||
+        claims.iss !== WATCH_GITHUB_ISSUER || claims.aud !== WATCH_GITHUB_AUDIENCE ||
+        claims.repository !== repository || claims.repository_id !== "1370101921" || claims.ref !== ref ||
+        claims.workflow_ref !== repository + "/.github/workflows/update-sources.yml@" + ref ||
+        !["schedule", "workflow_dispatch", "push"].includes(claims.event_name) ||
+        !Number.isInteger(claims.exp) || claims.exp <= now ||
+        !Number.isInteger(claims.nbf) || claims.nbf > now + 30) return false;
+
+    if (!watchSigningKeys || watchSigningKeys.expires < now || !watchSigningKeys.keys.some(key => key.kid === header.kid)) {
+      const response = await fetch(WATCH_GITHUB_ISSUER + "/.well-known/jwks", {
+        redirect: "manual", signal: AbortSignal.timeout(6000),
+      });
+      if (!response.ok) return false;
+      const { keys } = await response.json();
+      if (!Array.isArray(keys)) return false;
+      watchSigningKeys = { keys, expires: now + 3600 };
+    }
+    const jwk = watchSigningKeys.keys.find(key => key.kid === header.kid && key.kty === "RSA");
+    if (!jwk) return false;
+    const algorithm = { name: "RSASSA-PKCS1-v1_5", hash: "SHA-256" };
+    const key = await crypto.subtle.importKey("jwk", jwk, algorithm, false, ["verify"]);
+    return await crypto.subtle.verify(algorithm, key, decodeBase64urlBytes(signature),
+      new TextEncoder().encode(head + "." + body));
+  } catch {
+    return false;
+  }
+}
+
+async function watchCollectForPublication(request, env, cors) {
+  const headers = {...cors, "Cache-Control":"no-store"};
+  if (!await watchWorkflowAuthorized(request, env)) return json({error:"Workflow no autorizado."},403,headers);
+  const db = env.SOCIAL_WATCH_DB;
+  if (!db) return json({error:"Archivo no disponible."},503,headers);
+  await watchSchema(db);
+  const now = Date.now();
+  if (request.method === "POST") {
+    const id = new URL(request.url).searchParams.get("account") || "";
+    if (!/^[\da-f-]{36}$/i.test(id)) return json({error:"Cuenta no válida."},400,headers);
+    const account = await db.prepare("SELECT * FROM watch_accounts WHERE id=? AND network='instagram' AND handle<>'soller.ara' AND due<=?")
+      .bind(id,now).first();
+    const state = account ? await watchReadAccount(db,env,account) : "not_due";
+    return json({state},200,headers);
+  }
+  if (request.method !== "GET") return json({error:"Método no permitido."},405,headers);
+  const [accounts, posts] = await db.batch([
+    db.prepare("SELECT id,handle,due FROM watch_accounts WHERE network='instagram' AND handle<>'soller.ara' ORDER BY due,id"),
+    db.prepare(`SELECT p.stamp,p.url,p.brief,a.label,a.handle FROM watch_posts p
+      JOIN watch_accounts a ON a.id=p.account
+      WHERE a.network='instagram' AND a.handle<>'soller.ara' AND p.stamp>=? AND p.stamp<=?
+      ORDER BY p.stamp,p.k`).bind(now-36*3600000,now),
+  ]);
+  return json({due:accounts.results.filter(row=>row.due<=now).map(row=>row.id),
+    handles:accounts.results.map(row=>row.handle),posts:posts.results},200,headers);
 }

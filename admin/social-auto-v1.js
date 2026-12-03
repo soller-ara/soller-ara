@@ -55,6 +55,26 @@
     return `<div class="status-row"><span><strong>${esc(title)}</strong><small>${detail}</small></span><strong class="${kind}">${esc(status)}</strong></div>`;
   }
 
+  function watchedFacebookReviews(entries) {
+    const sent = new Set(entries.filter(item=>item.platform==="facebook"&&item.status==="success").map(item=>item.post_id));
+    const pending = new Map();
+    for (const item of entries) {
+      if (item.platform==="facebook"&&item.status==="review_required"&&!sent.has(item.post_id))
+        pending.set(item.post_id,item);
+    }
+    if (!pending.size) return "";
+    const items = [...pending.values()].reverse().slice(0,20).map(item=>{
+      let original = "";
+      try {
+        const url = new URL(item.post_url);
+        if (url.origin === "https://www.instagram.com")
+          original = ` <a href="${esc(url.href)}" target="_blank" rel="noopener noreferrer">Abrir original</a>`;
+      } catch (_) {}
+      return `<li><strong>${esc(item.title || item.source || "Publicación de Instagram")}</strong> · ${esc(item.error)}${original}</li>`;
+    });
+    return `<div class="social-preview"><h4>Enlaces de Instagram · revisar en Facebook</h4><ul>${items.join("")}</ul></div>`;
+  }
+
   function platformRow(config, entries, platform, logAvailable, cooldowns = {}) {
     const name = platform === "facebook" ? "Facebook" : "Instagram";
     const enabled = config.platforms?.[platform] === true;
@@ -80,6 +100,14 @@
           if (url.protocol === "https:" && ["www.facebook.com", "www.instagram.com", "facebook.com", "instagram.com"].includes(url.hostname)) {
             detail += ` <a href="${esc(url.href)}" target="_blank" rel="noopener noreferrer">Ver publicación</a>`;
           }
+        } catch (_) {}
+      } else if (last.status === "review_required") {
+        status = "REVISIÓN MANUAL";
+        detail += "<br>" + esc(last.error || "Comprueba la publicación original.");
+        try {
+          const url = new URL(last.post_url);
+          if (url.origin === "https://www.instagram.com")
+            detail += ` <a href="${esc(url.href)}" target="_blank" rel="noopener noreferrer">Abrir original</a>`;
         } catch (_) {}
       } else if (["publishing", "verification_required"].includes(last.status)) {
         status = "PENDIENTE DE CONFIRMACIÓN";
@@ -279,6 +307,7 @@
         ${missingSources.length ? `<p class="message error">Hay ${missingSources.length} ${missingSources.length === 1 ? "fuente activa pendiente" : "fuentes activas pendientes"} de decidir para redes. Revisa sus casillas y guarda la configuración.</p>` : ""}
         ${sourceControls(config, sources)}<div class="social-settings-actions"><button id="saveSocialSettings" class="primary-button" type="button" ${settingsReady ? "" : "disabled"}>Guardar configuración</button><span id="socialSettingsMessage" class="message ${settingsReady ? "" : "error"}" aria-live="polite">${settingsReady ? "" : "Servidor pendiente de actualizar. Puedes revisar la selección, pero todavía no guardarla."}</span></div></div>
       <div class="social-preview"><h4>Vista previa del siguiente envío</h4><div id="socialPreview"></div></div>
+      ${watchedFacebookReviews(entries)}
       <p class="hint">Categorías activas: ${esc(categories.join(", ") || "ninguna")}. Máximo una noticia por fuente en cada ejecución.</p>`;
       document.getElementById("saveSocialSettings").addEventListener("click", save);
       document.getElementById("socialAutomationEnabled").addEventListener("change", (event) => {

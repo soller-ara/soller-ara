@@ -22,8 +22,13 @@ const now=Date.parse('2026-11-25T16:30:00Z');
 class Clock extends Date{static now(){return now;}}
 const calls=[],env={SOCIAL_WATCH_DB:db,SESSION_SECRET:'isolated-test-session',WATCH_META_READ_TOKEN:'offline-only',WATCH_INSTAGRAM_ID:'123'};
 let reply;
+let signingJwk;
 const diagnosticLogs=[];
 const context=vm.createContext({URL,URLSearchParams,Date:Clock,Intl,Request,Response,Headers,AbortSignal,TextEncoder,TextDecoder,crypto:webcrypto,btoa,atob,env,console:{...console,warn:value=>diagnosticLogs.push(String(value))},fetch:async(url,opts)=>{
+  if(url==="https://token.actions.githubusercontent.com/.well-known/jwks"){
+    assert.equal(opts.redirect,'manual');
+    return Response.json({keys:[signingJwk]});
+  }
   assert.equal(opts.method,'GET');assert.equal(opts.headers.Authorization,'Bearer offline-only');
   assert.equal(opts.redirect,'manual','Workers rejects redirect:error; credentials must never follow redirects');const u=new URL(url);
   assert.equal(u.host,'graph.facebook.com');assert.equal(u.searchParams.has('access_token'),false);calls.push(u);const body=reply(u);return body instanceof Response?body:new Response(JSON.stringify(body),{status:body.error?400:200});
@@ -124,6 +129,39 @@ assert.equal((await request({action:'check',id:fid}))[1].state,'ready');
 data=(await request())[1];assert.ok(data.posts.find(x=>x.url==='https://www.facebook.com/permalink.php?story_fbid=7&id=456'));
 sql.prepare('UPDATE watch_accounts SET attempted=0,due=0').run();delete env.WATCH_META_READ_TOKEN;
 const count=calls.length;assert.equal((await request({action:'check',id:fid}))[1].state,'credentials');assert.equal(calls.length,count);
+const pair=await webcrypto.subtle.generateKey(
+  {name:'RSASSA-PKCS1-v1_5',modulusLength:2048,publicExponent:new Uint8Array([1,0,1]),hash:'SHA-256'},true,['sign','verify']);
+signingJwk={...(await webcrypto.subtle.exportKey('jwk',pair.publicKey)),kid:'test-key'};
+const b64=obj=>Buffer.from(JSON.stringify(obj)).toString('base64url');
+async function workflowToken(changes={}){
+  const head=b64({alg:'RS256',kid:signingJwk.kid});
+  const claims=b64({iss:'https://token.actions.githubusercontent.com',aud:'soller-ara:seguiment-instagram',
+    repository:'soller-ara/soller-ara',repository_id:'1370101921',ref:'refs/heads/main',
+    workflow_ref:'soller-ara/soller-ara/.github/workflows/update-sources.yml@refs/heads/main',
+    event_name:'schedule',nbf:now/1000-1,exp:now/1000+120,...changes});
+  const signature=await webcrypto.subtle.sign('RSASSA-PKCS1-v1_5',pair.privateKey,Buffer.from(head+'.'+claims));
+  return head+'.'+claims+'.'+Buffer.from(signature).toString('base64url');
+}
+async function exported(bearer, method='GET', account=''){
+  context.req=new Request('https://worker.test/api/social-watch/collect'+(account?'?account='+account:''),{
+    method,headers:{Authorization:'Bearer '+bearer},
+  });
+  return run('worker.fetch(req,env)');
+}
+assert.equal((await exported(token)).status,403);
+assert.equal((await exported(await workflowToken({ref:'refs/heads/other'}))).status,403);
+assert.equal((await exported(await workflowToken({workflow_ref:'soller-ara/soller-ara/.github/workflows/other.yml@refs/heads/main'}))).status,403);
+assert.equal((await exported(await workflowToken({exp:now/1000-1}))).status,403);
+const authorized=await workflowToken();
+assert.equal((await exported(authorized.slice(0,authorized.lastIndexOf('.')+1)+'AAAA')).status,403);
+const snapshot=await exported(authorized);
+assert.equal(snapshot.status,200);
+assert.equal(snapshot.headers.get('Cache-Control'),'no-store');
+const watched=await snapshot.json();
+assert.deepEqual(watched.handles,['local_museu']);
+assert.ok(watched.posts.length>0&&watched.posts.every(p=>p.url.startsWith('https://www.instagram.com/')));
+assert.ok(!watched.due.includes(fid));
+assert.equal((await (await exported(authorized,'POST',fid)).json()).state,'not_due');
 await request({action:'remove',id});data=(await request())[1];assert.equal(data.accounts.length,1);assert.equal(data.posts.length,1);
 delete env.SOCIAL_WATCH_DB;assert.equal((await request())[1].code,'watch_storage_setup');
 assert.equal((await run('worker.scheduled({cron: WATCH_CRON},env)')).action,'watch_not_configured');

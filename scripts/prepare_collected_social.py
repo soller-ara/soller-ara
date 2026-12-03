@@ -17,9 +17,9 @@ from PIL import Image, ImageDraw, ImageFont
 
 
 try:
-    from publication_state import alert_can_be_published, instagram_is_paused, social_was_published
+    from publication_state import alert_can_be_published, facebook_preview_needs_review, instagram_is_paused, social_was_published
 except ModuleNotFoundError:
-    from scripts.publication_state import alert_can_be_published, instagram_is_paused, social_was_published
+    from scripts.publication_state import alert_can_be_published, facebook_preview_needs_review, instagram_is_paused, social_was_published
 
 ROOT = Path(__file__).resolve().parents[1]
 CONFIG_FILE = ROOT / "social_distribution.json"
@@ -300,30 +300,34 @@ def main() -> int:
     one_per_source = bool(config.get("one_post_per_source_per_run", True))
     now = datetime.now(timezone.utc)
     threshold = now - timedelta(hours=max_age)
+    watch_threshold = now - timedelta(hours=24)
 
     candidates: list[dict] = []
     for post in posts_payload.get("posts") or []:
         post_id = str(post.get("id") or "")
         source_id = str(post.get("source_id") or "")
         category = str(post.get("category") or "news")
+        watched = post.get("watch_instagram") is True
         if not post_id or post.get("source_type") == "own" or not alert_can_be_published(post, now):
             continue
-        if post_id in hidden or source_id not in active_sources:
+        if post_id in hidden or not (post.get("watch_active") is True if watched else source_id in active_sources):
             continue
         if categories.get(category, True) is False:
             continue
 
         published_at = parse_date(post.get("published_at"))
-        if published_at is None or not threshold <= published_at <= now:
+        if published_at is None or not (watch_threshold if watched else threshold) <= published_at <= now:
             continue
 
-        rules = source_rules.get(source_id)
+        rules = {"facebook": True, "instagram": True} if watched else source_rules.get(source_id)
         if not isinstance(rules, dict):
             continue
 
         platforms: list[str] = []
         for platform in ("facebook", "instagram"):
             if platform == "instagram" and instagram_is_paused(log, now):
+                continue
+            if watched and platform == "facebook" and facebook_preview_needs_review(log, post_id):
                 continue
             if global_platforms.get(platform, False) and rules.get(platform, False):
                 if not social_was_published(log, post_id, platform, source_id, str(post.get("url") or "")):
@@ -370,6 +374,7 @@ def main() -> int:
             "rights_status": post.get("rights_status"),
             "platforms": platforms,
             "image_url": image_url,
+            **({"watch_instagram": True} if post.get("watch_instagram") else {}),
         })
 
     payload = {

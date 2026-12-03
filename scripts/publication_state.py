@@ -7,6 +7,22 @@ from __future__ import annotations
 
 import re
 from datetime import datetime, timedelta, timezone
+from urllib.parse import urlsplit
+
+
+def instagram_post_key(url: str) -> str:
+    """Same Instagram item even when copied with tracking or a different media route."""
+    if not isinstance(url, str):
+        return ""
+    try:
+        parsed = urlsplit(url or "")
+        if (parsed.scheme != "https" or parsed.netloc.lower() not in
+                {"instagram.com", "www.instagram.com", "m.instagram.com"}):
+            return ""
+    except ValueError:
+        return ""
+    match = re.fullmatch(r"/(?:p|reels?|tv)/([A-Za-z0-9_-]+)/?", parsed.path)
+    return match[1] if match else ""
 
 
 def parse_timestamp(value: str | None) -> datetime | None:
@@ -90,8 +106,15 @@ def alert_can_be_published(post: dict, now: datetime | None = None) -> bool:
 def social_was_published(log: dict, post_id: str, platform: str,
                          source_id: str = "", original_url: str = "") -> bool:
     """A headline edit must not make the same source URL a new social send."""
+    instagram_key = instagram_post_key(original_url)
     return any(entry.get("status") == "success" and entry.get("platform") == platform
                and (entry.get("post_id") == post_id
+                    or (instagram_key and instagram_post_key(entry.get("post_url")) == instagram_key)
                     or (source_id and original_url and entry.get("source_id") == source_id
                         and entry.get("post_url") == original_url))
                for entry in log.get("entries", []))
+
+
+def facebook_preview_needs_review(log: dict, post_id: str) -> bool:
+    return any(entry.get("post_id") == post_id and entry.get("platform") == "facebook"
+               and entry.get("status") == "review_required" for entry in log.get("entries", []))

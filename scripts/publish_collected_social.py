@@ -18,18 +18,18 @@ import time
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from urllib.error import HTTPError, URLError
-from urllib.parse import urlencode
+from urllib.parse import urlencode, urlsplit
 from urllib.request import Request, urlopen
 
 
 try:
     from social_text import compose_instagram_caption, prepare_summary
-    from publication_state import alert_can_be_published, social_was_published
+    from publication_state import alert_can_be_published, facebook_preview_needs_review, social_was_published
     from instagram_delivery import (InstagramPublishUncertain, InstagramVerificationUnavailable,
                                     matching_media, read_account_media, unconfirmed_container)
 except ModuleNotFoundError:
     from scripts.social_text import compose_instagram_caption, prepare_summary
-    from scripts.publication_state import alert_can_be_published, social_was_published
+    from scripts.publication_state import alert_can_be_published, facebook_preview_needs_review, social_was_published
     from scripts.instagram_delivery import (InstagramPublishUncertain, InstagramVerificationUnavailable,
                                             matching_media, read_account_media, unconfirmed_container)
 
@@ -39,6 +39,7 @@ LOG_FILE = ROOT / "data" / "social_publish_log.json"
 CONFIG_FILE = ROOT / "social_distribution.json"
 SOURCES_FILE = ROOT / "sources.json"
 MODERATION_FILE = ROOT / "data" / "moderation.json"
+POSTS_FILE = ROOT / "data" / "posts.json"
 
 TOKEN = os.environ.get("META_ACCESS_TOKEN", "").strip()
 GRAPH_VERSION = os.environ.get("META_GRAPH_VERSION", "v26.0").strip() or "v26.0"
@@ -250,6 +251,22 @@ def publish_facebook(item: dict, page_id: str, page_token: str) -> str:
     return identifier
 
 
+def confirm_facebook_preview(item: dict, page_token: str) -> bool:
+    """Only share watched links when Meta supplies a preview image before publishing."""
+    try:
+        result = graph("", params={"id": item["original_url"], "fields": "og_object{image}"}, token=page_token)
+        images = (result.get("og_object") or {}).get("image") or []
+        if isinstance(images, dict):
+            images = images.get("data") or [images]
+        for image in images:
+            url = urlsplit(image.get("url") if isinstance(image, dict) else "")
+            if url.scheme == "https" and url.hostname and not url.username and not url.password:
+                return True
+    except Exception:
+        pass  # An unsupported or unverified preview is left for manual handling.
+    return False
+
+
 def instagram_caption(item: dict) -> str:
     # Summary preparation is optional: a local failure cannot stop an eligible send.
     try:
@@ -357,6 +374,9 @@ def eligible_entries(config: dict, entries: list[dict], log: dict) -> list[dict]
     """Revalida la cua amb la configuració vigent just abans de publicar."""
     sources = load_json(SOURCES_FILE, {"sources": []})
     active_sources = {s.get("id") for s in sources.get("sources", []) if s.get("enabled", True)}
+    watched_ids = {post.get("id") for post in load_json(POSTS_FILE, {"posts": []}).get("posts", [])
+                   if post.get("watch_instagram") is True and post.get("watch_active") is True} if any(
+                       entry.get("watch_instagram") is True for entry in entries) else set()
     hidden = set(load_json(MODERATION_FILE, {}).get("hidden_post_ids", []))
     now = datetime.now(timezone.utc)
     threshold = now - timedelta(hours=int(config.get("max_age_hours", 6)))
@@ -365,7 +385,10 @@ def eligible_entries(config: dict, entries: list[dict], log: dict) -> list[dict]
     for entry in entries:
         source_id = entry.get("source_id")
         post_id = entry.get("post_id")
-        if not post_id or post_id in hidden or source_id not in active_sources or entry.get("source_type") == "own" or not alert_can_be_published(entry, now):
+        watched = entry.get("watch_instagram") is True
+        if not post_id or post_id in hidden or entry.get("source_type") == "own" or not alert_can_be_published(entry, now):
+            continue
+        if not (post_id in watched_ids if watched else source_id in active_sources):
             continue
         if config.get("categories", {}).get(entry.get("category") or "news", True) is False:
             continue
@@ -375,11 +398,12 @@ def eligible_entries(config: dict, entries: list[dict], log: dict) -> list[dict]
                 published_at = published_at.replace(tzinfo=timezone.utc)
         except ValueError:
             continue
-        if not threshold <= published_at <= now:
+        if not (now - timedelta(hours=24) if watched else threshold) <= published_at <= now:
             continue
-        rules = config.get("sources", {}).get(source_id) or {}
+        rules = {"facebook": True, "instagram": True} if watched else config.get("sources", {}).get(source_id) or {}
         platforms = [p for p in ("facebook", "instagram") if p in entry.get("platforms", [])
                      and config.get("platforms", {}).get(p) and rules.get(p)
+                     and not (watched and p == "facebook" and facebook_preview_needs_review(log, post_id))
                      and (p != "instagram" or not instagram_is_paused(log, now))
                      and not already_published(log, post_id, p, source_id, str(entry.get("original_url") or ""))]
         if not platforms or (config.get("one_post_per_source_per_run", True) and source_id in used_sources):
@@ -439,6 +463,10 @@ def main() -> int:
                 continue
             try:
                 if platform == "facebook":
+                    if item.get("watch_instagram") and not confirm_facebook_preview(item, page_token):
+                        record(log, item, platform, "review_required",
+                               error="Facebook no ha confirmado una vista previa con imagen. Consulta el enlace original.")
+                        continue
                     remote_id = publish_facebook(item, page_id, page_token)
                     print(f"FACEBOOK_OK post={post_id} id={remote_id}")
                 elif platform == "instagram":
@@ -455,6 +483,11 @@ def main() -> int:
                 record(log, item, platform, "success", remote_id=remote_id, remote_url=remote_url)
             except Exception as exc:
                 log = load_json(LOG_FILE, {"version": 1, "entries": []})
+                if platform == "facebook" and item.get("watch_instagram"):
+                    record(log, item, platform, "review_required",
+                           error="Envío sin confirmar. Comprueba Facebook antes de compartir el enlace original.")
+                    errors += 1
+                    continue
                 if platform == "instagram" and isinstance(exc, (InstagramPublishUncertain, InstagramVerificationUnavailable)):
                     rate_limited = is_instagram_rate_limit(exc)
                     if rate_limited:

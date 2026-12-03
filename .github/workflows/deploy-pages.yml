@@ -15,6 +15,8 @@ on:
       - "scripts/prepare_collected_social.py"
       - "scripts/publish_collected_social.py"
       - "scripts/social_text.py"
+      - "scripts/collect_watched_instagram.py"
+      - "scripts/watched_instagram.py"
       - "social_sources.json"
       - ".github/workflows/update-sources.yml"
   workflow_dispatch:

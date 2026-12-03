@@ -28,9 +28,11 @@ from xml.etree import ElementTree as ET
 try:
     from publication_state import aemet_post_state, mark_feed_updated
     from freenewsapi_client import FreeNewsAPIClient
+    from watched_instagram import observed_keys, update_watch_archive
 except ModuleNotFoundError:
     from scripts.publication_state import aemet_post_state, mark_feed_updated
     from scripts.freenewsapi_client import FreeNewsAPIClient
+    from scripts.watched_instagram import observed_keys, update_watch_archive
 
 ROOT = Path(__file__).resolve().parents[1]
 SOURCES_FILE = ROOT / "sources.json"
@@ -40,6 +42,8 @@ JS_OUTPUT_FILE = ROOT / "data" / "posts.js"
 MANUAL_POSTS_FILE = ROOT / "data" / "manual_posts.json"
 MODERATION_FILE = ROOT / "data" / "moderation.json"
 FREENEWSAPI_STATE_FILE = ROOT / "data" / "freenewsapi_state.json"
+WATCH_ARCHIVE_FILE = ROOT / "data" / "watched_instagram.json"
+SOCIAL_LOG_FILE = ROOT / "data" / "social_publish_log.json"
 FREENEWSAPI_CLIENT = None
 MAX_POSTS_PER_SOURCE = 40
 SUMMARY_LIMIT = 260
@@ -1709,6 +1713,22 @@ def main() -> int:
     # Els errors/pending es documenten a social_integration_status sense fer aparèixer
     # les sis fonts estables com a caigudes.
     source_status.extend(status for status in meta_source_status if status.get("ok"))
+
+    snapshot_path = os.environ.get("WATCH_SNAPSHOT")
+    if snapshot_path or WATCH_ARCHIVE_FILE.exists():
+        snapshot = Path(snapshot_path) if snapshot_path else None
+        previous_feed = json.loads(OUTPUT_FILE.read_text(encoding="utf-8")).get("posts", []) if OUTPUT_FILE.exists() else []
+        social_log = json.loads(SOCIAL_LOG_FILE.read_text(encoding="utf-8")).get("entries", []) if SOCIAL_LOG_FILE.exists() else []
+        def watch_description(label, summary):
+            return f"Publicación de {label}", categorize(summary, "")
+        try:
+            watched = update_watch_archive(WATCH_ARCHIVE_FILE, snapshot, posts, previous_feed, social_log,
+                                           datetime.now(timezone.utc), watch_description)
+        except (OSError, ValueError, TypeError, KeyError) as error:
+            print(f"::warning::No se ha podido incorporar el seguimiento de Instagram ({type(error).__name__}).")
+            watched = [{**post, "watch_active": False} for post in previous_feed if post.get("watch_instagram") is True]
+        regular_keys = observed_keys(posts)
+        posts.extend(post for post in watched if not regular_keys.intersection(observed_keys([post])))
 
     # Només elimina duplicats exactes de la mateixa entrada. Mai elimina una publicació d'una altra font.
     for post in posts:
