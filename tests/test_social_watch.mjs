@@ -25,7 +25,9 @@ let reply;
 let sentSnapshot;
 const diagnosticLogs=[];
 const context=vm.createContext({URL,URLSearchParams,Date:Clock,Intl,Request,Response,Headers,AbortSignal,TextEncoder,TextDecoder,crypto:webcrypto,btoa,atob,env,console:{...console,warn:value=>diagnosticLogs.push(String(value))},fetch:async(url,opts)=>{
+  if(url.includes('/data/posts.json?')) return Response.json({sources_checked_at:'2026-11-25T14:00:00Z'});
   if(url.startsWith('https://raw.githubusercontent.com/')) return Response.json({seen:['P1']});
+  if(url.includes('/actions/workflows/update-sources.yml/runs?')) return Response.json({workflow_runs:[]});
   if(url.endsWith('/actions/workflows/update-sources.yml/dispatches')){
     assert.equal(opts.method,'POST');
     sentSnapshot=JSON.parse(opts.body);
@@ -80,7 +82,7 @@ reply=u=>{assert.match(u.searchParams.get('fields'),/business_discovery.username
   return {business_discovery:{username:'LOCAL_MUSEU',media}};};
 assert.equal((await request({action:'check',id}))[1].state,'catching_up');
 assert.equal((await request({action:'check',id}))[0],429);
-sql.prepare('UPDATE watch_accounts SET attempted=0,due=0').run();await run('worker.scheduled({cron: WATCH_CRON},env)');
+sql.prepare('UPDATE watch_accounts SET attempted=0,due=0').run();await run('worker.scheduled({},env)');
 let data=(await request())[1];assert.equal(data.posts.length,2);assert.equal(data.accounts[0].status,'ready');
 assert.equal(data.posts[1].url,'https://www.instagram.com/p/P1/');assert.match(data.posts[0].brief,/sin descripción/);
 assert.ok(!data.posts[1].brief.includes('Taller infantil: ceràmica i fang'));
@@ -139,17 +141,23 @@ assert.deepEqual(snapshot.handles,['local_museu']);
 assert.ok(snapshot.posts.length>0&&snapshot.posts.every(p=>p.url.startsWith('https://www.instagram.com/')));
 assert.ok(snapshot.posts.every(p=>!p.url.includes('/P1/')),'Do not transfer already processed originals');
 assert.equal(inputs.watch_scheduled,undefined);
-await run('worker.scheduled({cron:WATCH_CRON, scheduledTime:Date.parse("2026-11-25T16:52:00Z")},env)');
+const hourly = await run('worker.scheduled({scheduledTime:Date.parse("2026-11-25T16:00:00Z")},env)');
+assert.equal(hourly.action,'scheduled_watch_dispatched');
 assert.equal(sentSnapshot.inputs.watch_scheduled,true);
 assert.deepEqual(JSON.parse(sentSnapshot.inputs.watch_snapshot),snapshot);
+const backup = await run('worker.scheduled({scheduledTime:Date.parse("2026-11-25T16:15:00Z")},env)');
+assert.equal(backup.action,'dispatched');
+assert.equal(sentSnapshot.inputs.watchdog,true);
+assert.equal(sentSnapshot.inputs.watch_scheduled,undefined);
+assert.deepEqual(JSON.parse(sentSnapshot.inputs.watch_snapshot),snapshot);
 const dispatchWas=sentSnapshot;
-await run('worker.scheduled({cron:WATCH_CRON, scheduledTime:Date.parse("2026-11-25T16:37:00Z")},env)');
+await run('worker.scheduled({scheduledTime:Date.parse("2026-11-25T16:30:00Z")},env)');
 assert.equal(sentSnapshot,dispatchWas);
 const unpublished=await request(undefined,{url:'https://worker.test/api/social-watch/collect',noAuth:true});
 assert.equal(unpublished[0],401,'The archive no longer exposes a workflow export endpoint');
 await request({action:'remove',id});data=(await request())[1];assert.equal(data.accounts.length,1);assert.equal(data.posts.length,1);
 delete env.SOCIAL_WATCH_DB;assert.equal((await request())[1].code,'watch_storage_setup');
-assert.equal((await run('worker.scheduled({cron: WATCH_CRON},env)')).action,'watch_not_configured');
+assert.equal((await run('watchTick(env)')).action,'watch_not_configured');
 // Exercise the real handoff with no network, even if a prior draft contains unsaved text.
 const admin=await fs.readFile('admin/admin.js','utf8');
 const bridge=admin.slice(admin.indexOf('  window.SOLLER_ARA_WATCH_DRAFT ='),admin.indexOf('  function updateSocialPosterFields()'));

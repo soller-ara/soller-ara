@@ -10,21 +10,10 @@ let watchdogInFlight = null;
 
 export default {
   async scheduled(controller, env) {
-    if (controller?.cron === WATCH_CRON) {
-      const result = await watchTick(env);
-      if (new Date(controller.scheduledTime ?? Date.now()).getUTCMinutes() === 52) {
-        const inputs = await watchPublicationInputs(env, true);
-        if (inputs.watch_snapshot) {
-          await githubDispatch(env, "update-sources.yml", inputs, AbortSignal.timeout(12000));
-          console.log("SOCIAL_WATCH_PUBLICATION: revisión horaria enviada a GitHub.");
-        }
-      }
-      return result;
-    }
     // The workflow checks freshness again under its existing global lock.
     // That second check also protects against separate Worker instances racing.
     if (watchdogInFlight) return watchdogInFlight;
-    watchdogInFlight = collectionWatchdog(env).then((result) => {
+    watchdogInFlight = scheduledCollection(controller, env).then((result) => {
       console.log("COLLECTION_WATCHDOG " + JSON.stringify(result));
       return result;
     }).catch(() => {
@@ -45,7 +34,7 @@ export default {
 
     try {
       if (url.pathname === "/health") {
-        return json({ ok: true, service: "soller-ara-admin", version: "0.81", watchdog_stale_after_minutes: 60, capabilities: ["social_settings", "web_analytics", "manual_social_links", "manual_collection", "collection_watchdog", "social_watch", "social_watch_publication", "social_watch_push", "mobility_editor", "mobility_batch", "mobility_refresh", "mobility_force"] }, 200, cors);
+        return json({ ok: true, service: "soller-ara-admin", version: "0.82", watchdog_stale_after_minutes: 60, capabilities: ["social_settings", "web_analytics", "manual_social_links", "manual_collection", "collection_watchdog", "social_watch", "social_watch_publication", "social_watch_push", "mobility_editor", "mobility_batch", "mobility_refresh", "mobility_force"] }, 200, cors);
       }
 
       if (url.pathname === "/api/login" && request.method === "POST") {
@@ -347,6 +336,22 @@ async function status(env, cors) {
   return json({ ok: true, posts, moderation, socialLog }, 200, cors);
 }
 
+async function scheduledCollection(controller, env) {
+  try {
+    await watchTick(env);
+  } catch {
+    console.warn("SOCIAL_WATCH_READ: no se pudo completar la comprobación programada.");
+  }
+  if (new Date(controller?.scheduledTime ?? Date.now()).getUTCMinutes() === 0) {
+    const inputs = await watchPublicationInputs(env, true);
+    if (inputs.watch_snapshot) {
+      await githubDispatch(env, "update-sources.yml", inputs, AbortSignal.timeout(12000));
+      return { action: "scheduled_watch_dispatched" };
+    }
+  }
+  return collectionWatchdog(env);
+}
+
 async function collectionWatchdog(env) {
   if (env.COLLECTION_WATCHDOG_ENABLED === "false") return { action: "disabled" };
   if (!env.GITHUB_TOKEN) return { action: "not_configured" };
@@ -397,7 +402,8 @@ async function collectionWatchdog(env) {
   // Remember even an uncertain response locally. Do not immediately retry a POST
   // that GitHub might have accepted. The run list provides cross-tick backoff.
   watchdogDispatches.set(key, now);
-  await githubDispatch(env, "update-sources.yml", { watchdog: true }, AbortSignal.timeout(20000));
+  const watchInputs = await watchPublicationInputs(env);
+  await githubDispatch(env, "update-sources.yml", { ...watchInputs, watchdog: true }, AbortSignal.timeout(20000));
   return { action: "dispatched", sources_checked_at: data.sources_checked_at };
 }
 
@@ -799,7 +805,6 @@ async function webAnalytics(url, env, cors) {
 }
 
 // The watch archive remains private. The hourly workflow can read its recent Instagram entries.
-const WATCH_CRON = "7,22,37,52 * * * *";
 const WATCH_DAY = 86400000;
 const watchInit = new WeakMap();
 const watchCalendar = new Intl.DateTimeFormat("sv-SE", {timeZone:"Europe/Madrid", year:"numeric", month:"2-digit", day:"2-digit"});

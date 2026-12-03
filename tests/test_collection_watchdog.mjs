@@ -57,7 +57,7 @@ for (const timestamp of ['2026-10-19T10:59:59Z', '2026-10-19T10:30:00Z', '2026-1
   const test = scenario();
   const response = await vm.runInContext('worker.fetch(new Request("https://worker.test/health"), env)', test.context);
   const health = await response.json();
-  assert.equal(health.version, '0.81');
+  assert.equal(health.version, '0.82');
   assert.ok(health.capabilities.includes('mobility_force'));
   assert.ok(health.capabilities.includes('mobility_refresh'));
   assert.ok(health.capabilities.includes('mobility_batch'));
@@ -124,6 +124,5 @@ for (const options of [
 }
 const config = await fs.readFile('worker/wrangler.toml', 'utf8');
 const crons = JSON.parse(config.match(/^crons = (\[.*\])$/m)[1]);
-assert.ok(crons.includes('*/15 * * * *'), 'the original watchdog schedule is preserved');
-assert.ok(crons.includes('7,22,37,52 * * * *'), 'watchlist uses its own offset, separate from the watchdog');
+assert.deepEqual(crons, ['*/15 * * * *'], 'both reviews use the deployed quarter-hour schedule');
 console.log('PASS: watchdog freshness ignores manual timestamps, preserves the hourly workflow, skips active/recent runs, limits retries, merges concurrent ticks, validates provider responses and never contacts Meta.');
