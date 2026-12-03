@@ -818,7 +818,9 @@ function watchSchema(db) {
   ]).catch(error => { watchInit.delete(db); throw error; }));
   return watchInit.get(db);
 }
-function watchFail(code, diagnostic) { const e = new Error(code); e.watchCode = code; if(diagnostic)e.watchDiagnostic=diagnostic; return e; }
+function watchFail(code, diagnostic) {
+  return Object.assign(new Error(code), {watchCode:code, watchDiagnostic:diagnostic});
+}
 function watchDiagnostic(error,stage) {
   // Only fixed labels and numeric codes may leave this reader. Never return/log raw errors, URLs or tokens.
   const detail={stage,reason:"unexpected"}, source=error?.watchDiagnostic||{};
@@ -905,7 +907,7 @@ function watchBrief(text, kind) {
     [/\b(partit|partido|partits|partidos|campionat|campeonato|torneig|torneo)\b/,"una competición"],
     [/\b(reunio|reunion|assemblea|asamblea|plenari|plenario)\b/,"una reunión"],
     [/\b(transit|trafico|circulacio|circulacion|aparcaments?|aparcamiento)\b/,"la circulación o el aparcamiento"]
-  ].filter(([pattern])=>pattern.test(plain)).map(([,label])=>label).slice(0,2);
+  ].filter(([pattern])=>pattern instanceof RegExp && pattern.test(plain)).map(([,label])=>label).slice(0,2);
   const hour=String(text||"").match(/\b(?:[01]?\d|2[0-3])[:.]([0-5]\d)\s*(?:h(?:oras)?\b)?/i);
   let brief=topics.length?"La publicación trata de "+topics.join(" y ")+".":terms.length?"La publicación menciona: "+terms.slice(0,5).join(", ")+".":"La fuente ha compartido una publicación breve.";
   if(hour)brief+=" Hora mencionada: "+hour[0].trim()+".";
