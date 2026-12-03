@@ -75,11 +75,31 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true
+    },
+    {
+      "id": "watch-ig-6fefac43e5165c23e179",
+      "source_id": "watched-instagram-sonangelats_soller",
+      "source": "Poliesportiu Son Angelats",
+      "source_type": "social",
+      "platform": "Instagram",
+      "account": "@sonangelats_soller",
+      "language": "es",
+      "category": "sports",
+      "locality": "Sóller",
+      "published_at": "2026-12-03T17:46:11+00:00",
+      "title": "Publicación de Poliesportiu Son Angelats",
+      "summary": "La publicación menciona: POLIESPORTIU, SON, ANGELATS, WRAPPED, any.",
+      "url": "https://www.instagram.com/p/DgfsrjxkQoh/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "image_allowed": false,
+      "watch_instagram": true
     }
   ],
   "seen": [
     "Dgf35WBBJpc",
     "DgfrZgqPn-9",
+    "DgfsrjxkQoh",
     "DgfziDmiNIH",
     "DggITMzuX4p"
   ],
