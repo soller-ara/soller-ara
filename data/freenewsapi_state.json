@@ -1,12 +1,12 @@
 {
   "version": 1,
   "month": "2026-12",
-  "requests_this_month": 196,
-  "credits": 0.27070504250000793,
-  "refilled_at": "2026-12-03T16:51:38.323364+00:00",
+  "requests_this_month": 199,
+  "credits": 0.748986894166674,
+  "refilled_at": "2026-12-03T18:01:12.261586+00:00",
   "queries": {
     "Sóller": {
-      "checked_at": "2026-12-03T16:15:57.692988+00:00",
+      "checked_at": "2026-12-03T18:01:12.261586+00:00",
       "results": [
         {
           "title": "El puerto de la Colònia de Sant Jordi se adapta al cambio climático: más de un millón de euros para elevar sus pantalanes",
@@ -29,11 +29,11 @@
       ]
     },
     "Port de Sóller": {
-      "checked_at": "2026-12-03T15:28:39.985435+00:00",
+      "checked_at": "2026-12-03T18:01:12.261586+00:00",
       "results": []
     },
     "Fornalutx": {
-      "checked_at": "2026-12-03T15:28:39.985435+00:00",
+      "checked_at": "2026-12-03T18:01:12.261586+00:00",
       "results": [
         {
           "title": "Todos los mercados y mercadillos de Navidad de los pueblos de Mallorca en 2026: fechas, horarios y dónde se celebran",
