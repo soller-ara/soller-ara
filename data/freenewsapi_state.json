@@ -1,21 +1,35 @@
 {
   "version": 1,
   "month": "2026-12",
-  "requests_this_month": 183,
-  "credits": 0.24856336333334106,
-  "refilled_at": "2026-12-03T12:31:11.753349+00:00",
+  "requests_this_month": 186,
+  "credits": 0.9946850375000071,
+  "refilled_at": "2026-12-03T13:46:07.099358+00:00",
   "queries": {
     "Sóller": {
-      "checked_at": "2026-12-03T12:31:11.753349+00:00",
-      "results": []
+      "checked_at": "2026-12-03T13:46:07.099358+00:00",
+      "results": [
+        {
+          "title": "Todos los mercados y mercadillos de Navidad de los pueblos de Mallorca en 2026: fechas, horarios y dónde se celebran",
+          "url": "https://www.diariodemallorca.es/part-forana/2026/12/03/mercados-mercadillos-navidad-pueblos-mallorca-dvl-137140653.html",
+          "published_at": "2026-12-03T12:50:03Z",
+          "lang": "es"
+        }
+      ]
     },
     "Port de Sóller": {
-      "checked_at": "2026-12-03T11:17:56.837268+00:00",
+      "checked_at": "2026-12-03T13:46:07.099358+00:00",
       "results": []
     },
     "Fornalutx": {
-      "checked_at": "2026-12-03T11:17:56.837268+00:00",
-      "results": []
+      "checked_at": "2026-12-03T13:46:07.099358+00:00",
+      "results": [
+        {
+          "title": "Todos los mercados y mercadillos de Navidad de los pueblos de Mallorca en 2026: fechas, horarios y dónde se celebran",
+          "url": "https://www.diariodemallorca.es/part-forana/2026/12/03/mercados-mercadillos-navidad-pueblos-mallorca-dvl-137140653.html",
+          "published_at": "2026-12-03T12:50:03Z",
+          "lang": "es"
+        }
+      ]
     },
     "Biniaraix": {
       "checked_at": "2026-12-03T12:31:11.753349+00:00",

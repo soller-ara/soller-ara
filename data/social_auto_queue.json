@@ -1,6 +1,26 @@
 {
   "version": 1,
   "enabled": true,
-  "generated_at": null,
-  "entries": []
+  "generated_at": "2026-12-03T13:51:27.227419+00:00",
+  "entries": [
+    {
+      "post_id": "e36c2a54c2d23ae2d0ef",
+      "title": "'Sa Milana' rescata a un joven tras sufrir una caída en Biniaraix",
+      "summary": "",
+      "source": "Mallorcadiario · Sóller",
+      "source_id": "mallorcadiario-soller",
+      "source_type": "media",
+      "category": "news",
+      "language": "es",
+      "published_at": "2026-12-03T12:39:30+00:00",
+      "original_url": "https://www.mallorcadiario.com/sa-milana-rescata-joven-tras-sufrir-caida-biniaraix",
+      "content_policy": "headline_date_link_only",
+      "rights_status": "link_only_no_media_license",
+      "platforms": [
+        "facebook",
+        "instagram"
+      ],
+      "image_url": "https://soller-ara.github.io/soller-ara/assets/generated/social/e36c2a54c2d23ae2d0ef.jpg"
+    }
+  ]
 }
