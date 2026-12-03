@@ -1,5 +1,47 @@
 {
-  "posts": [],
-  "seen": [],
+  "posts": [
+    {
+      "id": "watch-ig-d1df84d5942f7e400e0f",
+      "source_id": "watched-instagram-ascpcandulce",
+      "source": "ASCP Can Dulce",
+      "source_type": "social",
+      "platform": "Instagram",
+      "account": "@ascpcandulce",
+      "language": "es",
+      "category": "news",
+      "locality": "Sóller",
+      "published_at": "2026-12-03T17:35:02+00:00",
+      "title": "Publicación de ASCP Can Dulce",
+      "summary": "La publicación menciona: Uep, Bones, passes, Can, Dulce.",
+      "url": "https://www.instagram.com/p/DgfrZgqPn-9/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "image_allowed": false,
+      "watch_instagram": true
+    },
+    {
+      "id": "watch-ig-5eea46492c5435a4839f",
+      "source_id": "watched-instagram-ajuntament_de_soller",
+      "source": "Ajuntament de Sóller Instagram",
+      "source_type": "social",
+      "platform": "Instagram",
+      "account": "@ajuntament_de_soller",
+      "language": "es",
+      "category": "sports",
+      "locality": "Sóller",
+      "published_at": "2026-12-03T19:29:55+00:00",
+      "title": "Publicación de Ajuntament de Sóller Instagram",
+      "summary": "La publicación trata de las inscripciones y una competición. Referencias: Presentat, Torneig, Futbol, Sala.",
+      "url": "https://www.instagram.com/p/Dgf35WBBJpc/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "image_allowed": false,
+      "watch_instagram": true
+    }
+  ],
+  "seen": [
+    "Dgf35WBBJpc",
+    "DgfrZgqPn-9"
+  ],
   "started_at": "2026-12-03T16:56:48.333107+00:00"
 }
