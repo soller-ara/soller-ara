@@ -2,6 +2,16 @@
   "version": 1,
   "entries": [
     {
+      "id": "0759332cca566caa",
+      "timestamp": "2026-12-03T17:32:12.158754+00:00",
+      "action": "publish",
+      "area": "publications",
+      "target_id": "soller-ara-a7e6faf4701e7115",
+      "title": "soller-ara-a7e6faf4701e7115",
+      "detail": "Publicación propia creada desde Administración",
+      "status": "success"
+    },
+    {
       "id": "ca85dfe8217c3cdf",
       "timestamp": "2026-12-03T13:57:49.112837+00:00",
       "action": "publish",
@@ -2489,16 +2499,6 @@
       "target_id": "soller-ara-7976cbf50a08e01c",
       "title": "Jornada intensa de la Policia Local amb diverses actuacions per alteronis, delictes viaris i un cas de violència de gènere.",
       "detail": "Publicación propia creada desde Administración",
-      "status": "success"
-    },
-    {
-      "id": "22910ebba0f2f602",
-      "timestamp": "2026-09-25T16:39:43.918388+00:00",
-      "action": "edit",
-      "area": "publications",
-      "target_id": "soller-ara-fc4fe4f496360768",
-      "title": "Crítiques a la inversió en cultura a Sóller",
-      "detail": "Publicación propia editada desde Administración",
       "status": "success"
     }
   ]

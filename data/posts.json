@@ -683,7 +683,7 @@
     }
   ],
   "social_integration_status": [],
-  "post_count": 439,
+  "post_count": 440,
   "related_pair_count": 0,
   "errors": [
     {
@@ -700,6 +700,25 @@
     }
   ],
   "posts": [
+    {
+      "id": "soller-ara-a7e6faf4701e7115",
+      "category": "sports",
+      "source_id": "manual-9dd2204774a7",
+      "source": "Sóller Ben Amunt",
+      "source_type": "own",
+      "language": "ca",
+      "locality": "Sóller",
+      "published_at": "2026-12-03T17:32:12.095464+00:00",
+      "show_in_now": true,
+      "content_type": "social_link",
+      "title": "",
+      "summary": "",
+      "url": "https://soller-ara.github.io/soller-ara/noticies/soller-ara-a7e6faf4701e7115.html",
+      "content_policy": "manual_link_reference",
+      "rights_status": "no_reuse_reference_only",
+      "image_allowed": false,
+      "original_url": "https://www.instagram.com/p/DgfbfVuIyyF/"
+    },
     {
       "id": "65bb274cac8987892f1c",
       "category": "politics",
@@ -9864,5 +9883,5 @@
     }
   ],
   "sources_checked_at": "2026-12-03T16:56:49.323681+00:00",
-  "fetched_at": "2026-12-03T16:56:49.323681+00:00"
+  "fetched_at": "2026-12-03T17:32:12.105359+00:00"
 }
