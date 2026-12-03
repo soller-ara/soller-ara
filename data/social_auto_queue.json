@@ -1,6 +1,26 @@
 {
   "version": 1,
   "enabled": true,
-  "generated_at": null,
-  "entries": []
+  "generated_at": "2026-12-03T21:06:23.467670+00:00",
+  "entries": [
+    {
+      "post_id": "205a0ebe94359235aa88",
+      "title": "Un projecte que ens uneix: els fars, de grans a petits",
+      "summary": "",
+      "source": "Col·legi Sagrats Cors · Sóller",
+      "source_id": "sagrats-cors-soller",
+      "source_type": "institution",
+      "category": "services",
+      "language": "ca",
+      "published_at": "2026-12-03T20:45:16+00:00",
+      "original_url": "https://www.sagratscors.es/2026/12/03/un-projecte-que-ens-uneix-els-fars-de-grans-a-petits/?utm_source=rss&utm_medium=rss&utm_campaign=un-projecte-que-ens-uneix-els-fars-de-grans-a-petits",
+      "content_policy": "headline_date_link_only",
+      "rights_status": "link_only_no_media_license",
+      "platforms": [
+        "facebook",
+        "instagram"
+      ],
+      "image_url": "https://soller-ara.github.io/soller-ara/assets/generated/social/205a0ebe94359235aa88.jpg"
+    }
+  ]
 }
