@@ -683,7 +683,7 @@ window.SOLLER_ARA_DATA = {
     }
   ],
   "social_integration_status": [],
-  "post_count": 435,
+  "post_count": 436,
   "related_pair_count": 0,
   "errors": [
     {
@@ -700,6 +700,25 @@ window.SOLLER_ARA_DATA = {
     }
   ],
   "posts": [
+    {
+      "id": "soller-ara-3240aad2e18515d6",
+      "category": "sports",
+      "source_id": "manual-6b16271ad8c2",
+      "source": "Club Volei Sóller",
+      "source_type": "own",
+      "language": "ca",
+      "locality": "Sóller",
+      "published_at": "2026-12-03T13:14:04.155241+00:00",
+      "show_in_now": true,
+      "content_type": "social_link",
+      "title": "",
+      "summary": "",
+      "url": "https://soller-ara.github.io/soller-ara/noticies/soller-ara-3240aad2e18515d6.html",
+      "content_policy": "manual_link_reference",
+      "rights_status": "no_reuse_reference_only",
+      "image_allowed": false,
+      "original_url": "https://www.instagram.com/p/DgepUlSt-qh/"
+    },
     {
       "id": "soller-ara-adb2b0a30448e008",
       "category": "sports",
@@ -9779,5 +9798,5 @@ window.SOLLER_ARA_DATA = {
     }
   ],
   "sources_checked_at": "2026-12-03T12:37:39.733015+00:00",
-  "fetched_at": "2026-12-03T13:12:51.753009+00:00"
+  "fetched_at": "2026-12-03T13:14:04.166770+00:00"
 };
