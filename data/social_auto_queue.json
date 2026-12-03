@@ -1,26 +1,6 @@
 {
   "version": 1,
   "enabled": true,
-  "generated_at": "2026-12-03T16:22:26.318825+00:00",
-  "entries": [
-    {
-      "post_id": "6c263111ef51d4f11594",
-      "title": "Joan Far prepara un nou betlem municipal que s’inaugurarà durant la Fira de la Il·lusió",
-      "summary": "",
-      "source": "Sa Veu de Sóller",
-      "source_id": "sa-veu-soller",
-      "source_type": "media",
-      "category": "news",
-      "language": "ca",
-      "published_at": "2026-12-03T14:23:30+00:00",
-      "original_url": "https://saveu.cat/noticies/joan-far-prepara-un-nou-betlem-municipal-que-sinaugurara-durant-la-fira-de-la-illusio/",
-      "content_policy": "headline_date_link_only",
-      "rights_status": "permission_pending",
-      "platforms": [
-        "facebook",
-        "instagram"
-      ],
-      "image_url": "https://soller-ara.github.io/soller-ara/assets/generated/social/6c263111ef51d4f11594.jpg"
-    }
-  ]
+  "generated_at": null,
+  "entries": []
 }
