@@ -34,7 +34,7 @@ export default {
 
     try {
       if (url.pathname === "/health") {
-        return json({ ok: true, service: "soller-ara-admin", version: "0.83", watchdog_stale_after_minutes: 60, capabilities: ["social_settings", "web_analytics", "manual_social_links", "manual_collection", "collection_watchdog", "social_watch", "social_watch_publication", "social_watch_push", "social_watch_pending", "mobility_editor", "mobility_batch", "mobility_refresh", "mobility_force"] }, 200, cors);
+        return json({ ok: true, service: "soller-ara-admin", version: "0.84", watchdog_stale_after_minutes: 60, capabilities: ["social_settings", "web_analytics", "manual_social_links", "manual_collection", "collection_watchdog", "social_watch", "social_watch_publication", "social_watch_push", "social_watch_pending", "mobility_editor", "mobility_batch", "mobility_refresh", "mobility_force"] }, 200, cors);
       }
 
       if (url.pathname === "/api/login" && request.method === "POST") {
@@ -806,10 +806,12 @@ async function webAnalytics(url, env, cors) {
 
 // The watch archive remains private. The hourly workflow can read its recent Instagram entries.
 const WATCH_DAY = 86400000;
-const watchInit = new WeakMap();
+const watchInit = new WeakSet();
+const watchSharedInit = new WeakSet();
 const watchCalendar = new Intl.DateTimeFormat("sv-SE", {timeZone:"Europe/Madrid", year:"numeric", month:"2-digit", day:"2-digit"});
-function watchSchema(db) {
-  if (!watchInit.has(db)) watchInit.set(db, db.batch([
+async function watchSchema(db) {
+  if (watchInit.has(db)) return;
+  await db.batch([
     db.prepare(`CREATE TABLE IF NOT EXISTS watch_accounts (
       id TEXT PRIMARY KEY, profile_key TEXT UNIQUE NOT NULL, network TEXT NOT NULL, handle TEXT NOT NULL,
       page_id TEXT NOT NULL DEFAULT '', label TEXT NOT NULL, profile TEXT NOT NULL, added INTEGER NOT NULL,
@@ -820,10 +822,9 @@ function watchSchema(db) {
       account TEXT NOT NULL REFERENCES watch_accounts(id) ON DELETE CASCADE, k TEXT PRIMARY KEY,
       stamp INTEGER NOT NULL, day TEXT NOT NULL, url TEXT NOT NULL, brief TEXT NOT NULL)`),
     db.prepare('CREATE INDEX IF NOT EXISTS watch_dates ON watch_posts(day,stamp,k)'),
-    db.prepare(`CREATE TABLE IF NOT EXISTS watch_shared (
-      post_id TEXT NOT NULL, platform TEXT NOT NULL, PRIMARY KEY (post_id, platform))`),
-  ]).catch(error => { watchInit.delete(db); throw error; }));
-  return watchInit.get(db);
+  ]);
+  // Cache only completion. A D1 operation belongs to the request that starts it.
+  watchInit.add(db);
 }
 function watchFail(code, diagnostic) {
   return Object.assign(new Error(code), {watchCode:code, watchDiagnostic:diagnostic});
@@ -925,6 +926,11 @@ function watchValidDay(day) {
   return typeof day==="string"&&/^\d{4}-\d{2}-\d{2}$/.test(day)&&Number.isFinite(Date.parse(day+"T12:00:00Z"))&&new Date(day+"T12:00:00Z").toISOString().slice(0,10)===day;
 }
 async function watchPending(db, env) {
+  if (!watchSharedInit.has(db)) {
+    await db.prepare(`CREATE TABLE IF NOT EXISTS watch_shared (
+      post_id TEXT NOT NULL, platform TEXT NOT NULL, PRIMARY KEY (post_id, platform))`).run();
+    watchSharedInit.add(db);
+  }
   const { owner, repo, branch } = repoParts(env);
   const [feed, moderation, log, marks] = await Promise.all([
     rawJson(owner, repo, branch, "data/posts.json", null),
@@ -967,11 +973,11 @@ async function watchApi(req,env,cors) {
   const db=env.SOCIAL_WATCH_DB;
   if(!db)return json({code:"watch_storage_setup",error:"El archivo de cuentas compartido aún no está conectado."},503,cors);
   try {
-    await watchSchema(db);
     if (req.method === "GET" && new URL(req.url).searchParams.get("pending") === "1") {
       return json({ pending: await watchPending(db, env) }, 200, cors);
     }
     if(req.method==="GET") {
+      await watchSchema(db);
       const u=new URL(req.url),from=u.searchParams.get("from")||"",to=u.searchParams.get("to")||"";
       if(!watchValidDay(from)||!watchValidDay(to)||from>to||Date.parse(to)-Date.parse(from)>6*WATCH_DAY)throw watchFail("dates");
       const before=u.searchParams.get("before")||"";const match=before.match(/^(\d{1,16}):([\w.:_-]{1,220})$/);
@@ -1009,6 +1015,7 @@ async function watchApi(req,env,cors) {
       return json({ok:true},201,cors);
     }
     if(!["remove","check"].includes(b.action)||typeof b.id!=="string"||b.id.length>64)throw watchFail("action");
+    await watchSchema(db);
     const a=await db.prepare("SELECT * FROM watch_accounts WHERE id=?").bind(b.id).first();
     if(!a)return json({error:"La cuenta ya no está en la lista."},404,cors);
     if(b.action==="remove"){await db.batch([db.prepare("DELETE FROM watch_posts WHERE account=?").bind(a.id),db.prepare("DELETE FROM watch_accounts WHERE id=?").bind(a.id)]);return json({ok:true},200,cors);}
@@ -1019,6 +1026,7 @@ async function watchApi(req,env,cors) {
     return json({ok:true,state},200,cors);
   }catch(e){
     const messages={profile:"Pega la dirección del perfil de Instagram o de la página de Facebook, no la de una publicación o grupo.",page_id:"El ID de página debe ser numérico y corresponder a ese perfil.",dates:"Elige un día o una semana válidos.",action:"Acción no válida."};
+    if (!e?.watchCode) console.warn("SOCIAL_WATCH_API "+JSON.stringify(watchDiagnostic(e,"archive")));
     return json({error:messages[e.watchCode]||(e.watchCode==="pending"?"No se han podido comprobar los pendientes de publicación.":"No se ha podido consultar el archivo de seguimiento.")},messages[e.watchCode]?400:503,cors);
   }
 }
