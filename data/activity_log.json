@@ -2,6 +2,16 @@
   "version": 1,
   "entries": [
     {
+      "id": "ab0be03bd17fcf39",
+      "timestamp": "2026-12-03T13:08:42.372976+00:00",
+      "action": "publish",
+      "area": "publications",
+      "target_id": "soller-ara-2f6888cef87b229d",
+      "title": "soller-ara-2f6888cef87b229d",
+      "detail": "Publicación propia creada desde Administración",
+      "status": "success"
+    },
+    {
       "id": "b24faf5afa70c9e4",
       "timestamp": "2026-12-03T13:07:36.903323+00:00",
       "action": "publish",
@@ -2488,16 +2498,6 @@
       "area": "moderation",
       "target_id": "e702a58fb5a0664e57dc",
       "title": "Presentada la quarta edició de la Tramuntanya Winter",
-      "detail": "Acción de moderación completada desde Administración",
-      "status": "success"
-    },
-    {
-      "id": "8ce67bcb8101c922",
-      "timestamp": "2026-09-25T08:27:34.276406+00:00",
-      "action": "reclassify",
-      "area": "moderation",
-      "target_id": "99bcb22349b2e8ff5d18",
-      "title": "AVÍS IMPORTANT",
       "detail": "Acción de moderación completada desde Administración",
       "status": "success"
     }
