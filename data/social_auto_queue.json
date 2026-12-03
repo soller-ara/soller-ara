@@ -1,47 +1,6 @@
 {
   "version": 1,
   "enabled": true,
-  "generated_at": "2026-12-03T20:06:27.280475+00:00",
-  "entries": [
-    {
-      "post_id": "watch-ig-5eea46492c5435a4839f",
-      "title": "Publicación de Ajuntament de Sóller Instagram",
-      "summary": "La publicación trata de las inscripciones y una competición. Referencias: Presentat, Torneig, Futbol, Sala.",
-      "source": "Ajuntament de Sóller Instagram",
-      "source_id": "watched-instagram-ajuntament_de_soller",
-      "source_type": "social",
-      "category": "sports",
-      "language": "es",
-      "published_at": "2026-12-03T19:29:55+00:00",
-      "original_url": "https://www.instagram.com/p/Dgf35WBBJpc/",
-      "content_policy": "generated_social_summary",
-      "rights_status": "platform_embed",
-      "platforms": [
-        "facebook",
-        "instagram"
-      ],
-      "image_url": "https://soller-ara.github.io/soller-ara/assets/generated/social/watch-ig-5eea46492c5435a4839f.jpg",
-      "watch_instagram": true
-    },
-    {
-      "post_id": "watch-ig-d1df84d5942f7e400e0f",
-      "title": "Publicación de ASCP Can Dulce",
-      "summary": "La publicación menciona: Uep, Bones, passes, Can, Dulce.",
-      "source": "ASCP Can Dulce",
-      "source_id": "watched-instagram-ascpcandulce",
-      "source_type": "social",
-      "category": "news",
-      "language": "es",
-      "published_at": "2026-12-03T17:35:02+00:00",
-      "original_url": "https://www.instagram.com/p/DgfrZgqPn-9/",
-      "content_policy": "generated_social_summary",
-      "rights_status": "platform_embed",
-      "platforms": [
-        "facebook",
-        "instagram"
-      ],
-      "image_url": "https://soller-ara.github.io/soller-ara/assets/generated/social/watch-ig-d1df84d5942f7e400e0f.jpg",
-      "watch_instagram": true
-    }
-  ]
+  "generated_at": null,
+  "entries": []
 }
