@@ -37,11 +37,51 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true
+    },
+    {
+      "id": "watch-ig-93ff9a0a4ce16e20ea64",
+      "source_id": "watched-instagram-iesguillemcolomcasasnoves",
+      "source": "IES Guillem Colom Casasnovas",
+      "source_type": "social",
+      "platform": "Instagram",
+      "account": "@iesguillemcolomcasasnoves",
+      "language": "es",
+      "category": "news",
+      "locality": "Sóller",
+      "published_at": "2026-12-03T18:46:03+00:00",
+      "title": "Publicación de IES Guillem Colom Casasnovas",
+      "summary": "La publicación menciona: Darrer, menú, d’aquest, any, moltes.",
+      "url": "https://www.instagram.com/p/DgfziDmiNIH/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "image_allowed": false,
+      "watch_instagram": true
+    },
+    {
+      "id": "watch-ig-066a2be6304dba7aecb5",
+      "source_id": "watched-instagram-policialocaldesoller",
+      "source": "Policia Local Sóller Instagram",
+      "source_type": "social",
+      "platform": "Instagram",
+      "account": "@policialocaldesoller",
+      "language": "es",
+      "category": "news",
+      "locality": "Sóller",
+      "published_at": "2026-12-03T21:47:34+00:00",
+      "title": "Publicación de Policia Local Sóller Instagram",
+      "summary": "La publicación menciona: Bon, vespre, Gracis, col·laboració, ciutadana.",
+      "url": "https://www.instagram.com/p/DggITMzuX4p/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "image_allowed": false,
+      "watch_instagram": true
     }
   ],
   "seen": [
     "Dgf35WBBJpc",
-    "DgfrZgqPn-9"
+    "DgfrZgqPn-9",
+    "DgfziDmiNIH",
+    "DggITMzuX4p"
   ],
   "started_at": "2026-12-03T16:56:48.333107+00:00"
 }

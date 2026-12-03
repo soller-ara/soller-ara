@@ -1,26 +1,45 @@
 {
   "version": 1,
   "enabled": true,
-  "generated_at": "2026-12-03T21:06:23.467670+00:00",
+  "generated_at": "2026-12-03T22:06:22.034308+00:00",
   "entries": [
     {
-      "post_id": "205a0ebe94359235aa88",
-      "title": "Un projecte que ens uneix: els fars, de grans a petits",
-      "summary": "",
-      "source": "Col·legi Sagrats Cors · Sóller",
-      "source_id": "sagrats-cors-soller",
-      "source_type": "institution",
-      "category": "services",
-      "language": "ca",
-      "published_at": "2026-12-03T20:45:16+00:00",
-      "original_url": "https://www.sagratscors.es/2026/12/03/un-projecte-que-ens-uneix-els-fars-de-grans-a-petits/?utm_source=rss&utm_medium=rss&utm_campaign=un-projecte-que-ens-uneix-els-fars-de-grans-a-petits",
-      "content_policy": "headline_date_link_only",
-      "rights_status": "link_only_no_media_license",
+      "post_id": "watch-ig-066a2be6304dba7aecb5",
+      "title": "Publicación de Policia Local Sóller Instagram",
+      "summary": "La publicación menciona: Bon, vespre, Gracis, col·laboració, ciutadana.",
+      "source": "Policia Local Sóller Instagram",
+      "source_id": "watched-instagram-policialocaldesoller",
+      "source_type": "social",
+      "category": "news",
+      "language": "es",
+      "published_at": "2026-12-03T21:47:34+00:00",
+      "original_url": "https://www.instagram.com/p/DggITMzuX4p/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
       "platforms": [
-        "facebook",
-        "instagram"
+        "facebook"
       ],
-      "image_url": "https://soller-ara.github.io/soller-ara/assets/generated/social/205a0ebe94359235aa88.jpg"
+      "image_url": "",
+      "watch_instagram": true
+    },
+    {
+      "post_id": "watch-ig-93ff9a0a4ce16e20ea64",
+      "title": "Publicación de IES Guillem Colom Casasnovas",
+      "summary": "La publicación menciona: Darrer, menú, d’aquest, any, moltes.",
+      "source": "IES Guillem Colom Casasnovas",
+      "source_id": "watched-instagram-iesguillemcolomcasasnoves",
+      "source_type": "social",
+      "category": "news",
+      "language": "es",
+      "published_at": "2026-12-03T18:46:03+00:00",
+      "original_url": "https://www.instagram.com/p/DgfziDmiNIH/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "platforms": [
+        "facebook"
+      ],
+      "image_url": "",
+      "watch_instagram": true
     }
   ]
 }
