@@ -2,6 +2,16 @@
   "version": 1,
   "entries": [
     {
+      "id": "2483adcbd5c7b989",
+      "timestamp": "2026-12-04T09:43:56.894099+00:00",
+      "action": "delete-own",
+      "area": "moderation",
+      "target_id": "soller-ara-3814c5f0ed6a2cf4",
+      "title": "soller-ara-3814c5f0ed6a2cf4",
+      "detail": "Acción de moderación completada desde Administración",
+      "status": "success"
+    },
+    {
       "id": "ac5eba097d41fe12",
       "timestamp": "2026-12-04T09:43:15.813123+00:00",
       "action": "delete-own",
@@ -2488,16 +2498,6 @@
       "area": "moderation",
       "target_id": "616376346ef34dde394b",
       "title": "Els pisos del Fantasio tendran entre 33 i 64 metres quadrats",
-      "detail": "Acción de moderación completada desde Administración",
-      "status": "success"
-    },
-    {
-      "id": "49a9a7dea65b3d67",
-      "timestamp": "2026-09-28T13:54:23.688751+00:00",
-      "action": "reclassify",
-      "area": "moderation",
-      "target_id": "652cc1fafc917e3117ea",
-      "title": "Campins es queda a les portes de la victòria al Ral·li Vall de Sant Pere",
       "detail": "Acción de moderación completada desde Administración",
       "status": "success"
     }
