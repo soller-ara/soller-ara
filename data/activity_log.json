@@ -2,6 +2,16 @@
   "version": 1,
   "entries": [
     {
+      "id": "d0d808260ebd64f5",
+      "timestamp": "2026-12-04T08:28:28.969955+00:00",
+      "action": "publish",
+      "area": "publications",
+      "target_id": "soller-ara-3814c5f0ed6a2cf4",
+      "title": "soller-ara-3814c5f0ed6a2cf4",
+      "detail": "Publicación propia creada desde Administración",
+      "status": "success"
+    },
+    {
       "id": "0759332cca566caa",
       "timestamp": "2026-12-03T17:32:12.158754+00:00",
       "action": "publish",
@@ -2488,16 +2498,6 @@
       "area": "publications",
       "target_id": "soller-ara-a21c7de245f7274b",
       "title": "Policia Local de Sóller: Previsió de reserves d'estacionament i ocupacions viàries (28 set - 2 oct de 2026)",
-      "detail": "Publicación propia creada desde Administración",
-      "status": "success"
-    },
-    {
-      "id": "0c5776cf88edf7f9",
-      "timestamp": "2026-09-28T09:06:46.608772+00:00",
-      "action": "publish",
-      "area": "publications",
-      "target_id": "soller-ara-7976cbf50a08e01c",
-      "title": "Jornada intensa de la Policia Local amb diverses actuacions per alteronis, delictes viaris i un cas de violència de gènere.",
       "detail": "Publicación propia creada desde Administración",
       "status": "success"
     }
