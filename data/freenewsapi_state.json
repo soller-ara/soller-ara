@@ -1,12 +1,12 @@
 {
   "version": 1,
   "month": "2026-12",
-  "requests_this_month": 223,
-  "credits": 0.740983114166673,
-  "refilled_at": "2026-12-04T02:01:02.657050+00:00",
+  "requests_this_month": 226,
+  "credits": 0.737269834166673,
+  "refilled_at": "2026-12-04T03:00:58.201114+00:00",
   "queries": {
     "Sóller": {
-      "checked_at": "2026-12-04T01:01:42.163381+00:00",
+      "checked_at": "2026-12-04T03:00:58.201114+00:00",
       "results": [
         {
           "title": "El puerto de la Colònia de Sant Jordi se adapta al cambio climático: más de un millón de euros para elevar sus pantalanes",
@@ -44,11 +44,11 @@
       ]
     },
     "Biniaraix": {
-      "checked_at": "2026-12-04T01:01:42.163381+00:00",
+      "checked_at": "2026-12-04T03:00:58.201114+00:00",
       "results": []
     },
     "Deià": {
-      "checked_at": "2026-12-04T01:01:42.163381+00:00",
+      "checked_at": "2026-12-04T03:00:58.201114+00:00",
       "results": []
     },
     "Deia": {
