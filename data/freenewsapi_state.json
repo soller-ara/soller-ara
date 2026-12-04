@@ -1,9 +1,9 @@
 {
   "version": 1,
   "month": "2026-12",
-  "requests_this_month": 243,
-  "credits": 0.4414449183333402,
-  "refilled_at": "2026-12-04T08:35:03.211215+00:00",
+  "requests_this_month": 244,
+  "credits": 0.7329772916666735,
+  "refilled_at": "2026-12-04T09:00:53.050063+00:00",
   "queries": {
     "Sóller": {
       "checked_at": "2026-12-04T08:09:24.312417+00:00",
@@ -72,7 +72,7 @@
       "results": []
     },
     "Deià": {
-      "checked_at": "2026-12-04T07:00:59.655349+00:00",
+      "checked_at": "2026-12-04T09:00:53.050063+00:00",
       "results": []
     },
     "Deia": {
