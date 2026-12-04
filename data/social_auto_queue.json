@@ -1,95 +1,19 @@
 {
   "version": 1,
   "enabled": true,
-  "generated_at": "2026-12-04T15:07:23.224900+00:00",
+  "generated_at": "2026-12-04T16:07:13.783181+00:00",
   "entries": [
     {
-      "post_id": "bac526cfaa4b1c49473b",
-      "title": "Arriba la Fira de la Il·lusió amb l’encesa de llums de demà",
-      "summary": "",
-      "source": "Setmanari Sóller",
-      "source_id": "setmanari-soller",
-      "source_type": "media",
-      "category": "news",
-      "language": "ca",
-      "published_at": "2026-12-04T16:00:00+01:00",
-      "original_url": "https://www.elsoller.cat/soller/societat-i-cultura/2026/12/04/354895/arriba-fira-lusio-amb-encesa-llums-dema.html",
-      "content_policy": "headline_date_link_only",
-      "rights_status": "permission_pending",
-      "platforms": [
-        "facebook",
-        "instagram"
-      ],
-      "image_url": "https://soller-ara.github.io/soller-ara/assets/generated/social/bac526cfaa4b1c49473b.jpg"
-    },
-    {
-      "post_id": "watch-ig-1d0150c524dd65e4110b",
-      "title": "Publicación de Escola de Música de Sóller",
-      "summary": "La publicación menciona: L’actuació, ens, emociona, l’any, NADAL.",
-      "source": "Escola de Música de Sóller",
-      "source_id": "watched-instagram-musica.soller",
-      "source_type": "social",
-      "category": "politics",
-      "language": "es",
-      "published_at": "2026-12-04T14:24:02+00:00",
-      "original_url": "https://www.instagram.com/p/Dgh6NnBsWbV/",
-      "content_policy": "generated_social_summary",
-      "rights_status": "platform_embed",
-      "platforms": [
-        "facebook"
-      ],
-      "image_url": "",
-      "watch_instagram": true
-    },
-    {
-      "post_id": "52cecefc4d67452e4a15",
-      "title": "Es ven el bar Can Topa del Coll de Sóller per 790 mil euros",
-      "summary": "Vídeo publicat per IB3 Notícies · YouTube.",
-      "source": "IB3 Notícies · YouTube",
-      "source_id": "youtube-ib3-noticies-soller",
-      "source_type": "social",
-      "category": "news",
-      "language": "ca",
-      "published_at": "2026-12-04T14:00:11+00:00",
-      "original_url": "https://www.youtube.com/watch?v=nrUbQO9G8eY",
-      "content_policy": "generated_social_summary",
-      "rights_status": "platform_embed",
-      "platforms": [
-        "facebook",
-        "instagram"
-      ],
-      "image_url": "https://soller-ara.github.io/soller-ara/assets/generated/social/52cecefc4d67452e4a15.jpg"
-    },
-    {
-      "post_id": "3cc4b38d081ec4d301fe",
-      "title": "IB3N | Es ven el bar Can Topa del Coll de Sóller per 790 mil euros",
-      "summary": "",
-      "source": "IB3 Notícies",
-      "source_id": "ib3-noticies-soller",
-      "source_type": "media",
-      "category": "news",
-      "language": "ca",
-      "published_at": "2026-12-04T12:00:00+00:00",
-      "original_url": "https://ib3.org/es-ven-el-bar-can-topa-del-coll-de-soller-per-790-mil-euros",
-      "content_policy": "headline_date_link_only",
-      "rights_status": "permission_pending",
-      "platforms": [
-        "facebook",
-        "instagram"
-      ],
-      "image_url": "https://soller-ara.github.io/soller-ara/assets/generated/social/3cc4b38d081ec4d301fe.jpg"
-    },
-    {
-      "post_id": "watch-ig-313f797e638ee0a1ae0b",
+      "post_id": "watch-ig-09cd111318123efc3881",
       "title": "Publicación de Setmanari Sóller Instagram",
-      "summary": "La publicación menciona: Sóller, suma, places, turístiques, cinc.",
+      "summary": "La publicación menciona: Arriba, Fira, Il·lusió, l’encesa, llums.",
       "source": "Setmanari Sóller Instagram",
       "source_id": "watched-instagram-setmanarisoller",
       "source_type": "social",
       "category": "news",
       "language": "es",
-      "published_at": "2026-12-04T09:31:41+00:00",
-      "original_url": "https://www.instagram.com/p/DghY4YXMG3-/",
+      "published_at": "2026-12-04T15:13:21+00:00",
+      "original_url": "https://www.instagram.com/p/Dgh_97ViIcv/",
       "content_policy": "generated_social_summary",
       "rights_status": "platform_embed",
       "platforms": [

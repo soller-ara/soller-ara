@@ -493,6 +493,25 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true
+    },
+    {
+      "id": "watch-ig-09cd111318123efc3881",
+      "source_id": "watched-instagram-setmanarisoller",
+      "source": "Setmanari Sóller Instagram",
+      "source_type": "social",
+      "platform": "Instagram",
+      "account": "@setmanarisoller",
+      "language": "es",
+      "category": "news",
+      "locality": "Sóller",
+      "published_at": "2026-12-04T15:13:21+00:00",
+      "title": "Publicación de Setmanari Sóller Instagram",
+      "summary": "La publicación menciona: Arriba, Fira, Il·lusió, l’encesa, llums.",
+      "url": "https://www.instagram.com/p/Dgh_97ViIcv/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "image_allowed": false,
+      "watch_instagram": true
     }
   ],
   "seen": [
@@ -516,6 +535,7 @@
     "DghW0quNR3_",
     "DghY4YXMG3-",
     "DghYtk7DQV6",
+    "Dgh_97ViIcv",
     "DghbFjPu7pv",
     "DgheBfmCLnO",
     "DghjH9ejQII",
