@@ -99,6 +99,12 @@
     if(u.protocol!=="https:"||u.hostname!==(network==="instagram"?"www.instagram.com":"www.facebook.com")||u.username||u.password||u.port)return null;
     a.href=u.href;a.target="_blank";a.rel="noopener noreferrer";return a;}
   function closePreview(){if(preview.open)preview.close();previewMedia.replaceChildren();}
+  function addPreviewButton(controls,post){
+    if(!previewUrl(post.url,post.network))return;
+    const show=button("Ver foto o vídeo",()=>openPreview(post));
+    show.dataset.watchPreview=post.k;
+    controls.append(show);
+  }
   function openPreview(post){
     if(!current())return;const src=previewUrl(post.url,post.network),link=anchor("Abrir publicación original",post.url,post.network);if(!src||!link)return;
     previewKey=post.k;previewMedia.replaceChildren();
@@ -111,7 +117,7 @@
   }
   previewClose.addEventListener("click",closePreview);
   preview.addEventListener("close",()=>{previewMedia.replaceChildren();if(current()){
-    const control=[...list.querySelectorAll("[data-watch-preview]")].find(b=>b.dataset.watchPreview===previewKey);control?.focus({preventScroll:true});
+    const control=[...panel.querySelectorAll("[data-watch-preview]")].find(b=>b.dataset.watchPreview===previewKey);control?.focus({preventScroll:true});
   }previewKey="";});
   function current(){return !el("adminView").hidden&&panel.classList.contains("active")&&Boolean(token());}
   function filters(){const p=period(mode,date.value);date.hidden=false;el("watchDateBox").hidden=mode==="today";
@@ -131,7 +137,9 @@
       const original=anchor("Abrir original en Instagram",post.url,"instagram");
       if (!original) continue;
       const card=node("article",undefined,"watch-card");
-      card.append(node("small",time.format(new Date(post.stamp))),node("h4",post.label),node("p",post.summary));
+      const previewControls=node("div",undefined,"watch-controls");
+      addPreviewButton(previewControls,{...post,k:"pending:"+post.id,network:"instagram"});
+      card.append(node("small",time.format(new Date(post.stamp))),node("h4",post.label),node("p",post.summary),previewControls);
       const facebookControls=node("div",undefined,"watch-controls");
       if (post.facebook==="manual") {
         const share=new URL("https://www.facebook.com/sharer/sharer.php");
@@ -201,7 +209,7 @@
     el("watchCoverage").textContent=storeMode==="loading"?"":storeMode==="error"?"Los datos que ya estaban en pantalla pueden estar desactualizados.":!entries.length?"Guarda tu primera cuenta en «Añadir cuenta».":storeMode==="device"?"Las cuentas de este dispositivo no se han consultado automáticamente.":(items.length?"Publicaciones encontradas. ":"No se han encontrado publicaciones para este periodo. ")+(outside.length?"Hay cuentas pendientes, sin acceso o sin cobertura completa de estas fechas.":"Consulta realizada hasta la última lectura de cada cuenta.");
     list.replaceChildren();for(const p of items){const a=anchor("Abrir publicación original",p.url,p.network);if(!a)continue;
       const card=node("article",undefined,"watch-card"),controls=node("div",undefined,"watch-controls");
-      if(previewUrl(p.url,p.network)){const show=button("Ver foto o vídeo",()=>openPreview(p));show.dataset.watchPreview=p.k;controls.append(show);}
+      addPreviewButton(controls,p);
       controls.append(a,button("Preparar en Enlaces de redes",()=>{try{window.SOLLER_ARA_WATCH_DRAFT(p.label,p.url);}catch(e){msg(e.message,true);}}));
       card.append(node("small",time.format(new Date(p.stamp))+" · "+(p.network==="instagram"?"Instagram":"Facebook")),node("h3",p.label),node("p",p.brief),controls);list.append(card);}
     accounts.replaceChildren();for(const a of entries){const card=node("article",undefined,"watch-card"),controls=node("div",undefined,"watch-controls"),link=anchor("Abrir perfil",a.profile,a.network);
