@@ -1,26 +1,6 @@
 {
   "version": 1,
   "enabled": true,
-  "generated_at": "2026-12-04T07:06:16.182479+00:00",
-  "entries": [
-    {
-      "post_id": "ae39bd4fc8b24cafd70f",
-      "title": "A la venta por 790.000 euros Can Topa, el histórico bar del Coll de Sóller con más de 130 años de historia",
-      "summary": "",
-      "source": "Diario de Mallorca",
-      "source_id": "diario-mallorca-soller",
-      "source_type": "media",
-      "category": "news",
-      "language": "es",
-      "published_at": "2026-12-04T05:00:57+00:00",
-      "original_url": "https://www.diariodemallorca.es/part-forana/2026/12/04/venta-790-000-euros-can-137131782.html",
-      "content_policy": "headline_date_link_only",
-      "rights_status": "permission_pending",
-      "platforms": [
-        "facebook",
-        "instagram"
-      ],
-      "image_url": "https://soller-ara.github.io/soller-ara/assets/generated/social/ae39bd4fc8b24cafd70f.jpg"
-    }
-  ]
+  "generated_at": null,
+  "entries": []
 }
