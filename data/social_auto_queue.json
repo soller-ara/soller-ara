@@ -1,19 +1,19 @@
 {
   "version": 1,
   "enabled": true,
-  "generated_at": "2026-12-04T21:07:42.551310+00:00",
+  "generated_at": "2026-12-04T22:08:14.819610+00:00",
   "entries": [
     {
-      "post_id": "watch-ig-1a9e343bbcab1e759146",
-      "title": "Publicación de Ajuntament de Sóller Instagram",
-      "summary": "La publicación trata de un concierto. Hora mencionada: 9.30.",
-      "source": "Ajuntament de Sóller Instagram",
-      "source_id": "watched-instagram-ajuntament_de_soller",
+      "post_id": "watch-ig-03e0b7eeb569625bd9ae",
+      "title": "Publicación de Club Basquest Juventut Mariana",
+      "summary": "La publicación menciona: Sènior, joventutmariana, unkmdevida, cbjoventutllucmajor, 31-13.",
+      "source": "Club Basquest Juventut Mariana",
+      "source_id": "watched-instagram-joventutmariana",
       "source_type": "social",
-      "category": "culture",
+      "category": "news",
       "language": "es",
-      "published_at": "2026-12-04T18:15:42+00:00",
-      "original_url": "https://www.instagram.com/p/DgiU2j2kXKP/",
+      "published_at": "2026-12-04T19:56:18+00:00",
+      "original_url": "https://www.instagram.com/p/DgigXYYDmPX/",
       "content_policy": "generated_social_summary",
       "rights_status": "platform_embed",
       "platforms": [
