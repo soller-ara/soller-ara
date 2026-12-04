@@ -8954,23 +8954,6 @@
     {
       "post_id": "4f08b4057b9120a7ff53",
       "platform": "instagram",
-      "status": "publishing",
-      "remote_id": "",
-      "remote_url": "",
-      "title": "«La pintura guanya sentit en l’era digital»",
-      "post_url": "https://www.elsoller.cat/soller/societat-i-cultura/2026/10/30/354717/pintura-guanya-sentit-era-digital.html",
-      "source": "Setmanari Sóller",
-      "source_id": "setmanari-soller",
-      "mode": "automatic_collected",
-      "recorded_at": "2026-10-30T10:52:46.508637+00:00",
-      "error": "",
-      "retry_requested": true,
-      "container_id": "18122377993905740",
-      "stage": "media_publish"
-    },
-    {
-      "post_id": "4f08b4057b9120a7ff53",
-      "platform": "instagram",
       "status": "success",
       "remote_id": "18224741740340979",
       "remote_url": "https://www.instagram.com/p/DfHaVIyo6pK/",
@@ -23904,6 +23887,20 @@
       "source_id": "watched-instagram-ajuntament_de_soller",
       "mode": "automatic_collected",
       "recorded_at": "2026-12-04T01:08:19.067711+00:00",
+      "error": "Facebook no ha confirmado una vista previa con imagen. Consulta el enlace original."
+    },
+    {
+      "post_id": "watch-ig-0ebd356858b7d92bb1ab",
+      "platform": "facebook",
+      "status": "review_required",
+      "remote_id": "",
+      "remote_url": "",
+      "title": "Publicación de Ajuntament de Sóller Instagram",
+      "post_url": "https://www.instagram.com/reel/Dgf9j-YxEWT/",
+      "source": "Ajuntament de Sóller Instagram",
+      "source_id": "watched-instagram-ajuntament_de_soller",
+      "mode": "automatic_collected",
+      "recorded_at": "2026-12-04T02:07:38.326694+00:00",
       "error": "Facebook no ha confirmado una vista previa con imagen. Consulta el enlace original."
     }
   ],
