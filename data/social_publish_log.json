@@ -23958,6 +23958,20 @@
       "mode": "automatic_collected",
       "recorded_at": "2026-12-04T07:07:01.033975+00:00",
       "error": ""
+    },
+    {
+      "post_id": "watch-ig-8ee8ce5b5544dbea9ed9",
+      "platform": "facebook",
+      "status": "review_required",
+      "remote_id": "",
+      "remote_url": "",
+      "title": "Publicación de Mes per Sóller Instagram",
+      "post_url": "https://www.instagram.com/p/DghKA1OuYwR/",
+      "source": "Mes per Sóller Instagram",
+      "source_id": "watched-instagram-mespersoller",
+      "mode": "automatic_collected",
+      "recorded_at": "2026-12-04T08:09:01.073595+00:00",
+      "error": "No se pudo consultar la vista previa en Meta (RuntimeError) [code=10, subcode=None]."
     }
   ],
   "cooldowns": {
