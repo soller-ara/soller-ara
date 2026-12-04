@@ -1,6 +1,26 @@
 {
   "version": 1,
   "enabled": true,
-  "generated_at": null,
-  "entries": []
+  "generated_at": "2026-12-04T19:08:05.479457+00:00",
+  "entries": [
+    {
+      "post_id": "watch-ig-06b3eb3b7f24aa95dea5",
+      "title": "Publicación de Policia Local Sóller Instagram",
+      "summary": "La publicación menciona: Bones, tardes, Ens, duit, policialocaldesoller.",
+      "source": "Policia Local Sóller Instagram",
+      "source_id": "watched-instagram-policialocaldesoller",
+      "source_type": "social",
+      "category": "news",
+      "language": "es",
+      "published_at": "2026-12-04T17:35:04+00:00",
+      "original_url": "https://www.instagram.com/p/DgiQMp6OLM1/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "platforms": [
+        "facebook"
+      ],
+      "image_url": "",
+      "watch_instagram": true
+    }
+  ]
 }
