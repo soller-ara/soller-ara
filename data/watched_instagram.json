@@ -569,6 +569,25 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true
+    },
+    {
+      "id": "watch-ig-ec569c18a9d590ee22d0",
+      "source_id": "watched-instagram-policialocaldesoller",
+      "source": "Policia Local Sóller Instagram",
+      "source_type": "social",
+      "platform": "Instagram",
+      "account": "@policialocaldesoller",
+      "language": "es",
+      "category": "news",
+      "locality": "Sóller",
+      "published_at": "2026-12-04T19:16:01+00:00",
+      "title": "Publicación de Policia Local Sóller Instagram",
+      "summary": "La publicación menciona: Bones, tardes, setmana, nostre, Policia.",
+      "url": "https://www.instagram.com/p/DgibwYrAlxI/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "image_allowed": false,
+      "watch_instagram": true
     }
   ],
   "seen": [
@@ -601,6 +620,7 @@
     "DghpAD4CCj2",
     "DgiQMp6OLM1",
     "DgiU2j2kXKP",
+    "DgibwYrAlxI",
     "DgigXYYDmPX"
   ],
   "started_at": "2026-12-03T16:56:48.333107+00:00"
