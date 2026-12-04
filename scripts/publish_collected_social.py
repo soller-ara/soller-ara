@@ -13,6 +13,7 @@ from __future__ import annotations
 
 import json
 import os
+import re
 import sys
 import time
 from datetime import datetime, timedelta, timezone
@@ -251,20 +252,40 @@ def publish_facebook(item: dict, page_id: str, page_token: str) -> str:
     return identifier
 
 
-def confirm_facebook_preview(item: dict, page_token: str) -> bool:
-    """Only share watched links when Meta supplies a preview image before publishing."""
+def has_facebook_preview_image(image: object) -> bool:
+    if isinstance(image, list):
+        return any(has_facebook_preview_image(candidate) for candidate in image)
+    if isinstance(image, dict):
+        return any(has_facebook_preview_image(image.get(key)) for key in ("url", "src", "data"))
+    if not isinstance(image, str) or any(character.isspace() for character in image.strip()):
+        return False
+    try:
+        url = urlsplit(image.strip())
+        return url.scheme == "https" and bool(url.hostname) and url.username is None and url.password is None
+    except ValueError:
+        return False
+
+
+def facebook_preview_error(item: dict, page_token: str) -> str:
+    """Return a review reason unless Meta provides an HTTPS preview image."""
     try:
         result = graph("", params={"id": item["original_url"], "fields": "og_object{image}"}, token=page_token)
-        images = (result.get("og_object") or {}).get("image") or []
-        if isinstance(images, dict):
-            images = images.get("data") or [images]
-        for image in images:
-            url = urlsplit(image.get("url") if isinstance(image, dict) else "")
-            if url.scheme == "https" and url.hostname and not url.username and not url.password:
-                return True
-    except Exception:
-        pass  # An unsupported or unverified preview is left for manual handling.
-    return False
+    except (OSError, ValueError, RuntimeError) as exc:
+        # Record only Meta's numeric error codes, never the response text or URL.
+        code = re.search(r"\[code=\d+, subcode=(?:\d+|None)\]$", str(exc))
+        detail = f" {code.group()}" if code else ""
+        return f"No se pudo consultar la vista previa en Meta ({type(exc).__name__}){detail}."
+    if not isinstance(result, dict):
+        return "Meta devolvió una respuesta de vista previa no reconocida."
+    profile = result.get("og_object")
+    if profile is not None and not isinstance(profile, dict):
+        return "Meta devolvió un formato de vista previa no reconocido."
+    image = (profile or {}).get("image")
+    if has_facebook_preview_image(image):
+        return ""
+    if not image:
+        return "Meta no devolvió una imagen en la consulta de vista previa."
+    return "Meta devolvió datos de imagen, pero sin una dirección HTTPS válida."
 
 
 def instagram_caption(item: dict) -> str:
@@ -463,10 +484,12 @@ def main() -> int:
                 continue
             try:
                 if platform == "facebook":
-                    if item.get("watch_instagram") and not confirm_facebook_preview(item, page_token):
-                        record(log, item, platform, "review_required",
-                               error="Facebook no ha confirmado una vista previa con imagen. Consulta el enlace original.")
-                        continue
+                    if item.get("watch_instagram"):
+                        preview_error = facebook_preview_error(item, page_token)
+                        if preview_error:
+                            record(log, item, platform, "review_required", error=preview_error)
+                            print(f"FACEBOOK_PREVIEW_REVIEW post={post_id}: {preview_error}", file=sys.stderr)
+                            continue
                     remote_id = publish_facebook(item, page_id, page_token)
                     print(f"FACEBOOK_OK post={post_id} id={remote_id}")
                 elif platform == "instagram":

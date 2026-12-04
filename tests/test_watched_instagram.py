@@ -37,17 +37,36 @@ class WatchedInstagramTests(unittest.TestCase):
             self.assertFalse(apply([], then, handles=())[0]["watch_active"])
             self.assertFalse(update_watch_archive(archive, None, [], [], [], then, None)[0]["watch_active"])
 
-    def test_cross_source_social_duplicate_and_photo_gate(self):
+    def test_cross_source_social_duplicate(self):
         log = {"entries": [{"post_id": "old", "source_id": "automatic", "platform": "facebook",
                             "post_url": "https://www.instagram.com/p/ABC/?igsh=old", "status": "success"}]}
         link = "https://www.instagram.com/reel/ABC/"
         self.assertTrue(social_was_published(log, "new", "facebook", "watched", link))
         self.assertFalse(social_was_published(log, "new", "instagram", "watched", link))
-        item = {"original_url": link}
-        with patch.object(publish, "graph", return_value={"og_object": {"image": [{"url": "https://photo.example/image.jpg"}]}}) as graph:
-            self.assertTrue(publish.confirm_facebook_preview(item, "mock"))
-            self.assertEqual(graph.call_args.kwargs["params"]["id"], link)
-        with patch.object(publish, "graph", return_value={"og_object": {}}):
-            self.assertFalse(publish.confirm_facebook_preview(item, "mock"))
-        with patch.object(publish, "graph", side_effect=OSError):
-            self.assertFalse(publish.confirm_facebook_preview(item, "mock"))
+
+    def test_facebook_preview_accepts_image_urls_in_supported_formats(self):
+        item = {"original_url": "https://www.instagram.com/reel/ABC/"}
+        url = "https://photo.example/image.jpg"
+        for image in (url, {"url": url}, [{"url": url}], {"data": [{"src": url}]},
+                      [{"url": "https://[malformed"}, url]):
+            with self.subTest(image=image):
+                with patch.object(publish, "graph", return_value={"og_object": {"image": image}}) as graph:
+                    self.assertEqual(publish.facebook_preview_error(item, "mock"), "")
+                    graph.assert_called_once_with("", params={"id": item["original_url"], "fields": "og_object{image}"},
+                                                  token="mock")
+
+    def test_facebook_preview_explains_why_publication_requires_review(self):
+        item = {"original_url": "https://www.instagram.com/reel/ABC/"}
+        for result, reason in (
+            ({"og_object": {}}, "no devolvió una imagen"),
+            ({"og_object": "unexpected"}, "formato de vista previa no reconocido"),
+            ({"og_object": {"image": [{"unrelated": "https://photo.example/img.jpg"},
+                                      "http://photo.example/image.jpg",
+                                      "https://user:pass@photo.example/image.jpg"]}}, "sin una dirección HTTPS válida"),
+        ):
+            with self.subTest(result=result), patch.object(publish, "graph", return_value=result):
+                self.assertIn(reason, publish.facebook_preview_error(item, "mock"))
+        with patch.object(publish, "graph", side_effect=RuntimeError("private response [code=100, subcode=None]")):
+            reason = publish.facebook_preview_error(item, "mock")
+            self.assertIn("code=100", reason)
+            self.assertNotIn("private response", reason)
