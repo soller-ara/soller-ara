@@ -151,6 +151,25 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true
+    },
+    {
+      "id": "watch-ig-8ee8ce5b5544dbea9ed9",
+      "source_id": "watched-instagram-mespersoller",
+      "source": "Mes per Sóller Instagram",
+      "source_type": "social",
+      "platform": "Instagram",
+      "account": "@mespersoller",
+      "language": "es",
+      "category": "news",
+      "locality": "Sóller",
+      "published_at": "2026-12-04T07:21:47+00:00",
+      "title": "Publicación de Mes per Sóller Instagram",
+      "summary": "La publicación menciona: Després, eleccions, generals, passat, novembre.",
+      "url": "https://www.instagram.com/p/DghKA1OuYwR/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "image_allowed": false,
+      "watch_instagram": true
     }
   ],
   "seen": [
@@ -161,7 +180,8 @@
     "DgfsrjxkQoh",
     "DgfziDmiNIH",
     "DggCP_XkdCb",
-    "DggITMzuX4p"
+    "DggITMzuX4p",
+    "DghKA1OuYwR"
   ],
   "started_at": "2026-12-03T16:56:48.333107+00:00"
 }
