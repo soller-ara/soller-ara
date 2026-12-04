@@ -34,7 +34,7 @@ export default {
 
     try {
       if (url.pathname === "/health") {
-        return json({ ok: true, service: "soller-ara-admin", version: "0.85", watchdog_stale_after_minutes: 60, capabilities: ["social_settings", "web_analytics", "manual_social_links", "manual_collection", "collection_watchdog", "social_watch", "social_watch_publication", "social_watch_push", "social_watch_pending", "mobility_editor", "mobility_batch", "mobility_refresh", "mobility_force"] }, 200, cors);
+        return json({ ok: true, service: "soller-ara-admin", version: "0.86", watchdog_stale_after_minutes: 60, capabilities: ["social_settings", "web_analytics", "manual_social_links", "manual_collection", "collection_watchdog", "social_watch", "social_watch_publication", "social_watch_push", "social_watch_pending", "social_watch_history", "mobility_editor", "mobility_batch", "mobility_refresh", "mobility_force"] }, 200, cors);
       }
 
       if (url.pathname === "/api/login" && request.method === "POST") {
@@ -925,10 +925,20 @@ function watchBrief(text, kind) {
 function watchValidDay(day) {
   return typeof day==="string"&&/^\d{4}-\d{2}-\d{2}$/.test(day)&&Number.isFinite(Date.parse(day+"T12:00:00Z"))&&new Date(day+"T12:00:00Z").toISOString().slice(0,10)===day;
 }
-async function watchPending(db, env) {
+async function watchShares(db, env) {
   if (!watchSharedInit.has(db)) {
     await db.prepare(`CREATE TABLE IF NOT EXISTS watch_shared (
-      post_id TEXT NOT NULL, platform TEXT NOT NULL, PRIMARY KEY (post_id, platform))`).run();
+      post_id TEXT NOT NULL, platform TEXT NOT NULL, marked_at INTEGER,
+      PRIMARY KEY (post_id, platform))`).run();
+    const hasDate = async () => (await db.prepare("PRAGMA table_info(watch_shared)").all())
+      .results.some(column => column.name === "marked_at");
+    if (!await hasDate()) {
+      try {
+        await db.prepare("ALTER TABLE watch_shared ADD COLUMN marked_at INTEGER").run();
+      } catch (error) {
+        if (!await hasDate()) throw error;
+      }
+    }
     watchSharedInit.add(db);
   }
   const { owner, repo, branch } = repoParts(env);
@@ -941,49 +951,62 @@ async function watchPending(db, env) {
     if (!response.ok) throw watchFail("pending");
     return response.json();
   };
-  const [archive, moderation, log, marks] = await Promise.all([
+  const [archive, moderation, log, manual, marks] = await Promise.all([
     read("watched_instagram.json"),
     read("moderation.json"),
     read("social_publish_log.json"),
-    db.prepare("SELECT post_id, platform FROM watch_shared").all(),
+    read("manual_posts.json"),
+    db.prepare("SELECT post_id, platform, marked_at FROM watch_shared").all(),
   ]);
   if (!Array.isArray(archive?.posts) || !Array.isArray(log?.entries) || !Array.isArray(moderation?.hidden_post_ids)) {
     throw watchFail("pending");
   }
-  const completed = new Set(marks.results.map(mark => mark.platform + ":" + mark.post_id));
+  const completed = new Map(marks.results.map(mark => [mark.platform + ":" + mark.post_id,
+    {kind:"manual", confirmedAt:mark.marked_at ?? null}]));
   const hidden = new Set(moderation.hidden_post_ids);
-  const facebookIds = new Set(), facebookOriginals = new Set(), needsReview = new Set();
+  const manualOriginals = new Map((manual.posts || []).map(post => [post.id, post.original_url]));
+  const facebookIds = new Map(), facebookOriginals = new Map(), needsReview = new Set();
   for (const entry of log.entries) {
     if (entry.platform !== "facebook") continue;
     if (entry.status === "success") {
-      facebookIds.add(entry.post_id);
-      const original = watchOriginal(entry.post_url, "instagram");
-      if (original) facebookOriginals.add(original.split("/")[4]);
+      const confirmedAt = Date.parse(entry.recorded_at);
+      const confirmation = {kind:"app", confirmedAt:Number.isFinite(confirmedAt) ? confirmedAt : null};
+      facebookIds.set(entry.post_id, confirmation);
+      const original = watchOriginal(entry.post_url, "instagram") ||
+        watchOriginal(manualOriginals.get(entry.post_id), "instagram");
+      if (original) facebookOriginals.set(original.split("/")[4], confirmation);
     } else if (entry.status === "review_required") {
       needsReview.add(entry.post_id);
     }
   }
-  const now = Date.now(), pending = [];
+  const now = Date.now(), pending = [], history = [];
   for (const post of archive.posts) {
     if (post.watch_instagram !== true || hidden.has(post.id)) continue;
     const url = watchOriginal(post.url, "instagram");
     const stamp = Date.parse(post.published_at);
     if (!url || !Number.isFinite(stamp)) continue;
-    const facebook = completed.has("facebook:" + post.id) || facebookIds.has(post.id) || facebookOriginals.has(url.split("/")[4])
+    const facebookConfirmation = completed.get("facebook:" + post.id) || facebookIds.get(post.id) ||
+      facebookOriginals.get(url.split("/")[4]);
+    const instagramConfirmation = completed.get("instagram:" + post.id);
+    const facebook = facebookConfirmation
       ? "done" : needsReview.has(post.id) || now - stamp > WATCH_DAY ? "manual" : "automatic";
-    const instagram = completed.has("instagram:" + post.id) ? "done" : "manual";
-    if (facebook !== "done" || instagram !== "done") {
-      pending.push({id:post.id, label:post.source, summary:post.summary, url, stamp, facebook, instagram});
+    const instagram = instagramConfirmation ? "done" : "manual";
+    const row = {id:post.id, label:post.source, summary:post.summary, url, stamp};
+    if (facebook !== "done" || instagram !== "done") pending.push({...row, facebook, instagram});
+    for (const [platform, confirmation] of [["facebook", facebookConfirmation], ["instagram", instagramConfirmation]]) {
+      if (confirmation) history.push({...row, platform, ...confirmation});
     }
   }
-  return pending.sort((a,b) => b.stamp - a.stamp);
+  pending.sort((a,b) => b.stamp - a.stamp);
+  history.sort((a,b) => (b.confirmedAt ?? b.stamp) - (a.confirmedAt ?? a.stamp));
+  return {pending, history};
 }
 async function watchApi(req,env,cors) {
   const db=env.SOCIAL_WATCH_DB;
   if(!db)return json({code:"watch_storage_setup",error:"El archivo de cuentas compartido aún no está conectado."},503,cors);
   try {
     if (req.method === "GET" && new URL(req.url).searchParams.get("pending") === "1") {
-      return json({ pending: await watchPending(db, env) }, 200, cors);
+      return json(await watchShares(db, env), 200, cors);
     }
     if(req.method==="GET") {
       await watchSchema(db);
@@ -1005,13 +1028,14 @@ async function watchApi(req,env,cors) {
     if (b.action === "mark_shared") {
       if (typeof b.id !== "string" || !/^watch-ig-[a-f0-9]{20}$/.test(b.id) ||
           !["facebook", "instagram"].includes(b.platform)) throw watchFail("action");
-      const pending = (await watchPending(db, env)).find(post => post.id === b.id);
+      const state = await watchShares(db, env);
+      const pending = state.pending.find(post => post.id === b.id);
       if (pending?.[b.platform] === "automatic") {
         return json({error:"El enlace todavía puede enviarse automáticamente a Facebook."},409,cors);
       }
       if (pending?.[b.platform] === "manual") {
-        await db.prepare("INSERT OR IGNORE INTO watch_shared (post_id, platform) VALUES (?, ?)")
-          .bind(b.id, b.platform).run();
+        await db.prepare("INSERT OR IGNORE INTO watch_shared (post_id, platform, marked_at) VALUES (?, ?, ?)")
+          .bind(b.id, b.platform, Date.now()).run();
       }
       return json({ok:true},200,cors);
     }

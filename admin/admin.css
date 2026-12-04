@@ -143,7 +143,7 @@ fieldset{border:1px solid var(--border);border-radius:14px;padding:13px 15px}leg
 .watch-add button{justify-self:start}
 .watch-card{padding:14px 0;border-top:1px solid var(--border);min-width:0;overflow-wrap:anywhere}
 .watch-card p{margin:.4rem 0 .7rem}.watch-card small{color:var(--muted)}
-#watchPendingList h4{margin:.35rem 0}
+#watchPendingPanel .watch-card h5{margin:.35rem 0}
 .watch-card>small{display:block;line-height:1.5}
 .watch-controls{align-items:center;margin-bottom:8px}.watch-controls a{display:inline-flex;align-items:center}
 #social-watch [hidden]{display:none!important}

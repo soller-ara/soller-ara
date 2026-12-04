@@ -86,8 +86,13 @@
   let batch=null;
   const batchResults=new Map(),checkAll=el("watchCheckAll"),batchProgress=el("watchBatchProgress");
   const preview=el("watchPreviewDialog"),previewMedia=el("watchPreviewMedia"),previewClose=el("watchPreviewClose");
-  const pendingList=el("watchPendingList"),pendingMessage=el("watchPendingMessage"),pendingMore=el("watchPendingMore");
-  let pending=[],pendingGeneration=0,pendingLimit=20;
+  const pendingMessage=el("watchPendingMessage");
+  let pending=[],history=null,pendingGeneration=0;
+  const shareGroups=[
+    {key:"manual",list:el("watchPendingList"),more:el("watchPendingMore"),limit:20},
+    {key:"automatic",list:el("watchAutomaticList"),more:el("watchAutomaticMore"),limit:20},
+    {key:"history",list:el("watchHistoryList"),more:el("watchHistoryMore"),limit:20}
+  ];
   const marking=new Set();
   let previewKey="";
   function readLocal(){try{const raw=JSON.parse(localStorage.getItem(localKey)||"[]");if(!Array.isArray(raw))throw Error();const result=raw.map(a=>profile({profile:a.profile,name:a.label,page_id:a.page_id}));localReadable=true;return result;}catch{localReadable=false;return [];}}
@@ -130,32 +135,57 @@
     let data;try{data=await rsp.json();}catch{throw Error("Respuesta no válida de Administración.");}
     if(!rsp.ok){const e=Error(data.error||"Error al consultar las cuentas.");e.status=rsp.status;e.device=!body&&(rsp.status===404||(rsp.status===503&&data.code==="watch_storage_setup"));throw e;}return data;
   }
-  function renderPending() {
-    pendingList.replaceChildren();
-    pendingMore.hidden=pending.length<=pendingLimit;
-    for (const post of pending.slice(0,pendingLimit)) {
+  function renderShareGroup(group,posts,empty) {
+    group.list.replaceChildren();
+    group.more.hidden=posts.length<=group.limit;
+    if (!posts.length) group.list.append(node("p",empty,"hint"));
+    for (const post of posts.slice(0,group.limit)) {
       const original=anchor("Abrir original en Instagram",post.url,"instagram");
       if (!original) continue;
       const card=node("article",undefined,"watch-card");
       const previewControls=node("div",undefined,"watch-controls");
-      addPreviewButton(previewControls,{...post,k:"pending:"+post.id,network:"instagram"});
-      card.append(node("small",time.format(new Date(post.stamp))),node("h4",post.label),node("p",post.summary),previewControls);
-      const facebookControls=node("div",undefined,"watch-controls");
+      const key=[group.key,post.id,post.platform].join(":");
+      addPreviewButton(previewControls,{...post,k:key,network:"instagram"});
+      card.append(node("small",time.format(new Date(post.stamp))),node("h5",post.label),node("p",post.summary),previewControls);
+      if (group.key==="history") {
+        const label=post.platform==="facebook"?"Facebook":"Instagram · repost";
+        const method=post.kind==="manual"?"Marcado manualmente":"Confirmado por Sóller Ara";
+        const confirmation=Number.isFinite(post.confirmedAt)?time.format(new Date(post.confirmedAt)):"Fecha de confirmación no registrada";
+        card.append(node("p",[label,method,confirmation].join(" · ")));
+        group.list.append(card);
+        continue;
+      }
+      if (group.key==="automatic") {
+        card.append(node("p","Facebook · a la espera del envío automático"));
+        group.list.append(card);
+        continue;
+      }
       if (post.facebook==="manual") {
         const share=new URL("https://www.facebook.com/sharer/sharer.php");
         share.searchParams.set("u",original.href);
+        const facebookControls=node("div",undefined,"watch-controls");
         facebookControls.append(anchor("Abrir para compartir en Facebook",share.href,"facebook"),
           markButton(post,"facebook","Marcar Facebook como publicado"));
+        card.append(node("p","Facebook · pendiente de compartir"),facebookControls);
       }
-      const facebookText={manual:"Facebook · pendiente de compartir",automatic:"Facebook · a la espera del envío automático",done:"Facebook · publicado"};
-      card.append(node("p",facebookText[post.facebook]),facebookControls);
-      const instagramControls=node("div",undefined,"watch-controls");
       if (post.instagram==="manual") {
+        const instagramControls=node("div",undefined,"watch-controls");
         instagramControls.append(original,markButton(post,"instagram","Marcar repost como hecho"));
+        card.append(node("p","Instagram · pendiente de repost del original"),instagramControls);
       }
-      card.append(node("p",post.instagram==="manual"?"Instagram · pendiente de repost del original":"Instagram · repost hecho"),instagramControls);
-      pendingList.append(card);
+      group.list.append(card);
     }
+  }
+  function renderPending() {
+    const manual=pending.filter(post=>post.facebook==="manual"||post.instagram==="manual");
+    const automatic=pending.filter(post=>post.facebook==="automatic");
+    el("watchAutomaticCount").textContent="("+automatic.length+")";
+    el("watchHistoryCount").textContent=history?"("+history.length+")":"";
+    renderShareGroup(shareGroups[0],manual,"No hay acciones manuales pendientes.");
+    renderShareGroup(shareGroups[1],automatic,"No hay envíos automáticos en espera.");
+    renderShareGroup(shareGroups[2],history||[],history
+      ?"Todavía no hay envíos confirmados."
+      :"El historial estará disponible al actualizar el servicio de Administración.");
   }
   function markButton(post,platform,label) {
     const key=post.id+":"+platform;
@@ -186,16 +216,17 @@
       if (version!==pendingGeneration||!current()) return;
       if (!Array.isArray(data.pending)) throw Error("No se han podido consultar los pendientes.");
       pending=data.pending;
-      const facebook=pending.filter(post=>post.facebook!=="done").length;
+      history=Array.isArray(data.history)?data.history:null;
+      const facebook=pending.filter(post=>post.facebook==="manual").length;
       const instagram=pending.filter(post=>post.instagram!=="done").length;
-      pendingMessage.textContent=pending.length?"Facebook · "+facebook+" pendientes. Instagram · "+instagram+" reposts pendientes.":"No hay publicaciones pendientes.";
+      pendingMessage.textContent=pending.length?"Acciones manuales pendientes: Facebook · "+facebook+". Instagram · "+instagram+".":"No hay publicaciones pendientes.";
       renderPending();
     } catch (error) {
       if (version===pendingGeneration&&current()) pendingMessage.textContent=error.message;
     }
   }
   el("watchPendingReload").addEventListener("click",loadPending);
-  pendingMore.addEventListener("click",()=>{pendingLimit+=20;renderPending();});
+  shareGroups.forEach(group=>group.more.addEventListener("click",()=>{group.limit+=20;renderPending();}));
   function render(){
     const p=filters(),local=readLocal();
     form.querySelector('[type="submit"]').disabled=busy||!["server","device"].includes(storeMode)||(storeMode==="device"&&!localReadable);
@@ -273,7 +304,7 @@
   panel.querySelectorAll("[data-watch-period]").forEach(b=>b.addEventListener("click",()=>{if(mode==="today"||b.dataset.watchPeriod==="today")date.value=dayKey();mode=b.dataset.watchPeriod;load();}));
   date.value=dayKey();date.addEventListener("change",()=>{if(valid(date.value)){load();}else msg("Selecciona una fecha válida.",true);});
   el("watchReload").addEventListener("click",()=>{msg("");load();});el("watchMore").addEventListener("click",()=>{if(next)load(true);});
-  const visible=()=>{if(current()){load();loadPending();}else{generation++;pendingGeneration++;closePreview();if(batch)batch.cancelled=true;if(el("adminView").hidden){entries=[];items=[];pending=[];pendingLimit=20;renderPending();pendingMessage.textContent="";next="";storeMode="loading";batchResults.clear();batchProgress.hidden=true;accounts.replaceChildren();list.replaceChildren();msg("");form.reset();}}};
+  const visible=()=>{if(current()){load();loadPending();}else{generation++;pendingGeneration++;closePreview();if(batch)batch.cancelled=true;if(el("adminView").hidden){entries=[];items=[];pending=[];history=null;shareGroups.forEach(group=>{group.limit=20;});renderPending();pendingMessage.textContent="";next="";storeMode="loading";batchResults.clear();batchProgress.hidden=true;accounts.replaceChildren();list.replaceChildren();msg("");form.reset();}}};
   new MutationObserver(visible).observe(panel,{attributes:true,attributeFilter:["class"]});
   new MutationObserver(visible).observe(el("adminView"),{attributes:true,attributeFilter:["hidden"]});
   const openBookmark=()=>{if(window.location.hash==="#cuentas-que-sigo")document.querySelector('.nav-button[data-view="social-watch"]')?.click();};

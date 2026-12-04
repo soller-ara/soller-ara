@@ -676,6 +676,11 @@ function handleDateFilterChange() {
   renderFeed();
 }
 
+function visibleRelatedSources(post) {
+  if (post.watch_instagram || !Array.isArray(post.related_sources)) return [];
+  return post.related_sources.filter(item => !item.source_id?.startsWith("watched-instagram-"));
+}
+
 function filteredPosts() {
   if (!dateRangeIsValid()) return [];
   const normalizedSearch = normalizedSearchText(currentSearch);
@@ -687,7 +692,7 @@ function filteredPosts() {
           ? (post.source_type === "social" || post.category === "social")
           : post.category === currentCategory);
     const sourceMatches = currentSource === "all" || sourceFilterKey(sourceNameForFilter(post)) === currentSource;
-    const relatedText = Array.isArray(post.related_sources) ? post.related_sources.map((item) => `${item.source || ""} ${item.title || ""}`).join(" ") : "";
+    const relatedText = visibleRelatedSources(post).map((item) => `${item.source || ""} ${item.title || ""}`).join(" ");
     const haystack = normalizedSearchText(`${post.title || ""} ${post.summary || ""} ${post.source || ""} ${relatedText}`);
     const searchMatches = !normalizedSearch || haystack.includes(normalizedSearch);
     const day = currentDateFrom || currentDateUntil ? publicationDay(post.published_at) : "";
@@ -770,7 +775,7 @@ function renderPostCard(post) {
     const socialLabel = post.source_type === "social" && post.platform
       ? `<span class="social-platform">${escapeHtml(post.platform)}</span>`
       : "";
-    const relatedSources = Array.isArray(post.related_sources) ? post.related_sources : [];
+    const relatedSources = visibleRelatedSources(post);
     const relatedHtml = relatedSources.length
       ? `<div class="related-sources"><span>${t("card.related")}:</span>${relatedSources.map((item) => `<a href="${escapeAttribute(safeLinkUrl(item.url) || "#")}" target="_blank" rel="noopener noreferrer">${escapeHtml(item.source || "")}</a>`).join("")}</div>`
       : "";

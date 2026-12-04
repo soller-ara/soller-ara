@@ -25,6 +25,7 @@ let reply;
 let sentSnapshot;
 let watchedFeed;
 let socialLog = {entries:[]};
+let manualPosts = {posts:[]};
 const diagnosticLogs=[];
 const context=vm.createContext({URL,URLSearchParams,Date:Clock,Intl,Request,Response,Headers,AbortSignal,TextEncoder,TextDecoder,crypto:webcrypto,btoa,atob,env,console:{...console,warn:value=>diagnosticLogs.push(String(value))},fetch:async(url,opts)=>{
   if(url.includes('/contents/data/watched_instagram.json?')) {
@@ -33,6 +34,7 @@ const context=vm.createContext({URL,URLSearchParams,Date:Clock,Intl,Request,Resp
   }
   if(url.includes('/data/posts.json?')) return Response.json({sources_checked_at:'2026-11-25T14:00:00Z'});
   if(url.includes('/data/moderation.json?')) return Response.json({hidden_post_ids:[]});
+  if(url.includes('/data/manual_posts.json?')) return Response.json(manualPosts);
   if(url.includes('/data/social_publish_log.json?')) return Response.json(socialLog);
   if(url.startsWith('https://raw.githubusercontent.com/')) return Response.json({seen:['P1']});
   if(url.includes('/actions/workflows/update-sources.yml/runs?')) return Response.json({workflow_runs:[]});
@@ -165,12 +167,19 @@ const unpublished=await request(undefined,{url:'https://worker.test/api/social-w
 assert.equal(unpublished[0],401,'The archive no longer exposes a workflow export endpoint');
 const inboxUrl='https://worker.test/api/social-watch?pending=1';
 const inboxId='watch-ig-aaaaaaaaaaaaaaaaaaaa', autoId='watch-ig-bbbbbbbbbbbbbbbbbbbb';
+const legacyId='watch-ig-cccccccccccccccccccc';
 const inboxPost={id:inboxId,source:'Museu',summary:'Ceràmica',url:'https://www.instagram.com/p/P3/',
   watch_instagram:true,published_at:'2026-11-25T10:00:00Z'};
-watchedFeed={posts:[inboxPost,{...inboxPost,id:autoId,url:'https://www.instagram.com/p/P4/'}]};
+sql.exec("CREATE TABLE watch_shared (post_id TEXT, platform TEXT, PRIMARY KEY (post_id, platform))");
+sql.prepare("INSERT INTO watch_shared VALUES (?, ?)").run(legacyId,'instagram');
+watchedFeed={posts:[inboxPost,{...inboxPost,id:autoId,url:'https://www.instagram.com/p/P4/'},
+  {...inboxPost,id:legacyId,url:'https://www.instagram.com/p/P5/'}]};
+manualPosts={posts:[{id:'separate-web-post',original_url:'https://www.instagram.com/p/P5/'}]};
 socialLog={entries:[
   {post_id:inboxId,platform:'facebook',status:'review_required'},
-  {post_id:inboxId,platform:'instagram',status:'success'}
+  {post_id:inboxId,platform:'instagram',status:'success'},
+  {post_id:'separate-web-post',platform:'facebook',status:'success',post_url:'https://example.com/news',
+    recorded_at:'2026-11-25T15:00:00Z'}
 ]};
 assert.equal((await request(undefined,{url:inboxUrl,noAuth:true}))[0],401);
 const pending=async()=> (await request(undefined,{url:inboxUrl}))[1].pending;
@@ -182,6 +191,11 @@ assert.deepEqual((await pending()).map(({facebook,instagram})=>[facebook,instagr
   [['manual','done'],['automatic','manual']]);
 assert.equal((await request({action:'mark_shared',id:inboxId,platform:'facebook'}))[0],200);
 assert.deepEqual((await pending()).map(post=>post.id),[autoId]);
+const history=(await request(undefined,{url:inboxUrl}))[1].history;
+assert.deepEqual(history.map(({id,platform,kind,confirmedAt})=>[id,platform,kind,confirmedAt]),[
+  [inboxId,'facebook','manual',now],[inboxId,'instagram','manual',now],
+  [legacyId,'facebook','app',Date.parse('2026-11-25T15:00:00Z')],[legacyId,'instagram','manual',null]
+]);
 await request({action:'remove',id});data=(await request())[1];assert.equal(data.accounts.length,1);assert.equal(data.posts.length,1);
 delete env.SOCIAL_WATCH_DB;assert.equal((await request())[1].code,'watch_storage_setup');
 assert.equal((await run('watchTick(env)')).action,'watch_not_configured');
