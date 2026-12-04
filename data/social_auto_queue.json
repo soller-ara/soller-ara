@@ -1,26 +1,26 @@
 {
   "version": 1,
   "enabled": true,
-  "generated_at": "2026-12-04T06:06:20.331185+00:00",
+  "generated_at": "2026-12-04T07:06:16.182479+00:00",
   "entries": [
     {
-      "post_id": "a99265bdccc93120d901",
-      "title": "Ningú no es rendeix! La democràcia no s’atura",
+      "post_id": "ae39bd4fc8b24cafd70f",
+      "title": "A la venta por 790.000 euros Can Topa, el histórico bar del Coll de Sóller con más de 130 años de historia",
       "summary": "",
-      "source": "MÉS per Sóller",
-      "source_id": "mes-per-soller",
-      "source_type": "political_party",
-      "category": "politics",
-      "language": "ca",
-      "published_at": "2026-12-04T05:32:49+00:00",
-      "original_url": "https://mespersoller.cat/ningu-no-es-rendeix-la-democracia-no-satura/",
+      "source": "Diario de Mallorca",
+      "source_id": "diario-mallorca-soller",
+      "source_type": "media",
+      "category": "news",
+      "language": "es",
+      "published_at": "2026-12-04T05:00:57+00:00",
+      "original_url": "https://www.diariodemallorca.es/part-forana/2026/12/04/venta-790-000-euros-can-137131782.html",
       "content_policy": "headline_date_link_only",
-      "rights_status": "official_party_source",
+      "rights_status": "permission_pending",
       "platforms": [
         "facebook",
         "instagram"
       ],
-      "image_url": "https://soller-ara.github.io/soller-ara/assets/generated/social/a99265bdccc93120d901.jpg"
+      "image_url": "https://soller-ara.github.io/soller-ara/assets/generated/social/ae39bd4fc8b24cafd70f.jpg"
     }
   ]
 }

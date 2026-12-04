@@ -1,13 +1,37 @@
 {
   "version": 1,
   "month": "2026-12",
-  "requests_this_month": 235,
-  "credits": 0.7440307075000065,
-  "refilled_at": "2026-12-04T06:01:06.314162+00:00",
+  "requests_this_month": 238,
+  "credits": 0.7384816966666734,
+  "refilled_at": "2026-12-04T07:00:59.655349+00:00",
   "queries": {
     "Sóller": {
-      "checked_at": "2026-12-04T05:00:57.612279+00:00",
+      "checked_at": "2026-12-04T07:00:59.655349+00:00",
       "results": [
+        {
+          "title": "No hay mejor piscifactoría que la natural",
+          "url": "https://www.diariodemallorca.es/part-forana/2026/12/04/hay-mejor-piscifactoria-natural-137163647.html",
+          "published_at": "2026-12-04T05:01:27Z",
+          "lang": "es"
+        },
+        {
+          "title": "Se traspasa el bar Sa Granja de Santa Margalida: \"Nos vamos con el corazón lleno de recuerdos\"",
+          "url": "https://www.diariodemallorca.es/part-forana/2026/12/04/traspasa-bar-sa-granja-santa-137136634.html",
+          "published_at": "2026-12-04T05:01:09Z",
+          "lang": "es"
+        },
+        {
+          "title": "Catalina Soler repetirá como candidata del PP en Felanitx y aspira a gobernar en solitario",
+          "url": "https://www.diariodemallorca.es/part-forana/2026/12/04/catalina-soler-repetira-candidata-pp-137150798.html",
+          "published_at": "2026-12-04T05:01:04Z",
+          "lang": "es"
+        },
+        {
+          "title": "A la venta por 790.000 euros Can Topa, el histórico bar del Coll de Sóller con más de 130 años de historia",
+          "url": "https://www.diariodemallorca.es/part-forana/2026/12/04/venta-790-000-euros-can-137131782.html",
+          "published_at": "2026-12-04T05:00:57Z",
+          "lang": "es"
+        },
         {
           "title": "El puerto de la Colònia de Sant Jordi se adapta al cambio climático: más de un millón de euros para elevar sus pantalanes",
           "url": "https://www.diariodemallorca.es/part-forana/2026/12/03/puerto-colonia-sant-jordi-adapta-137150753.html",
@@ -44,11 +68,11 @@
       ]
     },
     "Biniaraix": {
-      "checked_at": "2026-12-04T05:00:57.612279+00:00",
+      "checked_at": "2026-12-04T07:00:59.655349+00:00",
       "results": []
     },
     "Deià": {
-      "checked_at": "2026-12-04T05:00:57.612279+00:00",
+      "checked_at": "2026-12-04T07:00:59.655349+00:00",
       "results": []
     },
     "Deia": {
