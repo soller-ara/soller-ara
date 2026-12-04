@@ -1,26 +1,26 @@
 {
   "version": 1,
   "enabled": true,
-  "generated_at": "2026-12-04T08:08:34.301589+00:00",
+  "generated_at": "2026-12-04T08:15:25.883200+00:00",
   "entries": [
     {
-      "post_id": "watch-ig-8ee8ce5b5544dbea9ed9",
-      "title": "Publicación de Mes per Sóller Instagram",
-      "summary": "La publicación menciona: Després, eleccions, generals, passat, novembre.",
-      "source": "Mes per Sóller Instagram",
-      "source_id": "watched-instagram-mespersoller",
-      "source_type": "social",
-      "category": "news",
-      "language": "es",
-      "published_at": "2026-12-04T07:21:47+00:00",
-      "original_url": "https://www.instagram.com/p/DghKA1OuYwR/",
-      "content_policy": "generated_social_summary",
-      "rights_status": "platform_embed",
+      "post_id": "6f9613152fa795456a00",
+      "title": "“Els betlems són un puntal de les festes de Nadal”",
+      "summary": "",
+      "source": "Sa Veu de Sóller",
+      "source_id": "sa-veu-soller",
+      "source_type": "media",
+      "category": "culture",
+      "language": "ca",
+      "published_at": "2026-12-04T08:08:52+00:00",
+      "original_url": "https://saveu.cat/entrevistes/els-betlems-son-un-puntal-de-les-festes-de-nadal/",
+      "content_policy": "headline_date_link_only",
+      "rights_status": "permission_pending",
       "platforms": [
-        "facebook"
+        "facebook",
+        "instagram"
       ],
-      "image_url": "",
-      "watch_instagram": true
+      "image_url": "https://soller-ara.github.io/soller-ara/assets/generated/social/6f9613152fa795456a00.jpg"
     }
   ]
 }
