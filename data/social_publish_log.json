@@ -9066,23 +9066,6 @@
     {
       "post_id": "ad2280109d25a4a2ce7b",
       "platform": "instagram",
-      "status": "publishing",
-      "remote_id": "",
-      "remote_url": "",
-      "title": "El camí de Cas Jurat ja està obert al trànsit després de deu mesos tancat",
-      "post_url": "https://saveu.cat/noticies/el-cami-de-cas-jurat-ja-esta-obert-al-transit-despres-de-deu-mesos-tancat/",
-      "source": "Sa Veu de Sóller",
-      "source_id": "sa-veu-soller",
-      "mode": "automatic_collected",
-      "recorded_at": "2026-10-30T13:08:29.880022+00:00",
-      "error": "",
-      "retry_requested": true,
-      "container_id": "18122400646905740",
-      "stage": "media_publish"
-    },
-    {
-      "post_id": "ad2280109d25a4a2ce7b",
-      "platform": "instagram",
       "status": "success",
       "remote_id": "18129179893857311",
       "remote_url": "https://www.instagram.com/p/DfHp3gdAGHm/",
@@ -24000,6 +23983,48 @@
       "mode": "automatic_collected",
       "recorded_at": "2026-12-04T08:16:23.226707+00:00",
       "error": ""
+    },
+    {
+      "post_id": "watch-ig-391775b87d2c1a63c4a4",
+      "platform": "facebook",
+      "status": "review_required",
+      "remote_id": "",
+      "remote_url": "",
+      "title": "Publicación de Veu de Sóller Instagram",
+      "post_url": "https://www.instagram.com/p/DghQ4XEjdtG/",
+      "source": "Veu de Sóller Instagram",
+      "source_id": "watched-instagram-veudesoller",
+      "mode": "automatic_collected",
+      "recorded_at": "2026-12-04T08:41:11.505133+00:00",
+      "error": "No se pudo consultar la vista previa en Meta (RuntimeError) [code=10, subcode=None]."
+    },
+    {
+      "post_id": "watch-ig-9634dafde4d3513f55b5",
+      "platform": "facebook",
+      "status": "review_required",
+      "remote_id": "",
+      "remote_url": "",
+      "title": "Publicación de Setmanari Sóller Instagram",
+      "post_url": "https://www.instagram.com/p/DghPX4PMtjl/",
+      "source": "Setmanari Sóller Instagram",
+      "source_id": "watched-instagram-setmanarisoller",
+      "mode": "automatic_collected",
+      "recorded_at": "2026-12-04T08:41:11.677917+00:00",
+      "error": "No se pudo consultar la vista previa en Meta (RuntimeError) [code=10, subcode=None]."
+    },
+    {
+      "post_id": "watch-ig-4ec5d21bf6b81e4c00ed",
+      "platform": "facebook",
+      "status": "review_required",
+      "remote_id": "",
+      "remote_url": "",
+      "title": "Publicación de Poliesportiu Son Angelats",
+      "post_url": "https://www.instagram.com/p/DghNKWfNMJh/",
+      "source": "Poliesportiu Son Angelats",
+      "source_id": "watched-instagram-sonangelats_soller",
+      "mode": "automatic_collected",
+      "recorded_at": "2026-12-04T08:41:11.858790+00:00",
+      "error": "No se pudo consultar la vista previa en Meta (RuntimeError) [code=10, subcode=None]."
     }
   ],
   "cooldowns": {
