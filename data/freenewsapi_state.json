@@ -1,9 +1,9 @@
 {
   "version": 1,
   "month": "2026-12",
-  "requests_this_month": 214,
-  "credits": 0.7476087275000065,
-  "refilled_at": "2026-12-03T23:01:10.607786+00:00",
+  "requests_this_month": 217,
+  "credits": 0.737903799166673,
+  "refilled_at": "2026-12-04T00:00:58.961872+00:00",
   "queries": {
     "Sóller": {
       "checked_at": "2026-12-03T23:01:10.607786+00:00",
@@ -29,11 +29,11 @@
       ]
     },
     "Port de Sóller": {
-      "checked_at": "2026-12-03T22:00:59.753341+00:00",
+      "checked_at": "2026-12-04T00:00:58.961872+00:00",
       "results": []
     },
     "Fornalutx": {
-      "checked_at": "2026-12-03T22:00:59.753341+00:00",
+      "checked_at": "2026-12-04T00:00:58.961872+00:00",
       "results": [
         {
           "title": "Todos los mercados y mercadillos de Navidad de los pueblos de Mallorca en 2026: fechas, horarios y dónde se celebran",
@@ -52,7 +52,7 @@
       "results": []
     },
     "Deia": {
-      "checked_at": "2026-12-03T22:00:59.753341+00:00",
+      "checked_at": "2026-12-04T00:00:58.961872+00:00",
       "results": []
     }
   }
