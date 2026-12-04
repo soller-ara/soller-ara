@@ -1,26 +1,6 @@
 {
   "version": 1,
   "enabled": true,
-  "generated_at": "2026-12-04T08:15:25.883200+00:00",
-  "entries": [
-    {
-      "post_id": "6f9613152fa795456a00",
-      "title": "“Els betlems són un puntal de les festes de Nadal”",
-      "summary": "",
-      "source": "Sa Veu de Sóller",
-      "source_id": "sa-veu-soller",
-      "source_type": "media",
-      "category": "culture",
-      "language": "ca",
-      "published_at": "2026-12-04T08:08:52+00:00",
-      "original_url": "https://saveu.cat/entrevistes/els-betlems-son-un-puntal-de-les-festes-de-nadal/",
-      "content_policy": "headline_date_link_only",
-      "rights_status": "permission_pending",
-      "platforms": [
-        "facebook",
-        "instagram"
-      ],
-      "image_url": "https://soller-ara.github.io/soller-ara/assets/generated/social/6f9613152fa795456a00.jpg"
-    }
-  ]
+  "generated_at": null,
+  "entries": []
 }
