@@ -10,7 +10,7 @@
   <link rel="apple-touch-icon" sizes="180x180" href="../assets/brand/apple-touch-icon.png" />
   <title>Administración · Sóller Ara</title>
   <link rel="preload" as="image" href="../assets/brand/logo-soller-ara-web.png" />
-  <link rel="stylesheet" href="./admin.css?v=0.94.5" />
+  <link rel="stylesheet" href="./admin.css?v=0.94.6" />
 </head>
 <body>
   <main class="admin-shell">
@@ -41,7 +41,7 @@
         <div class="header-actions">
           <a class="public-link button-secondary" href="../index.html">Volver a Sóller Ara</a>
           <button id="refreshAdminPageButton" class="button-secondary" type="button" title="Actualizar la página de Administración"><span aria-hidden="true">↻</span> Actualizar</button>
-          <span id="adminVersion" class="status-pill">v0.94.5</span>
+          <span id="adminVersion" class="status-pill">v0.94.6</span>
           <span id="connectionState" class="status-pill">Conectado</span>
           <button id="logoutButton" class="button-secondary" type="button">Salir</button>
         </div>
@@ -185,18 +185,22 @@
       </section>
 
       <section id="social-watch" class="module" aria-labelledby="watchHeading">
-        <div class="module-heading"><div><h2 id="watchHeading">Cuentas que sigo</h2>
-          <p class="hint">Consulta las publicaciones de tus cuentas y gestiona lo que queda por compartir.</p></div></div>
-        <p id="watchMode" class="watch-notice" role="status"></p>
-        <article class="panel-card" aria-labelledby="watchPendingHeading">
+        <div class="module-heading"><h2 id="watchHeading">Cuentas que sigo</h2></div>
+        <div class="watch-tabs" role="tablist" aria-labelledby="watchHeading">
+          <button id="watchPendingTab" type="button" role="tab" aria-selected="true" aria-controls="watchPendingPanel">Pendientes de compartir</button>
+          <button id="watchPostsTab" type="button" role="tab" aria-selected="false" aria-controls="watchPostsPanel" tabindex="-1">Publicaciones de mis cuentas</button>
+          <button id="watchAddTab" type="button" role="tab" aria-selected="false" aria-controls="watchAddPanel" tabindex="-1">Añadir cuenta</button>
+        </div>
+        <p id="watchFeedback" class="message" role="status" aria-live="polite"></p>
+        <div id="watchPendingPanel" class="panel-card" role="tabpanel" aria-labelledby="watchPendingTab">
           <div class="module-heading"><h3 id="watchPendingHeading">Pendientes de compartir</h3>
             <button id="watchPendingReload" type="button" class="button-secondary">Actualizar pendientes</button>
           </div>
           <p id="watchPendingMessage" class="hint" role="status"></p>
           <div id="watchPendingList" class="post-list"></div>
           <button id="watchPendingMore" type="button" class="button-secondary" hidden>Ver más pendientes</button>
-        </article>
-        <article class="panel-card watch-filters">
+        </div>
+        <div id="watchPostsPanel" class="panel-card watch-filters" role="tabpanel" aria-labelledby="watchPostsTab" hidden>
           <div class="module-heading"><h3>Publicaciones de mis cuentas</h3><div class="watch-toolbar">
             <button id="watchCheckAll" type="button" class="button-secondary" hidden>Comprobar todas las cuentas</button>
             <button id="watchReload" type="button" class="button-secondary">Actualizar lista</button>
@@ -212,17 +216,23 @@
           <p class="hint watch-archive-note">Las publicaciones guardadas no se borran automáticamente. «Hoy» muestra las de hoy; consulta las anteriores por fecha.</p>
           <p id="watchCoverage" class="hint" role="status"></p>
           <div id="watchPosts" class="post-list"></div><button id="watchMore" type="button" class="button-secondary" hidden>Ver más publicaciones</button>
-        </article>
-        <details id="watchAccountsBox" class="panel-card watch-accounts"><summary>Mis cuentas <span id="watchCount"></span></summary>
-          <form id="watchAddForm" class="watch-add">
-            <label>Perfil de Instagram o página de Facebook<input name="profile" type="url" required maxlength="350" placeholder="https://www.instagram.com/nombre/" /></label>
-            <label>Nombre para la lista (opcional)<input name="name" maxlength="90" placeholder="Ej.: Biblioteca" /></label>
-            <label id="watchPageIdBox" hidden>ID de página de Facebook (opcional)<input name="page_id" inputmode="numeric" pattern="[0-9]{1,22}" maxlength="22" /></label>
-            <button type="submit">Añadir cuenta</button>
-          </form>
-          <button id="watchImport" type="button" class="button-secondary" hidden>Guardar en Administración las cuentas de este dispositivo</button>
-          <div id="watchAccounts" class="post-list"></div>
-        </details>
+        </div>
+        <div id="watchAddPanel" role="tabpanel" aria-labelledby="watchAddTab" hidden>
+          <article class="panel-card">
+            <h3>Añadir cuenta</h3>
+            <p id="watchMode" class="watch-notice" role="status"></p>
+            <form id="watchAddForm" class="watch-add">
+              <label>Perfil de Instagram o página de Facebook<input name="profile" type="url" required maxlength="350" placeholder="https://www.instagram.com/nombre/" /></label>
+              <label>Nombre para la lista (opcional)<input name="name" maxlength="90" placeholder="Ej.: Biblioteca" /></label>
+              <label id="watchPageIdBox" hidden>ID de página de Facebook (opcional)<input name="page_id" inputmode="numeric" pattern="[0-9]{1,22}" maxlength="22" /></label>
+              <button type="submit">Añadir cuenta</button>
+            </form>
+            <button id="watchImport" type="button" class="button-secondary" hidden>Guardar en Administración las cuentas de este dispositivo</button>
+          </article>
+          <details id="watchAccountsBox" class="panel-card watch-accounts"><summary>Mis cuentas <span id="watchCount"></span></summary>
+            <div id="watchAccounts" class="post-list"></div>
+          </details>
+        </div>
         <dialog id="watchPreviewDialog" class="watch-preview-dialog" aria-labelledby="watchPreviewHeading" aria-describedby="watchPreviewMeta watchPreviewHelp">
           <header class="watch-preview-header">
             <div><h3 id="watchPreviewHeading">Vista previa de la publicación</h3><p id="watchPreviewMeta" class="hint"></p></div>
@@ -234,7 +244,6 @@
             <a id="watchPreviewOriginal" class="button-secondary public-link" target="_blank" rel="noopener noreferrer">Abrir publicación original</a>
           </footer>
         </dialog>
-        <p id="watchFeedback" class="message" role="status" aria-live="polite"></p>
       </section>
 
       <section id="web-search" class="module" aria-labelledby="webDiscoveryHeading">
@@ -290,12 +299,12 @@
   </main>
 
   <script src="./public-data.js?v=0.61"></script>
-  <script src="./config.js?v=0.94.5"></script>
+  <script src="./config.js?v=0.94.6"></script>
   <script src="./collection-health.js?v=0.93.3"></script>
-  <script src="./editorial-guide.js?v=0.94.5"></script>
-  <script src="./web-discovery.js?v=0.94.5"></script>
+  <script src="./editorial-guide.js?v=0.94.6"></script>
+  <script src="./web-discovery.js?v=0.94.6"></script>
   <script src="./mobility.js?v=7"></script>
-  <script src="./admin.js?v=0.94.5"></script>
-  <script src="./social-watch.js?v=0.94.5"></script>
+  <script src="./admin.js?v=0.94.6"></script>
+  <script src="./social-watch.js?v=0.94.6"></script>
 </body>
 </html>

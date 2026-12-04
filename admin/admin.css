@@ -111,6 +111,13 @@ fieldset{border:1px solid var(--border);border-radius:14px;padding:13px 15px}leg
 @media(max-width:540px){.social-settings-heading,.social-settings-actions{align-items:stretch;flex-direction:column}.social-source-row{grid-template-columns:1fr 1fr}.social-source-row>span{grid-column:1/-1}}
 
 .watch-notice:not(:empty){background:var(--surface-2);border-left:3px solid var(--primary);padding:10px 14px;border-radius:6px}
+.watch-tabs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-bottom:16px}
+.watch-tabs button{min-height:44px;padding:10px 8px;white-space:normal;line-height:1.28;color:var(--primary);background:var(--surface);border:1px solid var(--border)}
+.watch-tabs button[aria-selected=true]{color:#fff;background:var(--primary);border-color:var(--primary)}
+.watch-tabs button:focus-visible{outline:2px solid var(--primary);outline-offset:3px}
+#watchAddPanel h3{margin-top:0}
+#watchAddPanel>.panel-card+.panel-card{margin-top:16px}
+#watchFeedback:empty{margin:0}
 .watch-filters,.watch-accounts{margin-bottom:14px;min-width:0}
 #social-watch .post-list{max-height:none;overflow:visible;min-width:0}
 .watch-filters h3,.watch-accounts h3{margin:0}

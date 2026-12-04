@@ -53,6 +53,31 @@
   }
   if(typeof document==="undefined"){globalThis.socialWatchTest={period,dayKey,profile,stateText,previewUrl};return;}
   const el=id=>document.getElementById(id), panel=el("social-watch");if(!panel)return;
+  const tabs=[...panel.querySelectorAll(".watch-tabs [role=tab]")];
+  function selectTab(selected) {
+    for (const tab of tabs) {
+      const active=tab===selected;
+      tab.setAttribute("aria-selected",String(active));
+      tab.tabIndex=active?0:-1;
+      el(tab.getAttribute("aria-controls")).hidden=!active;
+    }
+  }
+  tabs.forEach((tab,index)=>{
+    tab.addEventListener("click",()=>selectTab(tab));
+    tab.addEventListener("keydown",event=>{
+      let next;
+      switch(event.key) {
+        case "ArrowLeft": next=(index+tabs.length-1)%tabs.length; break;
+        case "ArrowRight": next=(index+1)%tabs.length; break;
+        case "Home": next=0; break;
+        case "End": next=tabs.length-1; break;
+        default: return;
+      }
+      event.preventDefault();
+      selectTab(tabs[next]);
+      tabs[next].focus();
+    });
+  });
   const form=el("watchAddForm"),list=el("watchPosts"),accounts=el("watchAccounts"),date=el("watchDate"),feedback=el("watchFeedback");
   const localKey="sollerAraWatchProfiles.v1",token=()=>sessionStorage.getItem("sollerAraAdminSession")||"";
   const months=new Intl.DateTimeFormat("es-ES",{timeZone:zone,dateStyle:"long"}), time=new Intl.DateTimeFormat("es-ES",{timeZone:zone,dateStyle:"short",timeStyle:"short"});
@@ -173,7 +198,7 @@
     checkAll.textContent=batch?"Detener comprobación":"Comprobar todas las cuentas";
     el("watchReload").disabled=busy;
     const outside=entries.filter(a=>a.status!=="ready"||!a.earliest||dayKey(a.earliest)>=p.from||!a.completed||dayKey(a.completed)<p.to);
-    el("watchCoverage").textContent=storeMode==="loading"?"":storeMode==="error"?"Los datos que ya estaban en pantalla pueden estar desactualizados.":!entries.length?"Añade tu primera cuenta en «Mis cuentas».":storeMode==="device"?"Las cuentas de este dispositivo no se han consultado automáticamente.":(items.length?"Publicaciones encontradas. ":"No se han encontrado publicaciones para este periodo. ")+(outside.length?"Hay cuentas pendientes, sin acceso o sin cobertura completa de estas fechas.":"Consulta realizada hasta la última lectura de cada cuenta.");
+    el("watchCoverage").textContent=storeMode==="loading"?"":storeMode==="error"?"Los datos que ya estaban en pantalla pueden estar desactualizados.":!entries.length?"Guarda tu primera cuenta en «Añadir cuenta».":storeMode==="device"?"Las cuentas de este dispositivo no se han consultado automáticamente.":(items.length?"Publicaciones encontradas. ":"No se han encontrado publicaciones para este periodo. ")+(outside.length?"Hay cuentas pendientes, sin acceso o sin cobertura completa de estas fechas.":"Consulta realizada hasta la última lectura de cada cuenta.");
     list.replaceChildren();for(const p of items){const a=anchor("Abrir publicación original",p.url,p.network);if(!a)continue;
       const card=node("article",undefined,"watch-card"),controls=node("div",undefined,"watch-controls");
       if(previewUrl(p.url,p.network)){const show=button("Ver foto o vídeo",()=>openPreview(p));show.dataset.watchPreview=p.k;controls.append(show);}
@@ -222,7 +247,7 @@
         if(current()&&token()===access){await load();if(storeMode!=="server"){run.cancelled=true;break;}}
       }
       if(token()===access){
-        batchProgress.textContent=(run.cancelled?"Comprobación detenida. ":"Comprobación terminada. ")+"Cuentas comprobadas: "+done+" de "+targets.length+". Lectura completa: "+ready+"."+(recent?" Revisadas recientemente: "+recent+".":"")+(other?" Sin lectura completa: "+other+".":"")+" Consulta el resultado en «Mis cuentas».";
+        batchProgress.textContent=(run.cancelled?"Comprobación detenida. ":"Comprobación terminada. ")+"Cuentas comprobadas: "+done+" de "+targets.length+". Lectura completa: "+ready+"."+(recent?" Revisadas recientemente: "+recent+".":"")+(other?" Sin lectura completa: "+other+".":"")+" Consulta el detalle en «Añadir cuenta», dentro de «Mis cuentas».";
         if(stopError&&current())msg(stopError,true);
       }
     }finally{batch=null;busy=false;if(current())render();}
