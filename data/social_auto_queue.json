@@ -1,6 +1,26 @@
 {
   "version": 1,
   "enabled": true,
-  "generated_at": null,
-  "entries": []
+  "generated_at": "2026-12-04T06:06:20.331185+00:00",
+  "entries": [
+    {
+      "post_id": "a99265bdccc93120d901",
+      "title": "Ningú no es rendeix! La democràcia no s’atura",
+      "summary": "",
+      "source": "MÉS per Sóller",
+      "source_id": "mes-per-soller",
+      "source_type": "political_party",
+      "category": "politics",
+      "language": "ca",
+      "published_at": "2026-12-04T05:32:49+00:00",
+      "original_url": "https://mespersoller.cat/ningu-no-es-rendeix-la-democracia-no-satura/",
+      "content_policy": "headline_date_link_only",
+      "rights_status": "official_party_source",
+      "platforms": [
+        "facebook",
+        "instagram"
+      ],
+      "image_url": "https://soller-ara.github.io/soller-ara/assets/generated/social/a99265bdccc93120d901.jpg"
+    }
+  ]
 }
