@@ -23891,6 +23891,20 @@
       "mode": "automatic_collected",
       "recorded_at": "2026-12-04T00:06:41.179152+00:00",
       "error": "Facebook no ha confirmado una vista previa con imagen. Consulta el enlace original."
+    },
+    {
+      "post_id": "watch-ig-e522e094db50356ef49d",
+      "platform": "facebook",
+      "status": "review_required",
+      "remote_id": "",
+      "remote_url": "",
+      "title": "Publicación de Ajuntament de Sóller Instagram",
+      "post_url": "https://www.instagram.com/p/Dgf-aEnkThj/",
+      "source": "Ajuntament de Sóller Instagram",
+      "source_id": "watched-instagram-ajuntament_de_soller",
+      "mode": "automatic_collected",
+      "recorded_at": "2026-12-04T01:08:19.067711+00:00",
+      "error": "Facebook no ha confirmado una vista previa con imagen. Consulta el enlace original."
     }
   ],
   "cooldowns": {
