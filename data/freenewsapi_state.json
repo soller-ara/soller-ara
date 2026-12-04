@@ -1,13 +1,19 @@
 {
   "version": 1,
   "month": "2026-12",
-  "requests_this_month": 247,
-  "credits": 0.7405996558333396,
-  "refilled_at": "2026-12-04T10:01:02.196900+00:00",
+  "requests_this_month": 250,
+  "credits": 0.739761396666673,
+  "refilled_at": "2026-12-04T11:01:01.190989+00:00",
   "queries": {
     "Sóller": {
-      "checked_at": "2026-12-04T08:09:24.312417+00:00",
+      "checked_at": "2026-12-04T11:01:01.190989+00:00",
       "results": [
+        {
+          "title": "¿Pagarías 790.000 euros por este bar de más de 130 años de historia en Mallorca?",
+          "url": "https://www.diariodemallorca.es/videos/part-forana/2026/12/04/pagarias-790-000-euros-bar-137171894.html",
+          "published_at": "2026-12-04T08:49:42Z",
+          "lang": "es"
+        },
         {
           "title": "No hay mejor piscifactoría que la natural",
           "url": "https://www.diariodemallorca.es/part-forana/2026/12/04/hay-mejor-piscifactoria-natural-137163647.html",
@@ -68,11 +74,11 @@
       ]
     },
     "Biniaraix": {
-      "checked_at": "2026-12-04T08:35:03.211215+00:00",
+      "checked_at": "2026-12-04T11:01:01.190989+00:00",
       "results": []
     },
     "Deià": {
-      "checked_at": "2026-12-04T09:00:53.050063+00:00",
+      "checked_at": "2026-12-04T11:01:01.190989+00:00",
       "results": []
     },
     "Deia": {
