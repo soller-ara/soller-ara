@@ -284,6 +284,44 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true
+    },
+    {
+      "id": "watch-ig-40d0a7fa66c46d1be597",
+      "source_id": "watched-instagram-sonangelats_soller",
+      "source": "Poliesportiu Son Angelats",
+      "source_type": "social",
+      "platform": "Instagram",
+      "account": "@sonangelats_soller",
+      "language": "es",
+      "category": "sports",
+      "locality": "Sóller",
+      "published_at": "2026-12-04T09:14:20+00:00",
+      "title": "Publicación de Poliesportiu Son Angelats",
+      "summary": "La publicación trata de una competición. Referencias: Partits, waterpolo, d’aquest, cap.",
+      "url": "https://www.instagram.com/p/DghW0quNR3_/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "image_allowed": false,
+      "watch_instagram": true
+    },
+    {
+      "id": "watch-ig-fbcae819259337a951e2",
+      "source_id": "watched-instagram-mespersoller",
+      "source": "Mes per Sóller Instagram",
+      "source_type": "social",
+      "platform": "Instagram",
+      "account": "@mespersoller",
+      "language": "es",
+      "category": "news",
+      "locality": "Sóller",
+      "published_at": "2026-12-04T11:09:59+00:00",
+      "title": "Publicación de Mes per Sóller Instagram",
+      "summary": "La publicación trata de una reunión. Hora mencionada: 19.00 h.",
+      "url": "https://www.instagram.com/p/DghkGgtxjb9/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "image_allowed": false,
+      "watch_instagram": true
     }
   ],
   "seen": [
@@ -301,7 +339,9 @@
     "DghOJXoDdij",
     "DghPX4PMtjl",
     "DghQ4XEjdtG",
-    "DghSJxSOGP1"
+    "DghSJxSOGP1",
+    "DghW0quNR3_",
+    "DghkGgtxjb9"
   ],
   "started_at": "2026-12-03T16:56:48.333107+00:00"
 }
