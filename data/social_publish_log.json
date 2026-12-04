@@ -9458,23 +9458,6 @@
     {
       "post_id": "9609a4521044f02471f4",
       "platform": "instagram",
-      "status": "publishing",
-      "remote_id": "",
-      "remote_url": "",
-      "title": "Aviso. Nivel amarillo. Lluvias. Sierra Tramontana",
-      "post_url": "https://www.aemet.es/documentos_d/eltiempo/prediccion/avisos/cap/Z_CAP_C_LEMM_20261101102751_AFAZ645401PRP10323.xml",
-      "source": "AEMET · Serra de Tramuntana",
-      "source_id": "aemet-avisos-mallorca",
-      "mode": "automatic_collected",
-      "recorded_at": "2026-11-01T11:22:11.355577+00:00",
-      "error": "",
-      "retry_requested": true,
-      "container_id": "18122891848905740",
-      "stage": "media_publish"
-    },
-    {
-      "post_id": "9609a4521044f02471f4",
-      "platform": "instagram",
       "status": "success",
       "remote_id": "18102246875562996",
       "remote_url": "https://www.instagram.com/p/DfMnSDvl2lv/",
@@ -24387,6 +24370,20 @@
       "source_id": "watched-instagram-policialocaldesoller",
       "mode": "automatic_collected",
       "recorded_at": "2026-12-04T19:08:51.840475+00:00",
+      "error": "No se pudo consultar la vista previa en Meta (RuntimeError) [code=10, subcode=None]."
+    },
+    {
+      "post_id": "watch-ig-1a9e343bbcab1e759146",
+      "platform": "facebook",
+      "status": "review_required",
+      "remote_id": "",
+      "remote_url": "",
+      "title": "Publicación de Ajuntament de Sóller Instagram",
+      "post_url": "https://www.instagram.com/p/DgiU2j2kXKP/",
+      "source": "Ajuntament de Sóller Instagram",
+      "source_id": "watched-instagram-ajuntament_de_soller",
+      "mode": "automatic_collected",
+      "recorded_at": "2026-12-04T21:09:12.635201+00:00",
       "error": "No se pudo consultar la vista previa en Meta (RuntimeError) [code=10, subcode=None]."
     }
   ],
