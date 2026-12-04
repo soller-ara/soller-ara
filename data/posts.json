@@ -683,7 +683,7 @@
     }
   ],
   "social_integration_status": [],
-  "post_count": 452,
+  "post_count": 453,
   "related_pair_count": 0,
   "errors": [
     {
@@ -700,6 +700,25 @@
     }
   ],
   "posts": [
+    {
+      "id": "soller-ara-c33f274d5302bbf7",
+      "category": "news",
+      "source_id": "soller-ara",
+      "source": "Publicació de xarxa",
+      "source_type": "own",
+      "language": "ca",
+      "locality": "Sóller",
+      "published_at": "2026-12-04T08:29:27.192227+00:00",
+      "show_in_now": true,
+      "content_type": "social_link",
+      "title": "",
+      "summary": "",
+      "url": "https://soller-ara.github.io/soller-ara/noticies/soller-ara-c33f274d5302bbf7.html",
+      "content_policy": "manual_link_reference",
+      "rights_status": "no_reuse_reference_only",
+      "image_allowed": false,
+      "original_url": "https://www.facebook.com/story.php?story_fbid=1716713013710457&id=100061153255693&hpir=1#"
+    },
     {
       "id": "soller-ara-3814c5f0ed6a2cf4",
       "category": "news",
@@ -10134,6 +10153,6 @@
     }
   ],
   "sources_checked_at": "2026-12-04T08:24:16.859484+00:00",
-  "fetched_at": "2026-12-04T08:28:28.926623+00:00",
+  "fetched_at": "2026-12-04T08:29:27.202070+00:00",
   "watch_scheduled_at": "2026-12-04T08:08:33.668671+00:00"
 }
