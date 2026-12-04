@@ -24374,6 +24374,20 @@
       "mode": "automatic_collected",
       "recorded_at": "2026-12-04T16:07:38.737533+00:00",
       "error": "No se pudo consultar la vista previa en Meta (RuntimeError) [code=10, subcode=None]."
+    },
+    {
+      "post_id": "watch-ig-06b3eb3b7f24aa95dea5",
+      "platform": "facebook",
+      "status": "review_required",
+      "remote_id": "",
+      "remote_url": "",
+      "title": "Publicación de Policia Local Sóller Instagram",
+      "post_url": "https://www.instagram.com/p/DgiQMp6OLM1/",
+      "source": "Policia Local Sóller Instagram",
+      "source_id": "watched-instagram-policialocaldesoller",
+      "mode": "automatic_collected",
+      "recorded_at": "2026-12-04T19:08:51.840475+00:00",
+      "error": "No se pudo consultar la vista previa en Meta (RuntimeError) [code=10, subcode=None]."
     }
   ],
   "cooldowns": {
