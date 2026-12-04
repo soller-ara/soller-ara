@@ -436,6 +436,44 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true
+    },
+    {
+      "id": "watch-ig-79d36293833022a37cbf",
+      "source_id": "watched-instagram-ajuntament_de_soller",
+      "source": "Ajuntament de Sóller Instagram",
+      "source_type": "social",
+      "platform": "Instagram",
+      "account": "@ajuntament_de_soller",
+      "language": "es",
+      "category": "services",
+      "locality": "Sóller",
+      "published_at": "2026-12-04T09:51:42+00:00",
+      "title": "Publicación de Ajuntament de Sóller Instagram",
+      "summary": "La publicación menciona: tancat, recollida, peces, crotxet, l’arbre.",
+      "url": "https://www.instagram.com/p/DghbFjPu7pv/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "image_allowed": false,
+      "watch_instagram": true
+    },
+    {
+      "id": "watch-ig-98ba48e7acdf997fdbf8",
+      "source_id": "watched-instagram-bibliosoller",
+      "source": "Biblio Sóller",
+      "source_type": "social",
+      "platform": "Instagram",
+      "account": "@bibliosoller",
+      "language": "es",
+      "category": "news",
+      "locality": "Sóller",
+      "published_at": "2026-12-04T11:52:36+00:00",
+      "title": "Publicación de Biblio Sóller",
+      "summary": "La publicación trata de los horarios. Hora mencionada: 16.30.",
+      "url": "https://www.instagram.com/p/DghpAD4CCj2/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "image_allowed": false,
+      "watch_instagram": true
     }
   ],
   "seen": [
@@ -458,10 +496,12 @@
     "DghW0quNR3_",
     "DghY4YXMG3-",
     "DghYtk7DQV6",
+    "DghbFjPu7pv",
     "DgheBfmCLnO",
     "DghjH9ejQII",
     "DghjevdCEK6",
-    "DghkGgtxjb9"
+    "DghkGgtxjb9",
+    "DghpAD4CCj2"
   ],
   "started_at": "2026-12-03T16:56:48.333107+00:00"
 }
