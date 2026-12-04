@@ -9262,23 +9262,6 @@
     {
       "post_id": "0e5f7dc8f15f0b8f80da",
       "platform": "instagram",
-      "status": "publishing",
-      "remote_id": "",
-      "remote_url": "",
-      "title": "L’IES alerta de canals anònims de mems contra docents i alumnes",
-      "post_url": "https://www.elsoller.cat/soller/local/2026/10/30/354721/ies-alerta-canals-anonims-mems-contra-docents-alumnes.html",
-      "source": "Setmanari Sóller",
-      "source_id": "setmanari-soller",
-      "mode": "automatic_collected",
-      "recorded_at": "2026-10-30T18:12:03.727382+00:00",
-      "error": "",
-      "retry_requested": true,
-      "container_id": "18122458291905740",
-      "stage": "media_publish"
-    },
-    {
-      "post_id": "0e5f7dc8f15f0b8f80da",
-      "platform": "instagram",
       "status": "success",
       "remote_id": "17897549214680916",
       "remote_url": "https://www.instagram.com/p/DfIMl_7lwz5/",
@@ -24190,6 +24173,34 @@
       "mode": "automatic_collected",
       "recorded_at": "2026-12-04T11:08:40.128928+00:00",
       "error": ""
+    },
+    {
+      "post_id": "watch-ig-fbcae819259337a951e2",
+      "platform": "facebook",
+      "status": "review_required",
+      "remote_id": "",
+      "remote_url": "",
+      "title": "Publicación de Mes per Sóller Instagram",
+      "post_url": "https://www.instagram.com/p/DghkGgtxjb9/",
+      "source": "Mes per Sóller Instagram",
+      "source_id": "watched-instagram-mespersoller",
+      "mode": "automatic_collected",
+      "recorded_at": "2026-12-04T12:07:54.418335+00:00",
+      "error": "No se pudo consultar la vista previa en Meta (RuntimeError) [code=10, subcode=None]."
+    },
+    {
+      "post_id": "watch-ig-40d0a7fa66c46d1be597",
+      "platform": "facebook",
+      "status": "review_required",
+      "remote_id": "",
+      "remote_url": "",
+      "title": "Publicación de Poliesportiu Son Angelats",
+      "post_url": "https://www.instagram.com/p/DghW0quNR3_/",
+      "source": "Poliesportiu Son Angelats",
+      "source_id": "watched-instagram-sonangelats_soller",
+      "mode": "automatic_collected",
+      "recorded_at": "2026-12-04T12:07:54.708574+00:00",
+      "error": "No se pudo consultar la vista previa en Meta (RuntimeError) [code=10, subcode=None]."
     }
   ],
   "cooldowns": {
