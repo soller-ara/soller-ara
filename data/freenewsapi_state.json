@@ -1,12 +1,12 @@
 {
   "version": 1,
   "month": "2026-12",
-  "requests_this_month": 253,
-  "credits": 0.7411558091666728,
-  "refilled_at": "2026-12-04T12:01:02.864284+00:00",
+  "requests_this_month": 256,
+  "credits": 0.7407073791666727,
+  "refilled_at": "2026-12-04T13:01:02.326168+00:00",
   "queries": {
     "Sóller": {
-      "checked_at": "2026-12-04T11:01:01.190989+00:00",
+      "checked_at": "2026-12-04T13:01:02.326168+00:00",
       "results": [
         {
           "title": "¿Pagarías 790.000 euros por este bar de más de 130 años de historia en Mallorca?",
@@ -74,11 +74,11 @@
       ]
     },
     "Biniaraix": {
-      "checked_at": "2026-12-04T11:01:01.190989+00:00",
+      "checked_at": "2026-12-04T13:01:02.326168+00:00",
       "results": []
     },
     "Deià": {
-      "checked_at": "2026-12-04T11:01:01.190989+00:00",
+      "checked_at": "2026-12-04T13:01:02.326168+00:00",
       "results": []
     },
     "Deia": {
