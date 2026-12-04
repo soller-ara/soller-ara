@@ -474,6 +474,25 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true
+    },
+    {
+      "id": "watch-ig-1d0150c524dd65e4110b",
+      "source_id": "watched-instagram-musica.soller",
+      "source": "Escola de Música de Sóller",
+      "source_type": "social",
+      "platform": "Instagram",
+      "account": "@musica.soller",
+      "language": "es",
+      "category": "politics",
+      "locality": "Sóller",
+      "published_at": "2026-12-04T14:24:02+00:00",
+      "title": "Publicación de Escola de Música de Sóller",
+      "summary": "La publicación menciona: L’actuació, ens, emociona, l’any, NADAL.",
+      "url": "https://www.instagram.com/p/Dgh6NnBsWbV/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "image_allowed": false,
+      "watch_instagram": true
     }
   ],
   "seen": [
@@ -485,6 +504,7 @@
     "DgfziDmiNIH",
     "DggCP_XkdCb",
     "DggITMzuX4p",
+    "Dgh6NnBsWbV",
     "DghKA1OuYwR",
     "DghNJcpDmq5",
     "DghNKWfNMJh",
