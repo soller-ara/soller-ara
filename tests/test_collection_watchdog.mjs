@@ -57,7 +57,8 @@ for (const timestamp of ['2026-10-19T10:59:59Z', '2026-10-19T10:30:00Z', '2026-1
   const test = scenario();
   const response = await vm.runInContext('worker.fetch(new Request("https://worker.test/health"), env)', test.context);
   const health = await response.json();
-  assert.equal(health.version, '0.85');
+  assert.equal(health.version, '0.86');
+  assert.ok(health.capabilities.includes('social_watch_history'));
   assert.ok(health.capabilities.includes('mobility_force'));
   assert.ok(health.capabilities.includes('mobility_refresh'));
   assert.ok(health.capabilities.includes('mobility_batch'));
