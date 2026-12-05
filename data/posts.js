@@ -12,7 +12,7 @@ window.SOLLER_ARA_DATA = {
       "count": 10,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2026-12-05T08:06:46.748378+00:00"
+      "checked_at": "2026-12-05T09:06:54.896584+00:00"
     },
     {
       "source_id": "sa-veu-soller",
@@ -23,7 +23,7 @@ window.SOLLER_ARA_DATA = {
       "count": 12,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2026-12-05T08:06:46.748378+00:00"
+      "checked_at": "2026-12-05T09:06:54.896584+00:00"
     },
     {
       "source_id": "setmanari-soller",
@@ -34,7 +34,7 @@ window.SOLLER_ARA_DATA = {
       "count": 20,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2026-12-05T08:06:46.748378+00:00"
+      "checked_at": "2026-12-05T09:06:54.896584+00:00"
     },
     {
       "source_id": "soller-2010",
@@ -45,7 +45,7 @@ window.SOLLER_ARA_DATA = {
       "count": 3,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2026-12-05T08:06:46.748378+00:00"
+      "checked_at": "2026-12-05T09:06:54.896584+00:00"
     },
     {
       "source_id": "aemet-avisos-mallorca",
@@ -56,7 +56,7 @@ window.SOLLER_ARA_DATA = {
       "count": 69,
       "archived_count": 69,
       "error": null,
-      "checked_at": "2026-12-05T08:06:46.748378+00:00"
+      "checked_at": "2026-12-05T09:06:54.896584+00:00"
     },
     {
       "source_id": "youtube-ajuntament-soller",
@@ -67,7 +67,7 @@ window.SOLLER_ARA_DATA = {
       "count": 5,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2026-12-05T08:06:46.748378+00:00"
+      "checked_at": "2026-12-05T09:06:54.896584+00:00"
     },
     {
       "source_id": "youtube-ib3-noticies-soller",
@@ -78,7 +78,7 @@ window.SOLLER_ARA_DATA = {
       "count": 0,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2026-12-05T08:06:46.748378+00:00"
+      "checked_at": "2026-12-05T09:06:54.896584+00:00"
     },
     {
       "source_id": "goib-noticies-soller",
@@ -89,7 +89,7 @@ window.SOLLER_ARA_DATA = {
       "count": 3,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2026-12-05T08:06:46.748378+00:00"
+      "checked_at": "2026-12-05T09:06:54.896584+00:00"
     },
     {
       "source_id": "ib3-noticies-soller",
@@ -100,7 +100,7 @@ window.SOLLER_ARA_DATA = {
       "count": 5,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2026-12-05T08:06:46.748378+00:00"
+      "checked_at": "2026-12-05T09:06:54.896584+00:00"
     },
     {
       "source_id": "dbalears-soller",
@@ -111,18 +111,22 @@ window.SOLLER_ARA_DATA = {
       "count": 0,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2026-12-05T08:06:46.748378+00:00"
+      "checked_at": "2026-12-05T09:06:54.896584+00:00"
     },
     {
       "source_id": "diario-mallorca-soller",
       "name": "Diario de Mallorca",
       "source_type": "media",
       "method": "freenewsapi_search",
-      "ok": false,
+      "ok": true,
       "count": 1,
-      "retained_count": 1,
-      "error": "Free News API: HTTP 502; es conserven les entrades anteriors.",
-      "checked_at": "2026-12-05T08:06:46.748378+00:00"
+      "archived_count": 0,
+      "error": null,
+      "api_oldest_query_checked_at": "2026-12-05T09:01:00.707779+00:00",
+      "api_latest_query_checked_at": "2026-12-05T09:01:00.707779+00:00",
+      "api_requests_this_month": 292,
+      "api_monthly_limit": 2700,
+      "checked_at": "2026-12-05T09:06:54.896584+00:00"
     },
     {
       "source_id": "ultima-hora-soller",
@@ -133,7 +137,7 @@ window.SOLLER_ARA_DATA = {
       "count": 21,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2026-12-05T08:06:46.748378+00:00"
+      "checked_at": "2026-12-05T09:06:54.896584+00:00"
     },
     {
       "source_id": "mallorca-directo-soller",
@@ -144,7 +148,7 @@ window.SOLLER_ARA_DATA = {
       "count": 0,
       "retained_count": 0,
       "error": "HTTP 410 Gone: la font ha retirat aquesta pàgina; pendent d'un canal alternatiu verificat.",
-      "checked_at": "2026-12-05T08:06:46.748378+00:00"
+      "checked_at": "2026-12-05T09:06:54.896584+00:00"
     },
     {
       "source_id": "tib-avisos-soller",
@@ -155,7 +159,7 @@ window.SOLLER_ARA_DATA = {
       "count": 1,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2026-12-05T08:06:46.748378+00:00"
+      "checked_at": "2026-12-05T09:06:54.896584+00:00"
     },
     {
       "source_id": "consell-mallorca-soller",
@@ -166,7 +170,7 @@ window.SOLLER_ARA_DATA = {
       "count": 0,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2026-12-05T08:06:46.748378+00:00"
+      "checked_at": "2026-12-05T09:06:54.896584+00:00"
     },
     {
       "source_id": "youtube-can-prunera",
@@ -177,7 +181,7 @@ window.SOLLER_ARA_DATA = {
       "count": 4,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2026-12-05T08:06:46.748378+00:00"
+      "checked_at": "2026-12-05T09:06:54.896584+00:00"
     },
     {
       "source_id": "youtube-aires-sollerics",
@@ -188,7 +192,7 @@ window.SOLLER_ARA_DATA = {
       "count": 0,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2026-12-05T08:06:46.748378+00:00"
+      "checked_at": "2026-12-05T09:06:54.896584+00:00"
     },
     {
       "source_id": "youtube-xeremiers-soller",
@@ -199,7 +203,7 @@ window.SOLLER_ARA_DATA = {
       "count": 0,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2026-12-05T08:06:46.748378+00:00"
+      "checked_at": "2026-12-05T09:06:54.896584+00:00"
     },
     {
       "source_id": "youtube-club-volei-soller",
@@ -210,7 +214,7 @@ window.SOLLER_ARA_DATA = {
       "count": 3,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2026-12-05T08:06:46.748378+00:00"
+      "checked_at": "2026-12-05T09:06:54.896584+00:00"
     },
     {
       "source_id": "youtube-ballades-mallorca-soller",
@@ -221,7 +225,7 @@ window.SOLLER_ARA_DATA = {
       "count": 8,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2026-12-05T08:06:46.748378+00:00"
+      "checked_at": "2026-12-05T09:06:54.896584+00:00"
     },
     {
       "source_id": "youtube-tramuntana-xxi",
@@ -232,7 +236,7 @@ window.SOLLER_ARA_DATA = {
       "count": 0,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2026-12-05T08:06:46.748378+00:00"
+      "checked_at": "2026-12-05T09:06:54.896584+00:00"
     },
     {
       "source_id": "youtube-gob-mallorca-soller",
@@ -243,7 +247,7 @@ window.SOLLER_ARA_DATA = {
       "count": 0,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2026-12-05T08:06:46.748378+00:00"
+      "checked_at": "2026-12-05T09:06:54.896584+00:00"
     },
     {
       "source_id": "youtube-museu-maritim-soller",
@@ -254,7 +258,7 @@ window.SOLLER_ARA_DATA = {
       "count": 0,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2026-12-05T08:06:46.748378+00:00"
+      "checked_at": "2026-12-05T09:06:54.896584+00:00"
     },
     {
       "source_id": "youtube-serra-tramuntana",
@@ -265,7 +269,7 @@ window.SOLLER_ARA_DATA = {
       "count": 1,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2026-12-05T08:06:46.748378+00:00"
+      "checked_at": "2026-12-05T09:06:54.896584+00:00"
     },
     {
       "source_id": "youtube-consell-mallorca-soller",
@@ -276,7 +280,7 @@ window.SOLLER_ARA_DATA = {
       "count": 0,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2026-12-05T08:06:46.748378+00:00"
+      "checked_at": "2026-12-05T09:06:54.896584+00:00"
     },
     {
       "source_id": "mucbo-noticies",
@@ -287,7 +291,7 @@ window.SOLLER_ARA_DATA = {
       "count": 10,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2026-12-05T08:06:46.748378+00:00"
+      "checked_at": "2026-12-05T09:06:54.896584+00:00"
     },
     {
       "source_id": "can-prunera-noticies",
@@ -298,18 +302,22 @@ window.SOLLER_ARA_DATA = {
       "count": 5,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2026-12-05T08:06:46.748378+00:00"
+      "checked_at": "2026-12-05T09:06:54.896584+00:00"
     },
     {
       "source_id": "cronica-balear-soller",
       "name": "Crónica Balear",
       "source_type": "media",
       "method": "freenewsapi_search",
-      "ok": false,
+      "ok": true,
       "count": 0,
-      "retained_count": 0,
-      "error": "Free News API: HTTP 502; es conserven les entrades anteriors.",
-      "checked_at": "2026-12-05T08:06:46.748378+00:00"
+      "archived_count": 0,
+      "error": null,
+      "api_oldest_query_checked_at": "2026-12-05T09:01:00.707779+00:00",
+      "api_latest_query_checked_at": "2026-12-05T09:01:00.707779+00:00",
+      "api_requests_this_month": 292,
+      "api_monthly_limit": 2700,
+      "checked_at": "2026-12-05T09:06:54.896584+00:00"
     },
     {
       "source_id": "ara-balears-soller",
@@ -320,7 +328,7 @@ window.SOLLER_ARA_DATA = {
       "count": 0,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2026-12-05T08:06:46.748378+00:00"
+      "checked_at": "2026-12-05T09:06:54.896584+00:00"
     },
     {
       "source_id": "fora-vila-soller",
@@ -331,7 +339,7 @@ window.SOLLER_ARA_DATA = {
       "count": 0,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2026-12-05T08:06:46.748378+00:00"
+      "checked_at": "2026-12-05T09:06:54.896584+00:00"
     },
     {
       "source_id": "tren-soller-noticies",
@@ -342,7 +350,7 @@ window.SOLLER_ARA_DATA = {
       "count": 0,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2026-12-05T08:06:46.748378+00:00"
+      "checked_at": "2026-12-05T09:06:54.896584+00:00"
     },
     {
       "source_id": "ajuntament-fornalutx-noticies",
@@ -353,7 +361,7 @@ window.SOLLER_ARA_DATA = {
       "count": 7,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2026-12-05T08:06:46.748378+00:00"
+      "checked_at": "2026-12-05T09:06:54.896584+00:00"
     },
     {
       "source_id": "futbol-balear-cf-soller",
@@ -364,7 +372,7 @@ window.SOLLER_ARA_DATA = {
       "count": 1,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2026-12-05T08:06:46.748378+00:00"
+      "checked_at": "2026-12-05T09:06:54.896584+00:00"
     },
     {
       "source_id": "mancomunitat-tramuntana-soller",
@@ -375,7 +383,7 @@ window.SOLLER_ARA_DATA = {
       "count": 0,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2026-12-05T08:06:46.748378+00:00"
+      "checked_at": "2026-12-05T09:06:54.896584+00:00"
     },
     {
       "source_id": "youtube-sus-mallorca-soller",
@@ -386,7 +394,7 @@ window.SOLLER_ARA_DATA = {
       "count": 0,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2026-12-05T08:06:46.748378+00:00"
+      "checked_at": "2026-12-05T09:06:54.896584+00:00"
     },
     {
       "source_id": "partido-popular-soller",
@@ -397,7 +405,7 @@ window.SOLLER_ARA_DATA = {
       "count": 0,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2026-12-05T08:06:46.748378+00:00"
+      "checked_at": "2026-12-05T09:06:54.896584+00:00"
     },
     {
       "source_id": "ports-ib-port-soller",
@@ -408,7 +416,7 @@ window.SOLLER_ARA_DATA = {
       "count": 0,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2026-12-05T08:06:46.748378+00:00"
+      "checked_at": "2026-12-05T09:06:54.896584+00:00"
     },
     {
       "source_id": "mes-per-soller",
@@ -419,7 +427,7 @@ window.SOLLER_ARA_DATA = {
       "count": 9,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2026-12-05T08:06:46.748378+00:00"
+      "checked_at": "2026-12-05T09:06:54.896584+00:00"
     },
     {
       "source_id": "psib-psoe-soller",
@@ -430,7 +438,7 @@ window.SOLLER_ARA_DATA = {
       "count": 1,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2026-12-05T08:06:46.748378+00:00"
+      "checked_at": "2026-12-05T09:06:54.896584+00:00"
     },
     {
       "source_id": "uep-mallorca-soller",
@@ -441,7 +449,7 @@ window.SOLLER_ARA_DATA = {
       "count": 2,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2026-12-05T08:06:46.748378+00:00"
+      "checked_at": "2026-12-05T09:06:54.896584+00:00"
     },
     {
       "source_id": "ies-guillem-colom-casasnoves",
@@ -452,7 +460,7 @@ window.SOLLER_ARA_DATA = {
       "count": 3,
       "retained_count": 3,
       "error": "<urlopen error timed out>",
-      "checked_at": "2026-12-05T08:06:46.748378+00:00"
+      "checked_at": "2026-12-05T09:06:54.896584+00:00"
     },
     {
       "source_id": "ajuntament-deia-noticies",
@@ -463,7 +471,7 @@ window.SOLLER_ARA_DATA = {
       "count": 10,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2026-12-05T08:06:46.748378+00:00"
+      "checked_at": "2026-12-05T09:06:54.896584+00:00"
     },
     {
       "source_id": "mallorcadiario-soller",
@@ -474,7 +482,7 @@ window.SOLLER_ARA_DATA = {
       "count": 0,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2026-12-05T08:06:46.748378+00:00"
+      "checked_at": "2026-12-05T09:06:54.896584+00:00"
     },
     {
       "source_id": "fibwi-diario-soller",
@@ -485,7 +493,7 @@ window.SOLLER_ARA_DATA = {
       "count": 0,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2026-12-05T08:06:46.748378+00:00"
+      "checked_at": "2026-12-05T09:06:54.896584+00:00"
     },
     {
       "source_id": "youtube-fibwi-diario-soller",
@@ -496,7 +504,7 @@ window.SOLLER_ARA_DATA = {
       "count": 0,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2026-12-05T08:06:46.748378+00:00"
+      "checked_at": "2026-12-05T09:06:54.896584+00:00"
     },
     {
       "source_id": "gob-mallorca-noticies",
@@ -507,7 +515,7 @@ window.SOLLER_ARA_DATA = {
       "count": 0,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2026-12-05T08:06:46.748378+00:00"
+      "checked_at": "2026-12-05T09:06:54.896584+00:00"
     },
     {
       "source_id": "eldiario-balears-soller",
@@ -518,7 +526,7 @@ window.SOLLER_ARA_DATA = {
       "count": 0,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2026-12-05T08:06:46.748378+00:00"
+      "checked_at": "2026-12-05T09:06:54.896584+00:00"
     },
     {
       "source_id": "majorca-daily-bulletin-soller",
@@ -529,7 +537,7 @@ window.SOLLER_ARA_DATA = {
       "count": 8,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2026-12-05T08:06:46.748378+00:00"
+      "checked_at": "2026-12-05T09:06:54.896584+00:00"
     },
     {
       "source_id": "ceip-es-puig-soller",
@@ -540,7 +548,7 @@ window.SOLLER_ARA_DATA = {
       "count": 0,
       "retained_count": 0,
       "error": "<urlopen error timed out>",
-      "checked_at": "2026-12-05T08:06:46.748378+00:00"
+      "checked_at": "2026-12-05T09:06:54.896584+00:00"
     },
     {
       "source_id": "sagrats-cors-soller",
@@ -551,7 +559,7 @@ window.SOLLER_ARA_DATA = {
       "count": 4,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2026-12-05T08:06:46.748378+00:00"
+      "checked_at": "2026-12-05T09:06:54.896584+00:00"
     },
     {
       "source_id": "europa-press-balears-soller",
@@ -562,7 +570,7 @@ window.SOLLER_ARA_DATA = {
       "count": 0,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2026-12-05T08:06:46.748378+00:00"
+      "checked_at": "2026-12-05T09:06:54.896584+00:00"
     },
     {
       "source_id": "mallorca-confidencial-soller",
@@ -573,7 +581,7 @@ window.SOLLER_ARA_DATA = {
       "count": 0,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2026-12-05T08:06:46.748378+00:00"
+      "checked_at": "2026-12-05T09:06:54.896584+00:00"
     },
     {
       "source_id": "mallorca-global-mag-soller",
@@ -584,7 +592,7 @@ window.SOLLER_ARA_DATA = {
       "count": 3,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2026-12-05T08:06:46.748378+00:00"
+      "checked_at": "2026-12-05T09:06:54.896584+00:00"
     },
     {
       "source_id": "esport-balear-soller",
@@ -595,7 +603,7 @@ window.SOLLER_ARA_DATA = {
       "count": 1,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2026-12-05T08:06:46.748378+00:00"
+      "checked_at": "2026-12-05T09:06:54.896584+00:00"
     },
     {
       "source_id": "ajuntament-deia-agenda",
@@ -606,7 +614,7 @@ window.SOLLER_ARA_DATA = {
       "count": 1,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2026-12-05T08:06:46.748378+00:00"
+      "checked_at": "2026-12-05T09:06:54.896584+00:00"
     },
     {
       "source_id": "mallorca-caprice-soller",
@@ -617,7 +625,7 @@ window.SOLLER_ARA_DATA = {
       "count": 1,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2026-12-05T08:06:46.748378+00:00"
+      "checked_at": "2026-12-05T09:06:54.896584+00:00"
     },
     {
       "source_id": "soller-en-mallorca-noticies",
@@ -628,7 +636,7 @@ window.SOLLER_ARA_DATA = {
       "count": 22,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2026-12-05T08:06:46.748378+00:00"
+      "checked_at": "2026-12-05T09:06:54.896584+00:00"
     },
     {
       "source_id": "ocio-mallorca-soller",
@@ -639,7 +647,7 @@ window.SOLLER_ARA_DATA = {
       "count": 2,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2026-12-05T08:06:46.748378+00:00"
+      "checked_at": "2026-12-05T09:06:54.896584+00:00"
     },
     {
       "source_id": "cooperativa-agricola-soller",
@@ -650,7 +658,7 @@ window.SOLLER_ARA_DATA = {
       "count": 1,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2026-12-05T08:06:46.748378+00:00"
+      "checked_at": "2026-12-05T09:06:54.896584+00:00"
     },
     {
       "source_id": "esport-solleric",
@@ -661,7 +669,7 @@ window.SOLLER_ARA_DATA = {
       "count": 1,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2026-12-05T08:06:46.748378+00:00"
+      "checked_at": "2026-12-05T09:06:54.896584+00:00"
     },
     {
       "source_id": "soller-ara",
@@ -671,24 +679,16 @@ window.SOLLER_ARA_DATA = {
       "ok": true,
       "count": 184,
       "error": null,
-      "checked_at": "2026-12-05T08:06:46.748378+00:00"
+      "checked_at": "2026-12-05T09:06:54.896584+00:00"
     }
   ],
   "social_integration_status": [],
-  "post_count": 474,
-  "related_pair_count": 18,
+  "post_count": 475,
+  "related_pair_count": 22,
   "errors": [
-    {
-      "source_id": "diario-mallorca-soller",
-      "error": "Free News API: HTTP 502; es conserven les entrades anteriors."
-    },
     {
       "source_id": "mallorca-directo-soller",
       "error": "HTTP 410 Gone: la font ha retirat aquesta pàgina; pendent d'un canal alternatiu verificat."
-    },
-    {
-      "source_id": "cronica-balear-soller",
-      "error": "Free News API: HTTP 502; es conserven les entrades anteriors."
     },
     {
       "source_id": "ies-guillem-colom-casasnoves",
@@ -700,6 +700,80 @@ window.SOLLER_ARA_DATA = {
     }
   ],
   "posts": [
+    {
+      "id": "29c207a20cdf9c632fbc",
+      "category": "services",
+      "source_id": "setmanari-soller",
+      "source": "Setmanari Sóller",
+      "source_type": "media",
+      "language": "ca",
+      "locality": "Sóller",
+      "published_at": "2026-12-05T10:00:00+01:00",
+      "title": "Sóller 2010 prepara 8.000 targetes d’aparcament, un rècord",
+      "summary": "",
+      "url": "https://www.elsoller.cat/soller/local/2026/12/05/354897/soller-2010-prepara-8000-targetes-aparcament-record.html",
+      "platform": null,
+      "account": null,
+      "media_type": null,
+      "content_policy": "headline_date_link_only",
+      "rights_status": "permission_pending",
+      "image_allowed": false,
+      "related_sources": []
+    },
+    {
+      "id": "watch-ig-dd294e54235f98caaf6b",
+      "source_id": "watched-instagram-veudesoller",
+      "source": "Veu de Sóller Instagram",
+      "source_type": "social",
+      "platform": "Instagram",
+      "account": "@veudesoller",
+      "language": "es",
+      "category": "news",
+      "locality": "Sóller",
+      "published_at": "2026-12-05T08:01:24+00:00",
+      "title": "Publicación de Veu de Sóller Instagram",
+      "summary": "La publicación menciona: Soller, SaVeu, VeuDeSoller.",
+      "url": "https://www.instagram.com/p/DgjzUl0jfgs/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "image_allowed": false,
+      "watch_instagram": true,
+      "watch_active": true,
+      "related_sources": [
+        {
+          "source_id": "watched-instagram-setmanarisoller",
+          "source": "Setmanari Sóller Instagram",
+          "source_type": "social",
+          "url": "https://www.instagram.com/p/Dgh_97ViIcv/",
+          "published_at": "2026-12-04T15:13:21+00:00",
+          "title": "Publicación de Setmanari Sóller Instagram"
+        },
+        {
+          "source_id": "watched-instagram-setmanarisoller",
+          "source": "Setmanari Sóller Instagram",
+          "source_type": "social",
+          "url": "https://www.instagram.com/p/DgheBfmCLnO/",
+          "published_at": "2026-12-04T10:16:57+00:00",
+          "title": "Publicación de Setmanari Sóller Instagram"
+        },
+        {
+          "source_id": "watched-instagram-setmanarisoller",
+          "source": "Setmanari Sóller Instagram",
+          "source_type": "social",
+          "url": "https://www.instagram.com/p/DghY4YXMG3-/",
+          "published_at": "2026-12-04T09:31:41+00:00",
+          "title": "Publicación de Setmanari Sóller Instagram"
+        },
+        {
+          "source_id": "watched-instagram-setmanarisoller",
+          "source": "Setmanari Sóller Instagram",
+          "source_type": "social",
+          "url": "https://www.instagram.com/p/DghPX4PMtjl/",
+          "published_at": "2026-12-04T08:08:37+00:00",
+          "title": "Publicación de Setmanari Sóller Instagram"
+        }
+      ]
+    },
     {
       "id": "965316f7d2215fd88d10",
       "category": "news",
@@ -856,6 +930,14 @@ window.SOLLER_ARA_DATA = {
       "watch_instagram": true,
       "watch_active": true,
       "related_sources": [
+        {
+          "source_id": "watched-instagram-veudesoller",
+          "source": "Veu de Sóller Instagram",
+          "source_type": "social",
+          "url": "https://www.instagram.com/p/DgjzUl0jfgs/",
+          "published_at": "2026-12-05T08:01:24+00:00",
+          "title": "Publicación de Veu de Sóller Instagram"
+        },
         {
           "source_id": "watched-instagram-veudesoller",
           "source": "Veu de Sóller Instagram",
@@ -1159,6 +1241,14 @@ window.SOLLER_ARA_DATA = {
           "source_id": "watched-instagram-veudesoller",
           "source": "Veu de Sóller Instagram",
           "source_type": "social",
+          "url": "https://www.instagram.com/p/DgjzUl0jfgs/",
+          "published_at": "2026-12-05T08:01:24+00:00",
+          "title": "Publicación de Veu de Sóller Instagram"
+        },
+        {
+          "source_id": "watched-instagram-veudesoller",
+          "source": "Veu de Sóller Instagram",
+          "source_type": "social",
           "url": "https://www.instagram.com/p/DghjH9ejQII/",
           "published_at": "2026-12-04T11:01:23+00:00",
           "title": "Publicación de Veu de Sóller Instagram"
@@ -1222,6 +1312,14 @@ window.SOLLER_ARA_DATA = {
       "watch_instagram": true,
       "watch_active": true,
       "related_sources": [
+        {
+          "source_id": "watched-instagram-veudesoller",
+          "source": "Veu de Sóller Instagram",
+          "source_type": "social",
+          "url": "https://www.instagram.com/p/DgjzUl0jfgs/",
+          "published_at": "2026-12-05T08:01:24+00:00",
+          "title": "Publicación de Veu de Sóller Instagram"
+        },
         {
           "source_id": "watched-instagram-veudesoller",
           "source": "Veu de Sóller Instagram",
@@ -1524,6 +1622,14 @@ window.SOLLER_ARA_DATA = {
       "watch_instagram": true,
       "watch_active": true,
       "related_sources": [
+        {
+          "source_id": "watched-instagram-veudesoller",
+          "source": "Veu de Sóller Instagram",
+          "source_type": "social",
+          "url": "https://www.instagram.com/p/DgjzUl0jfgs/",
+          "published_at": "2026-12-05T08:01:24+00:00",
+          "title": "Publicación de Veu de Sóller Instagram"
+        },
         {
           "source_id": "watched-instagram-veudesoller",
           "source": "Veu de Sóller Instagram",
@@ -3995,26 +4101,6 @@ window.SOLLER_ARA_DATA = {
       "title": "Sóller celebra el 25N amb els joves com a protagonistes",
       "summary": "",
       "url": "https://www.elsoller.cat/soller/local/2026/11/25/354857/soller-celebra-25n-amb-els-infants-com-protagonistes.html",
-      "platform": null,
-      "account": null,
-      "media_type": null,
-      "content_policy": "headline_date_link_only",
-      "rights_status": "permission_pending",
-      "image_allowed": false,
-      "related_sources": []
-    },
-    {
-      "id": "5b86f32901d491895ead",
-      "category": "news",
-      "source_id": "setmanari-soller",
-      "source": "Setmanari Sóller",
-      "source_type": "media",
-      "language": "ca",
-      "locality": "Sóller",
-      "published_at": "2026-11-25T16:55:00+01:00",
-      "title": "Seny i Sentit reclama una rotonda que representi el paisatge solleric",
-      "summary": "",
-      "url": "https://www.elsoller.cat/soller/local/2026/11/25/354855/seny-sentit-reclama-rotonda-representi-paisatge-solleric.html",
       "platform": null,
       "account": null,
       "media_type": null,
@@ -10898,7 +10984,7 @@ window.SOLLER_ARA_DATA = {
       "related_sources": []
     }
   ],
-  "sources_checked_at": "2026-12-05T08:06:46.748378+00:00",
-  "fetched_at": "2026-12-05T08:06:46.748378+00:00",
-  "watch_scheduled_at": "2026-12-05T08:06:45.854619+00:00"
+  "sources_checked_at": "2026-12-05T09:06:54.896584+00:00",
+  "fetched_at": "2026-12-05T09:06:54.896584+00:00",
+  "watch_scheduled_at": "2026-12-05T09:06:54.211558+00:00"
 };
