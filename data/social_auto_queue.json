@@ -1,38 +1,19 @@
 {
   "version": 1,
   "enabled": true,
-  "generated_at": "2026-12-05T09:06:55.016706+00:00",
+  "generated_at": "2026-12-05T10:06:49.763084+00:00",
   "entries": [
     {
-      "post_id": "29c207a20cdf9c632fbc",
-      "title": "Sóller 2010 prepara 8.000 targetes d’aparcament, un rècord",
-      "summary": "",
-      "source": "Setmanari Sóller",
-      "source_id": "setmanari-soller",
-      "source_type": "media",
-      "category": "services",
-      "language": "ca",
-      "published_at": "2026-12-05T10:00:00+01:00",
-      "original_url": "https://www.elsoller.cat/soller/local/2026/12/05/354897/soller-2010-prepara-8000-targetes-aparcament-record.html",
-      "content_policy": "headline_date_link_only",
-      "rights_status": "permission_pending",
-      "platforms": [
-        "facebook",
-        "instagram"
-      ],
-      "image_url": "https://soller-ara.github.io/soller-ara/assets/generated/social/29c207a20cdf9c632fbc.jpg"
-    },
-    {
-      "post_id": "watch-ig-dd294e54235f98caaf6b",
-      "title": "Publicación de Veu de Sóller Instagram",
-      "summary": "La publicación menciona: Soller, SaVeu, VeuDeSoller.",
-      "source": "Veu de Sóller Instagram",
-      "source_id": "watched-instagram-veudesoller",
+      "post_id": "watch-ig-e2e2904a781dc5583aad",
+      "title": "Publicación de Ajuntament de Sóller Instagram",
+      "summary": "La publicación trata de un concierto. Hora mencionada: 19.00 h.",
+      "source": "Ajuntament de Sóller Instagram",
+      "source_id": "watched-instagram-ajuntament_de_soller",
       "source_type": "social",
-      "category": "news",
+      "category": "culture",
       "language": "es",
-      "published_at": "2026-12-05T08:01:24+00:00",
-      "original_url": "https://www.instagram.com/p/DgjzUl0jfgs/",
+      "published_at": "2026-12-05T08:42:49+00:00",
+      "original_url": "https://www.instagram.com/p/DgjzqWrOsLQ/",
       "content_policy": "generated_social_summary",
       "rights_status": "platform_embed",
       "platforms": [

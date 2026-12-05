@@ -626,6 +626,44 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true
+    },
+    {
+      "id": "watch-ig-742a2380a09229fe8fda",
+      "source_id": "watched-instagram-ajuntament_de_soller",
+      "source": "Ajuntament de Sóller Instagram",
+      "source_type": "social",
+      "platform": "Instagram",
+      "account": "@ajuntament_de_soller",
+      "language": "es",
+      "category": "culture",
+      "locality": "Sóller",
+      "published_at": "2026-12-05T08:03:36+00:00",
+      "title": "Publicación de Ajuntament de Sóller Instagram",
+      "summary": "La publicación trata de un concierto. Hora mencionada: 9.30.",
+      "url": "https://www.instagram.com/p/DgjzZyfOQAY/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "image_allowed": false,
+      "watch_instagram": true
+    },
+    {
+      "id": "watch-ig-e2e2904a781dc5583aad",
+      "source_id": "watched-instagram-ajuntament_de_soller",
+      "source": "Ajuntament de Sóller Instagram",
+      "source_type": "social",
+      "platform": "Instagram",
+      "account": "@ajuntament_de_soller",
+      "language": "es",
+      "category": "culture",
+      "locality": "Sóller",
+      "published_at": "2026-12-05T08:42:49+00:00",
+      "title": "Publicación de Ajuntament de Sóller Instagram",
+      "summary": "La publicación trata de un concierto. Hora mencionada: 19.00 h.",
+      "url": "https://www.instagram.com/p/DgjzqWrOsLQ/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "image_allowed": false,
+      "watch_instagram": true
     }
   ],
   "seen": [
@@ -661,7 +699,9 @@
     "DgibwYrAlxI",
     "DgigXYYDmPX",
     "Dgjv5rGtjk3",
-    "DgjzUl0jfgs"
+    "DgjzUl0jfgs",
+    "DgjzZyfOQAY",
+    "DgjzqWrOsLQ"
   ],
   "started_at": "2026-12-03T16:56:48.333107+00:00"
 }
