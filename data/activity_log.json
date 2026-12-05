@@ -2,6 +2,16 @@
   "version": 1,
   "entries": [
     {
+      "id": "1f8b02baca9f5c43",
+      "timestamp": "2026-12-05T09:20:06.417419+00:00",
+      "action": "source-disable",
+      "area": "sources",
+      "target_id": "sa-veu-soller",
+      "title": "Sa Veu de Sóller",
+      "detail": "Cambio de fuente completado desde Administración",
+      "status": "success"
+    },
+    {
       "id": "2483adcbd5c7b989",
       "timestamp": "2026-12-04T09:43:56.894099+00:00",
       "action": "delete-own",
@@ -2488,16 +2498,6 @@
       "area": "moderation",
       "target_id": "d31ed0d339054f48b3d5",
       "title": "IB3N | Sóller tendrà a partir d’aquest curs una delegació de l’Escola Oficial d’Idiomes de Palma",
-      "detail": "Acción de moderación completada desde Administración",
-      "status": "success"
-    },
-    {
-      "id": "39fde83b86670529",
-      "timestamp": "2026-09-28T13:57:18.918263+00:00",
-      "action": "reclassify",
-      "area": "moderation",
-      "target_id": "616376346ef34dde394b",
-      "title": "Els pisos del Fantasio tendran entre 33 i 64 metres quadrats",
       "detail": "Acción de moderación completada desde Administración",
       "status": "success"
     }
