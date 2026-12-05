@@ -62,6 +62,16 @@ context.post = { ...base, source_type: 'own', url: 'https://example.test/own',
 const manualEmbed = run('renderPostCard(post)');
 assert.match(manualEmbed, /<iframe[^>]+scrolling="no"/);
 assert.doesNotMatch(manualEmbed, /data-embed-toggle|embed-scroll-guard/);
+assert.doesNotMatch(manualEmbed, /data-instagram-caption/);
+
+context.post = { ...base, source_type: 'own', content_type: 'social_link',
+  url: 'https://example.test/own', original_url: 'https://www.instagram.com/p/ABC123/' };
+const manualInstagram = run('renderPostCard(post)');
+assert.match(manualInstagram, /class="muted-button caption-button"/);
+assert.match(manualInstagram, /data-instagram-caption="https:\/\/www\.instagram\.com\/p\/ABC123\/"/);
+assert.match(manualInstagram, /Llegir el text d’Instagram/);
+context.post.content_type = 'event_poster';
+assert.doesNotMatch(run('renderPostCard(post)'), /data-instagram-caption/);
 
 context.post = { ...base, source_type: 'own', url: 'https://example.test/own',
   media_type: 'image', media_url: 'https://example.test/authorized.jpg' };

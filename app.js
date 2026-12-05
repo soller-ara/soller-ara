@@ -778,7 +778,8 @@ function renderPostCard(post) {
     const originalEmbed = renderManualOriginalEmbed(post);
     const usesOriginalEmbed = Boolean(originalEmbed);
     const socialEmbed = renderSocialEmbed(post);
-    const captionUrl = post.watch_instagram && getEmbeddablePlatform(post.url) === "instagram" ? safeUrl : "";
+    const captionSource = usesOriginalEmbed ? originalUrl : post.watch_instagram ? safeUrl : "";
+    const captionUrl = captionSource && getEmbeddablePlatform(captionSource) === "instagram" ? captionSource : "";
     const socialLabel = post.source_type === "social" && post.platform
       ? `<span class="social-platform">${escapeHtml(post.platform)}</span>`
       : "";
