@@ -2,6 +2,16 @@
   "version": 1,
   "entries": [
     {
+      "id": "56942d26aae1c8ca",
+      "timestamp": "2026-12-05T09:26:36.561774+00:00",
+      "action": "source-enable",
+      "area": "sources",
+      "target_id": "setmanari-soller",
+      "title": "Setmanari Sóller",
+      "detail": "Cambio de fuente completado desde Administración",
+      "status": "success"
+    },
+    {
       "id": "35b560b2911f4a0e",
       "timestamp": "2026-12-05T09:20:18.838107+00:00",
       "action": "source-disable",
@@ -2488,16 +2498,6 @@
       "area": "publications",
       "target_id": "soller-ara-6100e933676a2d28",
       "title": "Deià s'acull a les subvencions del Consell de Mallorca per reforçar la ciberseguretat i la digitalització municipal",
-      "detail": "Publicación propia creada desde Administración",
-      "status": "success"
-    },
-    {
-      "id": "54e38e0ae72db2fb",
-      "timestamp": "2026-09-29T10:16:56.155054+00:00",
-      "action": "publish",
-      "area": "publications",
-      "target_id": "soller-ara-5f2acf241b88ca71",
-      "title": "Noves normes de circulació a partir d'octubre de 2026: Claus per a patinets, ciclistes i motoristes",
       "detail": "Publicación propia creada desde Administración",
       "status": "success"
     }
