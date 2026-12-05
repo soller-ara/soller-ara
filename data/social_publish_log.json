@@ -24519,6 +24519,34 @@
       "mode": "automatic_collected",
       "recorded_at": "2026-12-05T11:27:57.984774+00:00",
       "error": ""
+    },
+    {
+      "post_id": "watch-ig-c20efc3b91118f1e58d9",
+      "platform": "facebook",
+      "status": "review_required",
+      "remote_id": "",
+      "remote_url": "",
+      "title": "Publicación de Setmanari Sóller Instagram",
+      "post_url": "https://www.instagram.com/p/DgkIPrcDVEW/",
+      "source": "Setmanari Sóller Instagram",
+      "source_id": "watched-instagram-setmanarisoller",
+      "mode": "automatic_collected",
+      "recorded_at": "2026-12-05T13:06:40.056450+00:00",
+      "error": "No se pudo consultar la vista previa en Meta (RuntimeError) [code=10, subcode=None]."
+    },
+    {
+      "post_id": "watch-ig-f06f7420300326feab71",
+      "platform": "facebook",
+      "status": "review_required",
+      "remote_id": "",
+      "remote_url": "",
+      "title": "Publicación de Tren de Sóller",
+      "post_url": "https://www.instagram.com/p/Dgj6EMwRFPg/",
+      "source": "Tren de Sóller",
+      "source_id": "watched-instagram-trendesoller",
+      "mode": "automatic_collected",
+      "recorded_at": "2026-12-05T13:06:40.187394+00:00",
+      "error": "No se pudo consultar la vista previa en Meta (RuntimeError) [code=10, subcode=None]."
     }
   ],
   "cooldowns": {
