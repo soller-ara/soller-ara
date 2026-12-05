@@ -9570,23 +9570,6 @@
     {
       "post_id": "de027aec9840503e6ca7",
       "platform": "instagram",
-      "status": "publishing",
-      "remote_id": "",
-      "remote_url": "",
-      "title": "L'ajuntament de Sóller és denunciat davant la Junta Electoral",
-      "post_url": "https://www.elsoller.cat/soller/local/2026/11/02/354737/ajuntament-soller-denunciat-davant-junta-electoral.html",
-      "source": "Setmanari Sóller",
-      "source_id": "setmanari-soller",
-      "mode": "automatic_collected",
-      "recorded_at": "2026-11-02T12:07:13.478034+00:00",
-      "error": "",
-      "retry_requested": true,
-      "container_id": "18123129457905740",
-      "stage": "media_publish"
-    },
-    {
-      "post_id": "de027aec9840503e6ca7",
-      "platform": "instagram",
       "status": "success",
       "remote_id": "18093691520212238",
       "remote_url": "https://www.instagram.com/p/DfPRPRKiThj/",
@@ -24493,6 +24476,20 @@
       "source_id": "watched-instagram-ajuntament_de_soller",
       "mode": "automatic_collected",
       "recorded_at": "2026-12-05T10:07:09.924098+00:00",
+      "error": "No se pudo consultar la vista previa en Meta (RuntimeError) [code=10, subcode=None]."
+    },
+    {
+      "post_id": "watch-ig-742a2380a09229fe8fda",
+      "platform": "facebook",
+      "status": "review_required",
+      "remote_id": "",
+      "remote_url": "",
+      "title": "Publicación de Ajuntament de Sóller Instagram",
+      "post_url": "https://www.instagram.com/p/DgjzZyfOQAY/",
+      "source": "Ajuntament de Sóller Instagram",
+      "source_id": "watched-instagram-ajuntament_de_soller",
+      "mode": "automatic_collected",
+      "recorded_at": "2026-12-05T11:06:38.790710+00:00",
       "error": "No se pudo consultar la vista previa en Meta (RuntimeError) [code=10, subcode=None]."
     }
   ],
