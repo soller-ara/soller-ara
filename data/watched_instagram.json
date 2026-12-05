@@ -588,6 +588,25 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true
+    },
+    {
+      "id": "watch-ig-1bdf6aaa6b7b5d91928a",
+      "source_id": "watched-instagram-sonangelats_soller",
+      "source": "Poliesportiu Son Angelats",
+      "source_type": "social",
+      "platform": "Instagram",
+      "account": "@sonangelats_soller",
+      "language": "es",
+      "category": "sports",
+      "locality": "Sóller",
+      "published_at": "2026-12-05T07:33:50+00:00",
+      "title": "Publicación de Poliesportiu Son Angelats",
+      "summary": "La publicación menciona: Dimarts, Poliesportiu, tancará, motiu, día.",
+      "url": "https://www.instagram.com/p/Dgjv5rGtjk3/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "image_allowed": false,
+      "watch_instagram": true
     }
   ],
   "seen": [
@@ -621,7 +640,8 @@
     "DgiQMp6OLM1",
     "DgiU2j2kXKP",
     "DgibwYrAlxI",
-    "DgigXYYDmPX"
+    "DgigXYYDmPX",
+    "Dgjv5rGtjk3"
   ],
   "started_at": "2026-12-03T16:56:48.333107+00:00"
 }
