@@ -40,7 +40,7 @@ window.SollerMobility = function(api) {
     dirty=false;
     const row = rows.find(r=>r.id===picker.value);
     const correction = row && data.corrections[row.id];
-    el("mobilityDetails").textContent = row ? [row.stateLabel,correction?.end===null?"Sin fecha de fin":"",...(row.errors||[])].filter(Boolean).join(" · ") : "";
+    el("mobilityDetails").textContent = row ? [row.stateLabel,row.withoutExpiry?"Sin fecha de caducidad":"",...(row.errors||[])].filter(Boolean).join(" · ") : "";
     el("mobilityOfficial").textContent = row ? [["Carrer",row.street],["Des de",row.from_],["Fins",row.to],["Tipus",row.sourceType||row.types?.join(", ")],["Observacions",row.sourceObservations ?? "Pendiente de nueva importación"],["Data inici",row.date],["Horari",row.hours],["Temps durada",row.duration]].map(([k,v])=>k+": "+(v||"—")).join("\n") : "";
     for (const key of ["geometry","title","description","observations","notice_type","start","start_time","end","end_time"]) field(key).value = "";
     const geometry = correction?.geometry || (!row?.approximate && row?.geometry);
@@ -75,7 +75,9 @@ window.SollerMobility = function(api) {
       const expired = notice?.intervals?.length && notice.intervals.every(([,end])=>end!==null && Date.parse(end)<=now);
       const state = data.corrections[row.id]?.hidden ? "hidden" :
         expired ? "expired" : notice ? (notice.forced ? "forced" : notice.approximate ? "approximate" : "confirmed") : "unpublished";
-      return { ...row, state, stateLabel:labels[state] };
+      const withoutExpiry = Boolean(notice && state!=="hidden" &&
+        (notice.uncertainTiming || notice.intervals?.some(([,end])=>end===null)));
+      return { ...row, state, stateLabel:labels[state], withoutExpiry };
     });
     const counts = {confirmed:0,approximate:0,unpublished:0,expired:0,hidden:0,forced:0};
     for(const row of entries) counts[row.state]++;
@@ -85,12 +87,13 @@ window.SollerMobility = function(api) {
       counts.unpublished+" sin publicar, por revisar",
       counts.expired ? counts.expired+" finalizados" : "",
       counts.hidden ? counts.hidden+" ocultos" : "",
-      counts.forced ? counts.forced+" publicados manualmente" : ""
+      counts.forced ? counts.forced+" publicados manualmente" : "",
+      entries.filter(row=>row.withoutExpiry).length+" publicados sin fecha de caducidad"
     ].filter(Boolean).join(" · ");
     const filter = el("mobilityFilter").value, q = search(el("mobilityQuery").value.trim());
     const selected = picker.value;
     rows = entries.filter(row=>search(row.street+" "+row.id).includes(q) &&
-      (filter==="all" || filter===row.state));
+      (filter==="all" || (filter==="without-expiry" ? row.withoutExpiry : filter===row.state)));
     rows.sort((a,b)=>a.street.localeCompare(b.street,"ca") || (a.date||"").localeCompare(b.date||""));
     picker.replaceChildren(new Option(rows.length?"Selecciona un aviso":"No hay avisos en esta categoría",""),...rows.map(row=>
       new Option(row.street+(row.date?" · "+row.date:"")+" · "+row.stateLabel,row.id)));
