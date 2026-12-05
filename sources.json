@@ -1,5 +1,5 @@
 {
-  "version": 52,
+  "version": 53,
   "sources": [
     {
       "id": "ajuntament-soller-noticies",
@@ -39,7 +39,7 @@
       "source_type": "media",
       "max_items": 20,
       "max_age_days": 60,
-      "enabled": true,
+      "enabled": false,
       "image_policy": "disabled_until_rights_verified",
       "content_policy": "headline_date_link_only",
       "rights_status": "permission_pending"
@@ -1709,9 +1709,20 @@
       "image_policy": "disabled_until_rights_verified",
       "content_policy": "headline_date_link_only",
       "rights_status": "link_only_no_media_license",
-      "include_keywords": ["Sóller", "Soller", "Fornalutx", "Biniaraix", "Deià", "Deia", "Deyá", "Deya"],
+      "include_keywords": [
+        "Sóller",
+        "Soller",
+        "Fornalutx",
+        "Biniaraix",
+        "Deià",
+        "Deia",
+        "Deyá",
+        "Deya"
+      ],
       "filter_title_only": true,
-      "exclude_rss_categories": ["Branded Content"],
+      "exclude_rss_categories": [
+        "Branded Content"
+      ],
       "verification_url": "https://canal4diario.com/",
       "verification_method": "publisher_search_feeds_and_original_dated_entries",
       "verified_at": "2026-12-05"
