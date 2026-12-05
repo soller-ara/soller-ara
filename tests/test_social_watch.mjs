@@ -75,6 +75,14 @@ for(const [url,network] of [
 assert.deepEqual(plain(api.period('today','',Date.parse('2026-11-24T23:30:00Z'))),{from:'2026-11-25',to:'2026-11-25'});
 assert.deepEqual(plain(api.period('week','2026-03-29')),{from:'2026-03-23',to:'2026-03-29'});
 assert.deepEqual(plain(api.period('week','2026-01-01')),{from:'2025-12-29',to:'2026-01-04'});
+const recentAt=Date.parse('2026-12-05T00:10:00+01:00');
+assert.deepEqual(plain(api.recentConfirmations([
+  {id:'today',confirmedAt:recentAt},
+  {id:'first-day',confirmedAt:Date.parse('2026-11-29T00:00:00+01:00'),stamp:0},
+  {id:'too-old',confirmedAt:Date.parse('2026-11-28T23:59:59+01:00')},
+  {id:'undated-confirmation',confirmedAt:null,stamp:Date.parse('2026-12-01T10:00:00+01:00')},
+  {id:'future',confirmedAt:recentAt+1}
+],recentAt)).map(entry=>entry.id),['today','first-day','undated-confirmation']);
 for(const bad of ['https://www.instagram.com/p/asd/','https://www.facebook.com/groups/12','http://instagram.com/abc','https://instagram.com.example.test/local','https://www.facebook.com/profile.php?id=abc']){
   assert.throws(()=>api.profile({profile:bad}));assert.equal((await request({action:'add',profile:bad}))[0],400);
 }

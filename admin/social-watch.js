@@ -11,6 +11,16 @@
     const offset=n=>new Date(d.valueOf()+(n-i)*86400000).toISOString().slice(0,10);
     return {from:offset(0),to:offset(6)};
   }
+  function recentConfirmations(entries,now=Date.now()){
+    const today=dayKey(now);
+    const firstDay=new Date(Date.parse(today+"T12:00Z")-6*86400000).toISOString().slice(0,10);
+    return entries.filter(entry=>{
+      const stamp=entry.confirmedAt??entry.stamp;
+      if(!Number.isFinite(stamp)||stamp>now)return false;
+      const day=dayKey(stamp);
+      return day>=firstDay;
+    });
+  }
   function profile(input){
     let u;try{u=new URL(input.profile);}catch{}
     const bad=()=>{throw Error("Pega el enlace al perfil o a la página, no al grupo ni a una publicación.");};
@@ -51,7 +61,7 @@
     frame.searchParams.set("href",clean.href);frame.searchParams.set("show_text","true");frame.searchParams.set("width","500");
     return frame.href;
   }
-  if(typeof document==="undefined"){globalThis.socialWatchTest={period,dayKey,profile,stateText,previewUrl};return;}
+  if(typeof document==="undefined"){globalThis.socialWatchTest={period,dayKey,profile,stateText,previewUrl,recentConfirmations};return;}
   const el=id=>document.getElementById(id), panel=el("social-watch");if(!panel)return;
   const tabs=[...panel.querySelectorAll(".watch-tabs [role=tab]")];
   function selectTab(selected) {
@@ -179,12 +189,13 @@
   function renderPending() {
     const manual=pending.filter(post=>post.facebook==="manual"||post.instagram==="manual");
     const automatic=pending.filter(post=>post.facebook==="automatic");
+    const recent=history?recentConfirmations(history):[];
     el("watchAutomaticCount").textContent="("+automatic.length+")";
-    el("watchHistoryCount").textContent=history?"("+history.length+")":"";
+    el("watchHistoryCount").textContent=history?"("+recent.length+")":"";
     renderShareGroup(shareGroups[0],manual,"No hay acciones manuales pendientes.");
     renderShareGroup(shareGroups[1],automatic,"No hay envíos automáticos en espera.");
-    renderShareGroup(shareGroups[2],history||[],history
-      ?"Todavía no hay envíos confirmados."
+    renderShareGroup(shareGroups[2],recent,history
+      ?"No hay envíos confirmados en los últimos 7 días."
       :"El historial estará disponible al actualizar el servicio de Administración.");
   }
   function markButton(post,platform,label) {
