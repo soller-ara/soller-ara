@@ -9682,23 +9682,6 @@
     {
       "post_id": "44b6e7c90110399525e2",
       "platform": "instagram",
-      "status": "publishing",
-      "remote_id": "",
-      "remote_url": "",
-      "title": "L’Ajuntament reparteix les 162 notificacions als membres de les meses electorals del 29-N",
-      "post_url": "https://www.elsoller.cat/soller/local/2026/11/02/354739/ajuntament-reparteix-les-162-notificacions-als-membres-les-meses-electorals-del-n.html",
-      "source": "Setmanari Sóller",
-      "source_id": "setmanari-soller",
-      "mode": "automatic_collected",
-      "recorded_at": "2026-11-02T16:38:13.636641+00:00",
-      "error": "",
-      "retry_requested": true,
-      "container_id": "18123183508905740",
-      "stage": "media_publish"
-    },
-    {
-      "post_id": "44b6e7c90110399525e2",
-      "platform": "instagram",
       "status": "success",
       "remote_id": "18119258306063685",
       "remote_url": "https://www.instagram.com/p/DfPwQF2oMNr/",
@@ -24600,6 +24583,20 @@
       "mode": "automatic_collected",
       "recorded_at": "2026-12-05T17:07:13.857909+00:00",
       "error": ""
+    },
+    {
+      "post_id": "watch-ig-aea3cf93e3fafc1803ba",
+      "platform": "facebook",
+      "status": "review_required",
+      "remote_id": "",
+      "remote_url": "",
+      "title": "Publicación de Ajuntament de Sóller Instagram",
+      "post_url": "https://www.instagram.com/reel/Dgk4al2gC4S/",
+      "source": "Ajuntament de Sóller Instagram",
+      "source_id": "watched-instagram-ajuntament_de_soller",
+      "mode": "automatic_collected",
+      "recorded_at": "2026-12-05T19:08:01.092421+00:00",
+      "error": "No se pudo consultar la vista previa en Meta (RuntimeError) [code=10, subcode=None]."
     }
   ],
   "cooldowns": {
