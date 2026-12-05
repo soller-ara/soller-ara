@@ -9710,23 +9710,6 @@
     {
       "post_id": "b429bd362e2f6d58d081",
       "platform": "instagram",
-      "status": "publishing",
-      "remote_id": "",
-      "remote_url": "",
-      "title": "El bus 204 perd cinc freqüències diàries amb l’horari d’hivern",
-      "post_url": "https://saveu.cat/noticies/el-bus-204-perd-cinc-frequencies-amb-lhorari-dhivern/",
-      "source": "Sa Veu de Sóller",
-      "source_id": "sa-veu-soller",
-      "mode": "automatic_collected",
-      "recorded_at": "2026-11-02T16:38:32.991200+00:00",
-      "error": "",
-      "retry_requested": true,
-      "container_id": "18123183685905740",
-      "stage": "media_publish"
-    },
-    {
-      "post_id": "b429bd362e2f6d58d081",
-      "platform": "instagram",
       "status": "success",
       "remote_id": "18035663975899398",
       "remote_url": "https://www.instagram.com/p/DfPwSiLHGag/",
@@ -24624,6 +24607,20 @@
       "source_id": "watched-instagram-ajuntament_de_soller",
       "mode": "automatic_collected",
       "recorded_at": "2026-12-05T21:07:18.984273+00:00",
+      "error": "No se pudo consultar la vista previa en Meta (RuntimeError) [code=10, subcode=None]."
+    },
+    {
+      "post_id": "watch-ig-497c1d2ce3911c19fa64",
+      "platform": "facebook",
+      "status": "review_required",
+      "remote_id": "",
+      "remote_url": "",
+      "title": "Publicación de Ajuntament de Sóller Instagram",
+      "post_url": "https://www.instagram.com/reel/DgkkibigU9A/",
+      "source": "Ajuntament de Sóller Instagram",
+      "source_id": "watched-instagram-ajuntament_de_soller",
+      "mode": "automatic_collected",
+      "recorded_at": "2026-12-05T22:07:42.176150+00:00",
       "error": "No se pudo consultar la vista previa en Meta (RuntimeError) [code=10, subcode=None]."
     }
   ],
