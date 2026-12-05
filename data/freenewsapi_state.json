@@ -1,12 +1,12 @@
 {
   "version": 1,
   "month": "2026-12",
-  "requests_this_month": 292,
+  "requests_this_month": 298,
   "credits": 0,
-  "refilled_at": "2026-12-05T09:01:00.707779+00:00",
+  "refilled_at": "2026-12-05T11:01:01.768226+00:00",
   "queries": {
     "Sóller": {
-      "checked_at": "2026-12-05T09:01:00.707779+00:00",
+      "checked_at": "2026-12-05T11:01:01.768226+00:00",
       "results": [
         {
           "title": "Un proyecto de reutilización de agua regenerada de Calvià 2000 recibe un premio de la FEMP",
@@ -65,7 +65,7 @@
       ]
     },
     "Port de Sóller": {
-      "checked_at": "2026-12-05T09:01:00.707779+00:00",
+      "checked_at": "2026-12-05T11:01:01.768226+00:00",
       "results": [
         {
           "title": "Un proyecto de reutilización de agua regenerada de Calvià 2000 recibe un premio de la FEMP",
@@ -76,7 +76,7 @@
       ]
     },
     "Fornalutx": {
-      "checked_at": "2026-12-05T09:01:00.707779+00:00",
+      "checked_at": "2026-12-05T11:01:01.768226+00:00",
       "results": [
         {
           "title": "Todos los mercados y mercadillos de Navidad de los pueblos de Mallorca en 2026: fechas, horarios y dónde se celebran",
@@ -87,15 +87,15 @@
       ]
     },
     "Biniaraix": {
-      "checked_at": "2026-12-05T09:01:00.707779+00:00",
+      "checked_at": "2026-12-05T11:01:01.768226+00:00",
       "results": []
     },
     "Deià": {
-      "checked_at": "2026-12-05T09:01:00.707779+00:00",
+      "checked_at": "2026-12-05T11:01:01.768226+00:00",
       "results": []
     },
     "Deia": {
-      "checked_at": "2026-12-05T09:01:00.707779+00:00",
+      "checked_at": "2026-12-05T11:01:01.768226+00:00",
       "results": []
     }
   }
