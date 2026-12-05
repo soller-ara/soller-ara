@@ -1,26 +1,6 @@
 {
   "version": 1,
   "enabled": true,
-  "generated_at": "2026-12-05T17:06:05.281077+00:00",
-  "entries": [
-    {
-      "post_id": "f044d2fe481856406725",
-      "title": "El PP passa comptes pel túnel de Sóller i li surt Cañellas",
-      "summary": "",
-      "source": "ARA Balears",
-      "source_id": "ara-balears-soller",
-      "source_type": "media",
-      "category": "commerce",
-      "language": "ca",
-      "published_at": "2026-12-05T16:52:02+00:00",
-      "original_url": "https://www.arabalears.cat/politica/pp-passa-comptes-pel-tunel-soller-li-surt-canellas_1_5932118.html",
-      "content_policy": "headline_date_link_only",
-      "rights_status": "permission_pending",
-      "platforms": [
-        "facebook",
-        "instagram"
-      ],
-      "image_url": "https://soller-ara.github.io/soller-ara/assets/generated/social/f044d2fe481856406725.jpg"
-    }
-  ]
+  "generated_at": null,
+  "entries": []
 }
