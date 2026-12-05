@@ -1,26 +1,26 @@
 {
   "version": 1,
   "enabled": true,
-  "generated_at": "2026-12-05T11:06:18.658089+00:00",
+  "generated_at": "2026-12-05T11:27:20.537717+00:00",
   "entries": [
     {
-      "post_id": "watch-ig-742a2380a09229fe8fda",
-      "title": "Publicación de Ajuntament de Sóller Instagram",
-      "summary": "La publicación trata de un concierto. Hora mencionada: 9.30.",
-      "source": "Ajuntament de Sóller Instagram",
-      "source_id": "watched-instagram-ajuntament_de_soller",
-      "source_type": "social",
-      "category": "culture",
-      "language": "es",
-      "published_at": "2026-12-05T08:03:36+00:00",
-      "original_url": "https://www.instagram.com/p/DgjzZyfOQAY/",
-      "content_policy": "generated_social_summary",
-      "rights_status": "platform_embed",
+      "post_id": "49fa3d9d69c4964d2841",
+      "title": "Seny vol restringir el trànsit pesant a les Set Cases en hora escolar",
+      "summary": "",
+      "source": "Setmanari Sóller",
+      "source_id": "setmanari-soller",
+      "source_type": "media",
+      "category": "services",
+      "language": "ca",
+      "published_at": "2026-12-05T12:00:00+01:00",
+      "original_url": "https://www.elsoller.cat/soller/local/2026/12/05/354899/seny-vol-restringir-transit-pesant-les-set-cases-hora-escolar.html",
+      "content_policy": "headline_date_link_only",
+      "rights_status": "permission_pending",
       "platforms": [
-        "facebook"
+        "facebook",
+        "instagram"
       ],
-      "image_url": "",
-      "watch_instagram": true
+      "image_url": "https://soller-ara.github.io/soller-ara/assets/generated/social/49fa3d9d69c4964d2841.jpg"
     }
   ]
 }
