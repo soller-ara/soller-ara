@@ -879,7 +879,19 @@ a { color: inherit; }
   place-items: start center;
   background: var(--surface);
 }
-.caption-button { align-self: start; }
+.muted-button.caption-button {
+  justify-self: start;
+  min-height: 44px;
+  padding: 8px 15px;
+  border: 1px solid var(--primary);
+  border-radius: 12px;
+  background: var(--primary);
+  color: #fff;
+  font-weight: 750;
+  text-align: start;
+}
+.muted-button.caption-button:hover { background: #095e58; }
+.caption-button:focus-visible { outline: 3px solid var(--primary); outline-offset: 3px; }
 .instagram-caption-dialog {
   width: min(580px, calc(100vw - 24px));
   height: min(880px, calc(100dvh - 24px));
