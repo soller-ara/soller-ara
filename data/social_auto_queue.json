@@ -1,6 +1,45 @@
 {
   "version": 1,
   "enabled": true,
-  "generated_at": null,
-  "entries": []
+  "generated_at": "2026-12-05T13:06:22.901776+00:00",
+  "entries": [
+    {
+      "post_id": "watch-ig-c20efc3b91118f1e58d9",
+      "title": "Publicación de Setmanari Sóller Instagram",
+      "summary": "La publicación trata de la circulación o el aparcamiento. Referencias: Seny, vol, restringir, trànsit.",
+      "source": "Setmanari Sóller Instagram",
+      "source_id": "watched-instagram-setmanarisoller",
+      "source_type": "social",
+      "category": "services",
+      "language": "es",
+      "published_at": "2026-12-05T11:04:20+00:00",
+      "original_url": "https://www.instagram.com/p/DgkIPrcDVEW/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "platforms": [
+        "facebook"
+      ],
+      "image_url": "",
+      "watch_instagram": true
+    },
+    {
+      "post_id": "watch-ig-f06f7420300326feab71",
+      "title": "Publicación de Tren de Sóller",
+      "summary": "La publicación menciona: winter, Saturday, Sóller, valley, wander.",
+      "source": "Tren de Sóller",
+      "source_id": "watched-instagram-trendesoller",
+      "source_type": "social",
+      "category": "news",
+      "language": "es",
+      "published_at": "2026-12-05T09:00:08+00:00",
+      "original_url": "https://www.instagram.com/p/Dgj6EMwRFPg/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "platforms": [
+        "facebook"
+      ],
+      "image_url": "",
+      "watch_instagram": true
+    }
+  ]
 }
