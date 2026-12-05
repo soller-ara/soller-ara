@@ -15,6 +15,27 @@ spec.loader.exec_module(collector)
 
 
 class SourceCollectionTests(unittest.TestCase):
+    def test_rss_search_feeds_merge_articles_and_exclude_sponsored_entries(self):
+        source = {
+            "id": "local-media", "name": "Local", "type": "rss",
+            "url": "https://local.test/?s=Soller&feed=rss2",
+            "additional_feed_urls": ["https://local.test/?s=Deia&feed=rss2"],
+            "exclude_rss_categories": ["Branded Content"],
+            "filter_title_only": True, "include_keywords": ["Sóller", "Deià"],
+        }
+        local = "<item><title>Sóller i Deià</title><link>https://local.test/local/</link></item>"
+        sponsored = ('<item><title>Sóller</title><link>https://local.test/ad/</link>'
+                     '<category>Branded Content</category></item>')
+        unrelated = ('<item><title>Palma</title><link>https://local.test/palma/</link>'
+                     '<description>Sóller</description></item>')
+        feeds = [(f"<rss><channel>{items}</channel></rss>".encode(), "utf-8")
+                 for items in (local + sponsored, local + unrelated)]
+        with patch.object(collector, "fetch_bytes", side_effect=feeds) as fetch:
+            posts = collector.fetch_source(source)
+        self.assertEqual(fetch.call_count, 2)
+        self.assertEqual([p["url"] for p in posts], ["https://local.test/local/", "https://local.test/palma/"])
+        self.assertEqual(collector.filter_by_keywords(source, posts), posts[:1])
+
     def test_manual_catalogue_is_not_collected_or_counted_as_feed_health(self):
         with tempfile.TemporaryDirectory() as temp:
             folder = Path(temp)

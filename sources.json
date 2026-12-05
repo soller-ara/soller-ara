@@ -1,5 +1,5 @@
 {
-  "version": 51,
+  "version": 52,
   "sources": [
     {
       "id": "ajuntament-soller-noticies",
@@ -1690,6 +1690,53 @@
         "CCDS"
       ],
       "filter_title_only": true
+    },
+    {
+      "id": "canal4-diario-zona-soller",
+      "name": "Canal 4 Diario · Sóller y alrededores",
+      "type": "rss",
+      "url": "https://canal4diario.com/?s=S%C3%B3ller&feed=rss2",
+      "additional_feed_urls": [
+        "https://canal4diario.com/?s=Dei%C3%A0&feed=rss2",
+        "https://canal4diario.com/?s=Fornalutx&feed=rss2"
+      ],
+      "language": "es",
+      "locality": "Sóller / Port de Sóller / Fornalutx / Biniaraix / Deià",
+      "source_type": "media",
+      "max_items": 25,
+      "max_age_days": 60,
+      "enabled": true,
+      "image_policy": "disabled_until_rights_verified",
+      "content_policy": "headline_date_link_only",
+      "rights_status": "link_only_no_media_license",
+      "include_keywords": ["Sóller", "Soller", "Fornalutx", "Biniaraix", "Deià", "Deia", "Deyá", "Deya"],
+      "filter_title_only": true,
+      "exclude_rss_categories": ["Branded Content"],
+      "verification_url": "https://canal4diario.com/",
+      "verification_method": "publisher_search_feeds_and_original_dated_entries",
+      "verified_at": "2026-12-05"
+    },
+    {
+      "id": "youtube-mallorca-by-utmb",
+      "name": "Mallorca by UTMB · YouTube",
+      "type": "youtube_channel",
+      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCEHGqAZ_Y_qtycB8E0mik3A",
+      "language": "es",
+      "locality": "Port de Sóller / Serra de Tramuntana",
+      "source_type": "social",
+      "platform": "YouTube",
+      "account": "@MallorcabyUTMB",
+      "entity_type": "event_organizer",
+      "max_items": 15,
+      "max_age_days": 60,
+      "enabled": true,
+      "image_policy": "embed_only",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "force_category": "sports",
+      "verification_url": "https://mallorca.utmb.world/es",
+      "verification_method": "official_event_channel_feed_and_oembed",
+      "verified_at": "2026-12-05"
     }
   ],
   "manual_sources": [

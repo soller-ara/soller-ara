@@ -378,7 +378,11 @@ def parse_rss(xml_bytes: bytes, source: dict) -> list[dict]:
 
     rss_items = root.findall(".//item")
     if rss_items:
+        excluded_categories = {name.casefold() for name in source.get("exclude_rss_categories", [])}
         for item in rss_items[:item_limit]:
+            if excluded_categories.intersection(clean_text(category.text or "").casefold()
+                                               for category in item.findall("category")):
+                continue
             title = clean_text(text_of(item, ["title"]))
             url = clean_text(text_of(item, ["link", "guid"]))
             if not url and source.get("rss_nested_local_link"):
@@ -1447,11 +1451,17 @@ def fetch_freenewsapi_search(source: dict) -> list[dict]:
 
 def fetch_source(source: dict) -> list[dict]:
     if source["type"] in ("rss", "atom"):
-        payload, _ = fetch_bytes(
-            source["url"],
-            "application/rss+xml, application/atom+xml, application/xml, text/xml;q=0.9, */*;q=0.8",
-        )
-        return parse_rss(payload, source)
+        posts = []
+        for url in (source["url"], *source.get("additional_feed_urls", [])):
+            payload, _ = fetch_bytes(
+                url,
+                "application/rss+xml, application/atom+xml, application/xml, text/xml;q=0.9, */*;q=0.8",
+            )
+            posts.extend(parse_rss(payload, source))
+        if source.get("additional_feed_urls"):
+            # The same article may appear in several searches from one publisher.
+            return list({post["url"]: post for post in posts}.values())
+        return posts
 
     if source["type"] == "html_latest":
         return fetch_html_latest(source)

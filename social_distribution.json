@@ -1,5 +1,5 @@
 {
-  "version": 19,
+  "version": 20,
   "enabled": true,
   "platforms": {
     "facebook": true,
@@ -257,6 +257,14 @@
     "esport-solleric": {
       "facebook": true,
       "instagram": true
+    },
+    "canal4-diario-zona-soller": {
+      "facebook": false,
+      "instagram": false
+    },
+    "youtube-mallorca-by-utmb": {
+      "facebook": false,
+      "instagram": false
     }
   }
 }
