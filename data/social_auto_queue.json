@@ -1,38 +1,19 @@
 {
   "version": 1,
   "enabled": true,
-  "generated_at": "2026-12-05T14:06:52.577127+00:00",
+  "generated_at": "2026-12-05T15:07:23.678787+00:00",
   "entries": [
     {
-      "post_id": "watch-ig-267bc4b740ec9132d3c7",
+      "post_id": "watch-ig-8d890f80169e33177431",
       "title": "Publicación de Ajuntament de Sóller Instagram",
-      "summary": "La publicación menciona: Sóller, començat, viure, Nadal, Fira.",
+      "summary": "La publicación menciona: Tria, petit, comerç, fomenta, l’economia.",
       "source": "Ajuntament de Sóller Instagram",
       "source_id": "watched-instagram-ajuntament_de_soller",
       "source_type": "social",
-      "category": "news",
+      "category": "commerce",
       "language": "es",
-      "published_at": "2026-12-05T12:50:38+00:00",
-      "original_url": "https://www.instagram.com/reel/DgkUWBZgAIJ/",
-      "content_policy": "generated_social_summary",
-      "rights_status": "platform_embed",
-      "platforms": [
-        "facebook"
-      ],
-      "image_url": "",
-      "watch_instagram": true
-    },
-    {
-      "post_id": "watch-ig-df5de2cbf6cc1c843597",
-      "title": "Publicación de Setmanari Sóller Instagram",
-      "summary": "La publicación trata de la circulación o el aparcamiento. Hora mencionada: 8.00.",
-      "source": "Setmanari Sóller Instagram",
-      "source_id": "watched-instagram-setmanarisoller",
-      "source_type": "social",
-      "category": "news",
-      "language": "es",
-      "published_at": "2026-12-05T09:07:30+00:00",
-      "original_url": "https://www.instagram.com/p/Dgj65-cjZwh/",
+      "published_at": "2026-12-05T10:02:07+00:00",
+      "original_url": "https://www.instagram.com/reel/DgkA4Ibx46E/",
       "content_policy": "generated_social_summary",
       "rights_status": "platform_embed",
       "platforms": [

@@ -1,9 +1,9 @@
 {
   "version": 1,
   "month": "2026-12",
-  "requests_this_month": 306,
-  "credits": 0.9980433275,
-  "refilled_at": "2026-12-05T14:00:59.420219+00:00",
+  "requests_this_month": 310,
+  "credits": 0.005664825833333609,
+  "refilled_at": "2026-12-05T15:01:08.566017+00:00",
   "queries": {
     "Sóller": {
       "checked_at": "2026-12-05T14:00:59.420219+00:00",
@@ -124,7 +124,7 @@
       ]
     },
     "Fornalutx": {
-      "checked_at": "2026-12-05T12:01:06.269718+00:00",
+      "checked_at": "2026-12-05T15:01:08.566017+00:00",
       "results": [
         {
           "title": "Todos los mercados y mercadillos de Navidad de los pueblos de Mallorca en 2026: fechas, horarios y dónde se celebran",
@@ -135,15 +135,15 @@
       ]
     },
     "Biniaraix": {
-      "checked_at": "2026-12-05T13:01:04.918851+00:00",
+      "checked_at": "2026-12-05T15:01:08.566017+00:00",
       "results": []
     },
     "Deià": {
-      "checked_at": "2026-12-05T13:01:04.918851+00:00",
+      "checked_at": "2026-12-05T15:01:08.566017+00:00",
       "results": []
     },
     "Deia": {
-      "checked_at": "2026-12-05T13:01:04.918851+00:00",
+      "checked_at": "2026-12-05T15:01:08.566017+00:00",
       "results": []
     }
   }
