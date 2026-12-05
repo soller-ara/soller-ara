@@ -879,6 +879,10 @@ a { color: inherit; }
   place-items: start center;
   background: var(--surface);
 }
+.social-embed-instagram-captioned {
+  max-height: 540px;
+  overflow: clip;
+}
 .event-poster-image {
   border: 1px solid var(--border);
 }

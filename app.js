@@ -790,7 +790,7 @@ function renderPostCard(post) {
           <span class="badge">${escapeHtml(categoryLabel)}</span>
           ${renderAlertStatus(post)}
           ${usesOriginalEmbed ? "" : `<h3>${escapeHtml(post.title || "")}</h3>`}
-          ${!usesOriginalEmbed && post.summary ? `<p${post.source_type === "own" && post.original_url ? ' class="manual-link-summary"' : ""}>${escapeHtml(post.summary)}</p>` : ""}
+          ${!usesOriginalEmbed && !post.watch_instagram && post.summary ? `<p${post.source_type === "own" && post.original_url ? ' class="manual-link-summary"' : ""}>${escapeHtml(post.summary)}</p>` : ""}
           ${officialPreview}
           ${authorizedPoster}
           ${originalEmbed}
@@ -971,9 +971,10 @@ function renderPlatformEmbed(post) {
 
   if (platform === "instagram") {
     return `
-      <div class="social-embed social-embed-instagram">
+      <div class="social-embed social-embed-instagram${post.watch_instagram ? " social-embed-instagram-captioned" : ""}">
         <blockquote
           class="instagram-media"
+          ${post.watch_instagram ? "data-instgrm-captioned" : ""}
           data-instgrm-permalink="${escapeAttribute(post.url)}"
           data-instgrm-version="14"></blockquote>
       </div>`;
