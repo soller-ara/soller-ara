@@ -1,13 +1,19 @@
 {
   "version": 1,
   "month": "2026-12",
-  "requests_this_month": 298,
-  "credits": 0,
-  "refilled_at": "2026-12-05T11:01:01.768226+00:00",
+  "requests_this_month": 301,
+  "credits": 0.0037512433333333206,
+  "refilled_at": "2026-12-05T12:01:06.269718+00:00",
   "queries": {
     "Sóller": {
-      "checked_at": "2026-12-05T11:01:01.768226+00:00",
+      "checked_at": "2026-12-05T12:01:06.269718+00:00",
       "results": [
+        {
+          "title": "Gambia acude a las urnas en plena escalada de la migración hacia Canarias",
+          "url": "https://www.diariodemallorca.es/sociedad/2026/12/05/gambia-acude-urnas-plena-escalada-137214325.html",
+          "published_at": "2026-12-05T11:36:09Z",
+          "lang": "es"
+        },
         {
           "title": "Un proyecto de reutilización de agua regenerada de Calvià 2000 recibe un premio de la FEMP",
           "url": "https://www.diariodemallorca.es/part-forana/2026/12/04/proyecto-reutilizacion-agua-regenerada-calvia-137193705.html",
@@ -65,7 +71,7 @@
       ]
     },
     "Port de Sóller": {
-      "checked_at": "2026-12-05T11:01:01.768226+00:00",
+      "checked_at": "2026-12-05T12:01:06.269718+00:00",
       "results": [
         {
           "title": "Un proyecto de reutilización de agua regenerada de Calvià 2000 recibe un premio de la FEMP",
@@ -76,7 +82,7 @@
       ]
     },
     "Fornalutx": {
-      "checked_at": "2026-12-05T11:01:01.768226+00:00",
+      "checked_at": "2026-12-05T12:01:06.269718+00:00",
       "results": [
         {
           "title": "Todos los mercados y mercadillos de Navidad de los pueblos de Mallorca en 2026: fechas, horarios y dónde se celebran",
