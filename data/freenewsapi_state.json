@@ -1,12 +1,12 @@
 {
   "version": 1,
   "month": "2026-12",
-  "requests_this_month": 319,
-  "credits": 0.00044876500000068376,
-  "refilled_at": "2026-12-05T18:01:02.306744+00:00",
+  "requests_this_month": 322,
+  "credits": 0.0009437108333334443,
+  "refilled_at": "2026-12-05T19:01:02.900679+00:00",
   "queries": {
     "Sóller": {
-      "checked_at": "2026-12-05T18:01:02.306744+00:00",
+      "checked_at": "2026-12-05T19:01:02.900679+00:00",
       "results": [
         {
           "title": "Maria Francisca Rosselló y Vicenç Gomila ganan los certámenes de Diseño de Moda y de Diseño de Producto de Art Jove 202",
@@ -135,11 +135,11 @@
       ]
     },
     "Biniaraix": {
-      "checked_at": "2026-12-05T17:00:57.331434+00:00",
+      "checked_at": "2026-12-05T19:01:02.900679+00:00",
       "results": []
     },
     "Deià": {
-      "checked_at": "2026-12-05T17:00:57.331434+00:00",
+      "checked_at": "2026-12-05T19:01:02.900679+00:00",
       "results": []
     },
     "Deia": {
