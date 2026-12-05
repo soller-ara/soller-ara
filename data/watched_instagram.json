@@ -835,6 +835,25 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true
+    },
+    {
+      "id": "watch-ig-cb14f9be6e7c6c30838f",
+      "source_id": "watched-instagram-ajuntament_de_soller",
+      "source": "Ajuntament de Sóller Instagram",
+      "source_type": "social",
+      "platform": "Instagram",
+      "account": "@ajuntament_de_soller",
+      "language": "es",
+      "category": "culture",
+      "locality": "Sóller",
+      "published_at": "2026-12-05T21:00:23+00:00",
+      "title": "Publicación de Ajuntament de Sóller Instagram",
+      "summary": "La publicación trata de un concierto. Referencias: moments, ens, fan, sentir.",
+      "url": "https://www.instagram.com/reel/DglMVyph-HY/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "image_allowed": false,
+      "watch_instagram": true
     }
   ],
   "seen": [
@@ -881,7 +900,8 @@
     "DgkIPrcDVEW",
     "DgkUWBZgAIJ",
     "DgkkibigU9A",
-    "DgktDRZgABt"
+    "DgktDRZgABt",
+    "DglMVyph-HY"
   ],
   "started_at": "2026-12-03T16:56:48.333107+00:00"
 }
