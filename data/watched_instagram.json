@@ -721,6 +721,44 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true
+    },
+    {
+      "id": "watch-ig-8d890f80169e33177431",
+      "source_id": "watched-instagram-ajuntament_de_soller",
+      "source": "Ajuntament de Sóller Instagram",
+      "source_type": "social",
+      "platform": "Instagram",
+      "account": "@ajuntament_de_soller",
+      "language": "es",
+      "category": "commerce",
+      "locality": "Sóller",
+      "published_at": "2026-12-05T10:02:07+00:00",
+      "title": "Publicación de Ajuntament de Sóller Instagram",
+      "summary": "La publicación menciona: Tria, petit, comerç, fomenta, l’economia.",
+      "url": "https://www.instagram.com/reel/DgkA4Ibx46E/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "image_allowed": false,
+      "watch_instagram": true
+    },
+    {
+      "id": "watch-ig-267bc4b740ec9132d3c7",
+      "source_id": "watched-instagram-ajuntament_de_soller",
+      "source": "Ajuntament de Sóller Instagram",
+      "source_type": "social",
+      "platform": "Instagram",
+      "account": "@ajuntament_de_soller",
+      "language": "es",
+      "category": "news",
+      "locality": "Sóller",
+      "published_at": "2026-12-05T12:50:38+00:00",
+      "title": "Publicación de Ajuntament de Sóller Instagram",
+      "summary": "La publicación menciona: Sóller, començat, viure, Nadal, Fira.",
+      "url": "https://www.instagram.com/reel/DgkUWBZgAIJ/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "image_allowed": false,
+      "watch_instagram": true
     }
   ],
   "seen": [
@@ -761,7 +799,9 @@
     "DgjzUl0jfgs",
     "DgjzZyfOQAY",
     "DgjzqWrOsLQ",
-    "DgkIPrcDVEW"
+    "DgkA4Ibx46E",
+    "DgkIPrcDVEW",
+    "DgkUWBZgAIJ"
   ],
   "started_at": "2026-12-03T16:56:48.333107+00:00"
 }
