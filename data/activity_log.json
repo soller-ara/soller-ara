@@ -2,6 +2,16 @@
   "version": 1,
   "entries": [
     {
+      "id": "35b560b2911f4a0e",
+      "timestamp": "2026-12-05T09:20:18.838107+00:00",
+      "action": "source-disable",
+      "area": "sources",
+      "target_id": "setmanari-soller",
+      "title": "Setmanari Sóller",
+      "detail": "Cambio de fuente completado desde Administración",
+      "status": "success"
+    },
+    {
       "id": "1f8b02baca9f5c43",
       "timestamp": "2026-12-05T09:20:06.417419+00:00",
       "action": "source-disable",
@@ -2489,16 +2499,6 @@
       "target_id": "soller-ara-5f2acf241b88ca71",
       "title": "Noves normes de circulació a partir d'octubre de 2026: Claus per a patinets, ciclistes i motoristes",
       "detail": "Publicación propia creada desde Administración",
-      "status": "success"
-    },
-    {
-      "id": "cbee6beca95b4883",
-      "timestamp": "2026-09-28T13:57:53.883964+00:00",
-      "action": "reclassify",
-      "area": "moderation",
-      "target_id": "d31ed0d339054f48b3d5",
-      "title": "IB3N | Sóller tendrà a partir d’aquest curs una delegació de l’Escola Oficial d’Idiomes de Palma",
-      "detail": "Acción de moderación completada desde Administración",
       "status": "success"
     }
   ]
