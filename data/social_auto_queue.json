@@ -1,19 +1,19 @@
 {
   "version": 1,
   "enabled": true,
-  "generated_at": "2026-12-05T21:06:57.653558+00:00",
+  "generated_at": "2026-12-05T22:07:21.826383+00:00",
   "entries": [
     {
-      "post_id": "watch-ig-76f2b6a86e00eb4a69b7",
+      "post_id": "watch-ig-497c1d2ce3911c19fa64",
       "title": "Publicación de Ajuntament de Sóller Instagram",
-      "summary": "La publicación trata de un taller. Hora mencionada: 11.00.",
+      "summary": "La publicación menciona: Diuen, quan, s’acosta, Nadal, passen.",
       "source": "Ajuntament de Sóller Instagram",
       "source_id": "watched-instagram-ajuntament_de_soller",
       "source_type": "social",
-      "category": "agenda",
+      "category": "news",
       "language": "es",
-      "published_at": "2026-12-05T16:25:38+00:00",
-      "original_url": "https://www.instagram.com/p/DgktDRZgABt/",
+      "published_at": "2026-12-05T15:13:02+00:00",
+      "original_url": "https://www.instagram.com/reel/DgkkibigU9A/",
       "content_policy": "generated_social_summary",
       "rights_status": "platform_embed",
       "platforms": [
