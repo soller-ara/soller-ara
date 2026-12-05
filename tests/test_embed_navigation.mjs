@@ -48,12 +48,13 @@ assert.doesNotMatch(officialPreview, /data-embed-toggle|embed-scroll-guard/);
 context.post = { ...base, platform: 'instagram', url: 'https://www.instagram.com/reel/ABC123/',
   watch_instagram: true, summary: 'La publicación menciona: Agenda, Fira.' };
 const watchedEmbed = run('renderPostCard(post)');
-assert.match(watchedEmbed, /social-embed-instagram-captioned/);
-assert.match(watchedEmbed, /data-instgrm-captioned/);
+assert.match(watchedEmbed, /data-instagram-caption/);
+assert.doesNotMatch(watchedEmbed, /data-instgrm-captioned/);
+assert.match(run('renderPlatformEmbed(post, {captioned: true})'), /data-instgrm-captioned/);
 assert.match(watchedEmbed, /class="origin-link" href="https:\/\/www\.instagram\.com\/reel\/ABC123\//);
 assert.doesNotMatch(watchedEmbed, /La publicación menciona/);
 context.post.watch_instagram = false;
-assert.doesNotMatch(run('renderPostCard(post)'), /data-instgrm-captioned/);
+assert.doesNotMatch(run('renderPostCard(post)'), /data-instagram-caption/);
 assert.match(run('renderPostCard(post)'), /La publicación menciona/);
 
 context.post = { ...base, source_type: 'own', url: 'https://example.test/own',

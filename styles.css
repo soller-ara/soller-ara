@@ -879,10 +879,32 @@ a { color: inherit; }
   place-items: start center;
   background: var(--surface);
 }
-.social-embed-instagram-captioned {
-  max-height: 540px;
-  overflow: clip;
+.caption-button { align-self: start; }
+.instagram-caption-dialog {
+  width: min(580px, calc(100vw - 24px));
+  height: min(880px, calc(100dvh - 24px));
+  max-width: none;
+  max-height: none;
+  padding: 0;
+  overflow: hidden;
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  background: var(--surface);
+  color: var(--text);
 }
+.instagram-caption-dialog[open] { display: grid; grid-template-rows: auto minmax(0, 1fr) auto; }
+.instagram-caption-dialog::backdrop { background: rgb(10 35 30 / .6); }
+.instagram-caption-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  border-bottom: 1px solid var(--border);
+}
+.instagram-caption-header, .instagram-caption-footer { padding: 12px 16px; }
+.instagram-caption-header h2 { margin: 0; font-size: 1rem; }
+.instagram-caption-media { overflow: auto; overscroll-behavior: contain; }
+.instagram-caption-footer { border-top: 1px solid var(--border); }
 .event-poster-image {
   border: 1px solid var(--border);
 }

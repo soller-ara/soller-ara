@@ -95,6 +95,8 @@ const translations = {
     "quick.taxi.body": "Contacte oficial",
     "footer.nonprofit": "Projecte sense ànim de lucre",
     "card.original": "Veure original",
+    "card.caption": "Llegir el text d’Instagram",
+    "card.closeCaption": "Tancar",
     "card.share": "Compartir",
     "card.related": "Contingut relacionat",
     "card.new": "Nou",
@@ -197,6 +199,8 @@ const translations = {
     "quick.taxi.body": "Contacto oficial",
     "footer.nonprofit": "Proyecto sin ánimo de lucro",
     "card.original": "Ver original",
+    "card.caption": "Leer el texto de Instagram",
+    "card.closeCaption": "Cerrar",
     "card.share": "Compartir",
     "card.related": "Contenido relacionado",
     "card.new": "Nuevo",
@@ -299,6 +303,8 @@ const translations = {
     "quick.taxi.body": "Official contact",
     "footer.nonprofit": "Non-profit project",
     "card.original": "View original",
+    "card.caption": "Read the Instagram caption",
+    "card.closeCaption": "Close",
     "card.share": "Share",
     "card.related": "Related content",
     "card.new": "New",
@@ -772,6 +778,7 @@ function renderPostCard(post) {
     const originalEmbed = renderManualOriginalEmbed(post);
     const usesOriginalEmbed = Boolean(originalEmbed);
     const socialEmbed = renderSocialEmbed(post);
+    const captionUrl = post.watch_instagram && getEmbeddablePlatform(post.url) === "instagram" ? safeUrl : "";
     const socialLabel = post.source_type === "social" && post.platform
       ? `<span class="social-platform">${escapeHtml(post.platform)}</span>`
       : "";
@@ -791,6 +798,7 @@ function renderPostCard(post) {
           ${renderAlertStatus(post)}
           ${usesOriginalEmbed ? "" : `<h3>${escapeHtml(post.title || "")}</h3>`}
           ${!usesOriginalEmbed && !post.watch_instagram && post.summary ? `<p${post.source_type === "own" && post.original_url ? ' class="manual-link-summary"' : ""}>${escapeHtml(post.summary)}</p>` : ""}
+          ${captionUrl ? `<button class="muted-button caption-button" type="button" aria-haspopup="dialog" data-instagram-caption="${escapeAttribute(captionUrl)}">${t("card.caption")}</button>` : ""}
           ${officialPreview}
           ${authorizedPoster}
           ${originalEmbed}
@@ -930,7 +938,7 @@ function renderSocialEmbed(post) {
   return renderPlatformEmbed(post);
 }
 
-function renderPlatformEmbed(post) {
+function renderPlatformEmbed(post, {captioned = false} = {}) {
   const platform = String(post.platform || "").toLowerCase();
   if (!safeLinkUrl(post.url)) return "";
 
@@ -971,10 +979,10 @@ function renderPlatformEmbed(post) {
 
   if (platform === "instagram") {
     return `
-      <div class="social-embed social-embed-instagram${post.watch_instagram ? " social-embed-instagram-captioned" : ""}">
+      <div class="social-embed social-embed-instagram">
         <blockquote
           class="instagram-media"
-          ${post.watch_instagram ? "data-instgrm-captioned" : ""}
+          ${captioned ? "data-instgrm-captioned" : ""}
           data-instgrm-permalink="${escapeAttribute(post.url)}"
           data-instgrm-version="14"></blockquote>
       </div>`;
@@ -1152,9 +1160,34 @@ async function loadPosts() {
 }
 
 feed.addEventListener("click", (event) => {
+  const caption = event.target.closest?.("button[data-instagram-caption]");
+  if (caption && feed.contains(caption)) {
+    openInstagramCaption(caption.dataset.instagramCaption);
+    return;
+  }
   const button = event.target.closest?.("button[data-share-id]");
   if (button && feed.contains(button)) sharePost(button.dataset.shareId);
 });
+
+function openInstagramCaption(url) {
+  if (getEmbeddablePlatform(url) !== "instagram") return;
+  const dialog = document.getElementById("instagramCaptionDialog");
+  if (typeof dialog?.showModal !== "function") {
+    window.open(url, "_blank", "noopener,noreferrer");
+    return;
+  }
+  const media = document.getElementById("instagramCaptionMedia");
+  document.getElementById("instagramCaptionTitle").textContent = t("card.caption");
+  document.getElementById("instagramCaptionClose").textContent = t("card.closeCaption");
+  const original = document.getElementById("instagramCaptionOriginal");
+  original.href = url;
+  original.textContent = t("card.original") + " ↗";
+  media.innerHTML = renderPlatformEmbed({platform: "instagram", url}, {captioned: true});
+  dialog.addEventListener("close", () => media.replaceChildren(), {once: true});
+  dialog.showModal();
+  media.scrollTop = 0;
+  ensureInstagramWidgets();
+}
 
 loadMorePostsButton?.addEventListener("click", () => {
   const firstNewCard = renderFeed({ append: true });
