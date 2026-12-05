@@ -1,12 +1,12 @@
 {
   "version": 1,
   "month": "2026-12",
-  "requests_this_month": 310,
-  "credits": 0.005664825833333609,
-  "refilled_at": "2026-12-05T15:01:08.566017+00:00",
+  "requests_this_month": 312,
+  "credits": 1.0018056600000005,
+  "refilled_at": "2026-12-05T16:01:03.935018+00:00",
   "queries": {
     "Sóller": {
-      "checked_at": "2026-12-05T14:00:59.420219+00:00",
+      "checked_at": "2026-12-05T16:01:03.935018+00:00",
       "results": [
         {
           "title": "Maria Francisca Rosselló y Vicenç Gomila ganan los certámenes de Diseño de Moda y de Diseño de Producto de Art Jove 202",
@@ -113,7 +113,7 @@
       ]
     },
     "Port de Sóller": {
-      "checked_at": "2026-12-05T14:00:59.420219+00:00",
+      "checked_at": "2026-12-05T16:01:03.935018+00:00",
       "results": [
         {
           "title": "Un proyecto de reutilización de agua regenerada de Calvià 2000 recibe un premio de la FEMP",

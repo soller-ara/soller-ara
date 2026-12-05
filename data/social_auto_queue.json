@@ -1,26 +1,6 @@
 {
   "version": 1,
   "enabled": true,
-  "generated_at": "2026-12-05T15:07:23.678787+00:00",
-  "entries": [
-    {
-      "post_id": "watch-ig-8d890f80169e33177431",
-      "title": "Publicación de Ajuntament de Sóller Instagram",
-      "summary": "La publicación menciona: Tria, petit, comerç, fomenta, l’economia.",
-      "source": "Ajuntament de Sóller Instagram",
-      "source_id": "watched-instagram-ajuntament_de_soller",
-      "source_type": "social",
-      "category": "commerce",
-      "language": "es",
-      "published_at": "2026-12-05T10:02:07+00:00",
-      "original_url": "https://www.instagram.com/reel/DgkA4Ibx46E/",
-      "content_policy": "generated_social_summary",
-      "rights_status": "platform_embed",
-      "platforms": [
-        "facebook"
-      ],
-      "image_url": "",
-      "watch_instagram": true
-    }
-  ]
+  "generated_at": null,
+  "entries": []
 }
