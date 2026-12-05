@@ -9626,23 +9626,6 @@
     {
       "post_id": "2f7dd4c8dc1968933369",
       "platform": "instagram",
-      "status": "publishing",
-      "remote_id": "",
-      "remote_url": "",
-      "title": "Aviso. Nivel amarillo. Lluvias. Sierra Tramontana",
-      "post_url": "https://www.aemet.es/documentos_d/eltiempo/prediccion/avisos/cap/Z_CAP_C_LEMM_20261102101139_AFAZ645401PRP10323.xml",
-      "source": "AEMET · Serra de Tramuntana",
-      "source_id": "aemet-avisos-mallorca",
-      "mode": "automatic_collected",
-      "recorded_at": "2026-11-02T12:07:50.650294+00:00",
-      "error": "",
-      "retry_requested": true,
-      "container_id": "18123129676905740",
-      "stage": "media_publish"
-    },
-    {
-      "post_id": "2f7dd4c8dc1968933369",
-      "platform": "instagram",
       "status": "success",
       "remote_id": "18031232330856300",
       "remote_url": "https://www.instagram.com/p/DfPRToojoVs/",
@@ -24546,6 +24529,34 @@
       "source_id": "watched-instagram-trendesoller",
       "mode": "automatic_collected",
       "recorded_at": "2026-12-05T13:06:40.187394+00:00",
+      "error": "No se pudo consultar la vista previa en Meta (RuntimeError) [code=10, subcode=None]."
+    },
+    {
+      "post_id": "watch-ig-267bc4b740ec9132d3c7",
+      "platform": "facebook",
+      "status": "review_required",
+      "remote_id": "",
+      "remote_url": "",
+      "title": "Publicación de Ajuntament de Sóller Instagram",
+      "post_url": "https://www.instagram.com/reel/DgkUWBZgAIJ/",
+      "source": "Ajuntament de Sóller Instagram",
+      "source_id": "watched-instagram-ajuntament_de_soller",
+      "mode": "automatic_collected",
+      "recorded_at": "2026-12-05T14:07:14.720472+00:00",
+      "error": "No se pudo consultar la vista previa en Meta (RuntimeError) [code=10, subcode=None]."
+    },
+    {
+      "post_id": "watch-ig-df5de2cbf6cc1c843597",
+      "platform": "facebook",
+      "status": "review_required",
+      "remote_id": "",
+      "remote_url": "",
+      "title": "Publicación de Setmanari Sóller Instagram",
+      "post_url": "https://www.instagram.com/p/Dgj65-cjZwh/",
+      "source": "Setmanari Sóller Instagram",
+      "source_id": "watched-instagram-setmanarisoller",
+      "mode": "automatic_collected",
+      "recorded_at": "2026-12-05T14:07:14.943337+00:00",
       "error": "No se pudo consultar la vista previa en Meta (RuntimeError) [code=10, subcode=None]."
     }
   ],
