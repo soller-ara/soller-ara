@@ -854,6 +854,63 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true
+    },
+    {
+      "id": "watch-ig-47fd5b0491bc9a3ec893",
+      "source_id": "watched-instagram-veudesoller",
+      "source": "Veu de Sóller Instagram",
+      "source_type": "social",
+      "platform": "Instagram",
+      "account": "@veudesoller",
+      "language": "es",
+      "category": "news",
+      "locality": "Sóller",
+      "published_at": "2026-12-06T08:04:23+00:00",
+      "title": "Publicación de Veu de Sóller Instagram",
+      "summary": "La publicación menciona: Soller, SaVeu, VeuDeSoller.",
+      "url": "https://www.instagram.com/p/DgmYdVSDKma/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "image_allowed": false,
+      "watch_instagram": true
+    },
+    {
+      "id": "watch-ig-12916fd6dc2aad19c201",
+      "source_id": "watched-instagram-trendesoller",
+      "source": "Tren de Sóller",
+      "source_type": "social",
+      "platform": "Instagram",
+      "account": "@trendesoller",
+      "language": "es",
+      "category": "services",
+      "locality": "Sóller",
+      "published_at": "2026-12-06T09:00:07+00:00",
+      "title": "Publicación de Tren de Sóller",
+      "summary": "La publicación trata de el transporte. Referencias: Dia, d'hivern, Port, Sóller.",
+      "url": "https://www.instagram.com/p/Dgme2_dQjul/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "image_allowed": false,
+      "watch_instagram": true
+    },
+    {
+      "id": "watch-ig-35dacbd3b16996087978",
+      "source_id": "watched-instagram-seny_i_sentit",
+      "source": "Seny i Sentit Sóller",
+      "source_type": "social",
+      "platform": "Instagram",
+      "account": "@seny_i_sentit",
+      "language": "es",
+      "category": "news",
+      "locality": "Sóller",
+      "published_at": "2026-12-06T09:01:01+00:00",
+      "title": "Publicación de Seny i Sentit Sóller",
+      "summary": "La publicación menciona: Quaranta-vuit, anys, després, d’aquell, desembre.",
+      "url": "https://www.instagram.com/p/Dgme7MzRYku/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "image_allowed": false,
+      "watch_instagram": true
     }
   ],
   "seen": [
@@ -901,7 +958,10 @@
     "DgkUWBZgAIJ",
     "DgkkibigU9A",
     "DgktDRZgABt",
-    "DglMVyph-HY"
+    "DglMVyph-HY",
+    "DgmYdVSDKma",
+    "Dgme2_dQjul",
+    "Dgme7MzRYku"
   ],
   "started_at": "2026-12-03T16:56:48.333107+00:00"
 }

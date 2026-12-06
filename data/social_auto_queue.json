@@ -1,6 +1,64 @@
 {
   "version": 1,
   "enabled": true,
-  "generated_at": null,
-  "entries": []
+  "generated_at": "2026-12-06T11:06:37.479902+00:00",
+  "entries": [
+    {
+      "post_id": "watch-ig-35dacbd3b16996087978",
+      "title": "Publicación de Seny i Sentit Sóller",
+      "summary": "La publicación menciona: Quaranta-vuit, anys, després, d’aquell, desembre.",
+      "source": "Seny i Sentit Sóller",
+      "source_id": "watched-instagram-seny_i_sentit",
+      "source_type": "social",
+      "category": "news",
+      "language": "es",
+      "published_at": "2026-12-06T09:01:01+00:00",
+      "original_url": "https://www.instagram.com/p/Dgme7MzRYku/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "platforms": [
+        "facebook"
+      ],
+      "image_url": "",
+      "watch_instagram": true
+    },
+    {
+      "post_id": "watch-ig-12916fd6dc2aad19c201",
+      "title": "Publicación de Tren de Sóller",
+      "summary": "La publicación trata de el transporte. Referencias: Dia, d'hivern, Port, Sóller.",
+      "source": "Tren de Sóller",
+      "source_id": "watched-instagram-trendesoller",
+      "source_type": "social",
+      "category": "services",
+      "language": "es",
+      "published_at": "2026-12-06T09:00:07+00:00",
+      "original_url": "https://www.instagram.com/p/Dgme2_dQjul/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "platforms": [
+        "facebook"
+      ],
+      "image_url": "",
+      "watch_instagram": true
+    },
+    {
+      "post_id": "watch-ig-47fd5b0491bc9a3ec893",
+      "title": "Publicación de Veu de Sóller Instagram",
+      "summary": "La publicación menciona: Soller, SaVeu, VeuDeSoller.",
+      "source": "Veu de Sóller Instagram",
+      "source_id": "watched-instagram-veudesoller",
+      "source_type": "social",
+      "category": "news",
+      "language": "es",
+      "published_at": "2026-12-06T08:04:23+00:00",
+      "original_url": "https://www.instagram.com/p/DgmYdVSDKma/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "platforms": [
+        "facebook"
+      ],
+      "image_url": "",
+      "watch_instagram": true
+    }
+  ]
 }
