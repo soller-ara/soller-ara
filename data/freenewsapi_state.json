@@ -1,12 +1,12 @@
 {
   "version": 1,
   "month": "2026-12",
-  "requests_this_month": 336,
-  "credits": 0.9957922608333334,
-  "refilled_at": "2026-12-06T00:00:56.718939+00:00",
+  "requests_this_month": 340,
+  "credits": 0.0031901616666667465,
+  "refilled_at": "2026-12-06T01:01:05.596420+00:00",
   "queries": {
     "Sóller": {
-      "checked_at": "2026-12-05T23:01:03.763124+00:00",
+      "checked_at": "2026-12-06T01:01:05.596420+00:00",
       "results": [
         {
           "title": "Maria Francisca Rosselló y Vicenç Gomila ganan los certámenes de Diseño de Moda y de Diseño de Producto de Art Jove 202",
@@ -113,7 +113,7 @@
       ]
     },
     "Port de Sóller": {
-      "checked_at": "2026-12-06T00:00:56.718939+00:00",
+      "checked_at": "2026-12-06T01:01:05.596420+00:00",
       "results": [
         {
           "title": "Un proyecto de reutilización de agua regenerada de Calvià 2000 recibe un premio de la FEMP",
@@ -135,7 +135,7 @@
       ]
     },
     "Biniaraix": {
-      "checked_at": "2026-12-05T23:01:03.763124+00:00",
+      "checked_at": "2026-12-06T01:01:05.596420+00:00",
       "results": []
     },
     "Deià": {
@@ -143,7 +143,7 @@
       "results": []
     },
     "Deia": {
-      "checked_at": "2026-12-05T22:01:04.034224+00:00",
+      "checked_at": "2026-12-06T01:01:05.596420+00:00",
       "results": []
     }
   }
