@@ -1,13 +1,31 @@
 {
   "version": 1,
   "month": "2026-12",
-  "requests_this_month": 354,
-  "credits": 0.9935098191666665,
-  "refilled_at": "2026-12-06T06:00:53.980009+00:00",
+  "requests_this_month": 357,
+  "credits": 0.9992685099999998,
+  "refilled_at": "2026-12-06T07:01:00.890438+00:00",
   "queries": {
     "Sóller": {
-      "checked_at": "2026-12-06T05:00:59.364754+00:00",
+      "checked_at": "2026-12-06T07:01:00.890438+00:00",
       "results": [
+        {
+          "title": "¿De dónde viene realmente la ensaimada mallorquina? El origen de uno de los dulces más famosos de la isla",
+          "url": "https://www.diariodemallorca.es/cultura/2026/12/06/viene-realmente-ensaimada-mallorquina-origen-137219653.html",
+          "published_at": "2026-12-06T05:01:28Z",
+          "lang": "es"
+        },
+        {
+          "title": "Mallorca ya tiene la principal medida de contención: la Ley de regulación de vehículos",
+          "url": "https://www.diariodemallorca.es/opinion/2026/12/06/mallorca-principal-medida-contencion-ley-137177192.html",
+          "published_at": "2026-12-06T05:01:07Z",
+          "lang": "es"
+        },
+        {
+          "title": "Los 'influencers' de la guerra: kebabs, TikTok y videojuegos, la estrategia de los ejércitos europeos para reclutar jóvenes",
+          "url": "https://www.diariodemallorca.es/internacional/2026/12/06/influencers-guerra-europa-reclutar-jovenes-kebabs-tiktok-videojuegos-137229373.html",
+          "published_at": "2026-12-06T05:01:05Z",
+          "lang": "es"
+        },
         {
           "title": "Maria Francisca Rosselló y Vicenç Gomila ganan los certámenes de Diseño de Moda y de Diseño de Producto de Art Jove 202",
           "url": "https://www.diariodemallorca.es/cultura/2026/12/05/maria-francisca-rossello-vicenc-gomila-137216843.html",
@@ -113,7 +131,7 @@
       ]
     },
     "Port de Sóller": {
-      "checked_at": "2026-12-06T05:00:59.364754+00:00",
+      "checked_at": "2026-12-06T07:01:00.890438+00:00",
       "results": [
         {
           "title": "Un proyecto de reutilización de agua regenerada de Calvià 2000 recibe un premio de la FEMP",
@@ -135,7 +153,7 @@
       ]
     },
     "Biniaraix": {
-      "checked_at": "2026-12-06T05:00:59.364754+00:00",
+      "checked_at": "2026-12-06T07:01:00.890438+00:00",
       "results": []
     },
     "Deià": {

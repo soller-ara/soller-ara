@@ -1,26 +1,6 @@
 {
   "version": 1,
   "enabled": true,
-  "generated_at": "2026-12-06T06:06:44.579317+00:00",
-  "entries": [
-    {
-      "post_id": "5646dc68898bc2818ca6",
-      "title": "Deià impulsa la recuperación del camino des Grau tras una actuación urbanística en suelo protegido",
-      "summary": "",
-      "source": "Diario de Mallorca",
-      "source_id": "diario-mallorca-soller",
-      "source_type": "media",
-      "category": "news",
-      "language": "es",
-      "published_at": "2026-12-06T05:01:27+00:00",
-      "original_url": "https://www.diariodemallorca.es/part-forana/2026/12/06/deia-impulsa-recuperacion-camino-des-137218774.html",
-      "content_policy": "headline_date_link_only",
-      "rights_status": "permission_pending",
-      "platforms": [
-        "facebook",
-        "instagram"
-      ],
-      "image_url": "https://soller-ara.github.io/soller-ara/assets/generated/social/5646dc68898bc2818ca6.jpg"
-    }
-  ]
+  "generated_at": null,
+  "entries": []
 }
