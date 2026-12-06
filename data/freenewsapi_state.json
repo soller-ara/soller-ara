@@ -1,13 +1,19 @@
 {
   "version": 1,
   "month": "2026-12",
-  "requests_this_month": 387,
-  "credits": 0.9972111216666653,
-  "refilled_at": "2026-12-06T17:00:58.421572+00:00",
+  "requests_this_month": 390,
+  "credits": 0.9985442774999989,
+  "refilled_at": "2026-12-06T18:01:00.021359+00:00",
   "queries": {
     "Sóller": {
-      "checked_at": "2026-12-06T16:01:01.134312+00:00",
+      "checked_at": "2026-12-06T18:01:00.021359+00:00",
       "results": [
+        {
+          "title": "Ocho detenidos por tráfico de drogas tras irrumpir 70 policías nacionales en una fiesta after en una finca y en un piso de Palma",
+          "url": "https://www.diariodemallorca.es/sucesos/sucesos-mallorca/2026/12/06/ocho-detenidos-trafico-drogas-irrumpir-137242296.html",
+          "published_at": "2026-12-06T16:25:48Z",
+          "lang": "es"
+        },
         {
           "title": "¿De dónde viene realmente la ensaimada mallorquina? El origen de uno de los dulces más famosos de la isla",
           "url": "https://www.diariodemallorca.es/cultura/2026/12/06/viene-realmente-ensaimada-mallorquina-origen-137219653.html",
@@ -142,7 +148,7 @@
       ]
     },
     "Fornalutx": {
-      "checked_at": "2026-12-06T16:01:01.134312+00:00",
+      "checked_at": "2026-12-06T18:01:00.021359+00:00",
       "results": [
         {
           "title": "Todos los mercados y mercadillos de Navidad de los pueblos de Mallorca en 2026: fechas, horarios y dónde se celebran",
@@ -157,7 +163,7 @@
       "results": []
     },
     "Deià": {
-      "checked_at": "2026-12-06T16:01:01.134312+00:00",
+      "checked_at": "2026-12-06T18:01:00.021359+00:00",
       "results": [
         {
           "title": "Deià impulsa la recuperación del camino des Grau tras una actuación urbanística en suelo protegido",
