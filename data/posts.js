@@ -759,7 +759,7 @@ window.SOLLER_ARA_DATA = {
       "platform": "Instagram",
       "account": "@seny_i_sentit",
       "language": "es",
-      "category": "news",
+      "category": "politics",
       "locality": "Sóller",
       "published_at": "2026-12-06T09:01:01+00:00",
       "title": "Publicación de Seny i Sentit Sóller",
@@ -11845,6 +11845,6 @@ window.SOLLER_ARA_DATA = {
     }
   ],
   "sources_checked_at": "2026-12-06T14:06:36.664176+00:00",
-  "fetched_at": "2026-12-06T14:54:29.443301+00:00",
+  "fetched_at": "2026-12-06T14:55:09.050005+00:00",
   "watch_scheduled_at": "2026-12-06T14:06:35.818370+00:00"
 };

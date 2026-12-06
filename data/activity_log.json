@@ -2,6 +2,16 @@
   "version": 1,
   "entries": [
     {
+      "id": "ed555ab5449f47bb",
+      "timestamp": "2026-12-06T14:55:09.132906+00:00",
+      "action": "reclassify",
+      "area": "moderation",
+      "target_id": "watch-ig-35dacbd3b16996087978",
+      "title": "Publicación de Seny i Sentit Sóller",
+      "detail": "Acción de moderación completada desde Administración",
+      "status": "success"
+    },
+    {
       "id": "9095c9118ba13bc4",
       "timestamp": "2026-12-06T14:54:29.527504+00:00",
       "action": "reclassify",
@@ -2488,16 +2498,6 @@
       "area": "moderation",
       "target_id": "a26800eeae81fa9b8a9e",
       "title": "Arriba aquest cap de setmana la 63ª edició de la Pujada al Puig Major amb marcat accent internacional",
-      "detail": "Acción de moderación completada desde Administración",
-      "status": "success"
-    },
-    {
-      "id": "df68f7918396572b",
-      "timestamp": "2026-09-29T11:14:14.096152+00:00",
-      "action": "reclassify",
-      "area": "moderation",
-      "target_id": "6ad59d05697e8097b32d",
-      "title": "OBERT EL PERÍODE VOLUNTARI DE PAGAMENT DELS REBUTS",
       "detail": "Acción de moderación completada desde Administración",
       "status": "success"
     }
