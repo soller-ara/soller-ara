@@ -2,6 +2,16 @@
   "version": 1,
   "entries": [
     {
+      "id": "9095c9118ba13bc4",
+      "timestamp": "2026-12-06T14:54:29.527504+00:00",
+      "action": "reclassify",
+      "area": "moderation",
+      "target_id": "watch-ig-10299d81f814c79b7b82",
+      "title": "Publicación de PP Sóller Instagram",
+      "detail": "Acción de moderación completada desde Administración",
+      "status": "success"
+    },
+    {
       "id": "7a50360e94a56513",
       "timestamp": "2026-12-05T13:15:04.363846+00:00",
       "action": "source-disable",
@@ -2488,16 +2498,6 @@
       "area": "moderation",
       "target_id": "6ad59d05697e8097b32d",
       "title": "OBERT EL PERÍODE VOLUNTARI DE PAGAMENT DELS REBUTS",
-      "detail": "Acción de moderación completada desde Administración",
-      "status": "success"
-    },
-    {
-      "id": "1f0a8e2757081929",
-      "timestamp": "2026-09-29T11:13:37.028748+00:00",
-      "action": "reclassify",
-      "area": "moderation",
-      "target_id": "7a53b1fa4b87c9ce4add",
-      "title": "Sóller escalfa motors per a la 63a Pujada al Puig Major",
       "detail": "Acción de moderación completada desde Administración",
       "status": "success"
     }
