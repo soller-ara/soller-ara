@@ -1,26 +1,6 @@
 {
   "version": 1,
   "enabled": true,
-  "generated_at": "2026-12-06T22:06:04.134703+00:00",
-  "entries": [
-    {
-      "post_id": "watch-ig-0534855e079ffa7c3023",
-      "title": "Publicación de Seny i Sentit Sóller",
-      "summary": "La publicación trata de un taller. Referencias: gaudit, d’un, diumenge, ben.",
-      "source": "Seny i Sentit Sóller",
-      "source_id": "watched-instagram-seny_i_sentit",
-      "source_type": "social",
-      "category": "agenda",
-      "language": "es",
-      "published_at": "2026-12-06T19:34:51+00:00",
-      "original_url": "https://www.instagram.com/p/DgnngGqjVLo/",
-      "content_policy": "generated_social_summary",
-      "rights_status": "platform_embed",
-      "platforms": [
-        "facebook"
-      ],
-      "image_url": "",
-      "watch_instagram": true
-    }
-  ]
+  "generated_at": null,
+  "entries": []
 }
