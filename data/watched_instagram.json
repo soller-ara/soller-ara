@@ -911,6 +911,44 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true
+    },
+    {
+      "id": "watch-ig-1fa81c3e74337b794473",
+      "source_id": "watched-instagram-ajuntamentdefornalutx",
+      "source": "Aj Fornalutx Instagram",
+      "source_type": "social",
+      "platform": "Instagram",
+      "account": "@ajuntamentdefornalutx",
+      "language": "es",
+      "category": "news",
+      "locality": "Sóller",
+      "published_at": "2026-12-06T07:56:15+00:00",
+      "title": "Publicación de Aj Fornalutx Instagram",
+      "summary": "La publicación menciona: FORNALUTX, OBERT, MÓN, MERCADET, NADAL.",
+      "url": "https://www.instagram.com/p/DgmXjUOjcCI/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "image_allowed": false,
+      "watch_instagram": true
+    },
+    {
+      "id": "watch-ig-5ce1f31fff78dc272df4",
+      "source_id": "watched-instagram-ajuntament_de_soller",
+      "source": "Ajuntament de Sóller Instagram",
+      "source_type": "social",
+      "platform": "Instagram",
+      "account": "@ajuntament_de_soller",
+      "language": "es",
+      "category": "agenda",
+      "locality": "Sóller",
+      "published_at": "2026-12-06T09:06:26+00:00",
+      "title": "Publicación de Ajuntament de Sóller Instagram",
+      "summary": "La publicación trata de un taller. Hora mencionada: 11.00.",
+      "url": "https://www.instagram.com/p/DgmfVKgO9Ig/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "image_allowed": false,
+      "watch_instagram": true
     }
   ],
   "seen": [
@@ -959,9 +997,11 @@
     "DgkkibigU9A",
     "DgktDRZgABt",
     "DglMVyph-HY",
+    "DgmXjUOjcCI",
     "DgmYdVSDKma",
     "Dgme2_dQjul",
-    "Dgme7MzRYku"
+    "Dgme7MzRYku",
+    "DgmfVKgO9Ig"
   ],
   "started_at": "2026-12-03T16:56:48.333107+00:00"
 }

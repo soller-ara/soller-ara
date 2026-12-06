@@ -1,12 +1,12 @@
 {
   "version": 1,
   "month": "2026-12",
-  "requests_this_month": 369,
-  "credits": 0.9977951483333327,
-  "refilled_at": "2026-12-06T11:00:59.122404+00:00",
+  "requests_this_month": 373,
+  "credits": 0.001649839166665501,
+  "refilled_at": "2026-12-06T12:01:03.748033+00:00",
   "queries": {
     "Sóller": {
-      "checked_at": "2026-12-06T11:00:59.122404+00:00",
+      "checked_at": "2026-12-06T12:01:03.748033+00:00",
       "results": [
         {
           "title": "¿De dónde viene realmente la ensaimada mallorquina? El origen de uno de los dulces más famosos de la isla",
@@ -142,7 +142,7 @@
       ]
     },
     "Fornalutx": {
-      "checked_at": "2026-12-06T10:00:59.527965+00:00",
+      "checked_at": "2026-12-06T12:01:03.748033+00:00",
       "results": [
         {
           "title": "Todos los mercados y mercadillos de Navidad de los pueblos de Mallorca en 2026: fechas, horarios y dónde se celebran",
@@ -157,7 +157,7 @@
       "results": []
     },
     "Deià": {
-      "checked_at": "2026-12-06T10:00:59.527965+00:00",
+      "checked_at": "2026-12-06T12:01:03.748033+00:00",
       "results": [
         {
           "title": "Deià impulsa la recuperación del camino des Grau tras una actuación urbanística en suelo protegido",
@@ -168,7 +168,7 @@
       ]
     },
     "Deia": {
-      "checked_at": "2026-12-06T10:00:59.527965+00:00",
+      "checked_at": "2026-12-06T12:01:03.748033+00:00",
       "results": []
     }
   }
