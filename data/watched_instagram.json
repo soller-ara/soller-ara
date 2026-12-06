@@ -968,6 +968,44 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true
+    },
+    {
+      "id": "watch-ig-87625bcc1dcabb088365",
+      "source_id": "watched-instagram-ajuntament_de_soller",
+      "source": "Ajuntament de Sóller Instagram",
+      "source_type": "social",
+      "platform": "Instagram",
+      "account": "@ajuntament_de_soller",
+      "language": "es",
+      "category": "agenda",
+      "locality": "Sóller",
+      "published_at": "2026-12-06T13:21:43+00:00",
+      "title": "Publicación de Ajuntament de Sóller Instagram",
+      "summary": "La publicación trata de un taller. Referencias: matí, continuat, compartint, màgia.",
+      "url": "https://www.instagram.com/reel/Dgm8Vi3A-Og/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "image_allowed": false,
+      "watch_instagram": true
+    },
+    {
+      "id": "watch-ig-2c2f65a10e515962d69f",
+      "source_id": "watched-instagram-ajuntament_de_soller",
+      "source": "Ajuntament de Sóller Instagram",
+      "source_type": "social",
+      "platform": "Instagram",
+      "account": "@ajuntament_de_soller",
+      "language": "es",
+      "category": "news",
+      "locality": "Sóller",
+      "published_at": "2026-12-06T14:13:22+00:00",
+      "title": "Publicación de Ajuntament de Sóller Instagram",
+      "summary": "La publicación menciona: DESEMBRE, Dia, Constitució, Espanyola, commemoram.",
+      "url": "https://www.instagram.com/p/DgnCoKHOezl/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "image_allowed": false,
+      "watch_instagram": true
     }
   ],
   "seen": [
@@ -1016,12 +1054,14 @@
     "DgkkibigU9A",
     "DgktDRZgABt",
     "DglMVyph-HY",
+    "Dgm8Vi3A-Og",
     "DgmXjUOjcCI",
     "DgmYdVSDKma",
     "Dgme2_dQjul",
     "Dgme7MzRYku",
     "DgmfVKgO9Ig",
-    "DgmvtLBi953"
+    "DgmvtLBi953",
+    "DgnCoKHOezl"
   ],
   "started_at": "2026-12-03T16:56:48.333107+00:00"
 }

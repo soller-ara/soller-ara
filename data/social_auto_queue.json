@@ -1,19 +1,19 @@
 {
   "version": 1,
   "enabled": true,
-  "generated_at": "2026-12-06T14:06:36.744437+00:00",
+  "generated_at": "2026-12-06T15:06:50.940571+00:00",
   "entries": [
     {
-      "post_id": "watch-ig-10299d81f814c79b7b82",
-      "title": "Publicación de PP Sóller Instagram",
-      "summary": "La publicación trata de una competición. Referencias: desembre, commemoram, Dia, Constitució.",
-      "source": "PP Sóller Instagram",
-      "source_id": "watched-instagram-ppdesoller",
+      "post_id": "watch-ig-2c2f65a10e515962d69f",
+      "title": "Publicación de Ajuntament de Sóller Instagram",
+      "summary": "La publicación menciona: DESEMBRE, Dia, Constitució, Espanyola, commemoram.",
+      "source": "Ajuntament de Sóller Instagram",
+      "source_id": "watched-instagram-ajuntament_de_soller",
       "source_type": "social",
-      "category": "sports",
+      "category": "news",
       "language": "es",
-      "published_at": "2026-12-06T11:27:33+00:00",
-      "original_url": "https://www.instagram.com/p/DgmvtLBi953/",
+      "published_at": "2026-12-06T14:13:22+00:00",
+      "original_url": "https://www.instagram.com/p/DgnCoKHOezl/",
       "content_policy": "generated_social_summary",
       "rights_status": "platform_embed",
       "platforms": [
