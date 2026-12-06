@@ -1,6 +1,26 @@
 {
   "version": 1,
   "enabled": true,
-  "generated_at": null,
-  "entries": []
+  "generated_at": "2026-12-06T14:06:36.744437+00:00",
+  "entries": [
+    {
+      "post_id": "watch-ig-10299d81f814c79b7b82",
+      "title": "Publicación de PP Sóller Instagram",
+      "summary": "La publicación trata de una competición. Referencias: desembre, commemoram, Dia, Constitució.",
+      "source": "PP Sóller Instagram",
+      "source_id": "watched-instagram-ppdesoller",
+      "source_type": "social",
+      "category": "sports",
+      "language": "es",
+      "published_at": "2026-12-06T11:27:33+00:00",
+      "original_url": "https://www.instagram.com/p/DgmvtLBi953/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "platforms": [
+        "facebook"
+      ],
+      "image_url": "",
+      "watch_instagram": true
+    }
+  ]
 }

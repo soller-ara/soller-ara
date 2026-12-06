@@ -949,6 +949,25 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true
+    },
+    {
+      "id": "watch-ig-10299d81f814c79b7b82",
+      "source_id": "watched-instagram-ppdesoller",
+      "source": "PP Sóller Instagram",
+      "source_type": "social",
+      "platform": "Instagram",
+      "account": "@ppdesoller",
+      "language": "es",
+      "category": "sports",
+      "locality": "Sóller",
+      "published_at": "2026-12-06T11:27:33+00:00",
+      "title": "Publicación de PP Sóller Instagram",
+      "summary": "La publicación trata de una competición. Referencias: desembre, commemoram, Dia, Constitució.",
+      "url": "https://www.instagram.com/p/DgmvtLBi953/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "image_allowed": false,
+      "watch_instagram": true
     }
   ],
   "seen": [
@@ -1001,7 +1020,8 @@
     "DgmYdVSDKma",
     "Dgme2_dQjul",
     "Dgme7MzRYku",
-    "DgmfVKgO9Ig"
+    "DgmfVKgO9Ig",
+    "DgmvtLBi953"
   ],
   "started_at": "2026-12-03T16:56:48.333107+00:00"
 }
