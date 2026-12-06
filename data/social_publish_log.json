@@ -24700,6 +24700,20 @@
       "mode": "automatic_collected",
       "recorded_at": "2026-12-06T12:06:31.875789+00:00",
       "error": "No se pudo consultar la vista previa en Meta (RuntimeError) [code=10, subcode=None]."
+    },
+    {
+      "post_id": "watch-ig-10299d81f814c79b7b82",
+      "platform": "facebook",
+      "status": "review_required",
+      "remote_id": "",
+      "remote_url": "",
+      "title": "Publicación de PP Sóller Instagram",
+      "post_url": "https://www.instagram.com/p/DgmvtLBi953/",
+      "source": "PP Sóller Instagram",
+      "source_id": "watched-instagram-ppdesoller",
+      "mode": "automatic_collected",
+      "recorded_at": "2026-12-06T14:06:59.202555+00:00",
+      "error": "No se pudo consultar la vista previa en Meta (RuntimeError) [code=10, subcode=None]."
     }
   ],
   "cooldowns": {
