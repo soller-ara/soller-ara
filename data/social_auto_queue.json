@@ -1,19 +1,38 @@
 {
   "version": 1,
   "enabled": true,
-  "generated_at": "2026-12-06T15:06:50.940571+00:00",
+  "generated_at": "2026-12-06T16:06:03.903709+00:00",
   "entries": [
     {
-      "post_id": "watch-ig-2c2f65a10e515962d69f",
+      "post_id": "watch-ig-92d2b80e7e0b819f9919",
+      "title": "Publicación de Club Volei Sóller",
+      "summary": "La publicación trata de una competición. Referencias: JUVENIL, PRIMERA, DIVISIÓ, CVS.",
+      "source": "Club Volei Sóller",
+      "source_id": "watched-instagram-clubvoleisoller",
+      "source_type": "social",
+      "category": "sports",
+      "language": "es",
+      "published_at": "2026-12-06T14:46:45+00:00",
+      "original_url": "https://www.instagram.com/p/DgnGhh2NG3A/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "platforms": [
+        "facebook"
+      ],
+      "image_url": "",
+      "watch_instagram": true
+    },
+    {
+      "post_id": "watch-ig-87625bcc1dcabb088365",
       "title": "Publicación de Ajuntament de Sóller Instagram",
-      "summary": "La publicación menciona: DESEMBRE, Dia, Constitució, Espanyola, commemoram.",
+      "summary": "La publicación trata de un taller. Referencias: matí, continuat, compartint, màgia.",
       "source": "Ajuntament de Sóller Instagram",
       "source_id": "watched-instagram-ajuntament_de_soller",
       "source_type": "social",
-      "category": "news",
+      "category": "agenda",
       "language": "es",
-      "published_at": "2026-12-06T14:13:22+00:00",
-      "original_url": "https://www.instagram.com/p/DgnCoKHOezl/",
+      "published_at": "2026-12-06T13:21:43+00:00",
+      "original_url": "https://www.instagram.com/reel/Dgm8Vi3A-Og/",
       "content_policy": "generated_social_summary",
       "rights_status": "platform_embed",
       "platforms": [

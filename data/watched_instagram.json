@@ -1006,6 +1006,25 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true
+    },
+    {
+      "id": "watch-ig-92d2b80e7e0b819f9919",
+      "source_id": "watched-instagram-clubvoleisoller",
+      "source": "Club Volei Sóller",
+      "source_type": "social",
+      "platform": "Instagram",
+      "account": "@clubvoleisoller",
+      "language": "es",
+      "category": "sports",
+      "locality": "Sóller",
+      "published_at": "2026-12-06T14:46:45+00:00",
+      "title": "Publicación de Club Volei Sóller",
+      "summary": "La publicación trata de una competición. Referencias: JUVENIL, PRIMERA, DIVISIÓ, CVS.",
+      "url": "https://www.instagram.com/p/DgnGhh2NG3A/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "image_allowed": false,
+      "watch_instagram": true
     }
   ],
   "seen": [
@@ -1061,7 +1080,8 @@
     "Dgme7MzRYku",
     "DgmfVKgO9Ig",
     "DgmvtLBi953",
-    "DgnCoKHOezl"
+    "DgnCoKHOezl",
+    "DgnGhh2NG3A"
   ],
   "started_at": "2026-12-03T16:56:48.333107+00:00"
 }
