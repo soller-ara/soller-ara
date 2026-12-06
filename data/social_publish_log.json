@@ -9794,23 +9794,6 @@
     {
       "post_id": "f3346833ad8ba1d1a38e",
       "platform": "instagram",
-      "status": "publishing",
-      "remote_id": "",
-      "remote_url": "",
-      "title": "La Policia conté l’incendi d’un contenidor durant la nit de dissabte",
-      "post_url": "https://saveu.cat/noticies/la-policia-conte-lincendi-dun-contenidor-durant-la-nit-de-dissabte/",
-      "source": "Sa Veu de Sóller",
-      "source_id": "sa-veu-soller",
-      "mode": "automatic_collected",
-      "recorded_at": "2026-11-03T08:23:08.135413+00:00",
-      "error": "",
-      "retry_requested": true,
-      "container_id": "18123304849905740",
-      "stage": "media_publish"
-    },
-    {
-      "post_id": "f3346833ad8ba1d1a38e",
-      "platform": "instagram",
       "status": "success",
       "remote_id": "17916772074539393",
       "remote_url": "https://www.instagram.com/p/DfRcY6TF20y/",
@@ -24688,6 +24671,34 @@
       "source_id": "watched-instagram-veudesoller",
       "mode": "automatic_collected",
       "recorded_at": "2026-12-06T11:07:26.281541+00:00",
+      "error": "No se pudo consultar la vista previa en Meta (RuntimeError) [code=10, subcode=None]."
+    },
+    {
+      "post_id": "watch-ig-5ce1f31fff78dc272df4",
+      "platform": "facebook",
+      "status": "review_required",
+      "remote_id": "",
+      "remote_url": "",
+      "title": "Publicación de Ajuntament de Sóller Instagram",
+      "post_url": "https://www.instagram.com/p/DgmfVKgO9Ig/",
+      "source": "Ajuntament de Sóller Instagram",
+      "source_id": "watched-instagram-ajuntament_de_soller",
+      "mode": "automatic_collected",
+      "recorded_at": "2026-12-06T12:06:31.777298+00:00",
+      "error": "No se pudo consultar la vista previa en Meta (RuntimeError) [code=10, subcode=None]."
+    },
+    {
+      "post_id": "watch-ig-1fa81c3e74337b794473",
+      "platform": "facebook",
+      "status": "review_required",
+      "remote_id": "",
+      "remote_url": "",
+      "title": "Publicación de Aj Fornalutx Instagram",
+      "post_url": "https://www.instagram.com/p/DgmXjUOjcCI/",
+      "source": "Aj Fornalutx Instagram",
+      "source_id": "watched-instagram-ajuntamentdefornalutx",
+      "mode": "automatic_collected",
+      "recorded_at": "2026-12-06T12:06:31.875789+00:00",
       "error": "No se pudo consultar la vista previa en Meta (RuntimeError) [code=10, subcode=None]."
     }
   ],
