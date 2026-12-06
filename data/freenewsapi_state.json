@@ -1,9 +1,9 @@
 {
   "version": 1,
   "month": "2026-12",
-  "requests_this_month": 363,
-  "credits": 0.9977534233333332,
-  "refilled_at": "2026-12-06T09:00:59.072334+00:00",
+  "requests_this_month": 366,
+  "credits": 0.9981331158333329,
+  "refilled_at": "2026-12-06T10:00:59.527965+00:00",
   "queries": {
     "Sóller": {
       "checked_at": "2026-12-06T09:00:59.072334+00:00",
@@ -142,7 +142,7 @@
       ]
     },
     "Fornalutx": {
-      "checked_at": "2026-12-06T08:00:52.864786+00:00",
+      "checked_at": "2026-12-06T10:00:59.527965+00:00",
       "results": [
         {
           "title": "Todos los mercados y mercadillos de Navidad de los pueblos de Mallorca en 2026: fechas, horarios y dónde se celebran",
@@ -157,7 +157,7 @@
       "results": []
     },
     "Deià": {
-      "checked_at": "2026-12-06T08:00:52.864786+00:00",
+      "checked_at": "2026-12-06T10:00:59.527965+00:00",
       "results": [
         {
           "title": "Deià impulsa la recuperación del camino des Grau tras una actuación urbanística en suelo protegido",
@@ -168,7 +168,7 @@
       ]
     },
     "Deia": {
-      "checked_at": "2026-12-06T08:00:52.864786+00:00",
+      "checked_at": "2026-12-06T10:00:59.527965+00:00",
       "results": []
     }
   }
