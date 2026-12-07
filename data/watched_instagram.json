@@ -1215,6 +1215,44 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true
+    },
+    {
+      "id": "watch-ig-683488220d1b4f2c6acf",
+      "source_id": "watched-instagram-joventutmariana",
+      "source": "Club Basquest Juventut Mariana",
+      "source_type": "social",
+      "platform": "Instagram",
+      "account": "@joventutmariana",
+      "language": "es",
+      "category": "news",
+      "locality": "Sóller",
+      "published_at": "2026-12-07T10:45:46+00:00",
+      "title": "Publicación de Club Basquest Juventut Mariana",
+      "summary": "La publicación menciona: futur, joventutmariana, nostres, cracks, l’escoleta.",
+      "url": "https://www.instagram.com/p/DgpPv0OFRw6/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "image_allowed": false,
+      "watch_instagram": true
+    },
+    {
+      "id": "watch-ig-b43860e64316c9695918",
+      "source_id": "watched-instagram-setmanarisoller",
+      "source": "Setmanari Sóller Instagram",
+      "source_type": "social",
+      "platform": "Instagram",
+      "account": "@setmanarisoller",
+      "language": "es",
+      "category": "news",
+      "locality": "Sóller",
+      "published_at": "2026-12-07T12:58:30+00:00",
+      "title": "Publicación de Setmanari Sóller Instagram",
+      "summary": "La publicación menciona: L'Ajuntament, farà, Fill, Adoptiu, pintor.",
+      "url": "https://www.instagram.com/p/Dgpe7sDM8z4/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "image_allowed": false,
+      "watch_instagram": true
     }
   ],
   "seen": [
@@ -1281,7 +1319,9 @@
     "Dgo_TFPgqVh",
     "DgpDYk7oIeA",
     "DgpGu0UFWTo",
-    "DgpUniNAFjg"
+    "DgpPv0OFRw6",
+    "DgpUniNAFjg",
+    "Dgpe7sDM8z4"
   ],
   "started_at": "2026-12-03T16:56:48.333107+00:00"
 }

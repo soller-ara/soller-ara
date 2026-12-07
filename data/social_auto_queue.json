@@ -1,19 +1,19 @@
 {
   "version": 1,
   "enabled": true,
-  "generated_at": "2026-12-07T13:06:06.235229+00:00",
+  "generated_at": "2026-12-07T13:22:30.873828+00:00",
   "entries": [
     {
-      "post_id": "watch-ig-5f41b49ad226ef76e3be",
-      "title": "Publicación de Ajuntament de Sóller Instagram",
-      "summary": "La publicación trata de una exposición. Referencias: Masaya, Nishimoto, vida, dedicada.",
-      "source": "Ajuntament de Sóller Instagram",
-      "source_id": "watched-instagram-ajuntament_de_soller",
+      "post_id": "watch-ig-b43860e64316c9695918",
+      "title": "Publicación de Setmanari Sóller Instagram",
+      "summary": "La publicación menciona: L'Ajuntament, farà, Fill, Adoptiu, pintor.",
+      "source": "Setmanari Sóller Instagram",
+      "source_id": "watched-instagram-setmanarisoller",
       "source_type": "social",
-      "category": "culture",
+      "category": "news",
       "language": "es",
-      "published_at": "2026-12-07T11:28:20+00:00",
-      "original_url": "https://www.instagram.com/p/DgpUniNAFjg/",
+      "published_at": "2026-12-07T12:58:30+00:00",
+      "original_url": "https://www.instagram.com/p/Dgpe7sDM8z4/",
       "content_policy": "generated_social_summary",
       "rights_status": "platform_embed",
       "platforms": [
@@ -23,16 +23,35 @@
       "watch_instagram": true
     },
     {
-      "post_id": "watch-ig-d1edbb6c3d611f93d0b4",
+      "post_id": "watch-ig-683488220d1b4f2c6acf",
+      "title": "Publicación de Club Basquest Juventut Mariana",
+      "summary": "La publicación menciona: futur, joventutmariana, nostres, cracks, l’escoleta.",
+      "source": "Club Basquest Juventut Mariana",
+      "source_id": "watched-instagram-joventutmariana",
+      "source_type": "social",
+      "category": "news",
+      "language": "es",
+      "published_at": "2026-12-07T10:45:46+00:00",
+      "original_url": "https://www.instagram.com/p/DgpPv0OFRw6/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "platforms": [
+        "facebook"
+      ],
+      "image_url": "",
+      "watch_instagram": true
+    },
+    {
+      "post_id": "watch-ig-c2b5c0b9606158f08269",
       "title": "Publicación de Aj Fornalutx Instagram",
-      "summary": "La publicación menciona: Calendari, Nadal.",
+      "summary": "La publicación menciona: Nadal, ben, aprop, això, dissabte. Hora mencionada: 19.00 h.",
       "source": "Aj Fornalutx Instagram",
       "source_id": "watched-instagram-ajuntamentdefornalutx",
       "source_type": "social",
       "category": "news",
       "language": "es",
-      "published_at": "2026-12-07T09:26:59+00:00",
-      "original_url": "https://www.instagram.com/p/DgpGu0UFWTo/",
+      "published_at": "2026-12-07T09:07:48+00:00",
+      "original_url": "https://www.instagram.com/p/DgpDYk7oIeA/",
       "content_policy": "generated_social_summary",
       "rights_status": "platform_embed",
       "platforms": [
