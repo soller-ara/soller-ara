@@ -1,38 +1,19 @@
 {
   "version": 1,
   "enabled": true,
-  "generated_at": "2026-12-07T20:06:32.788669+00:00",
+  "generated_at": "2026-12-07T21:07:46.158759+00:00",
   "entries": [
     {
-      "post_id": "watch-ig-8f37292629ff51505782",
-      "title": "Publicación de Mes per Sóller Instagram",
-      "summary": "La publicación menciona: Sóller, volem, fer, arribar, nostre.",
-      "source": "Mes per Sóller Instagram",
-      "source_id": "watched-instagram-mespersoller",
+      "post_id": "watch-ig-2f8371a8d8fe620d0b98",
+      "title": "Publicación de Setmanari Sóller Instagram",
+      "summary": "La publicación trata de un taller. Referencias: Fira, Il·lusió, ençata, Nadal.",
+      "source": "Setmanari Sóller Instagram",
+      "source_id": "watched-instagram-setmanarisoller",
       "source_type": "social",
-      "category": "news",
+      "category": "agenda",
       "language": "es",
-      "published_at": "2026-12-07T17:20:38+00:00",
-      "original_url": "https://www.instagram.com/p/Dgp87lFOnNx/",
-      "content_policy": "generated_social_summary",
-      "rights_status": "platform_embed",
-      "platforms": [
-        "facebook"
-      ],
-      "image_url": "",
-      "watch_instagram": true
-    },
-    {
-      "post_id": "watch-ig-be28ddd0d5ec114ed252",
-      "title": "Publicación de Veu de Sóller Instagram",
-      "summary": "La publicación menciona: Soller, SaVeu, VeuDeSoller.",
-      "source": "Veu de Sóller Instagram",
-      "source_id": "watched-instagram-veudesoller",
-      "source_type": "social",
-      "category": "news",
-      "language": "es",
-      "published_at": "2026-12-07T14:38:52+00:00",
-      "original_url": "https://www.instagram.com/p/DgpqZk2jCay/",
+      "published_at": "2026-12-07T20:52:06+00:00",
+      "original_url": "https://www.instagram.com/p/DgqVIMQEeih/",
       "content_policy": "generated_social_summary",
       "rights_status": "platform_embed",
       "platforms": [
