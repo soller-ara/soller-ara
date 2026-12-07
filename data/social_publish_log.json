@@ -25043,6 +25043,34 @@
       "mode": "automatic_collected",
       "recorded_at": "2026-12-07T21:08:16.071177+00:00",
       "error": "No se pudo consultar la vista previa en Meta (RuntimeError) [code=10, subcode=None]."
+    },
+    {
+      "post_id": "watch-ig-9db8f82862db0b75e434",
+      "platform": "facebook",
+      "status": "review_required",
+      "remote_id": "",
+      "remote_url": "",
+      "title": "Publicación de Ajuntament de Sóller Instagram",
+      "post_url": "https://www.instagram.com/p/DgqLF1QB1-4/",
+      "source": "Ajuntament de Sóller Instagram",
+      "source_id": "watched-instagram-ajuntament_de_soller",
+      "mode": "automatic_collected",
+      "recorded_at": "2026-12-07T22:07:17.485259+00:00",
+      "error": "No se pudo consultar la vista previa en Meta (RuntimeError) [code=10, subcode=None]."
+    },
+    {
+      "post_id": "watch-ig-8a258882b1f78a1a70a3",
+      "platform": "facebook",
+      "status": "review_required",
+      "remote_id": "",
+      "remote_url": "",
+      "title": "Publicación de ASCP Can Dulce",
+      "post_url": "https://www.instagram.com/p/DgqFpP9P3x0/",
+      "source": "ASCP Can Dulce",
+      "source_id": "watched-instagram-ascpcandulce",
+      "mode": "automatic_collected",
+      "recorded_at": "2026-12-07T22:07:17.611807+00:00",
+      "error": "No se pudo consultar la vista previa en Meta (RuntimeError) [code=10, subcode=None]."
     }
   ],
   "cooldowns": {
