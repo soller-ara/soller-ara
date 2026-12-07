@@ -1,26 +1,6 @@
 {
   "version": 1,
   "enabled": true,
-  "generated_at": "2026-12-07T04:06:50.362025+00:00",
-  "entries": [
-    {
-      "post_id": "60b778405ffb93afed23",
-      "title": "Jordi Ferrer: «El rescate del Túnel de Sóller se ejecutó sin valorar riesgos»",
-      "summary": "",
-      "source": "Última Hora",
-      "source_id": "ultima-hora-soller",
-      "source_type": "media",
-      "category": "news",
-      "language": "es",
-      "published_at": "2026-12-07T04:48:01+01:00",
-      "original_url": "https://www.ultimahora.es/noticias/part-forana/2026/12/07/2764969/jordi-ferrer-rescate-del-tunel-soller-ejecuto-valorar-riesgos.html",
-      "content_policy": "headline_date_link_only",
-      "rights_status": "permission_pending",
-      "platforms": [
-        "facebook",
-        "instagram"
-      ],
-      "image_url": "https://soller-ara.github.io/soller-ara/assets/generated/social/60b778405ffb93afed23.jpg"
-    }
-  ]
+  "generated_at": null,
+  "entries": []
 }
