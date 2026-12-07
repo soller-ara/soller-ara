@@ -1,48 +1,10 @@
 {
   "version": 1,
   "enabled": true,
-  "generated_at": "2026-12-07T18:06:16.537280+00:00",
+  "generated_at": "2026-12-07T19:06:33.475146+00:00",
   "entries": [
     {
-      "post_id": "e9da84cd17ed79a44356",
-      "title": "Sóller nombrará hijo adoptivo al pintor Masaya Nishimoto en un homenaje previsto para febrero",
-      "summary": "",
-      "source": "Diario de Mallorca",
-      "source_id": "diario-mallorca-soller",
-      "source_type": "media",
-      "category": "news",
-      "language": "es",
-      "published_at": "2026-12-07T17:12:02+00:00",
-      "original_url": "https://www.diariodemallorca.es/part-forana/2026/12/07/soller-nombrara-hijo-adoptivo-pintor-137266929.html",
-      "content_policy": "headline_date_link_only",
-      "rights_status": "permission_pending",
-      "platforms": [
-        "facebook",
-        "instagram"
-      ],
-      "image_url": "https://soller-ara.github.io/soller-ara/assets/generated/social/e9da84cd17ed79a44356.jpg"
-    },
-    {
-      "post_id": "watch-ig-ca9a865bb10e5b6790b7",
-      "title": "Publicación de Ajuntament de Sóller Instagram",
-      "summary": "La publicación trata de un taller. Referencias: Petites, mans, molta, il·lusió.",
-      "source": "Ajuntament de Sóller Instagram",
-      "source_id": "watched-instagram-ajuntament_de_soller",
-      "source_type": "social",
-      "category": "agenda",
-      "language": "es",
-      "published_at": "2026-12-07T15:56:19+00:00",
-      "original_url": "https://www.instagram.com/p/DgpzSW2ACFC/",
-      "content_policy": "generated_social_summary",
-      "rights_status": "platform_embed",
-      "platforms": [
-        "facebook"
-      ],
-      "image_url": "",
-      "watch_instagram": true
-    },
-    {
-      "post_id": "watch-ig-453cfc9cd35373d81251",
+      "post_id": "watch-ig-244f791ca674bd879234",
       "title": "Publicación de Veu de Sóller Instagram",
       "summary": "La publicación menciona: Soller, SaVeu, VeuDeSoller.",
       "source": "Veu de Sóller Instagram",
@@ -50,8 +12,8 @@
       "source_type": "social",
       "category": "news",
       "language": "es",
-      "published_at": "2026-12-07T14:54:26+00:00",
-      "original_url": "https://www.instagram.com/p/DgpsLiLjEW1/",
+      "published_at": "2026-12-07T14:43:47+00:00",
+      "original_url": "https://www.instagram.com/p/Dgpq9dtF6w-/",
       "content_policy": "generated_social_summary",
       "rights_status": "platform_embed",
       "platforms": [
