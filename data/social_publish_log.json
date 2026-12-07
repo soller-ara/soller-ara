@@ -9906,23 +9906,6 @@
     {
       "post_id": "fb8ebd59d1d186c9ad8b",
       "platform": "instagram",
-      "status": "publishing",
-      "remote_id": "",
-      "remote_url": "",
-      "title": "Un milió d'euros per instal·lar 18 panells i una aplicació que informarà dels aparcaments lliures a la Serra",
-      "post_url": "https://www.elsoller.cat/soller/local/2026/11/03/354743/milio-euros-per-instal-lar-panells-aplicacio-informara-dels-aparcaments-lliures-serra.html",
-      "source": "Setmanari Sóller",
-      "source_id": "setmanari-soller",
-      "mode": "automatic_collected",
-      "recorded_at": "2026-11-03T17:48:59.749337+00:00",
-      "error": "",
-      "retry_requested": true,
-      "container_id": "18123396169905740",
-      "stage": "media_publish"
-    },
-    {
-      "post_id": "fb8ebd59d1d186c9ad8b",
-      "platform": "instagram",
       "status": "success",
       "remote_id": "17917886262512851",
       "remote_url": "https://www.instagram.com/p/DfSdIsLl2Ke/",
@@ -24805,6 +24788,20 @@
       "source_id": "watched-instagram-clubvoleisoller",
       "mode": "automatic_collected",
       "recorded_at": "2026-12-07T02:06:35.096710+00:00",
+      "error": "No se pudo consultar la vista previa en Meta (RuntimeError) [code=10, subcode=None]."
+    },
+    {
+      "post_id": "watch-ig-ecfb3c0852d0ad7297c4",
+      "platform": "facebook",
+      "status": "review_required",
+      "remote_id": "",
+      "remote_url": "",
+      "title": "Publicación de Club Volei Sóller",
+      "post_url": "https://www.instagram.com/p/DgnwI6HDUlQ/",
+      "source": "Club Volei Sóller",
+      "source_id": "watched-instagram-clubvoleisoller",
+      "mode": "automatic_collected",
+      "recorded_at": "2026-12-07T03:09:36.057732+00:00",
       "error": "No se pudo consultar la vista previa en Meta (RuntimeError) [code=10, subcode=None]."
     }
   ],
