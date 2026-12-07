@@ -1,12 +1,12 @@
 {
   "version": 1,
   "month": "2026-12",
-  "requests_this_month": 411,
-  "credits": 0.9947252749999995,
-  "refilled_at": "2026-12-07T01:00:55.438556+00:00",
+  "requests_this_month": 414,
+  "credits": 0.9998238658333332,
+  "refilled_at": "2026-12-07T02:01:01.556865+00:00",
   "queries": {
     "Sóller": {
-      "checked_at": "2026-12-07T00:00:58.611644+00:00",
+      "checked_at": "2026-12-07T02:01:01.556865+00:00",
       "results": [
         {
           "title": "Ocho detenidos por tráfico de drogas tras irrumpir 70 policías nacionales en una fiesta after en una finca y en un piso de Palma",
@@ -148,7 +148,7 @@
       ]
     },
     "Fornalutx": {
-      "checked_at": "2026-12-07T00:00:58.611644+00:00",
+      "checked_at": "2026-12-07T02:01:01.556865+00:00",
       "results": [
         {
           "title": "Todos los mercados y mercadillos de Navidad de los pueblos de Mallorca en 2026: fechas, horarios y dónde se celebran",
@@ -163,7 +163,7 @@
       "results": []
     },
     "Deià": {
-      "checked_at": "2026-12-07T00:00:58.611644+00:00",
+      "checked_at": "2026-12-07T02:01:01.556865+00:00",
       "results": [
         {
           "title": "Deià impulsa la recuperación del camino des Grau tras una actuación urbanística en suelo protegido",

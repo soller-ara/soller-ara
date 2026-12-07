@@ -1082,6 +1082,44 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true
+    },
+    {
+      "id": "watch-ig-ecfb3c0852d0ad7297c4",
+      "source_id": "watched-instagram-clubvoleisoller",
+      "source": "Club Volei Sóller",
+      "source_type": "social",
+      "platform": "Instagram",
+      "account": "@clubvoleisoller",
+      "language": "es",
+      "category": "sports",
+      "locality": "Sóller",
+      "published_at": "2026-12-06T20:50:20+00:00",
+      "title": "Publicación de Club Volei Sóller",
+      "summary": "La publicación trata de el transporte y una competición. Referencias: PRIMERA, NACIONAL, JORNADA, CVS.",
+      "url": "https://www.instagram.com/p/DgnwI6HDUlQ/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "image_allowed": false,
+      "watch_instagram": true
+    },
+    {
+      "id": "watch-ig-7efe288249fd40bb3f30",
+      "source_id": "watched-instagram-clubvoleisoller",
+      "source": "Club Volei Sóller",
+      "source_type": "social",
+      "platform": "Instagram",
+      "account": "@clubvoleisoller",
+      "language": "es",
+      "category": "sports",
+      "locality": "Sóller",
+      "published_at": "2026-12-06T21:24:14+00:00",
+      "title": "Publicación de Club Volei Sóller",
+      "summary": "La publicación trata de una competición. Hora mencionada: 17:00.",
+      "url": "https://www.instagram.com/p/Dgn0BPVDe4I/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "image_allowed": false,
+      "watch_instagram": true
     }
   ],
   "seen": [
@@ -1137,11 +1175,13 @@
     "Dgme7MzRYku",
     "DgmfVKgO9Ig",
     "DgmvtLBi953",
+    "Dgn0BPVDe4I",
     "DgnCoKHOezl",
     "DgnGhh2NG3A",
     "DgnVhx_AA-V",
     "Dgnk2zmAPYo",
-    "DgnngGqjVLo"
+    "DgnngGqjVLo",
+    "DgnwI6HDUlQ"
   ],
   "started_at": "2026-12-03T16:56:48.333107+00:00"
 }

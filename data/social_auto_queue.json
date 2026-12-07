@@ -1,6 +1,26 @@
 {
   "version": 1,
   "enabled": true,
-  "generated_at": null,
-  "entries": []
+  "generated_at": "2026-12-07T02:06:14.186804+00:00",
+  "entries": [
+    {
+      "post_id": "watch-ig-7efe288249fd40bb3f30",
+      "title": "Publicación de Club Volei Sóller",
+      "summary": "La publicación trata de una competición. Hora mencionada: 17:00.",
+      "source": "Club Volei Sóller",
+      "source_id": "watched-instagram-clubvoleisoller",
+      "source_type": "social",
+      "category": "sports",
+      "language": "es",
+      "published_at": "2026-12-06T21:24:14+00:00",
+      "original_url": "https://www.instagram.com/p/Dgn0BPVDe4I/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "platforms": [
+        "facebook"
+      ],
+      "image_url": "",
+      "watch_instagram": true
+    }
+  ]
 }
