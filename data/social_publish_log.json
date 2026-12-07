@@ -10130,23 +10130,6 @@
     {
       "post_id": "20e57056be03c8bb88bd",
       "platform": "instagram",
-      "status": "publishing",
-      "remote_id": "",
-      "remote_url": "",
-      "title": "Primera activitat de Joves amb la Natura: Sortida de Snorkel!",
-      "post_url": "https://mucbo.org/primera-activitat-de-joves-amb-la-natura-sortida-de-snorkel/",
-      "source": "MUCBO · Jardí Botànic i Museu de Ciències Naturals",
-      "source_id": "mucbo-noticies",
-      "mode": "automatic_collected",
-      "recorded_at": "2026-11-04T16:42:31.699007+00:00",
-      "error": "",
-      "retry_requested": true,
-      "container_id": "18123592054905740",
-      "stage": "media_publish"
-    },
-    {
-      "post_id": "20e57056be03c8bb88bd",
-      "platform": "instagram",
       "status": "success",
       "remote_id": "18118956299063056",
       "remote_url": "https://www.instagram.com/p/DfU6VgwDIrR/",
@@ -25020,6 +25003,20 @@
       "source_id": "watched-instagram-veudesoller",
       "mode": "automatic_collected",
       "recorded_at": "2026-12-07T18:06:54.150531+00:00",
+      "error": "No se pudo consultar la vista previa en Meta (RuntimeError) [code=10, subcode=None]."
+    },
+    {
+      "post_id": "watch-ig-244f791ca674bd879234",
+      "platform": "facebook",
+      "status": "review_required",
+      "remote_id": "",
+      "remote_url": "",
+      "title": "Publicación de Veu de Sóller Instagram",
+      "post_url": "https://www.instagram.com/p/Dgpq9dtF6w-/",
+      "source": "Veu de Sóller Instagram",
+      "source_id": "watched-instagram-veudesoller",
+      "mode": "automatic_collected",
+      "recorded_at": "2026-12-07T19:07:16.470445+00:00",
       "error": "No se pudo consultar la vista previa en Meta (RuntimeError) [code=10, subcode=None]."
     }
   ],
