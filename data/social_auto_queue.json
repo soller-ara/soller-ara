@@ -1,26 +1,26 @@
 {
   "version": 1,
   "enabled": true,
-  "generated_at": "2026-12-07T03:09:19.089022+00:00",
+  "generated_at": "2026-12-07T04:06:50.362025+00:00",
   "entries": [
     {
-      "post_id": "watch-ig-ecfb3c0852d0ad7297c4",
-      "title": "Publicación de Club Volei Sóller",
-      "summary": "La publicación trata de el transporte y una competición. Referencias: PRIMERA, NACIONAL, JORNADA, CVS.",
-      "source": "Club Volei Sóller",
-      "source_id": "watched-instagram-clubvoleisoller",
-      "source_type": "social",
-      "category": "sports",
+      "post_id": "60b778405ffb93afed23",
+      "title": "Jordi Ferrer: «El rescate del Túnel de Sóller se ejecutó sin valorar riesgos»",
+      "summary": "",
+      "source": "Última Hora",
+      "source_id": "ultima-hora-soller",
+      "source_type": "media",
+      "category": "news",
       "language": "es",
-      "published_at": "2026-12-06T20:50:20+00:00",
-      "original_url": "https://www.instagram.com/p/DgnwI6HDUlQ/",
-      "content_policy": "generated_social_summary",
-      "rights_status": "platform_embed",
+      "published_at": "2026-12-07T04:48:01+01:00",
+      "original_url": "https://www.ultimahora.es/noticias/part-forana/2026/12/07/2764969/jordi-ferrer-rescate-del-tunel-soller-ejecuto-valorar-riesgos.html",
+      "content_policy": "headline_date_link_only",
+      "rights_status": "permission_pending",
       "platforms": [
-        "facebook"
+        "facebook",
+        "instagram"
       ],
-      "image_url": "",
-      "watch_instagram": true
+      "image_url": "https://soller-ara.github.io/soller-ara/assets/generated/social/60b778405ffb93afed23.jpg"
     }
   ]
 }
