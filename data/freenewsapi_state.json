@@ -1,13 +1,19 @@
 {
   "version": 1,
   "month": "2026-12",
-  "requests_this_month": 426,
-  "credits": 0.9999185724999999,
-  "refilled_at": "2026-12-07T06:01:01.670513+00:00",
+  "requests_this_month": 430,
+  "credits": 0.0008046441666671456,
+  "refilled_at": "2026-12-07T07:01:02.733799+00:00",
   "queries": {
     "Sóller": {
-      "checked_at": "2026-12-07T05:01:02.439200+00:00",
+      "checked_at": "2026-12-07T07:01:02.733799+00:00",
       "results": [
+        {
+          "title": "Joan Buades: \"Un abogado debe tener un propósito y mostrar pasión por el trabajo\"",
+          "url": "https://www.diariodemallorca.es/mallorca/2026/12/07/joan-buades-abogado-debe-proposito-136587968.html",
+          "published_at": "2026-12-07T05:00:50Z",
+          "lang": "es"
+        },
         {
           "title": "Ocho detenidos por tráfico de drogas tras irrumpir 70 policías nacionales en una fiesta after en una finca y en un piso de Palma",
           "url": "https://www.diariodemallorca.es/sucesos/sucesos-mallorca/2026/12/06/ocho-detenidos-trafico-drogas-irrumpir-137242296.html",
@@ -137,7 +143,7 @@
       ]
     },
     "Port de Sóller": {
-      "checked_at": "2026-12-07T05:01:02.439200+00:00",
+      "checked_at": "2026-12-07T07:01:02.733799+00:00",
       "results": [
         {
           "title": "Un proyecto de reutilización de agua regenerada de Calvià 2000 recibe un premio de la FEMP",
@@ -159,7 +165,7 @@
       ]
     },
     "Biniaraix": {
-      "checked_at": "2026-12-07T05:01:02.439200+00:00",
+      "checked_at": "2026-12-07T07:01:02.733799+00:00",
       "results": []
     },
     "Deià": {
@@ -174,7 +180,7 @@
       ]
     },
     "Deia": {
-      "checked_at": "2026-12-07T05:01:02.439200+00:00",
+      "checked_at": "2026-12-07T07:01:02.733799+00:00",
       "results": []
     }
   }
