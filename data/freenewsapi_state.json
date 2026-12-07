@@ -1,13 +1,25 @@
 {
   "version": 1,
   "month": "2026-12",
-  "requests_this_month": 460,
-  "credits": 0.0058564200000006394,
-  "refilled_at": "2026-12-07T17:01:08.795930+00:00",
+  "requests_this_month": 462,
+  "credits": 1.0008269933333338,
+  "refilled_at": "2026-12-07T18:01:02.760618+00:00",
   "queries": {
     "Sóller": {
-      "checked_at": "2026-12-07T16:01:00.501758+00:00",
+      "checked_at": "2026-12-07T18:01:02.760618+00:00",
       "results": [
+        {
+          "title": "Sóller nombrará hijo adoptivo al pintor Masaya Nishimoto en un homenaje previsto para febrero",
+          "url": "https://www.diariodemallorca.es/part-forana/2026/12/07/soller-nombrara-hijo-adoptivo-pintor-137266929.html",
+          "published_at": "2026-12-07T17:12:02Z",
+          "lang": "es"
+        },
+        {
+          "title": "Andy Burnham recibe a Zelenski en Downing Street",
+          "url": "https://www.diariodemallorca.es/videos/internacional/2026/12/07/andy-burnham-recibe-zelenski-downing-137269361.html",
+          "published_at": "2026-12-07T16:48:32Z",
+          "lang": "es"
+        },
         {
           "title": "Ayuso alaba el “entendimiento sin malos entendidos” entre PP y Vox para formar gobierno",
           "url": "https://www.diariodemallorca.es/nacional/2026/12/07/ayuso-alaba-entendimiento-malos-entendidos-137265850.html",
@@ -184,7 +196,7 @@
       ]
     },
     "Fornalutx": {
-      "checked_at": "2026-12-07T16:01:00.501758+00:00",
+      "checked_at": "2026-12-07T18:01:02.760618+00:00",
       "results": [
         {
           "title": "Todos los mercados y mercadillos de Navidad de los pueblos de Mallorca en 2026: fechas, horarios y dónde se celebran",
