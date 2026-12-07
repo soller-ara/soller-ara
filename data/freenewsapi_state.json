@@ -1,9 +1,9 @@
 {
   "version": 1,
   "month": "2026-12",
-  "requests_this_month": 456,
-  "credits": 0.9989446100000006,
-  "refilled_at": "2026-12-07T16:01:00.501758+00:00",
+  "requests_this_month": 460,
+  "credits": 0.0058564200000006394,
+  "refilled_at": "2026-12-07T17:01:08.795930+00:00",
   "queries": {
     "Sóller": {
       "checked_at": "2026-12-07T16:01:00.501758+00:00",
@@ -173,7 +173,7 @@
       ]
     },
     "Port de Sóller": {
-      "checked_at": "2026-12-07T15:01:03.012476+00:00",
+      "checked_at": "2026-12-07T17:01:08.795930+00:00",
       "results": [
         {
           "title": "Un proyecto de reutilización de agua regenerada de Calvià 2000 recibe un premio de la FEMP",
@@ -195,11 +195,11 @@
       ]
     },
     "Biniaraix": {
-      "checked_at": "2026-12-07T15:01:03.012476+00:00",
+      "checked_at": "2026-12-07T17:01:08.795930+00:00",
       "results": []
     },
     "Deià": {
-      "checked_at": "2026-12-07T15:01:03.012476+00:00",
+      "checked_at": "2026-12-07T17:01:08.795930+00:00",
       "results": [
         {
           "title": "Deià impulsa la recuperación del camino des Grau tras una actuación urbanística en suelo protegido",
@@ -210,7 +210,7 @@
       ]
     },
     "Deia": {
-      "checked_at": "2026-12-07T15:01:03.012476+00:00",
+      "checked_at": "2026-12-07T17:01:08.795930+00:00",
       "results": []
     }
   }
