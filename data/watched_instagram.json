@@ -1158,6 +1158,63 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true
+    },
+    {
+      "id": "watch-ig-c2b5c0b9606158f08269",
+      "source_id": "watched-instagram-ajuntamentdefornalutx",
+      "source": "Aj Fornalutx Instagram",
+      "source_type": "social",
+      "platform": "Instagram",
+      "account": "@ajuntamentdefornalutx",
+      "language": "es",
+      "category": "news",
+      "locality": "Sóller",
+      "published_at": "2026-12-07T09:07:48+00:00",
+      "title": "Publicación de Aj Fornalutx Instagram",
+      "summary": "La publicación menciona: Nadal, ben, aprop, això, dissabte. Hora mencionada: 19.00 h.",
+      "url": "https://www.instagram.com/p/DgpDYk7oIeA/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "image_allowed": false,
+      "watch_instagram": true
+    },
+    {
+      "id": "watch-ig-d1edbb6c3d611f93d0b4",
+      "source_id": "watched-instagram-ajuntamentdefornalutx",
+      "source": "Aj Fornalutx Instagram",
+      "source_type": "social",
+      "platform": "Instagram",
+      "account": "@ajuntamentdefornalutx",
+      "language": "es",
+      "category": "news",
+      "locality": "Sóller",
+      "published_at": "2026-12-07T09:26:59+00:00",
+      "title": "Publicación de Aj Fornalutx Instagram",
+      "summary": "La publicación menciona: Calendari, Nadal.",
+      "url": "https://www.instagram.com/p/DgpGu0UFWTo/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "image_allowed": false,
+      "watch_instagram": true
+    },
+    {
+      "id": "watch-ig-5f41b49ad226ef76e3be",
+      "source_id": "watched-instagram-ajuntament_de_soller",
+      "source": "Ajuntament de Sóller Instagram",
+      "source_type": "social",
+      "platform": "Instagram",
+      "account": "@ajuntament_de_soller",
+      "language": "es",
+      "category": "culture",
+      "locality": "Sóller",
+      "published_at": "2026-12-07T11:28:20+00:00",
+      "title": "Publicación de Ajuntament de Sóller Instagram",
+      "summary": "La publicación trata de una exposición. Referencias: Masaya, Nishimoto, vida, dedicada.",
+      "url": "https://www.instagram.com/p/DgpUniNAFjg/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "image_allowed": false,
+      "watch_instagram": true
     }
   ],
   "seen": [
@@ -1221,7 +1278,10 @@
     "DgnngGqjVLo",
     "DgnwI6HDUlQ",
     "Dgo8yWIBGiD",
-    "Dgo_TFPgqVh"
+    "Dgo_TFPgqVh",
+    "DgpDYk7oIeA",
+    "DgpGu0UFWTo",
+    "DgpUniNAFjg"
   ],
   "started_at": "2026-12-03T16:56:48.333107+00:00"
 }
