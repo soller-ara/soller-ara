@@ -10074,23 +10074,6 @@
     {
       "post_id": "4ca39bfa5a7f930ed76c",
       "platform": "instagram",
-      "status": "publishing",
-      "remote_id": "",
-      "remote_url": "",
-      "title": "El carrer de Pons es converteix en un punt negre de fems",
-      "post_url": "https://www.elsoller.cat/soller/local/2026/11/04/354747/carrer-pons-converteix-punt-negre-fems.html",
-      "source": "Setmanari Sóller",
-      "source_id": "setmanari-soller",
-      "mode": "automatic_collected",
-      "recorded_at": "2026-11-04T16:41:59.242690+00:00",
-      "error": "",
-      "retry_requested": true,
-      "container_id": "18123591889905740",
-      "stage": "media_publish"
-    },
-    {
-      "post_id": "4ca39bfa5a7f930ed76c",
-      "platform": "instagram",
       "status": "success",
       "remote_id": "18171420391463669",
       "remote_url": "https://www.instagram.com/p/DfU6RYTkhfp/",
@@ -24968,6 +24951,20 @@
       "mode": "automatic_collected",
       "recorded_at": "2026-12-07T14:07:39.068708+00:00",
       "error": ""
+    },
+    {
+      "post_id": "watch-ig-5c0383c35df098614571",
+      "platform": "facebook",
+      "status": "review_required",
+      "remote_id": "",
+      "remote_url": "",
+      "title": "Publicación de CF Sóller",
+      "post_url": "https://www.instagram.com/p/Dgpn_rkiHr2/",
+      "source": "CF Sóller",
+      "source_id": "watched-instagram-cfsoller",
+      "mode": "automatic_collected",
+      "recorded_at": "2026-12-07T15:07:30.357597+00:00",
+      "error": "No se pudo consultar la vista previa en Meta (RuntimeError) [code=10, subcode=None]."
     }
   ],
   "cooldowns": {
