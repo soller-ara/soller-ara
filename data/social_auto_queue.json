@@ -1,10 +1,29 @@
 {
   "version": 1,
   "enabled": true,
-  "generated_at": "2026-12-07T19:06:33.475146+00:00",
+  "generated_at": "2026-12-07T20:06:32.788669+00:00",
   "entries": [
     {
-      "post_id": "watch-ig-244f791ca674bd879234",
+      "post_id": "watch-ig-8f37292629ff51505782",
+      "title": "Publicación de Mes per Sóller Instagram",
+      "summary": "La publicación menciona: Sóller, volem, fer, arribar, nostre.",
+      "source": "Mes per Sóller Instagram",
+      "source_id": "watched-instagram-mespersoller",
+      "source_type": "social",
+      "category": "news",
+      "language": "es",
+      "published_at": "2026-12-07T17:20:38+00:00",
+      "original_url": "https://www.instagram.com/p/Dgp87lFOnNx/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "platforms": [
+        "facebook"
+      ],
+      "image_url": "",
+      "watch_instagram": true
+    },
+    {
+      "post_id": "watch-ig-be28ddd0d5ec114ed252",
       "title": "Publicación de Veu de Sóller Instagram",
       "summary": "La publicación menciona: Soller, SaVeu, VeuDeSoller.",
       "source": "Veu de Sóller Instagram",
@@ -12,8 +31,8 @@
       "source_type": "social",
       "category": "news",
       "language": "es",
-      "published_at": "2026-12-07T14:43:47+00:00",
-      "original_url": "https://www.instagram.com/p/Dgpq9dtF6w-/",
+      "published_at": "2026-12-07T14:38:52+00:00",
+      "original_url": "https://www.instagram.com/p/DgpqZk2jCay/",
       "content_policy": "generated_social_summary",
       "rights_status": "platform_embed",
       "platforms": [
