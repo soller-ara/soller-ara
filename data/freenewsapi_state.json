@@ -1,12 +1,12 @@
 {
   "version": 1,
   "month": "2026-12",
-  "requests_this_month": 430,
-  "credits": 0.0008046441666671456,
-  "refilled_at": "2026-12-07T07:01:02.733799+00:00",
+  "requests_this_month": 433,
+  "credits": 0.0032806450000002485,
+  "refilled_at": "2026-12-07T08:01:05.705000+00:00",
   "queries": {
     "Sóller": {
-      "checked_at": "2026-12-07T07:01:02.733799+00:00",
+      "checked_at": "2026-12-07T08:01:05.705000+00:00",
       "results": [
         {
           "title": "Joan Buades: \"Un abogado debe tener un propósito y mostrar pasión por el trabajo\"",
@@ -154,7 +154,7 @@
       ]
     },
     "Fornalutx": {
-      "checked_at": "2026-12-07T06:01:01.670513+00:00",
+      "checked_at": "2026-12-07T08:01:05.705000+00:00",
       "results": [
         {
           "title": "Todos los mercados y mercadillos de Navidad de los pueblos de Mallorca en 2026: fechas, horarios y dónde se celebran",
@@ -169,7 +169,7 @@
       "results": []
     },
     "Deià": {
-      "checked_at": "2026-12-07T06:01:01.670513+00:00",
+      "checked_at": "2026-12-07T08:01:05.705000+00:00",
       "results": [
         {
           "title": "Deià impulsa la recuperación del camino des Grau tras una actuación urbanística en suelo protegido",
