@@ -1,26 +1,6 @@
 {
   "version": 1,
   "enabled": true,
-  "generated_at": "2026-12-07T15:06:41.653968+00:00",
-  "entries": [
-    {
-      "post_id": "watch-ig-5c0383c35df098614571",
-      "title": "Publicación de CF Sóller",
-      "summary": "La publicación menciona: Resultats, setmana, passada.",
-      "source": "CF Sóller",
-      "source_id": "watched-instagram-cfsoller",
-      "source_type": "social",
-      "category": "news",
-      "language": "es",
-      "published_at": "2026-12-07T14:17:39+00:00",
-      "original_url": "https://www.instagram.com/p/Dgpn_rkiHr2/",
-      "content_policy": "generated_social_summary",
-      "rights_status": "platform_embed",
-      "platforms": [
-        "facebook"
-      ],
-      "image_url": "",
-      "watch_instagram": true
-    }
-  ]
+  "generated_at": null,
+  "entries": []
 }
