@@ -1,13 +1,25 @@
 {
   "version": 1,
   "month": "2026-12",
-  "requests_this_month": 448,
-  "credits": 0.8225844775000004,
-  "refilled_at": "2026-12-07T13:17:28.869599+00:00",
+  "requests_this_month": 450,
+  "credits": 0.999127903333334,
+  "refilled_at": "2026-12-07T14:01:00.721710+00:00",
   "queries": {
     "Sóller": {
-      "checked_at": "2026-12-07T12:01:12.310178+00:00",
+      "checked_at": "2026-12-07T14:01:00.721710+00:00",
       "results": [
+        {
+          "title": "Le Pen defiende una alianza entre las extremas derechas de España, Italia y Francia",
+          "url": "https://www.diariodemallorca.es/videos/internacional/2026/12/07/le-pen-defiende-alianza-extremas-137264708.html",
+          "published_at": "2026-12-07T13:39:54Z",
+          "lang": "es"
+        },
+        {
+          "title": "Vídeo | Obras en la nueva rotonda de la carretera de Sóller: Cierran temporalmente el Camí del Passatemps de acceso a Son Sardina",
+          "url": "https://www.diariodemallorca.es/videos/mallorca/2026/12/07/video-obras-nueva-rotonda-carretera-137264260.html",
+          "published_at": "2026-12-07T13:25:30Z",
+          "lang": "es"
+        },
         {
           "title": "Obras en la nueva rotonda de la carretera de Sóller: Cierran temporalmente el Camí del Passatemps de acceso a Son Sardina",
           "url": "https://www.diariodemallorca.es/mallorca/2026/12/07/obras-nueva-rotonda-carretera-soller-cierran-cami-passatemps-137258326.html",
@@ -160,7 +172,7 @@
       ]
     },
     "Fornalutx": {
-      "checked_at": "2026-12-07T12:01:12.310178+00:00",
+      "checked_at": "2026-12-07T14:01:00.721710+00:00",
       "results": [
         {
           "title": "Todos los mercados y mercadillos de Navidad de los pueblos de Mallorca en 2026: fechas, horarios y dónde se celebran",

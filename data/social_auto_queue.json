@@ -1,64 +1,26 @@
 {
   "version": 1,
   "enabled": true,
-  "generated_at": "2026-12-07T13:22:30.873828+00:00",
+  "generated_at": "2026-12-07T14:06:47.160710+00:00",
   "entries": [
     {
-      "post_id": "watch-ig-b43860e64316c9695918",
-      "title": "Publicación de Setmanari Sóller Instagram",
-      "summary": "La publicación menciona: L'Ajuntament, farà, Fill, Adoptiu, pintor.",
-      "source": "Setmanari Sóller Instagram",
-      "source_id": "watched-instagram-setmanarisoller",
-      "source_type": "social",
-      "category": "news",
+      "post_id": "4f15295ccec3871a0d82",
+      "title": "Vídeo | Obras en la nueva rotonda de la carretera de Sóller: Cierran temporalmente el Camí del Passatemps de acceso a Son Sardina",
+      "summary": "",
+      "source": "Diario de Mallorca",
+      "source_id": "diario-mallorca-soller",
+      "source_type": "media",
+      "category": "services",
       "language": "es",
-      "published_at": "2026-12-07T12:58:30+00:00",
-      "original_url": "https://www.instagram.com/p/Dgpe7sDM8z4/",
-      "content_policy": "generated_social_summary",
-      "rights_status": "platform_embed",
+      "published_at": "2026-12-07T13:25:30+00:00",
+      "original_url": "https://www.diariodemallorca.es/videos/mallorca/2026/12/07/video-obras-nueva-rotonda-carretera-137264260.html",
+      "content_policy": "headline_date_link_only",
+      "rights_status": "permission_pending",
       "platforms": [
-        "facebook"
+        "facebook",
+        "instagram"
       ],
-      "image_url": "",
-      "watch_instagram": true
-    },
-    {
-      "post_id": "watch-ig-683488220d1b4f2c6acf",
-      "title": "Publicación de Club Basquest Juventut Mariana",
-      "summary": "La publicación menciona: futur, joventutmariana, nostres, cracks, l’escoleta.",
-      "source": "Club Basquest Juventut Mariana",
-      "source_id": "watched-instagram-joventutmariana",
-      "source_type": "social",
-      "category": "news",
-      "language": "es",
-      "published_at": "2026-12-07T10:45:46+00:00",
-      "original_url": "https://www.instagram.com/p/DgpPv0OFRw6/",
-      "content_policy": "generated_social_summary",
-      "rights_status": "platform_embed",
-      "platforms": [
-        "facebook"
-      ],
-      "image_url": "",
-      "watch_instagram": true
-    },
-    {
-      "post_id": "watch-ig-c2b5c0b9606158f08269",
-      "title": "Publicación de Aj Fornalutx Instagram",
-      "summary": "La publicación menciona: Nadal, ben, aprop, això, dissabte. Hora mencionada: 19.00 h.",
-      "source": "Aj Fornalutx Instagram",
-      "source_id": "watched-instagram-ajuntamentdefornalutx",
-      "source_type": "social",
-      "category": "news",
-      "language": "es",
-      "published_at": "2026-12-07T09:07:48+00:00",
-      "original_url": "https://www.instagram.com/p/DgpDYk7oIeA/",
-      "content_policy": "generated_social_summary",
-      "rights_status": "platform_embed",
-      "platforms": [
-        "facebook"
-      ],
-      "image_url": "",
-      "watch_instagram": true
+      "image_url": "https://soller-ara.github.io/soller-ara/assets/generated/social/4f15295ccec3871a0d82.jpg"
     }
   ]
 }
