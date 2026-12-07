@@ -1253,6 +1253,25 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true
+    },
+    {
+      "id": "watch-ig-5c0383c35df098614571",
+      "source_id": "watched-instagram-cfsoller",
+      "source": "CF Sóller",
+      "source_type": "social",
+      "platform": "Instagram",
+      "account": "@cfsoller",
+      "language": "es",
+      "category": "news",
+      "locality": "Sóller",
+      "published_at": "2026-12-07T14:17:39+00:00",
+      "title": "Publicación de CF Sóller",
+      "summary": "La publicación menciona: Resultats, setmana, passada.",
+      "url": "https://www.instagram.com/p/Dgpn_rkiHr2/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "image_allowed": false,
+      "watch_instagram": true
     }
   ],
   "seen": [
@@ -1321,7 +1340,8 @@
     "DgpGu0UFWTo",
     "DgpPv0OFRw6",
     "DgpUniNAFjg",
-    "Dgpe7sDM8z4"
+    "Dgpe7sDM8z4",
+    "Dgpn_rkiHr2"
   ],
   "started_at": "2026-12-03T16:56:48.333107+00:00"
 }

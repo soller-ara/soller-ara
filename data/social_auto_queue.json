@@ -1,26 +1,26 @@
 {
   "version": 1,
   "enabled": true,
-  "generated_at": "2026-12-07T14:06:47.160710+00:00",
+  "generated_at": "2026-12-07T15:06:41.653968+00:00",
   "entries": [
     {
-      "post_id": "4f15295ccec3871a0d82",
-      "title": "Vídeo | Obras en la nueva rotonda de la carretera de Sóller: Cierran temporalmente el Camí del Passatemps de acceso a Son Sardina",
-      "summary": "",
-      "source": "Diario de Mallorca",
-      "source_id": "diario-mallorca-soller",
-      "source_type": "media",
-      "category": "services",
+      "post_id": "watch-ig-5c0383c35df098614571",
+      "title": "Publicación de CF Sóller",
+      "summary": "La publicación menciona: Resultats, setmana, passada.",
+      "source": "CF Sóller",
+      "source_id": "watched-instagram-cfsoller",
+      "source_type": "social",
+      "category": "news",
       "language": "es",
-      "published_at": "2026-12-07T13:25:30+00:00",
-      "original_url": "https://www.diariodemallorca.es/videos/mallorca/2026/12/07/video-obras-nueva-rotonda-carretera-137264260.html",
-      "content_policy": "headline_date_link_only",
-      "rights_status": "permission_pending",
+      "published_at": "2026-12-07T14:17:39+00:00",
+      "original_url": "https://www.instagram.com/p/Dgpn_rkiHr2/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
       "platforms": [
-        "facebook",
-        "instagram"
+        "facebook"
       ],
-      "image_url": "https://soller-ara.github.io/soller-ara/assets/generated/social/4f15295ccec3871a0d82.jpg"
+      "image_url": "",
+      "watch_instagram": true
     }
   ]
 }
