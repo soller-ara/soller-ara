@@ -1139,6 +1139,25 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true
+    },
+    {
+      "id": "watch-ig-89d2761e93fa966e77dc",
+      "source_id": "watched-instagram-trendesoller",
+      "source": "Tren de Sóller",
+      "source_type": "social",
+      "platform": "Instagram",
+      "account": "@trendesoller",
+      "language": "es",
+      "category": "news",
+      "locality": "Sóller",
+      "published_at": "2026-12-07T08:00:07+00:00",
+      "title": "Publicación de Tren de Sóller",
+      "summary": "La publicación menciona: centro, Sóller, pocos, pasos, estación.",
+      "url": "https://www.instagram.com/p/Dgo8yWIBGiD/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "image_allowed": false,
+      "watch_instagram": true
     }
   ],
   "seen": [
@@ -1201,6 +1220,7 @@
     "Dgnk2zmAPYo",
     "DgnngGqjVLo",
     "DgnwI6HDUlQ",
+    "Dgo8yWIBGiD",
     "Dgo_TFPgqVh"
   ],
   "started_at": "2026-12-03T16:56:48.333107+00:00"

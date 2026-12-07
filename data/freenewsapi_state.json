@@ -1,13 +1,19 @@
 {
   "version": 1,
   "month": "2026-12",
-  "requests_this_month": 442,
-  "credits": 0.005224141666666959,
-  "refilled_at": "2026-12-07T11:01:08.037196+00:00",
+  "requests_this_month": 445,
+  "credits": 0.008784960000000286,
+  "refilled_at": "2026-12-07T12:01:12.310178+00:00",
   "queries": {
     "Sóller": {
-      "checked_at": "2026-12-07T10:01:01.931502+00:00",
+      "checked_at": "2026-12-07T12:01:12.310178+00:00",
       "results": [
+        {
+          "title": "Obras en la nueva rotonda de la carretera de Sóller: Cierran temporalmente el Camí del Passatemps de acceso a Son Sardina",
+          "url": "https://www.diariodemallorca.es/mallorca/2026/12/07/obras-nueva-rotonda-carretera-soller-cierran-cami-passatemps-137258326.html",
+          "published_at": "2026-12-07T11:20:28Z",
+          "lang": "es"
+        },
         {
           "title": "Joan Buades: \"Un abogado debe tener un propósito y mostrar pasión por el trabajo\"",
           "url": "https://www.diariodemallorca.es/mallorca/2026/12/07/joan-buades-abogado-debe-proposito-136587968.html",
@@ -154,7 +160,7 @@
       ]
     },
     "Fornalutx": {
-      "checked_at": "2026-12-07T10:01:01.931502+00:00",
+      "checked_at": "2026-12-07T12:01:12.310178+00:00",
       "results": [
         {
           "title": "Todos los mercados y mercadillos de Navidad de los pueblos de Mallorca en 2026: fechas, horarios y dónde se celebran",
@@ -169,7 +175,7 @@
       "results": []
     },
     "Deià": {
-      "checked_at": "2026-12-07T10:01:01.931502+00:00",
+      "checked_at": "2026-12-07T12:01:12.310178+00:00",
       "results": [
         {
           "title": "Deià impulsa la recuperación del camino des Grau tras una actuación urbanística en suelo protegido",
