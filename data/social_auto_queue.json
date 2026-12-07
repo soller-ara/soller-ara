@@ -1,19 +1,38 @@
 {
   "version": 1,
   "enabled": true,
-  "generated_at": "2026-12-07T21:07:46.158759+00:00",
+  "generated_at": "2026-12-07T22:06:58.413386+00:00",
   "entries": [
     {
-      "post_id": "watch-ig-2f8371a8d8fe620d0b98",
-      "title": "Publicación de Setmanari Sóller Instagram",
-      "summary": "La publicación trata de un taller. Referencias: Fira, Il·lusió, ençata, Nadal.",
-      "source": "Setmanari Sóller Instagram",
-      "source_id": "watched-instagram-setmanarisoller",
+      "post_id": "watch-ig-9db8f82862db0b75e434",
+      "title": "Publicación de Ajuntament de Sóller Instagram",
+      "summary": "La publicación trata de un taller. Hora mencionada: 11.00.",
+      "source": "Ajuntament de Sóller Instagram",
+      "source_id": "watched-instagram-ajuntament_de_soller",
       "source_type": "social",
       "category": "agenda",
       "language": "es",
-      "published_at": "2026-12-07T20:52:06+00:00",
-      "original_url": "https://www.instagram.com/p/DgqVIMQEeih/",
+      "published_at": "2026-12-07T19:24:53+00:00",
+      "original_url": "https://www.instagram.com/p/DgqLF1QB1-4/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "platforms": [
+        "facebook"
+      ],
+      "image_url": "",
+      "watch_instagram": true
+    },
+    {
+      "post_id": "watch-ig-8a258882b1f78a1a70a3",
+      "title": "Publicación de ASCP Can Dulce",
+      "summary": "La publicación menciona: OFERTA, FEINA, CAN, DULCE, Ens.",
+      "source": "ASCP Can Dulce",
+      "source_id": "watched-instagram-ascpcandulce",
+      "source_type": "social",
+      "category": "news",
+      "language": "es",
+      "published_at": "2026-12-07T18:38:15+00:00",
+      "original_url": "https://www.instagram.com/p/DgqFpP9P3x0/",
       "content_policy": "generated_social_summary",
       "rights_status": "platform_embed",
       "platforms": [
