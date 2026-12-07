@@ -1,12 +1,12 @@
 {
   "version": 1,
   "month": "2026-12",
-  "requests_this_month": 414,
-  "credits": 0.9998238658333332,
-  "refilled_at": "2026-12-07T02:01:01.556865+00:00",
+  "requests_this_month": 418,
+  "credits": 0.0029136141666672444,
+  "refilled_at": "2026-12-07T03:01:05.264563+00:00",
   "queries": {
     "Sóller": {
-      "checked_at": "2026-12-07T02:01:01.556865+00:00",
+      "checked_at": "2026-12-07T03:01:05.264563+00:00",
       "results": [
         {
           "title": "Ocho detenidos por tráfico de drogas tras irrumpir 70 policías nacionales en una fiesta after en una finca y en un piso de Palma",
@@ -137,7 +137,7 @@
       ]
     },
     "Port de Sóller": {
-      "checked_at": "2026-12-07T01:00:55.438556+00:00",
+      "checked_at": "2026-12-07T03:01:05.264563+00:00",
       "results": [
         {
           "title": "Un proyecto de reutilización de agua regenerada de Calvià 2000 recibe un premio de la FEMP",
@@ -159,7 +159,7 @@
       ]
     },
     "Biniaraix": {
-      "checked_at": "2026-12-07T01:00:55.438556+00:00",
+      "checked_at": "2026-12-07T03:01:05.264563+00:00",
       "results": []
     },
     "Deià": {
@@ -174,7 +174,7 @@
       ]
     },
     "Deia": {
-      "checked_at": "2026-12-07T01:00:55.438556+00:00",
+      "checked_at": "2026-12-07T03:01:05.264563+00:00",
       "results": []
     }
   }
