@@ -10242,23 +10242,6 @@
     {
       "post_id": "f60981982ce124528cb7",
       "platform": "instagram",
-      "status": "publishing",
-      "remote_id": "",
-      "remote_url": "",
-      "title": "Gestió forestal a la Serra de Tramuntana",
-      "post_url": "https://www.youtube.com/watch?v=2J-y8F3f11g",
-      "source": "Serra de Tramuntana Patrimoni Mundial · YouTube",
-      "source_id": "youtube-serra-tramuntana",
-      "mode": "automatic_collected",
-      "recorded_at": "2026-11-05T12:25:25.693184+00:00",
-      "error": "",
-      "retry_requested": true,
-      "container_id": "18123765961905740",
-      "stage": "media_publish"
-    },
-    {
-      "post_id": "f60981982ce124528cb7",
-      "platform": "instagram",
       "status": "success",
       "remote_id": "17975832867156984",
       "remote_url": "https://www.instagram.com/p/DfXBtGejmyx/",
@@ -25109,6 +25092,34 @@
       "source_id": "watched-instagram-ccsantvicencdepaulsoller",
       "mode": "automatic_collected",
       "recorded_at": "2026-12-07T23:07:38.184633+00:00",
+      "error": "No se pudo consultar la vista previa en Meta (RuntimeError) [code=10, subcode=None]."
+    },
+    {
+      "post_id": "watch-ig-992a76d3d319f1c34a4d",
+      "platform": "facebook",
+      "status": "review_required",
+      "remote_id": "",
+      "remote_url": "",
+      "title": "Publicación de Veu de Sóller Instagram",
+      "post_url": "https://www.instagram.com/p/Dgr2E0ojEut/",
+      "source": "Veu de Sóller Instagram",
+      "source_id": "watched-instagram-veudesoller",
+      "mode": "automatic_collected",
+      "recorded_at": "2026-12-08T11:07:03.877466+00:00",
+      "error": "No se pudo consultar la vista previa en Meta (RuntimeError) [code=10, subcode=None]."
+    },
+    {
+      "post_id": "watch-ig-da677edb4e70e830ff70",
+      "platform": "facebook",
+      "status": "review_required",
+      "remote_id": "",
+      "remote_url": "",
+      "title": "Publicación de Tren de Sóller",
+      "post_url": "https://www.instagram.com/p/Dgrocl7BWMR/",
+      "source": "Tren de Sóller",
+      "source_id": "watched-instagram-trendesoller",
+      "mode": "automatic_collected",
+      "recorded_at": "2026-12-08T11:07:04.023406+00:00",
       "error": "No se pudo consultar la vista previa en Meta (RuntimeError) [code=10, subcode=None]."
     }
   ],
