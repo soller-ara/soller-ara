@@ -1540,6 +1540,26 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true
+    },
+    {
+      "id": "watch-ig-7c160df7bc1b81f037c8",
+      "source_id": "watched-instagram-ajuntament_de_soller",
+      "source": "Ajuntament de Sóller Instagram",
+      "source_type": "social",
+      "platform": "Instagram",
+      "account": "@ajuntament_de_soller",
+      "language": "es",
+      "category": "news",
+      "locality": "Sóller",
+      "published_at": "2026-12-08T13:24:45+00:00",
+      "collected_at": "2026-12-08T16:06:27.038978+00:00",
+      "title": "Publicación de Ajuntament de Sóller Instagram",
+      "summary": "La publicación menciona: dansa, estat, gran, protagonista, d’aquest.",
+      "url": "https://www.instagram.com/p/DgsGvI3AIWx/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "image_allowed": false,
+      "watch_instagram": true
     }
   ],
   "seen": [
@@ -1623,7 +1643,8 @@
     "Dgr2E0ojEut",
     "Dgr8SVoSiB7",
     "DgrhyM9PQUm",
-    "Dgrocl7BWMR"
+    "Dgrocl7BWMR",
+    "DgsGvI3AIWx"
   ],
   "started_at": "2026-12-03T16:56:48.333107+00:00"
 }
