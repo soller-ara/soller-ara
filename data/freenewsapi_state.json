@@ -1,9 +1,9 @@
 {
   "version": 1,
   "month": "2026-12",
-  "requests_this_month": 513,
-  "credits": 0.9995981550000019,
-  "refilled_at": "2026-12-08T11:01:01.286012+00:00",
+  "requests_this_month": 514,
+  "credits": 0.6164157383333353,
+  "refilled_at": "2026-12-08T11:13:21.467112+00:00",
   "queries": {
     "Sóller": {
       "checked_at": "2026-12-08T11:01:01.286012+00:00",
@@ -211,7 +211,7 @@
       "results": []
     },
     "Deià": {
-      "checked_at": "2026-12-08T09:01:09.018484+00:00",
+      "checked_at": "2026-12-08T11:13:21.467112+00:00",
       "results": [
         {
           "title": "Deià impulsa la recuperación del camino des Grau tras una actuación urbanística en suelo protegido",
