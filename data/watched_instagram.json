@@ -1560,6 +1560,26 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true
+    },
+    {
+      "id": "watch-ig-226dffa40371531caf64",
+      "source_id": "watched-instagram-socialistesdesoller",
+      "source": "Socialistes Sóller Instagram",
+      "source_type": "social",
+      "platform": "Instagram",
+      "account": "@socialistesdesoller",
+      "language": "es",
+      "category": "news",
+      "locality": "Sóller",
+      "published_at": "2026-12-08T14:38:59+00:00",
+      "collected_at": "2026-12-08T19:06:11.089354+00:00",
+      "title": "Publicación de Socialistes Sóller Instagram",
+      "summary": "La publicación menciona: Sóller, acomiada, Masaya, Nishimoto, després.",
+      "url": "https://www.instagram.com/p/DgsO9L0tOse/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "image_allowed": false,
+      "watch_instagram": true
     }
   ],
   "seen": [
@@ -1644,7 +1664,8 @@
     "Dgr8SVoSiB7",
     "DgrhyM9PQUm",
     "Dgrocl7BWMR",
-    "DgsGvI3AIWx"
+    "DgsGvI3AIWx",
+    "DgsO9L0tOse"
   ],
   "started_at": "2026-12-03T16:56:48.333107+00:00"
 }
