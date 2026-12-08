@@ -2,6 +2,16 @@
   "version": 1,
   "entries": [
     {
+      "id": "883509f2a2a442f0",
+      "timestamp": "2026-12-08T11:19:34.353103+00:00",
+      "action": "source-enable",
+      "area": "sources",
+      "target_id": "setmanari-soller",
+      "title": "Setmanari Sóller",
+      "detail": "Cambio de fuente completado desde Administración",
+      "status": "success"
+    },
+    {
       "id": "a16926261efd2ca4",
       "timestamp": "2026-12-08T11:19:20.847737+00:00",
       "action": "source-enable",
@@ -2489,16 +2499,6 @@
       "target_id": "soller-ara-9da2d7b514d6f57b",
       "title": "Torrnen els Patis Oberts de cara al curs 2026/2027 per a infants i famílies!",
       "detail": "Publicación propia creada desde Administración",
-      "status": "success"
-    },
-    {
-      "id": "b1d3f13b69ade8a6",
-      "timestamp": "2026-09-29T16:39:53.203578+00:00",
-      "action": "reclassify",
-      "area": "moderation",
-      "target_id": "c81a528c6c7bdabf2389",
-      "title": "Gasolineras más baratas en Sóller hoy: precios actualizados | Mallorca Directo",
-      "detail": "Acción de moderación completada desde Administración",
       "status": "success"
     }
   ]

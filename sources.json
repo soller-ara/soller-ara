@@ -1,5 +1,5 @@
 {
-  "version": 54,
+  "version": 55,
   "sources": [
     {
       "id": "ajuntament-soller-noticies",
@@ -39,7 +39,7 @@
       "source_type": "media",
       "max_items": 20,
       "max_age_days": 60,
-      "enabled": false,
+      "enabled": true,
       "image_policy": "disabled_until_rights_verified",
       "content_policy": "headline_date_link_only",
       "rights_status": "permission_pending"
