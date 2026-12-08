@@ -1462,6 +1462,44 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true
+    },
+    {
+      "id": "watch-ig-da677edb4e70e830ff70",
+      "source_id": "watched-instagram-trendesoller",
+      "source": "Tren de Sóller",
+      "source_type": "social",
+      "platform": "Instagram",
+      "account": "@trendesoller",
+      "language": "es",
+      "category": "news",
+      "locality": "Sóller",
+      "published_at": "2026-12-08T09:00:06+00:00",
+      "title": "Publicación de Tren de Sóller",
+      "summary": "La publicación menciona: Season, memories, summer, mornings, Palma.",
+      "url": "https://www.instagram.com/p/Dgrocl7BWMR/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "image_allowed": false,
+      "watch_instagram": true
+    },
+    {
+      "id": "watch-ig-992a76d3d319f1c34a4d",
+      "source_id": "watched-instagram-veudesoller",
+      "source": "Veu de Sóller Instagram",
+      "source_type": "social",
+      "platform": "Instagram",
+      "account": "@veudesoller",
+      "language": "es",
+      "category": "news",
+      "locality": "Sóller",
+      "published_at": "2026-12-08T10:59:23+00:00",
+      "title": "Publicación de Veu de Sóller Instagram",
+      "summary": "La publicación menciona: soller, saveu, veudesoller.",
+      "url": "https://www.instagram.com/p/Dgr2E0ojEut/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "image_allowed": false,
+      "watch_instagram": true
     }
   ],
   "seen": [
@@ -1541,7 +1579,9 @@
     "DgqFpP9P3x0",
     "DgqGs2dgKpS",
     "DgqLF1QB1-4",
-    "DgqVIMQEeih"
+    "DgqVIMQEeih",
+    "Dgr2E0ojEut",
+    "Dgrocl7BWMR"
   ],
   "started_at": "2026-12-03T16:56:48.333107+00:00"
 }
