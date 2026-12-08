@@ -10354,23 +10354,6 @@
     {
       "post_id": "0aeb77d9bd76ee236846",
       "platform": "instagram",
-      "status": "publishing",
-      "remote_id": "",
-      "remote_url": "",
-      "title": "Mallorca’s Soller Train to stop running on November 23",
-      "post_url": "https://www.majorcadailybulletin.com/news/local/2026/11/05/147081/mallorca-soller-train-stop-running-november-23.html",
-      "source": "Majorca Daily Bulletin · Sóller",
-      "source_id": "majorca-daily-bulletin-soller",
-      "mode": "automatic_collected",
-      "recorded_at": "2026-11-05T14:39:17.287871+00:00",
-      "error": "",
-      "retry_requested": true,
-      "container_id": "18123791104905740",
-      "stage": "media_publish"
-    },
-    {
-      "post_id": "0aeb77d9bd76ee236846",
-      "platform": "instagram",
       "status": "success",
       "remote_id": "18108310915976816",
       "remote_url": "https://www.instagram.com/p/DfXRAzzGAqs/",
@@ -25233,6 +25216,20 @@
       "mode": "automatic_collected",
       "recorded_at": "2026-12-08T13:08:40.260595+00:00",
       "error": ""
+    },
+    {
+      "post_id": "watch-ig-7c160df7bc1b81f037c8",
+      "platform": "facebook",
+      "status": "review_required",
+      "remote_id": "",
+      "remote_url": "",
+      "title": "Publicación de Ajuntament de Sóller Instagram",
+      "post_url": "https://www.instagram.com/p/DgsGvI3AIWx/",
+      "source": "Ajuntament de Sóller Instagram",
+      "source_id": "watched-instagram-ajuntament_de_soller",
+      "mode": "automatic_collected",
+      "recorded_at": "2026-12-08T16:06:53.759931+00:00",
+      "error": "No se pudo consultar la vista previa en Meta (RuntimeError) [code=10, subcode=None]."
     }
   ],
   "cooldowns": {
