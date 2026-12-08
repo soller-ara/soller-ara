@@ -1,12 +1,12 @@
 {
   "version": 1,
   "month": "2026-12",
-  "requests_this_month": 483,
-  "credits": 0.996768118333335,
-  "refilled_at": "2026-12-08T01:00:57.889968+00:00",
+  "requests_this_month": 486,
+  "credits": 0.9996398483333353,
+  "refilled_at": "2026-12-08T02:01:01.336044+00:00",
   "queries": {
     "Sóller": {
-      "checked_at": "2026-12-08T00:00:57.290465+00:00",
+      "checked_at": "2026-12-08T02:01:01.336044+00:00",
       "results": [
         {
           "title": "Sóller nombrará hijo adoptivo al pintor Masaya Nishimoto en un homenaje previsto para febrero",
@@ -196,7 +196,7 @@
       ]
     },
     "Fornalutx": {
-      "checked_at": "2026-12-08T00:00:57.290465+00:00",
+      "checked_at": "2026-12-08T02:01:01.336044+00:00",
       "results": [
         {
           "title": "Todos los mercados y mercadillos de Navidad de los pueblos de Mallorca en 2026: fechas, horarios y dónde se celebran",
@@ -222,7 +222,7 @@
       ]
     },
     "Deia": {
-      "checked_at": "2026-12-08T00:00:57.290465+00:00",
+      "checked_at": "2026-12-08T02:01:01.336044+00:00",
       "results": []
     }
   }
