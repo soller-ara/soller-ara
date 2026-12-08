@@ -177,7 +177,8 @@
         const facebookControls=node("div",undefined,"watch-controls");
         facebookControls.append(anchor("Abrir para compartir en Facebook",share.href,"facebook"),
           markButton(post,"facebook","Marcar Facebook como publicado"));
-        card.append(node("p","Facebook · pendiente de compartir"),pendingSince(post.facebookPendingSince),facebookControls);
+        card.append(node("p","Facebook · pendiente de compartir"),pendingSince(post.facebookPendingSince),facebookControls,
+          desktopFacebookShare(original.href));
       }
       if (post.instagram==="manual") {
         const instagramControls=node("div",undefined,"watch-controls");
@@ -186,6 +187,36 @@
       }
       group.list.append(card);
     }
+  }
+  function desktopFacebookShare(originalUrl) {
+    const section=node("details",undefined,"watch-facebook-desktop");
+    const controls=node("div",undefined,"watch-controls");
+    const feedback=node("p","","hint");
+    feedback.setAttribute("role","status");
+    const manualLink=node("input");
+    manualLink.type="url";
+    manualLink.value=originalUrl;
+    manualLink.readOnly=true;
+    manualLink.hidden=true;
+    manualLink.setAttribute("aria-label","Enlace original de Instagram");
+    const copy=button("Copiar enlace de Instagram",async()=>{
+      try {
+        await navigator.clipboard.writeText(originalUrl);
+        feedback.textContent="Enlace copiado. Pégalo en una publicación nueva de la página.";
+      } catch {
+        manualLink.hidden=false;
+        manualLink.focus();
+        manualLink.select();
+        feedback.textContent="Pulsa Ctrl+C (o ⌘C en Mac) para copiar el enlace seleccionado.";
+      }
+    });
+    const page=anchor("Abrir Facebook de Sóller Ara",
+      "https://www.facebook.com/profile.php?id=1384755221378998","facebook");
+    controls.append(copy,page);
+    section.append(node("summary","Compartir desde el ordenador"),
+      node("p","Copia el enlace y pégalo en una publicación nueva de la página de Sóller Ara.","hint"),
+      controls,manualLink,feedback);
+    return section;
   }
   function pendingSince(stamp) {
     const label=Number.isFinite(stamp)?time.format(new Date(stamp)):"fecha no registrada";

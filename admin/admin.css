@@ -146,6 +146,12 @@ fieldset{border:1px solid var(--border);border-radius:14px;padding:13px 15px}leg
 #watchPendingPanel .watch-card h5{margin:.35rem 0}
 .watch-card>small{display:block;line-height:1.5}
 .watch-controls{align-items:center;margin-bottom:8px}.watch-controls a{display:inline-flex;align-items:center}
+.watch-facebook-desktop{display:none}
+@media (hover:hover) and (pointer:fine){
+  .watch-facebook-desktop{display:block;margin:8px 0 14px;padding:8px 12px;border:1px solid var(--border);border-radius:11px}
+}
+.watch-facebook-desktop summary{cursor:pointer;color:var(--primary);font-weight:650}
+.watch-facebook-desktop input{width:100%}
 #social-watch [hidden]{display:none!important}
 .watch-preview-dialog{width:min(560px,calc(100vw - 24px));height:min(880px,calc(100dvh - 24px));max-width:none;max-height:calc(100dvh - 24px);padding:0;border:1px solid var(--border);border-radius:18px;background:var(--surface);color:var(--text);box-shadow:var(--shadow);overflow:hidden}
 .watch-preview-dialog[open]{display:grid;grid-template-rows:auto minmax(0,1fr) auto}
