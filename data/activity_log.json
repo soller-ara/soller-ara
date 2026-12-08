@@ -2,6 +2,16 @@
   "version": 1,
   "entries": [
     {
+      "id": "809063fc46149772",
+      "timestamp": "2026-12-08T17:23:33.028320+00:00",
+      "action": "source-disable",
+      "area": "sources",
+      "target_id": "sa-veu-soller",
+      "title": "Sa Veu de Sóller",
+      "detail": "Cambio de fuente completado desde Administración",
+      "status": "success"
+    },
+    {
       "id": "883509f2a2a442f0",
       "timestamp": "2026-12-08T11:19:34.353103+00:00",
       "action": "source-enable",
@@ -2488,16 +2498,6 @@
       "area": "publications",
       "target_id": "soller-ara-7336bc63739fbc39",
       "title": "Excel·lència fogonera a Xangai: Àngela Font firma un cinquè lloc mundial de cuina",
-      "detail": "Publicación propia creada desde Administración",
-      "status": "success"
-    },
-    {
-      "id": "3456ed9826b25f92",
-      "timestamp": "2026-09-29T16:45:56.769884+00:00",
-      "action": "publish",
-      "area": "publications",
-      "target_id": "soller-ara-9da2d7b514d6f57b",
-      "title": "Torrnen els Patis Oberts de cara al curs 2026/2027 per a infants i famílies!",
       "detail": "Publicación propia creada desde Administración",
       "status": "success"
     }
