@@ -1,26 +1,6 @@
 {
   "version": 1,
   "enabled": true,
-  "generated_at": "2026-12-08T21:06:57.980308+00:00",
-  "entries": [
-    {
-      "post_id": "2a3c693a46733197de74",
-      "title": "Nadal 2026: música, xocolatada i solidaritat",
-      "summary": "",
-      "source": "Col·legi Sagrats Cors · Sóller",
-      "source_id": "sagrats-cors-soller",
-      "source_type": "institution",
-      "category": "services",
-      "language": "ca",
-      "published_at": "2026-12-08T20:36:23+00:00",
-      "original_url": "https://www.sagratscors.es/2026/12/08/nadal-2026-musica-xocolatada-i-solidaritat-2/?utm_source=rss&utm_medium=rss&utm_campaign=nadal-2026-musica-xocolatada-i-solidaritat-2",
-      "content_policy": "headline_date_link_only",
-      "rights_status": "link_only_no_media_license",
-      "platforms": [
-        "facebook",
-        "instagram"
-      ],
-      "image_url": "https://soller-ara.github.io/soller-ara/assets/generated/social/2a3c693a46733197de74.jpg"
-    }
-  ]
+  "generated_at": null,
+  "entries": []
 }

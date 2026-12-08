@@ -1,12 +1,12 @@
 {
   "version": 1,
   "month": "2026-12",
-  "requests_this_month": 543,
-  "credits": 0.9986318975000033,
-  "refilled_at": "2026-12-08T21:01:00.126503+00:00",
+  "requests_this_month": 546,
+  "credits": 0.9949971441666698,
+  "refilled_at": "2026-12-08T22:00:55.764799+00:00",
   "queries": {
     "Sóller": {
-      "checked_at": "2026-12-08T20:01:01.491780+00:00",
+      "checked_at": "2026-12-08T22:00:55.764799+00:00",
       "results": [
         {
           "title": "Sóller nombrará hijo adoptivo al pintor Masaya Nishimoto en un homenaje previsto para febrero",
@@ -196,7 +196,7 @@
       ]
     },
     "Fornalutx": {
-      "checked_at": "2026-12-08T20:01:01.491780+00:00",
+      "checked_at": "2026-12-08T22:00:55.764799+00:00",
       "results": [
         {
           "title": "Todos los mercados y mercadillos de Navidad de los pueblos de Mallorca en 2026: fechas, horarios y dónde se celebran",
@@ -211,7 +211,7 @@
       "results": []
     },
     "Deià": {
-      "checked_at": "2026-12-08T20:01:01.491780+00:00",
+      "checked_at": "2026-12-08T22:00:55.764799+00:00",
       "results": [
         {
           "title": "Deià impulsa la recuperación del camino des Grau tras una actuación urbanística en suelo protegido",
