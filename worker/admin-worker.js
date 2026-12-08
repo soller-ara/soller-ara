@@ -34,7 +34,7 @@ export default {
 
     try {
       if (url.pathname === "/health") {
-        return json({ ok: true, service: "soller-ara-admin", version: "0.86", watchdog_stale_after_minutes: 60, capabilities: ["social_settings", "web_analytics", "manual_social_links", "manual_collection", "collection_watchdog", "social_watch", "social_watch_publication", "social_watch_push", "social_watch_pending", "social_watch_history", "mobility_editor", "mobility_batch", "mobility_refresh", "mobility_force"] }, 200, cors);
+        return json({ ok: true, service: "soller-ara-admin", version: "0.87", watchdog_stale_after_minutes: 60, capabilities: ["social_settings", "web_analytics", "manual_social_links", "manual_collection", "collection_watchdog", "social_watch", "social_watch_publication", "social_watch_push", "social_watch_pending", "social_watch_history", "social_watch_pending_since", "mobility_editor", "mobility_batch", "mobility_refresh", "mobility_force"] }, 200, cors);
       }
 
       if (url.pathname === "/api/login" && request.method === "POST") {
@@ -965,7 +965,7 @@ async function watchShares(db, env) {
     {kind:"manual", confirmedAt:mark.marked_at ?? null}]));
   const hidden = new Set(moderation.hidden_post_ids);
   const manualOriginals = new Map((manual.posts || []).map(post => [post.id, post.original_url]));
-  const facebookIds = new Map(), facebookOriginals = new Map(), needsReview = new Set();
+  const facebookIds = new Map(), facebookOriginals = new Map(), needsReview = new Map();
   for (const entry of log.entries) {
     if (entry.platform !== "facebook") continue;
     if (entry.status === "success") {
@@ -976,7 +976,10 @@ async function watchShares(db, env) {
         watchOriginal(manualOriginals.get(entry.post_id), "instagram");
       if (original) facebookOriginals.set(original.split("/")[4], confirmation);
     } else if (entry.status === "review_required") {
-      needsReview.add(entry.post_id);
+      const recordedAt = Date.parse(entry.recorded_at);
+      const previous = needsReview.get(entry.post_id);
+      needsReview.set(entry.post_id, Number.isFinite(recordedAt)
+        ? Math.min(previous ?? recordedAt, recordedAt) : previous ?? null);
     }
   }
   const now = Date.now(), pending = [], history = [];
@@ -992,7 +995,14 @@ async function watchShares(db, env) {
       ? "done" : needsReview.has(post.id) || now - stamp > WATCH_DAY ? "manual" : "automatic";
     const instagram = instagramConfirmation ? "done" : "manual";
     const row = {id:post.id, label:post.source, summary:post.summary, url, stamp};
-    if (facebook !== "done" || instagram !== "done") pending.push({...row, facebook, instagram});
+    if (facebook !== "done" || instagram !== "done") {
+      const collectedAt = Date.parse(post.collected_at);
+      const addedAt = Number.isFinite(collectedAt) ? collectedAt : null;
+      const facebookPendingSince = facebook === "automatic" ? addedAt :
+        needsReview.has(post.id) ? needsReview.get(post.id) :
+          addedAt === null ? null : Math.max(addedAt, stamp + WATCH_DAY);
+      pending.push({...row, facebook, instagram, facebookPendingSince, instagramPendingSince:addedAt});
+    }
     for (const [platform, confirmation] of [["facebook", facebookConfirmation], ["instagram", instagramConfirmation]]) {
       if (confirmation) history.push({...row, platform, ...confirmation});
     }

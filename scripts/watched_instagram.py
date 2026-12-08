@@ -54,7 +54,7 @@ def update_watch_archive(archive, snapshot, posts, previous, log, now, describe)
                 "source_id": "watched-instagram-" + handle, "source": label,
                 "source_type": "social", "platform": "Instagram", "account": "@" + handle,
                 "language": "es", "category": category, "locality": "Sóller",
-                "published_at": published_at.isoformat(),
+                "published_at": published_at.isoformat(), "collected_at": now.isoformat(),
                 "title": title, "summary": summary, "url": row["url"],
                 "content_policy": "generated_social_summary", "rights_status": "platform_embed",
                 "image_allowed": False, "watch_instagram": True,

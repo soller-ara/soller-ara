@@ -180,11 +180,12 @@ const inboxPost={id:inboxId,source:'Museu',summary:'Ceràmica',url:'https://www.
   watch_instagram:true,published_at:'2026-11-25T10:00:00Z'};
 sql.exec("CREATE TABLE watch_shared (post_id TEXT, platform TEXT, PRIMARY KEY (post_id, platform))");
 sql.prepare("INSERT INTO watch_shared VALUES (?, ?)").run(legacyId,'instagram');
-watchedFeed={posts:[inboxPost,{...inboxPost,id:autoId,url:'https://www.instagram.com/p/P4/'},
+const addedAt='2026-11-25T12:00:00Z', reviewAt='2026-11-25T13:00:00Z';
+watchedFeed={posts:[inboxPost,{...inboxPost,id:autoId,url:'https://www.instagram.com/p/P4/',collected_at:addedAt},
   {...inboxPost,id:legacyId,url:'https://www.instagram.com/p/P5/'}]};
 manualPosts={posts:[{id:'separate-web-post',original_url:'https://www.instagram.com/p/P5/'}]};
 socialLog={entries:[
-  {post_id:inboxId,platform:'facebook',status:'review_required'},
+  {post_id:inboxId,platform:'facebook',status:'review_required',recorded_at:reviewAt},
   {post_id:inboxId,platform:'instagram',status:'success'},
   {post_id:'separate-web-post',platform:'facebook',status:'success',post_url:'https://example.com/news',
     recorded_at:'2026-11-25T15:00:00Z'}
@@ -193,6 +194,8 @@ assert.equal((await request(undefined,{url:inboxUrl,noAuth:true}))[0],401);
 const pending=async()=> (await request(undefined,{url:inboxUrl}))[1].pending;
 assert.deepEqual((await pending()).map(({facebook,instagram})=>[facebook,instagram]),
   [['manual','manual'],['automatic','manual']],'An Instagram card is separate from a repost');
+assert.deepEqual((await pending()).map(({facebookPendingSince,instagramPendingSince})=>[facebookPendingSince,instagramPendingSince]),
+  [[Date.parse(reviewAt),null],[Date.parse(addedAt),Date.parse(addedAt)]]);
 assert.equal((await request({action:'mark_shared',id:autoId,platform:'facebook'}))[0],409);
 assert.equal((await request({action:'mark_shared',id:inboxId,platform:'instagram'}))[0],200);
 assert.deepEqual((await pending()).map(({facebook,instagram})=>[facebook,instagram]),

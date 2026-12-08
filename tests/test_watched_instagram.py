@@ -30,6 +30,7 @@ class WatchedInstagramTests(unittest.TestCase):
             result = apply(rows, then, [{"original_url": "https://instagram.com/p/Same/?igsh=abc"}])
             self.assertEqual(len(result), 1)
             self.assertEqual(result[0]["url"], rows[1]["url"])
+            self.assertEqual(result[0]["collected_at"], then.isoformat())
             self.assertEqual(result[0]["rights_status"], "platform_embed")
             self.assertFalse(result[0]["image_allowed"])
             self.assertTrue(result[0]["watch_active"])

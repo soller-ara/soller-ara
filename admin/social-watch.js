@@ -156,7 +156,8 @@
       const previewControls=node("div",undefined,"watch-controls");
       const key=[group.key,post.id,post.platform].join(":");
       addPreviewButton(previewControls,{...post,k:key,network:"instagram"});
-      card.append(node("small",time.format(new Date(post.stamp))),node("h5",post.label),node("p",post.summary),previewControls);
+      const originalDate=time.format(new Date(post.stamp));
+      card.append(node("small",group.key==="history"?originalDate:"Publicación original · "+originalDate),node("h5",post.label),node("p",post.summary),previewControls);
       if (group.key==="history") {
         const label=post.platform==="facebook"?"Facebook":"Instagram · repost";
         const method=post.kind==="manual"?"Marcado manualmente":"Confirmado por Sóller Ara";
@@ -166,7 +167,7 @@
         continue;
       }
       if (group.key==="automatic") {
-        card.append(node("p","Facebook · a la espera del envío automático"));
+        card.append(node("p","Facebook · a la espera del envío automático"),pendingSince(post.facebookPendingSince));
         group.list.append(card);
         continue;
       }
@@ -176,15 +177,19 @@
         const facebookControls=node("div",undefined,"watch-controls");
         facebookControls.append(anchor("Abrir para compartir en Facebook",share.href,"facebook"),
           markButton(post,"facebook","Marcar Facebook como publicado"));
-        card.append(node("p","Facebook · pendiente de compartir"),facebookControls);
+        card.append(node("p","Facebook · pendiente de compartir"),pendingSince(post.facebookPendingSince),facebookControls);
       }
       if (post.instagram==="manual") {
         const instagramControls=node("div",undefined,"watch-controls");
         instagramControls.append(original,markButton(post,"instagram","Marcar repost como hecho"));
-        card.append(node("p","Instagram · pendiente de repost del original"),instagramControls);
+        card.append(node("p","Instagram · pendiente de repost del original"),pendingSince(post.instagramPendingSince),instagramControls);
       }
       group.list.append(card);
     }
+  }
+  function pendingSince(stamp) {
+    const label=Number.isFinite(stamp)?time.format(new Date(stamp)):"fecha no registrada";
+    return node("small","Pendiente desde · "+label);
   }
   function renderPending() {
     const manual=pending.filter(post=>post.facebook==="manual"||post.instagram==="manual");
