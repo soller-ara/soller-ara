@@ -2,6 +2,16 @@
   "version": 1,
   "entries": [
     {
+      "id": "01cfe40443cef7a5",
+      "timestamp": "2026-12-08T17:23:48.202177+00:00",
+      "action": "source-disable",
+      "area": "sources",
+      "target_id": "setmanari-soller",
+      "title": "Setmanari Sóller",
+      "detail": "Cambio de fuente completado desde Administración",
+      "status": "success"
+    },
+    {
       "id": "809063fc46149772",
       "timestamp": "2026-12-08T17:23:33.028320+00:00",
       "action": "source-disable",
@@ -2488,16 +2498,6 @@
       "area": "publications",
       "target_id": "soller-ara-8fa74fd10f10800c",
       "title": "Volem aules climatitzades",
-      "detail": "Publicación propia creada desde Administración",
-      "status": "success"
-    },
-    {
-      "id": "6bac7680a3b3e86f",
-      "timestamp": "2026-09-29T18:22:40.148928+00:00",
-      "action": "publish",
-      "area": "publications",
-      "target_id": "soller-ara-7336bc63739fbc39",
-      "title": "Excel·lència fogonera a Xangai: Àngela Font firma un cinquè lloc mundial de cuina",
       "detail": "Publicación propia creada desde Administración",
       "status": "success"
     }
