@@ -1,64 +1,6 @@
 {
   "version": 1,
   "enabled": true,
-  "generated_at": "2026-12-07T23:06:51.261549+00:00",
-  "entries": [
-    {
-      "post_id": "1846fb852c218206875a",
-      "title": "Libertad para tres de los ocho detenidos en el 'after' de la finca en la carretera de Sóller",
-      "summary": "",
-      "source": "Mallorcadiario · Sóller",
-      "source_id": "mallorcadiario-soller",
-      "source_type": "media",
-      "category": "news",
-      "language": "es",
-      "published_at": "2026-12-07T19:30:09+00:00",
-      "original_url": "https://www.mallorcadiario.com/libertad-para-tres-de-los-ocho-detenidos-en-el-after-de-la-finca-en-la-carretera-de-soller",
-      "content_policy": "headline_date_link_only",
-      "rights_status": "link_only_no_media_license",
-      "platforms": [
-        "facebook",
-        "instagram"
-      ],
-      "image_url": "https://soller-ara.github.io/soller-ara/assets/generated/social/1846fb852c218206875a.jpg"
-    },
-    {
-      "post_id": "watch-ig-1e25e7858c81908ea10c",
-      "title": "Publicación de Ajuntament de Sóller Instagram",
-      "summary": "La publicación menciona: horabaixa, acompanyat, família, amistats, d’en.",
-      "source": "Ajuntament de Sóller Instagram",
-      "source_id": "watched-instagram-ajuntament_de_soller",
-      "source_type": "social",
-      "category": "news",
-      "language": "es",
-      "published_at": "2026-12-07T18:45:58+00:00",
-      "original_url": "https://www.instagram.com/p/DgqGs2dgKpS/",
-      "content_policy": "generated_social_summary",
-      "rights_status": "platform_embed",
-      "platforms": [
-        "facebook"
-      ],
-      "image_url": "",
-      "watch_instagram": true
-    },
-    {
-      "post_id": "watch-ig-3db6103a17e1345872f6",
-      "title": "Publicación de CC Sant Vicenç de Paül Instagram",
-      "summary": "La publicación menciona: Segona, setmana, d’Advent, Continuam, camí.",
-      "source": "CC Sant Vicenç de Paül Instagram",
-      "source_id": "watched-instagram-ccsantvicencdepaulsoller",
-      "source_type": "social",
-      "category": "news",
-      "language": "es",
-      "published_at": "2026-12-07T18:31:18+00:00",
-      "original_url": "https://www.instagram.com/p/DgqDxGqICPD/",
-      "content_policy": "generated_social_summary",
-      "rights_status": "platform_embed",
-      "platforms": [
-        "facebook"
-      ],
-      "image_url": "",
-      "watch_instagram": true
-    }
-  ]
+  "generated_at": null,
+  "entries": []
 }
