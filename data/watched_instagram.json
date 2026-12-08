@@ -1520,6 +1520,26 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true
+    },
+    {
+      "id": "watch-ig-22f53f0a1a9235052fcf",
+      "source_id": "watched-instagram-col.legisagratscorssoller",
+      "source": "Col.legi Sagrats Cors Sóller",
+      "source_type": "social",
+      "platform": "Instagram",
+      "account": "@col.legisagratscorssoller",
+      "language": "es",
+      "category": "culture",
+      "locality": "Sóller",
+      "published_at": "2026-12-08T11:54:59+00:00",
+      "collected_at": "2026-12-08T13:07:56.612804+00:00",
+      "title": "Publicación de Col.legi Sagrats Cors Sóller",
+      "summary": "La publicación trata de un concierto. Referencias: DESEMBRE, CONCERT, NADAL, Vos.",
+      "url": "https://www.instagram.com/reel/Dgr8SVoSiB7/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "image_allowed": false,
+      "watch_instagram": true
     }
   ],
   "seen": [
@@ -1601,6 +1621,7 @@
     "DgqLF1QB1-4",
     "DgqVIMQEeih",
     "Dgr2E0ojEut",
+    "Dgr8SVoSiB7",
     "DgrhyM9PQUm",
     "Dgrocl7BWMR"
   ],
