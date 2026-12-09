@@ -3,7 +3,7 @@ main = "admin-worker.js"
 compatibility_date = "2026-09-16"
 
 [triggers]
-crons = ["*/15 * * * *"]
+crons = ["*/5 * * * *"]
 
 [vars]
 ALLOWED_ORIGIN = "https://soller-ara.github.io"

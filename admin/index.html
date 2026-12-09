@@ -10,7 +10,7 @@
   <link rel="apple-touch-icon" sizes="180x180" href="../assets/brand/apple-touch-icon.png" />
   <title>Administración · Sóller Ara</title>
   <link rel="preload" as="image" href="../assets/brand/logo-soller-ara-web.png" />
-  <link rel="stylesheet" href="./admin.css?v=0.94.12" />
+  <link rel="stylesheet" href="./admin.css?v=0.94.13" />
 </head>
 <body>
   <main class="admin-shell">
@@ -41,7 +41,7 @@
         <div class="header-actions">
           <a class="public-link button-secondary" href="../index.html">Volver a Sóller Ara</a>
           <button id="refreshAdminPageButton" class="button-secondary" type="button" title="Actualizar la página de Administración"><span aria-hidden="true">↻</span> Actualizar</button>
-          <span id="adminVersion" class="status-pill">v0.94.12</span>
+          <span id="adminVersion" class="status-pill">v0.94.13</span>
           <span id="connectionState" class="status-pill">Conectado</span>
           <button id="logoutButton" class="button-secondary" type="button">Salir</button>
         </div>
@@ -191,6 +191,7 @@
           <button id="watchPostsTab" type="button" role="tab" aria-selected="false" aria-controls="watchPostsPanel" tabindex="-1">Publicaciones de mis cuentas</button>
           <button id="watchAddTab" type="button" role="tab" aria-selected="false" aria-controls="watchAddPanel" tabindex="-1">Añadir cuenta</button>
         </div>
+        <p id="watchOverdue" class="watch-notice" role="status" hidden></p>
         <p id="watchFeedback" class="message" role="status" aria-live="polite"></p>
         <div id="watchPendingPanel" class="panel-card" role="tabpanel" aria-labelledby="watchPendingTab">
           <div class="module-heading"><h3 id="watchPendingHeading">Pendientes de compartir</h3>
@@ -312,12 +313,12 @@
   </main>
 
   <script src="./public-data.js?v=0.61"></script>
-  <script src="./config.js?v=0.94.12"></script>
+  <script src="./config.js?v=0.94.13"></script>
   <script src="./collection-health.js?v=0.93.3"></script>
-  <script src="./editorial-guide.js?v=0.94.12"></script>
-  <script src="./web-discovery.js?v=0.94.12"></script>
+  <script src="./editorial-guide.js?v=0.94.13"></script>
+  <script src="./web-discovery.js?v=0.94.13"></script>
   <script src="./mobility.js?v=8"></script>
-  <script src="./admin.js?v=0.94.12"></script>
-  <script src="./social-watch.js?v=0.94.12"></script>
+  <script src="./admin.js?v=0.94.13"></script>
+  <script src="./social-watch.js?v=0.94.13"></script>
 </body>
 </html>

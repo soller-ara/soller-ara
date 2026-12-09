@@ -34,7 +34,7 @@ export default {
 
     try {
       if (url.pathname === "/health") {
-        return json({ ok: true, service: "soller-ara-admin", version: "0.87", watchdog_stale_after_minutes: 60, capabilities: ["social_settings", "web_analytics", "manual_social_links", "manual_collection", "collection_watchdog", "social_watch", "social_watch_publication", "social_watch_push", "social_watch_pending", "social_watch_history", "social_watch_pending_since", "mobility_editor", "mobility_batch", "mobility_refresh", "mobility_force"] }, 200, cors);
+        return json({ ok: true, service: "soller-ara-admin", version: "0.88", watchdog_stale_after_minutes: 60, capabilities: ["social_settings", "web_analytics", "manual_social_links", "manual_collection", "collection_watchdog", "social_watch", "social_watch_publication", "social_watch_push", "social_watch_pending", "social_watch_history", "social_watch_pending_since", "social_watch_cadence", "mobility_editor", "mobility_batch", "mobility_refresh", "mobility_force"] }, 200, cors);
       }
 
       if (url.pathname === "/api/login" && request.method === "POST") {
@@ -337,12 +337,16 @@ async function status(env, cors) {
 }
 
 async function scheduledCollection(controller, env) {
+  let reading;
   try {
-    await watchTick(env);
+    reading = await watchTick(env);
   } catch {
     console.warn("SOCIAL_WATCH_READ: no se pudo completar la comprobación programada.");
+    reading = { action: "social_watch_failed" };
   }
-  if (new Date(controller?.scheduledTime ?? Date.now()).getUTCMinutes() === 0) {
+  const minute = new Date(controller?.scheduledTime ?? Date.now()).getUTCMinutes();
+  if (minute % 15 !== 0) return reading;
+  if (minute === 0) {
     const inputs = await watchPublicationInputs(env, true);
     if (inputs.watch_snapshot) {
       await githubDispatch(env, "update-sources.yml", inputs, AbortSignal.timeout(12000));
@@ -1024,14 +1028,16 @@ async function watchApi(req,env,cors) {
       if(!watchValidDay(from)||!watchValidDay(to)||from>to||Date.parse(to)-Date.parse(from)>6*WATCH_DAY)throw watchFail("dates");
       const before=u.searchParams.get("before")||"";const match=before.match(/^(\d{1,16}):([\w.:_-]{1,220})$/);
       if(before&&!match)throw watchFail("dates");
-      const [accounts,posts]=await db.batch([
+      const [accounts,posts,overdue]=await db.batch([
         db.prepare("SELECT id,label,profile,network,handle,page_id,status,attempted,completed,earliest FROM watch_accounts ORDER BY label COLLATE NOCASE,id"),
         db.prepare(`SELECT p.k,p.stamp,p.url,p.brief,a.label,a.network FROM watch_posts p JOIN watch_accounts a ON a.id=p.account
           WHERE day BETWEEN ? AND ? AND (p.stamp < ? OR (p.stamp=? AND p.k>?)) ORDER BY p.stamp DESC,p.k LIMIT 51`)
-          .bind(from,to,match?Number(match[1]):9007199254740991,match?Number(match[1]):9007199254740991,match?match[2]:"")
+          .bind(from,to,match?Number(match[1]):9007199254740991,match?Number(match[1]):9007199254740991,match?match[2]:""),
+        db.prepare("SELECT COUNT(*) AS count FROM watch_accounts WHERE network='instagram' AND due < ?")
+          .bind(Date.now()-60*60*1000)
       ]);
       const rows=posts.results.slice(0,50),last=rows.at(-1);
-      return json({accounts:accounts.results,posts:rows,next:posts.results.length>50?last.stamp+":"+last.k:""},200,cors);
+      return json({accounts:accounts.results,posts:rows,overdueInstagramAccounts:overdue.results[0].count,next:posts.results.length>50?last.stamp+":"+last.k:""},200,cors);
     }
     if(req.method!=="POST")return json({error:"Método no permitido."},405,cors);
     let b; try{b=await req.json();}catch{throw watchFail("profile");}if(!b||typeof b!=="object"||Array.isArray(b))throw watchFail("profile");
