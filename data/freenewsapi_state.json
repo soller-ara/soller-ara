@@ -1,13 +1,19 @@
 {
   "version": 1,
   "month": "2026-12",
-  "requests_this_month": 591,
-  "credits": 0.9851508116666712,
-  "refilled_at": "2026-12-09T13:00:43.949200+00:00",
+  "requests_this_month": 594,
+  "credits": 0.9807345400000043,
+  "refilled_at": "2026-12-09T14:00:38.649674+00:00",
   "queries": {
     "Sóller": {
-      "checked_at": "2026-12-09T11:40:36.525613+00:00",
+      "checked_at": "2026-12-09T14:00:38.649674+00:00",
       "results": [
+        {
+          "title": "Maria del Mar Bonet, Juanjo Montserrat, Borja Penalva, la Coral UIB y La Maria actuarán en la Nit de la Cultura 2026",
+          "url": "https://www.diariodemallorca.es/cultura/2026/12/09/maria-mar-bonet-juanjo-montserrat-137312091.html",
+          "published_at": "2026-12-09T12:20:26Z",
+          "lang": "es"
+        },
         {
           "title": "Sóller nombrará hijo adoptivo al pintor Masaya Nishimoto en un homenaje previsto para febrero",
           "url": "https://www.diariodemallorca.es/part-forana/2026/12/07/soller-nombrara-hijo-adoptivo-pintor-137266929.html",
@@ -196,7 +202,7 @@
       ]
     },
     "Fornalutx": {
-      "checked_at": "2026-12-09T11:40:36.525613+00:00",
+      "checked_at": "2026-12-09T14:00:38.649674+00:00",
       "results": [
         {
           "title": "Todos los mercados y mercadillos de Navidad de los pueblos de Mallorca en 2026: fechas, horarios y dónde se celebran",
@@ -211,7 +217,7 @@
       "results": []
     },
     "Deià": {
-      "checked_at": "2026-12-09T12:01:02.082852+00:00",
+      "checked_at": "2026-12-09T14:00:38.649674+00:00",
       "results": [
         {
           "title": "Deià impulsa la recuperación del camino des Grau tras una actuación urbanística en suelo protegido",

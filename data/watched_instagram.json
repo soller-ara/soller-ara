@@ -1780,6 +1780,26 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true
+    },
+    {
+      "id": "watch-ig-2dc0211f4a425c7a4bd2",
+      "source_id": "watched-instagram-soller_ben_amunt",
+      "source": "Sóller Ben Amunt",
+      "source_type": "social",
+      "platform": "Instagram",
+      "account": "@soller_ben_amunt",
+      "language": "es",
+      "category": "news",
+      "locality": "Sóller",
+      "published_at": "2026-12-09T12:58:24+00:00",
+      "collected_at": "2026-12-09T14:05:55.202089+00:00",
+      "title": "Publicación de Sóller Ben Amunt",
+      "summary": "La publicación menciona: Falta, poc, acabar, l'any, hora.",
+      "url": "https://www.instagram.com/p/DguogEWPt2L/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "image_allowed": false,
+      "watch_instagram": true
     }
   ],
   "seen": [
@@ -1875,7 +1895,8 @@
     "DguMq-htSDt",
     "DguNRtfhFs7",
     "DguO2_gxjZJ",
-    "DguSr1UCFva"
+    "DguSr1UCFva",
+    "DguogEWPt2L"
   ],
   "started_at": "2026-12-03T16:56:48.333107+00:00"
 }
