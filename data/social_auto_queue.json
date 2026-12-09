@@ -1,26 +1,6 @@
 {
   "version": 1,
   "enabled": true,
-  "generated_at": "2026-12-09T10:07:24.011747+00:00",
-  "entries": [
-    {
-      "post_id": "watch-ig-64f08e0bc900b6b65912",
-      "title": "Publicación de Corriola Teatre",
-      "summary": "Vídeo sin descripción de la fuente.",
-      "source": "Corriola Teatre",
-      "source_id": "watched-instagram-corriolateatresoller",
-      "source_type": "social",
-      "category": "news",
-      "language": "es",
-      "published_at": "2026-12-09T08:33:47+00:00",
-      "original_url": "https://www.instagram.com/reel/DguKKMsoXae/",
-      "content_policy": "generated_social_summary",
-      "rights_status": "platform_embed",
-      "platforms": [
-        "facebook"
-      ],
-      "image_url": "",
-      "watch_instagram": true
-    }
-  ]
+  "generated_at": null,
+  "entries": []
 }
