@@ -1620,6 +1620,46 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true
+    },
+    {
+      "id": "watch-ig-810d2537075cc78cf088",
+      "source_id": "watched-instagram-clubvoleisoller",
+      "source": "Club Volei Sóller",
+      "source_type": "social",
+      "platform": "Instagram",
+      "account": "@clubvoleisoller",
+      "language": "es",
+      "category": "services",
+      "locality": "Sóller",
+      "published_at": "2026-12-09T08:44:37+00:00",
+      "collected_at": "2026-12-09T09:47:29.056691+00:00",
+      "title": "Publicación de Club Volei Sóller",
+      "summary": "La publicación trata de el transporte. Referencias: JUVENIL, MANACOR, CVS, TREN.",
+      "url": "https://www.instagram.com/p/DguLd0zNlG_/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "image_allowed": false,
+      "watch_instagram": true
+    },
+    {
+      "id": "watch-ig-027830ec07ebf292b200",
+      "source_id": "watched-instagram-clubvoleisoller",
+      "source": "Club Volei Sóller",
+      "source_type": "social",
+      "platform": "Instagram",
+      "account": "@clubvoleisoller",
+      "language": "es",
+      "category": "sports",
+      "locality": "Sóller",
+      "published_at": "2026-12-09T08:55:09+00:00",
+      "collected_at": "2026-12-09T09:47:29.056691+00:00",
+      "title": "Publicación de Club Volei Sóller",
+      "summary": "La publicación trata de una competición. Referencias: SUPERLLIGA, JORNADA, SANT, QUIRZE.",
+      "url": "https://www.instagram.com/p/DguMq-htSDt/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "image_allowed": false,
+      "watch_instagram": true
     }
   ],
   "seen": [
@@ -1707,7 +1747,9 @@
     "Dgs8E8RkV6x",
     "DgsGvI3AIWx",
     "DgsO9L0tOse",
-    "DgsWAJegBbq"
+    "DgsWAJegBbq",
+    "DguLd0zNlG_",
+    "DguMq-htSDt"
   ],
   "started_at": "2026-12-03T16:56:48.333107+00:00"
 }
