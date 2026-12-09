@@ -10494,23 +10494,6 @@
     {
       "post_id": "48c06b0f4a42cac857ba",
       "platform": "instagram",
-      "status": "publishing",
-      "remote_id": "",
-      "remote_url": "",
-      "title": "EL GREUGE DELS FEMS O LA INEFICÀCIA DEL PP",
-      "post_url": "https://mespersoller.cat/el-greuge-dels-fems-o-la-ineficacia-del-pp/",
-      "source": "MÉS per Sóller",
-      "source_id": "mes-per-soller",
-      "mode": "automatic_collected",
-      "recorded_at": "2026-11-06T08:53:02.999326+00:00",
-      "error": "",
-      "retry_requested": true,
-      "container_id": "18123942256905740",
-      "stage": "media_publish"
-    },
-    {
-      "post_id": "48c06b0f4a42cac857ba",
-      "platform": "instagram",
       "status": "success",
       "remote_id": "18103880783564194",
       "remote_url": "https://www.instagram.com/p/DfZOMm0FC66/",
@@ -25360,6 +25343,20 @@
       "source_id": "watched-instagram-bibliosoller",
       "mode": "automatic_collected",
       "recorded_at": "2026-12-09T13:08:44.349511+00:00",
+      "error": "No se pudo consultar la vista previa en Meta (RuntimeError) [code=10, subcode=None]."
+    },
+    {
+      "post_id": "watch-ig-2dc0211f4a425c7a4bd2",
+      "platform": "facebook",
+      "status": "review_required",
+      "remote_id": "",
+      "remote_url": "",
+      "title": "Publicación de Sóller Ben Amunt",
+      "post_url": "https://www.instagram.com/p/DguogEWPt2L/",
+      "source": "Sóller Ben Amunt",
+      "source_id": "watched-instagram-soller_ben_amunt",
+      "mode": "automatic_collected",
+      "recorded_at": "2026-12-09T14:06:34.753620+00:00",
       "error": "No se pudo consultar la vista previa en Meta (RuntimeError) [code=10, subcode=None]."
     }
   ],
