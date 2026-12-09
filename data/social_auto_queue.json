@@ -1,19 +1,38 @@
 {
   "version": 1,
   "enabled": true,
-  "generated_at": "2026-12-09T16:07:52.465735+00:00",
+  "generated_at": "2026-12-09T16:36:08.329233+00:00",
   "entries": [
     {
-      "post_id": "watch-ig-eac81c5a1c20fa7dc8ab",
-      "title": "Publicación de Club Basquest Juventut Mariana",
-      "summary": "La publicación menciona: Seguim, entrenaments, nostres, Mini, joventutmariana.",
-      "source": "Club Basquest Juventut Mariana",
-      "source_id": "watched-instagram-joventutmariana",
+      "post_id": "watch-ig-82e054955e74900932df",
+      "title": "Publicación de Ajuntament de Sóller Instagram",
+      "summary": "La publicación trata de un taller. Hora mencionada: 11.00 h.",
+      "source": "Ajuntament de Sóller Instagram",
+      "source_id": "watched-instagram-ajuntament_de_soller",
+      "source_type": "social",
+      "category": "agenda",
+      "language": "es",
+      "published_at": "2026-12-09T15:42:56+00:00",
+      "original_url": "https://www.instagram.com/p/Dgu7C5WuC0V/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "platforms": [
+        "facebook"
+      ],
+      "image_url": "",
+      "watch_instagram": true
+    },
+    {
+      "post_id": "watch-ig-288858224f4bc2b9acdd",
+      "title": "Publicación de Veu de Sóller Instagram",
+      "summary": "La publicación menciona: Soller, SaVeu, VeuDeSoller.",
+      "source": "Veu de Sóller Instagram",
+      "source_id": "watched-instagram-veudesoller",
       "source_type": "social",
       "category": "news",
       "language": "es",
-      "published_at": "2026-12-09T14:55:24+00:00",
-      "original_url": "https://www.instagram.com/p/Dgu1mi0uV3x/",
+      "published_at": "2026-12-09T15:39:23+00:00",
+      "original_url": "https://www.instagram.com/p/Dgu66ohl5Hv/",
       "content_policy": "generated_social_summary",
       "rights_status": "platform_embed",
       "platforms": [
