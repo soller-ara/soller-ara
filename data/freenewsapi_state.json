@@ -1,12 +1,12 @@
 {
   "version": 1,
   "month": "2026-12",
-  "requests_this_month": 564,
-  "credits": 0.9974010666666704,
-  "refilled_at": "2026-12-09T04:00:58.649506+00:00",
+  "requests_this_month": 567,
+  "credits": 0.9988907233333375,
+  "refilled_at": "2026-12-09T05:01:00.437094+00:00",
   "queries": {
     "Sóller": {
-      "checked_at": "2026-12-09T03:01:11.207143+00:00",
+      "checked_at": "2026-12-09T05:01:00.437094+00:00",
       "results": [
         {
           "title": "Sóller nombrará hijo adoptivo al pintor Masaya Nishimoto en un homenaje previsto para febrero",
@@ -185,7 +185,7 @@
       ]
     },
     "Port de Sóller": {
-      "checked_at": "2026-12-09T03:01:11.207143+00:00",
+      "checked_at": "2026-12-09T05:01:00.437094+00:00",
       "results": [
         {
           "title": "Un proyecto de reutilización de agua regenerada de Calvià 2000 recibe un premio de la FEMP",
@@ -207,7 +207,7 @@
       ]
     },
     "Biniaraix": {
-      "checked_at": "2026-12-09T03:01:11.207143+00:00",
+      "checked_at": "2026-12-09T05:01:00.437094+00:00",
       "results": []
     },
     "Deià": {
