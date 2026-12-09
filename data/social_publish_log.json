@@ -10550,23 +10550,6 @@
     {
       "post_id": "0a61c410d973939a7757",
       "platform": "instagram",
-      "status": "publishing",
-      "remote_id": "",
-      "remote_url": "",
-      "title": "«Intentam introduir noves activitats»",
-      "post_url": "https://www.elsoller.cat/soller/local/2026/11/06/354753/intentam-introduir-noves-activitats.html",
-      "source": "Setmanari Sóller",
-      "source_id": "setmanari-soller",
-      "mode": "automatic_collected",
-      "recorded_at": "2026-11-06T11:08:33.575833+00:00",
-      "error": "",
-      "retry_requested": true,
-      "container_id": "18123962797905740",
-      "stage": "media_publish"
-    },
-    {
-      "post_id": "0a61c410d973939a7757",
-      "platform": "instagram",
       "status": "success",
       "remote_id": "18121319747067600",
       "remote_url": "https://www.instagram.com/p/DfZdtHul3qo/",
@@ -25396,6 +25379,34 @@
       "source_id": "watched-instagram-veudesoller",
       "mode": "automatic_collected",
       "recorded_at": "2026-12-09T17:08:09.164463+00:00",
+      "error": "No se pudo consultar la vista previa en Meta (RuntimeError) [code=10, subcode=None]."
+    },
+    {
+      "post_id": "watch-ig-669d3712b7bb32a15039",
+      "platform": "facebook",
+      "status": "review_required",
+      "remote_id": "",
+      "remote_url": "",
+      "title": "Publicación de Ajuntament de Sóller Instagram",
+      "post_url": "https://www.instagram.com/p/DgvEZ7yO5n-/",
+      "source": "Ajuntament de Sóller Instagram",
+      "source_id": "watched-instagram-ajuntament_de_soller",
+      "mode": "automatic_collected",
+      "recorded_at": "2026-12-09T18:07:41.055340+00:00",
+      "error": "No se pudo consultar la vista previa en Meta (RuntimeError) [code=10, subcode=None]."
+    },
+    {
+      "post_id": "watch-ig-dae39f390837f1e6beb9",
+      "platform": "facebook",
+      "status": "review_required",
+      "remote_id": "",
+      "remote_url": "",
+      "title": "Publicación de Veu de Sóller Instagram",
+      "post_url": "https://www.instagram.com/p/Dgu5U2al2St/",
+      "source": "Veu de Sóller Instagram",
+      "source_id": "watched-instagram-veudesoller",
+      "mode": "automatic_collected",
+      "recorded_at": "2026-12-09T18:07:41.355246+00:00",
       "error": "No se pudo consultar la vista previa en Meta (RuntimeError) [code=10, subcode=None]."
     }
   ],
