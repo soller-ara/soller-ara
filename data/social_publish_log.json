@@ -10522,23 +10522,6 @@
     {
       "post_id": "773901bc3ca677c762e0",
       "platform": "instagram",
-      "status": "publishing",
-      "remote_id": "",
-      "remote_url": "",
-      "title": "Sóller registra 18 episodis matinals de contaminació durant l’octubre",
-      "post_url": "https://saveu.cat/noticies/soller-registra-18-episodis-matinals-de-contaminacio-durant-loctubre/",
-      "source": "Sa Veu de Sóller",
-      "source_id": "sa-veu-soller",
-      "mode": "automatic_collected",
-      "recorded_at": "2026-11-06T11:08:16.535352+00:00",
-      "error": "",
-      "retry_requested": true,
-      "container_id": "18123962731905740",
-      "stage": "media_publish"
-    },
-    {
-      "post_id": "773901bc3ca677c762e0",
-      "platform": "instagram",
       "status": "success",
       "remote_id": "18196969585399024",
       "remote_url": "https://www.instagram.com/p/DfZdqVzF-EY/",
@@ -25371,6 +25354,34 @@
       "source_id": "watched-instagram-joventutmariana",
       "mode": "automatic_collected",
       "recorded_at": "2026-12-09T16:08:15.444454+00:00",
+      "error": "No se pudo consultar la vista previa en Meta (RuntimeError) [code=10, subcode=None]."
+    },
+    {
+      "post_id": "watch-ig-82e054955e74900932df",
+      "platform": "facebook",
+      "status": "review_required",
+      "remote_id": "",
+      "remote_url": "",
+      "title": "Publicación de Ajuntament de Sóller Instagram",
+      "post_url": "https://www.instagram.com/p/Dgu7C5WuC0V/",
+      "source": "Ajuntament de Sóller Instagram",
+      "source_id": "watched-instagram-ajuntament_de_soller",
+      "mode": "automatic_collected",
+      "recorded_at": "2026-12-09T16:37:30.622988+00:00",
+      "error": "No se pudo consultar la vista previa en Meta (RuntimeError) [code=10, subcode=None]."
+    },
+    {
+      "post_id": "watch-ig-288858224f4bc2b9acdd",
+      "platform": "facebook",
+      "status": "review_required",
+      "remote_id": "",
+      "remote_url": "",
+      "title": "Publicación de Veu de Sóller Instagram",
+      "post_url": "https://www.instagram.com/p/Dgu66ohl5Hv/",
+      "source": "Veu de Sóller Instagram",
+      "source_id": "watched-instagram-veudesoller",
+      "mode": "automatic_collected",
+      "recorded_at": "2026-12-09T16:37:30.895755+00:00",
       "error": "No se pudo consultar la vista previa en Meta (RuntimeError) [code=10, subcode=None]."
     }
   ],
