@@ -1680,6 +1680,26 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true
+    },
+    {
+      "id": "watch-ig-f561180d8c3899050834",
+      "source_id": "watched-instagram-setmanarisoller",
+      "source": "Setmanari Sóller Instagram",
+      "source_type": "social",
+      "platform": "Instagram",
+      "account": "@setmanarisoller",
+      "language": "es",
+      "category": "politics",
+      "locality": "Sóller",
+      "published_at": "2026-12-09T08:28:18+00:00",
+      "collected_at": "2026-12-09T11:46:34.268285+00:00",
+      "title": "Publicación de Setmanari Sóller Instagram",
+      "summary": "La publicación menciona: L’oposició, reclama, revisió, l’ordenança, fems.",
+      "url": "https://www.instagram.com/p/DguJmWXsrAE/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "image_allowed": false,
+      "watch_instagram": true
     }
   ],
   "seen": [
@@ -1768,6 +1788,7 @@
     "DgsGvI3AIWx",
     "DgsO9L0tOse",
     "DgsWAJegBbq",
+    "DguJmWXsrAE",
     "DguKKMsoXae",
     "DguLd0zNlG_",
     "DguMq-htSDt"

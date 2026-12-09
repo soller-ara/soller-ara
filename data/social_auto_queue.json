@@ -1,6 +1,26 @@
 {
   "version": 1,
   "enabled": true,
-  "generated_at": null,
-  "entries": []
+  "generated_at": "2026-12-09T11:46:36.518138+00:00",
+  "entries": [
+    {
+      "post_id": "watch-ig-f561180d8c3899050834",
+      "title": "Publicación de Setmanari Sóller Instagram",
+      "summary": "La publicación menciona: L’oposició, reclama, revisió, l’ordenança, fems.",
+      "source": "Setmanari Sóller Instagram",
+      "source_id": "watched-instagram-setmanarisoller",
+      "source_type": "social",
+      "category": "politics",
+      "language": "es",
+      "published_at": "2026-12-09T08:28:18+00:00",
+      "original_url": "https://www.instagram.com/p/DguJmWXsrAE/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "platforms": [
+        "facebook"
+      ],
+      "image_url": "",
+      "watch_instagram": true
+    }
+  ]
 }
