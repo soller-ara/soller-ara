@@ -10438,23 +10438,6 @@
     {
       "post_id": "324c1be1bbfe2fb4aefa",
       "platform": "instagram",
-      "status": "publishing",
-      "remote_id": "",
-      "remote_url": "",
-      "title": "“La Creu Roja va ser pionera en l’organització de rescats”",
-      "post_url": "https://saveu.cat/entrevistes/la-creu-roja-va-ser-pionera-en-lorganitzacio-de-rescats/",
-      "source": "Sa Veu de Sóller",
-      "source_id": "sa-veu-soller",
-      "mode": "automatic_collected",
-      "recorded_at": "2026-11-06T08:52:28.933198+00:00",
-      "error": "",
-      "retry_requested": true,
-      "container_id": "18123942166905740",
-      "stage": "media_publish"
-    },
-    {
-      "post_id": "324c1be1bbfe2fb4aefa",
-      "platform": "instagram",
       "status": "success",
       "remote_id": "17965729641229130",
       "remote_url": "https://www.instagram.com/p/DfZOIagjYaA/",
@@ -25310,6 +25293,20 @@
       "source_id": "watched-instagram-clubvoleisoller",
       "mode": "automatic_collected",
       "recorded_at": "2026-12-09T10:01:33.451423+00:00",
+      "error": "No se pudo consultar la vista previa en Meta (RuntimeError) [code=10, subcode=None]."
+    },
+    {
+      "post_id": "watch-ig-64f08e0bc900b6b65912",
+      "platform": "facebook",
+      "status": "review_required",
+      "remote_id": "",
+      "remote_url": "",
+      "title": "Publicación de Corriola Teatre",
+      "post_url": "https://www.instagram.com/reel/DguKKMsoXae/",
+      "source": "Corriola Teatre",
+      "source_id": "watched-instagram-corriolateatresoller",
+      "mode": "automatic_collected",
+      "recorded_at": "2026-12-09T10:07:44.557745+00:00",
       "error": "No se pudo consultar la vista previa en Meta (RuntimeError) [code=10, subcode=None]."
     }
   ],
