@@ -1660,6 +1660,26 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true
+    },
+    {
+      "id": "watch-ig-64f08e0bc900b6b65912",
+      "source_id": "watched-instagram-corriolateatresoller",
+      "source": "Corriola Teatre",
+      "source_type": "social",
+      "platform": "Instagram",
+      "account": "@corriolateatresoller",
+      "language": "es",
+      "category": "news",
+      "locality": "Sóller",
+      "published_at": "2026-12-09T08:33:47+00:00",
+      "collected_at": "2026-12-09T10:07:21.816864+00:00",
+      "title": "Publicación de Corriola Teatre",
+      "summary": "Vídeo sin descripción de la fuente.",
+      "url": "https://www.instagram.com/reel/DguKKMsoXae/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "image_allowed": false,
+      "watch_instagram": true
     }
   ],
   "seen": [
@@ -1748,6 +1768,7 @@
     "DgsGvI3AIWx",
     "DgsO9L0tOse",
     "DgsWAJegBbq",
+    "DguKKMsoXae",
     "DguLd0zNlG_",
     "DguMq-htSDt"
   ],
