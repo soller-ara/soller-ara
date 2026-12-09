@@ -57,7 +57,8 @@ for (const timestamp of ['2026-10-19T10:59:59Z', '2026-10-19T10:30:00Z', '2026-1
   const test = scenario();
   const response = await vm.runInContext('worker.fetch(new Request("https://worker.test/health"), env)', test.context);
   const health = await response.json();
-  assert.equal(health.version, '0.87');
+  assert.equal(health.version, '0.88');
+  assert.ok(health.capabilities.includes('social_watch_cadence'));
   assert.ok(health.capabilities.includes('social_watch_history'));
   assert.ok(health.capabilities.includes('mobility_force'));
   assert.ok(health.capabilities.includes('mobility_refresh'));
@@ -95,7 +96,7 @@ for (const run of [
   assert.equal((await test.tick()).action, 'dispatched');
   assert.equal(test.posts().length, 1);
   assert.equal((await test.tick()).action, 'recent_attempt');
-  test.advance(59 * 60 * 1000);
+  test.advance(45 * 60 * 1000);
   assert.equal((await test.tick()).action, 'recent_attempt');
   assert.equal(test.posts().length, 1);
   assert.ok(!test.logs.join('').includes('test-only-watchdog-token'));
@@ -125,5 +126,11 @@ for (const options of [
 }
 const config = await fs.readFile('worker/wrangler.toml', 'utf8');
 const crons = JSON.parse(config.match(/^crons = (\[.*\])$/m)[1]);
-assert.deepEqual(crons, ['*/15 * * * *'], 'both reviews use the deployed quarter-hour schedule');
+assert.deepEqual(crons, ['*/5 * * * *'], 'account reads use the deployed five-minute schedule');
+{
+  const test = scenario();
+  test.advance(5 * 60 * 1000);
+  assert.equal((await test.tick()).action, 'watch_not_configured');
+  assert.equal(test.calls.length, 0, 'additional reading ticks leave the source watchdog on the quarter hour');
+}
 console.log('PASS: watchdog freshness ignores manual timestamps, preserves the hourly workflow, skips active/recent runs, limits retries, merges concurrent ticks, validates provider responses and never contacts Meta.');

@@ -93,7 +93,7 @@
   const months=new Intl.DateTimeFormat("es-ES",{timeZone:zone,dateStyle:"long"}), time=new Intl.DateTimeFormat("es-ES",{timeZone:zone,dateStyle:"short",timeStyle:"short"});
   const dateLabel=d=>months.format(new Date(d+"T12:00Z"));
   let mode="today",storeMode="loading",entries=[],items=[],next="",generation=0,busy=false,localReadable=true;
-  let batch=null;
+  let batch=null, overdueAccounts=null;
   const batchResults=new Map(),checkAll=el("watchCheckAll"),batchProgress=el("watchBatchProgress");
   const preview=el("watchPreviewDialog"),previewMedia=el("watchPreviewMedia"),previewClose=el("watchPreviewClose");
   const pendingMessage=el("watchPendingMessage");
@@ -276,6 +276,13 @@
   shareGroups.forEach(group=>group.more.addEventListener("click",()=>{group.limit+=20;renderPending();}));
   function render(){
     const p=filters(),local=readLocal();
+    const overdue=el("watchOverdue");
+    overdue.hidden=storeMode!=="server"||overdueAccounts===null||!entries.some(account=>account.network==="instagram");
+    overdue.textContent=overdue.hidden?"":overdueAccounts===1
+      ?"1 cuenta de Instagram lleva más de una hora de retraso en la revisión."
+      :overdueAccounts>1
+        ?overdueAccounts+" cuentas de Instagram llevan más de una hora de retraso en la revisión."
+        :"Ninguna cuenta de Instagram acumula más de una hora de retraso en la revisión.";
     form.querySelector('[type="submit"]').disabled=busy||!["server","device"].includes(storeMode)||(storeMode==="device"&&!localReadable);
     el("watchMode").textContent=storeMode==="device"?"Lista provisional de este dispositivo. Puedes guardar cuentas y abrir sus perfiles; la lectura automática y la sincronización requieren conectar el archivo privado en Cloudflare.":storeMode==="server"?"Lista privada de Administración, disponible desde tus dispositivos.":storeMode==="error"?"No se ha podido actualizar la lista. No se han cambiado tus cuentas.":"Consultando las cuentas…";
     el("watchImport").hidden=storeMode!=="server"||!local.length;el("watchImport").disabled=busy;
@@ -304,6 +311,7 @@
     if(!more){list.replaceChildren();items=[];next="";el("watchMore").hidden=true;}
     try{const data=await request({...p,...(more&&cursor?{before:cursor}:{})});if(version!==generation||!current())return;
       if(!Array.isArray(data.accounts)||!Array.isArray(data.posts))throw Error("Respuesta de seguimiento no válida.");
+      overdueAccounts=Number.isSafeInteger(data.overdueInstagramAccounts)?data.overdueInstagramAccounts:null;
       storeMode="server";entries=data.accounts;items=more?[...new Map([...items,...data.posts].map(v=>[v.k,v])).values()]:data.posts;next=data.next||"";
     }catch(e){if(version!==generation||!current())return;if(e.device){storeMode="device";entries=readLocal();items=[];next="";if(!localReadable)msg("No se ha podido leer la lista local.",true);}
       else{storeMode="error";msg(e.message,true);}}
