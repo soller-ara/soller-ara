@@ -25358,6 +25358,20 @@
       "mode": "automatic_collected",
       "recorded_at": "2026-12-09T14:06:34.753620+00:00",
       "error": "No se pudo consultar la vista previa en Meta (RuntimeError) [code=10, subcode=None]."
+    },
+    {
+      "post_id": "watch-ig-eac81c5a1c20fa7dc8ab",
+      "platform": "facebook",
+      "status": "review_required",
+      "remote_id": "",
+      "remote_url": "",
+      "title": "Publicación de Club Basquest Juventut Mariana",
+      "post_url": "https://www.instagram.com/p/Dgu1mi0uV3x/",
+      "source": "Club Basquest Juventut Mariana",
+      "source_id": "watched-instagram-joventutmariana",
+      "mode": "automatic_collected",
+      "recorded_at": "2026-12-09T16:08:15.444454+00:00",
+      "error": "No se pudo consultar la vista previa en Meta (RuntimeError) [code=10, subcode=None]."
     }
   ],
   "cooldowns": {
