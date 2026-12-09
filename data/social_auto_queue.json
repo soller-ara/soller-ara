@@ -1,26 +1,6 @@
 {
   "version": 1,
   "enabled": true,
-  "generated_at": "2026-12-09T01:06:24.747652+00:00",
-  "entries": [
-    {
-      "post_id": "watch-ig-5a4e345611a99ef646f5",
-      "title": "Publicación de Ajuntament de Sóller Instagram",
-      "summary": "La publicación trata de un taller. Hora mencionada: 16.00.",
-      "source": "Ajuntament de Sóller Instagram",
-      "source_id": "watched-instagram-ajuntament_de_soller",
-      "source_type": "social",
-      "category": "agenda",
-      "language": "es",
-      "published_at": "2026-12-08T21:10:51+00:00",
-      "original_url": "https://www.instagram.com/p/Dgs8E8RkV6x/",
-      "content_policy": "generated_social_summary",
-      "rights_status": "platform_embed",
-      "platforms": [
-        "facebook"
-      ],
-      "image_url": "",
-      "watch_instagram": true
-    }
-  ]
+  "generated_at": null,
+  "entries": []
 }
