@@ -1800,6 +1800,26 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true
+    },
+    {
+      "id": "watch-ig-eac81c5a1c20fa7dc8ab",
+      "source_id": "watched-instagram-joventutmariana",
+      "source": "Club Basquest Juventut Mariana",
+      "source_type": "social",
+      "platform": "Instagram",
+      "account": "@joventutmariana",
+      "language": "es",
+      "category": "news",
+      "locality": "Sóller",
+      "published_at": "2026-12-09T14:55:24+00:00",
+      "collected_at": "2026-12-09T16:07:50.955130+00:00",
+      "title": "Publicación de Club Basquest Juventut Mariana",
+      "summary": "La publicación menciona: Seguim, entrenaments, nostres, Mini, joventutmariana.",
+      "url": "https://www.instagram.com/p/Dgu1mi0uV3x/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "image_allowed": false,
+      "watch_instagram": true
     }
   ],
   "seen": [
@@ -1888,6 +1908,7 @@
     "DgsGvI3AIWx",
     "DgsO9L0tOse",
     "DgsWAJegBbq",
+    "Dgu1mi0uV3x",
     "DguJmWXsrAE",
     "DguKKMsoXae",
     "DguLd0zNlG_",
