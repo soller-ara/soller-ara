@@ -1,6 +1,83 @@
 {
   "version": 1,
   "enabled": true,
-  "generated_at": null,
-  "entries": []
+  "generated_at": "2026-12-09T13:08:18.412917+00:00",
+  "entries": [
+    {
+      "post_id": "watch-ig-bd3db81733bd1b28125e",
+      "title": "Publicación de CF Sóller",
+      "summary": "La publicación menciona: Calendari, cap, setmana.",
+      "source": "CF Sóller",
+      "source_id": "watched-instagram-cfsoller",
+      "source_type": "social",
+      "category": "news",
+      "language": "es",
+      "published_at": "2026-12-09T09:47:39+00:00",
+      "original_url": "https://www.instagram.com/p/DguSr1UCFva/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "platforms": [
+        "facebook"
+      ],
+      "image_url": "",
+      "watch_instagram": true
+    },
+    {
+      "post_id": "watch-ig-5a4a1a26cd3ac8ba7451",
+      "title": "Publicación de Ajuntament de Sóller Instagram",
+      "summary": "La publicación trata de un taller. Hora mencionada: 16.00.",
+      "source": "Ajuntament de Sóller Instagram",
+      "source_id": "watched-instagram-ajuntament_de_soller",
+      "source_type": "social",
+      "category": "agenda",
+      "language": "es",
+      "published_at": "2026-12-09T09:15:49+00:00",
+      "original_url": "https://www.instagram.com/p/DguO2_gxjZJ/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "platforms": [
+        "facebook"
+      ],
+      "image_url": "",
+      "watch_instagram": true
+    },
+    {
+      "post_id": "watch-ig-33ead43e8956e426d232",
+      "title": "Publicación de Tren de Sóller",
+      "summary": "La publicación trata de el transporte. Referencias: Finestres, obertes, campaneta, tarongers.",
+      "source": "Tren de Sóller",
+      "source_id": "watched-instagram-trendesoller",
+      "source_type": "social",
+      "category": "services",
+      "language": "es",
+      "published_at": "2026-12-09T09:00:25+00:00",
+      "original_url": "https://www.instagram.com/p/DguNRtfhFs7/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "platforms": [
+        "facebook"
+      ],
+      "image_url": "",
+      "watch_instagram": true
+    },
+    {
+      "post_id": "watch-ig-2e00accff86aff6c7e67",
+      "title": "Publicación de Biblio Sóller",
+      "summary": "La publicación trata de las inscripciones. Hora mencionada: 10.45 h.",
+      "source": "Biblio Sóller",
+      "source_id": "watched-instagram-bibliosoller",
+      "source_type": "social",
+      "category": "news",
+      "language": "es",
+      "published_at": "2026-12-09T08:51:07+00:00",
+      "original_url": "https://www.instagram.com/p/DguMNGsiLJs/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "platforms": [
+        "facebook"
+      ],
+      "image_url": "",
+      "watch_instagram": true
+    }
+  ]
 }
