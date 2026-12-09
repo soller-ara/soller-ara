@@ -10410,23 +10410,6 @@
     {
       "post_id": "f1219823e9670b5b8562",
       "platform": "instagram",
-      "status": "publishing",
-      "remote_id": "",
-      "remote_url": "",
-      "title": "Hasta 50 parcelas de Muleta-I en el Port de Sóller pasarán a ser solares edificables tras años de bloqueo",
-      "post_url": "https://www.ultimahora.es/noticias/part-forana/2026/11/06/2744129/hasta-parcelas-muleta-port-soller-pasaran-ser-solares-edificables-tras-anos-bloqueo.html",
-      "source": "Última Hora",
-      "source_id": "ultima-hora-soller",
-      "mode": "automatic_collected",
-      "recorded_at": "2026-11-06T04:38:35.727641+00:00",
-      "error": "",
-      "retry_requested": true,
-      "container_id": "18123908662905740",
-      "stage": "media_publish"
-    },
-    {
-      "post_id": "f1219823e9670b5b8562",
-      "platform": "instagram",
       "status": "success",
       "remote_id": "17916115893500788",
       "remote_url": "https://www.instagram.com/p/DfYxE7wiX8r/",
@@ -25286,6 +25269,20 @@
       "mode": "automatic_collected",
       "recorded_at": "2026-12-08T21:07:45.822180+00:00",
       "error": ""
+    },
+    {
+      "post_id": "watch-ig-5a4e345611a99ef646f5",
+      "platform": "facebook",
+      "status": "review_required",
+      "remote_id": "",
+      "remote_url": "",
+      "title": "Publicación de Ajuntament de Sóller Instagram",
+      "post_url": "https://www.instagram.com/p/Dgs8E8RkV6x/",
+      "source": "Ajuntament de Sóller Instagram",
+      "source_id": "watched-instagram-ajuntament_de_soller",
+      "mode": "automatic_collected",
+      "recorded_at": "2026-12-09T01:06:48.009331+00:00",
+      "error": "No se pudo consultar la vista previa en Meta (RuntimeError) [code=10, subcode=None]."
     }
   ],
   "cooldowns": {
