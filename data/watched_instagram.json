@@ -2100,6 +2100,26 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true
+    },
+    {
+      "id": "watch-ig-6822b8e47f276ae8f65c",
+      "source_id": "watched-instagram-clubvoleisoller",
+      "source": "Club Volei Sóller",
+      "source_type": "social",
+      "platform": "Instagram",
+      "account": "@clubvoleisoller",
+      "language": "es",
+      "category": "agenda",
+      "locality": "Sóller",
+      "published_at": "2026-12-10T13:26:07+00:00",
+      "collected_at": "2026-12-10T15:08:06.902181+00:00",
+      "title": "Publicación de Club Volei Sóller",
+      "summary": "La publicación trata de una competición. Referencias: AGENDA, PARTITS, DESEMBRE, Després.",
+      "url": "https://www.instagram.com/p/DgxQe4ljcyh/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "image_allowed": false,
+      "watch_instagram": true
     }
   ],
   "seen": [
@@ -2211,7 +2231,8 @@
     "DgwyFJepXdh",
     "DgxAvFXtTtb",
     "DgxIr_rgdkR",
-    "DgxMcyBEYsk"
+    "DgxMcyBEYsk",
+    "DgxQe4ljcyh"
   ],
   "started_at": "2026-12-03T16:56:48.333107+00:00"
 }
