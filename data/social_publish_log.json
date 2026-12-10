@@ -10802,23 +10802,6 @@
     {
       "post_id": "01f0f164dbad1f467497",
       "platform": "instagram",
-      "status": "publishing",
-      "remote_id": "",
-      "remote_url": "",
-      "title": "Pillan a tres conocidas carteristas tratando de robar a anciados en la estación del tren de Sóller",
-      "post_url": "https://www.europapress.es/nacional/noticia-detenidas-tres-mujeres-palma-intentar-robar-varios-octogenarios-estacion-tren-soller-20261107091240.html",
-      "source": "Europa Press Illes Balears · Sóller",
-      "source_id": "europa-press-balears-soller",
-      "mode": "automatic_collected",
-      "recorded_at": "2026-11-07T11:37:27.834490+00:00",
-      "error": "",
-      "retry_requested": true,
-      "container_id": "18124198075905740",
-      "stage": "media_publish"
-    },
-    {
-      "post_id": "01f0f164dbad1f467497",
-      "platform": "instagram",
       "status": "success",
       "remote_id": "18115131026125391",
       "remote_url": "https://www.instagram.com/p/DfcFzIDFxEY/",
@@ -25647,6 +25630,20 @@
       "source_id": "watched-instagram-veudesoller",
       "mode": "automatic_collected",
       "recorded_at": "2026-12-10T18:06:52.082808+00:00",
+      "error": "No se pudo consultar la vista previa en Meta (RuntimeError) [code=10, subcode=None]."
+    },
+    {
+      "post_id": "watch-ig-f821c01f4c1b09ce83a2",
+      "platform": "facebook",
+      "status": "review_required",
+      "remote_id": "",
+      "remote_url": "",
+      "title": "Publicación de Ajuntament de Sóller Instagram",
+      "post_url": "https://www.instagram.com/p/Dgx-RiBjzAN/",
+      "source": "Ajuntament de Sóller Instagram",
+      "source_id": "watched-instagram-ajuntament_de_soller",
+      "mode": "automatic_collected",
+      "recorded_at": "2026-12-10T21:07:00.385217+00:00",
       "error": "No se pudo consultar la vista previa en Meta (RuntimeError) [code=10, subcode=None]."
     }
   ],
