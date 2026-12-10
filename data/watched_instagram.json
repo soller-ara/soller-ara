@@ -2040,6 +2040,46 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true
+    },
+    {
+      "id": "watch-ig-6a3dee5b8354da700ae6",
+      "source_id": "watched-instagram-ajuntamentdefornalutx",
+      "source": "Aj Fornalutx Instagram",
+      "source_type": "social",
+      "platform": "Instagram",
+      "account": "@ajuntamentdefornalutx",
+      "language": "es",
+      "category": "agenda",
+      "locality": "Sóller",
+      "published_at": "2026-12-10T11:10:14+00:00",
+      "collected_at": "2026-12-10T13:08:59.603535+00:00",
+      "title": "Publicación de Aj Fornalutx Instagram",
+      "summary": "La publicación trata de un taller. Referencias: Vos, esperam, Dilluns, Biblioteca.",
+      "url": "https://www.instagram.com/p/DgxAvFXtTtb/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "image_allowed": false,
+      "watch_instagram": true
+    },
+    {
+      "id": "watch-ig-573381ffe3f511dc74de",
+      "source_id": "watched-instagram-ajuntament_de_soller",
+      "source": "Ajuntament de Sóller Instagram",
+      "source_type": "social",
+      "platform": "Instagram",
+      "account": "@ajuntament_de_soller",
+      "language": "es",
+      "category": "news",
+      "locality": "Sóller",
+      "published_at": "2026-12-10T12:19:59+00:00",
+      "collected_at": "2026-12-10T13:08:59.603535+00:00",
+      "title": "Publicación de Ajuntament de Sóller Instagram",
+      "summary": "La publicación menciona: arbre, bocinet, tots, vosaltres, Cada. Hora mencionada: 12.00 h.",
+      "url": "https://www.instagram.com/p/DgxIr_rgdkR/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "image_allowed": false,
+      "watch_instagram": true
     }
   ],
   "seen": [
@@ -2148,7 +2188,9 @@
     "Dgw6bv2NvWf",
     "Dgw_H_ujahw",
     "DgwuDVaAchR",
-    "DgwyFJepXdh"
+    "DgwyFJepXdh",
+    "DgxAvFXtTtb",
+    "DgxIr_rgdkR"
   ],
   "started_at": "2026-12-03T16:56:48.333107+00:00"
 }

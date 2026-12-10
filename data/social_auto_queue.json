@@ -1,19 +1,57 @@
 {
   "version": 1,
   "enabled": true,
-  "generated_at": "2026-12-10T12:07:18.210836+00:00",
+  "generated_at": "2026-12-10T13:09:01.486967+00:00",
   "entries": [
     {
-      "post_id": "watch-ig-f2889bee38857b683f12",
-      "title": "Publicación de Club Basquest Juventut Mariana",
-      "summary": "La publicación trata de los horarios. Referencias: HORARIS, JORNADA, d’aquest, cap.",
-      "source": "Club Basquest Juventut Mariana",
-      "source_id": "watched-instagram-joventutmariana",
+      "post_id": "9e3c31ebe81013fa25f0",
+      "title": "El Consell de Mallorca exige responsabilidades políticas por el rescate del túnel de Sóller",
+      "summary": "",
+      "source": "Europa Press Illes Balears · Sóller",
+      "source_id": "europa-press-balears-soller",
+      "source_type": "media",
+      "category": "politics",
+      "language": "es",
+      "published_at": "2026-12-10T13:00:59+00:00",
+      "original_url": "https://www.europapress.es/illes-balears/noticia-consell-mallorca-exige-responsabilidades-politicas-rescate-tunel-soller-20261210140059.html",
+      "content_policy": "headline_date_link_only",
+      "rights_status": "link_only_no_media_license",
+      "platforms": [
+        "facebook",
+        "instagram"
+      ],
+      "image_url": "https://soller-ara.github.io/soller-ara/assets/generated/social/9e3c31ebe81013fa25f0.jpg"
+    },
+    {
+      "post_id": "watch-ig-573381ffe3f511dc74de",
+      "title": "Publicación de Ajuntament de Sóller Instagram",
+      "summary": "La publicación menciona: arbre, bocinet, tots, vosaltres, Cada. Hora mencionada: 12.00 h.",
+      "source": "Ajuntament de Sóller Instagram",
+      "source_id": "watched-instagram-ajuntament_de_soller",
+      "source_type": "social",
+      "category": "news",
+      "language": "es",
+      "published_at": "2026-12-10T12:19:59+00:00",
+      "original_url": "https://www.instagram.com/p/DgxIr_rgdkR/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "platforms": [
+        "facebook"
+      ],
+      "image_url": "",
+      "watch_instagram": true
+    },
+    {
+      "post_id": "watch-ig-6a3dee5b8354da700ae6",
+      "title": "Publicación de Aj Fornalutx Instagram",
+      "summary": "La publicación trata de un taller. Referencias: Vos, esperam, Dilluns, Biblioteca.",
+      "source": "Aj Fornalutx Instagram",
+      "source_id": "watched-instagram-ajuntamentdefornalutx",
       "source_type": "social",
       "category": "agenda",
       "language": "es",
-      "published_at": "2026-12-10T10:54:27+00:00",
-      "original_url": "https://www.instagram.com/p/Dgw_H_ujahw/",
+      "published_at": "2026-12-10T11:10:14+00:00",
+      "original_url": "https://www.instagram.com/p/DgxAvFXtTtb/",
       "content_policy": "generated_social_summary",
       "rights_status": "platform_embed",
       "platforms": [

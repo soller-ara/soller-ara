@@ -1,9 +1,9 @@
 {
   "version": 1,
   "month": "2026-12",
-  "requests_this_month": 660,
-  "credits": 0.9784900258333362,
-  "refilled_at": "2026-12-10T12:00:35.956257+00:00",
+  "requests_this_month": 663,
+  "credits": 0.978212550000003,
+  "refilled_at": "2026-12-10T13:00:35.623286+00:00",
   "queries": {
     "Sóller": {
       "checked_at": "2026-12-10T12:00:35.956257+00:00",
@@ -191,8 +191,14 @@
       ]
     },
     "Port de Sóller": {
-      "checked_at": "2026-12-10T11:00:33.438238+00:00",
+      "checked_at": "2026-12-10T13:00:35.623286+00:00",
       "results": [
+        {
+          "title": "Mallorca vivió un noviembre excepcionalmente cálido y con un 75 % menos de lluvia de lo habitual",
+          "url": "https://www.diariodemallorca.es/mallorca/2026/12/10/mallorca-vivio-noviembre-excepcionalmente-calido-137352551.html",
+          "published_at": "2026-12-10T12:47:48Z",
+          "lang": "es"
+        },
         {
           "title": "Un proyecto de reutilización de agua regenerada de Calvià 2000 recibe un premio de la FEMP",
           "url": "https://www.diariodemallorca.es/part-forana/2026/12/04/proyecto-reutilizacion-agua-regenerada-calvia-137193705.html",
@@ -213,7 +219,7 @@
       ]
     },
     "Biniaraix": {
-      "checked_at": "2026-12-10T11:00:33.438238+00:00",
+      "checked_at": "2026-12-10T13:00:35.623286+00:00",
       "results": []
     },
     "Deià": {
@@ -228,7 +234,7 @@
       ]
     },
     "Deia": {
-      "checked_at": "2026-12-10T11:00:33.438238+00:00",
+      "checked_at": "2026-12-10T13:00:35.623286+00:00",
       "results": []
     }
   }
