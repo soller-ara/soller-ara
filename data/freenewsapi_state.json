@@ -1,12 +1,12 @@
 {
   "version": 1,
   "month": "2026-12",
-  "requests_this_month": 621,
-  "credits": 0.9781713483333374,
-  "refilled_at": "2026-12-09T23:00:35.573844+00:00",
+  "requests_this_month": 624,
+  "credits": 0.9833201575000037,
+  "refilled_at": "2026-12-10T00:00:41.752415+00:00",
   "queries": {
     "Sóller": {
-      "checked_at": "2026-12-09T22:00:40.623478+00:00",
+      "checked_at": "2026-12-10T00:00:41.752415+00:00",
       "results": [
         {
           "title": "Maria del Mar Bonet, Juanjo Montserrat, Borja Penalva, la Coral UIB y La Maria actuarán en la Nit de la Cultura 2026",
@@ -202,7 +202,7 @@
       ]
     },
     "Fornalutx": {
-      "checked_at": "2026-12-09T22:00:40.623478+00:00",
+      "checked_at": "2026-12-10T00:00:41.752415+00:00",
       "results": [
         {
           "title": "Todos los mercados y mercadillos de Navidad de los pueblos de Mallorca en 2026: fechas, horarios y dónde se celebran",
@@ -217,7 +217,7 @@
       "results": []
     },
     "Deià": {
-      "checked_at": "2026-12-09T22:00:40.623478+00:00",
+      "checked_at": "2026-12-10T00:00:41.752415+00:00",
       "results": [
         {
           "title": "Deià impulsa la recuperación del camino des Grau tras una actuación urbanística en suelo protegido",
