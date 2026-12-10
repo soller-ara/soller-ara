@@ -1,19 +1,19 @@
 {
   "version": 1,
   "enabled": true,
-  "generated_at": "2026-12-10T15:08:08.160780+00:00",
+  "generated_at": "2026-12-10T16:06:56.261052+00:00",
   "entries": [
     {
-      "post_id": "watch-ig-6822b8e47f276ae8f65c",
-      "title": "Publicación de Club Volei Sóller",
-      "summary": "La publicación trata de una competición. Referencias: AGENDA, PARTITS, DESEMBRE, Després.",
-      "source": "Club Volei Sóller",
-      "source_id": "watched-instagram-clubvoleisoller",
+      "post_id": "watch-ig-cbabe8911b82595a7d3c",
+      "title": "Publicación de Veu de Sóller Instagram",
+      "summary": "La publicación menciona: Soller, SaVeu, VeuDeSoller.",
+      "source": "Veu de Sóller Instagram",
+      "source_id": "watched-instagram-veudesoller",
       "source_type": "social",
-      "category": "agenda",
+      "category": "news",
       "language": "es",
-      "published_at": "2026-12-10T13:26:07+00:00",
-      "original_url": "https://www.instagram.com/p/DgxQe4ljcyh/",
+      "published_at": "2026-12-10T14:35:04+00:00",
+      "original_url": "https://www.instagram.com/p/DgxYWRFjfXU/",
       "content_policy": "generated_social_summary",
       "rights_status": "platform_embed",
       "platforms": [

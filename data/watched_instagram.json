@@ -2120,6 +2120,66 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true
+    },
+    {
+      "id": "watch-ig-3b6447e73eca29e5cf8f",
+      "source_id": "watched-instagram-veudesoller",
+      "source": "Veu de Sóller Instagram",
+      "source_type": "social",
+      "platform": "Instagram",
+      "account": "@veudesoller",
+      "language": "es",
+      "category": "news",
+      "locality": "Sóller",
+      "published_at": "2026-12-10T14:26:23+00:00",
+      "collected_at": "2026-12-10T16:06:54.646784+00:00",
+      "title": "Publicación de Veu de Sóller Instagram",
+      "summary": "La publicación menciona: Soller, SaVeu, VeuDeSoller.",
+      "url": "https://www.instagram.com/p/DgxXWe7DWjN/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "image_allowed": false,
+      "watch_instagram": true
+    },
+    {
+      "id": "watch-ig-f8ba2cadfb3b233b14cd",
+      "source_id": "watched-instagram-veudesoller",
+      "source": "Veu de Sóller Instagram",
+      "source_type": "social",
+      "platform": "Instagram",
+      "account": "@veudesoller",
+      "language": "es",
+      "category": "news",
+      "locality": "Sóller",
+      "published_at": "2026-12-10T14:28:48+00:00",
+      "collected_at": "2026-12-10T16:06:54.646784+00:00",
+      "title": "Publicación de Veu de Sóller Instagram",
+      "summary": "La publicación menciona: Soller, SaVeu, VeuDeSoller.",
+      "url": "https://www.instagram.com/p/DgxXobejaVG/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "image_allowed": false,
+      "watch_instagram": true
+    },
+    {
+      "id": "watch-ig-cbabe8911b82595a7d3c",
+      "source_id": "watched-instagram-veudesoller",
+      "source": "Veu de Sóller Instagram",
+      "source_type": "social",
+      "platform": "Instagram",
+      "account": "@veudesoller",
+      "language": "es",
+      "category": "news",
+      "locality": "Sóller",
+      "published_at": "2026-12-10T14:35:04+00:00",
+      "collected_at": "2026-12-10T16:06:54.646784+00:00",
+      "title": "Publicación de Veu de Sóller Instagram",
+      "summary": "La publicación menciona: Soller, SaVeu, VeuDeSoller.",
+      "url": "https://www.instagram.com/p/DgxYWRFjfXU/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "image_allowed": false,
+      "watch_instagram": true
     }
   ],
   "seen": [
@@ -2232,7 +2292,10 @@
     "DgxAvFXtTtb",
     "DgxIr_rgdkR",
     "DgxMcyBEYsk",
-    "DgxQe4ljcyh"
+    "DgxQe4ljcyh",
+    "DgxXWe7DWjN",
+    "DgxXobejaVG",
+    "DgxYWRFjfXU"
   ],
   "started_at": "2026-12-03T16:56:48.333107+00:00"
 }
