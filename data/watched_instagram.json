@@ -1940,6 +1940,46 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true
+    },
+    {
+      "id": "watch-ig-53a786b80b1b0bfe1a23",
+      "source_id": "watched-instagram-ajuntament_de_soller",
+      "source": "Ajuntament de Sóller Instagram",
+      "source_type": "social",
+      "platform": "Instagram",
+      "account": "@ajuntament_de_soller",
+      "language": "es",
+      "category": "agenda",
+      "locality": "Sóller",
+      "published_at": "2026-12-10T08:27:58+00:00",
+      "collected_at": "2026-12-10T10:08:30.586102+00:00",
+      "title": "Publicación de Ajuntament de Sóller Instagram",
+      "summary": "La publicación trata de un taller. Hora mencionada: 11.00 h.",
+      "url": "https://www.instagram.com/p/DgwuDVaAchR/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "image_allowed": false,
+      "watch_instagram": true
+    },
+    {
+      "id": "watch-ig-63b24afab9fb94a5fc35",
+      "source_id": "watched-instagram-trendesoller",
+      "source": "Tren de Sóller",
+      "source_type": "social",
+      "platform": "Instagram",
+      "account": "@trendesoller",
+      "language": "es",
+      "category": "services",
+      "locality": "Sóller",
+      "published_at": "2026-12-10T09:00:29+00:00",
+      "collected_at": "2026-12-10T10:08:30.586102+00:00",
+      "title": "Publicación de Tren de Sóller",
+      "summary": "La publicación trata de el transporte. Referencias: momento, todos, viajeros, recuerdan.",
+      "url": "https://www.instagram.com/p/DgwyFJepXdh/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "image_allowed": false,
+      "watch_instagram": true
     }
   ],
   "seen": [
@@ -2043,7 +2083,9 @@
     "DguSr1UCFva",
     "DguogEWPt2L",
     "DgvEZ7yO5n-",
-    "DgvYaTTkaYb"
+    "DgvYaTTkaYb",
+    "DgwuDVaAchR",
+    "DgwyFJepXdh"
   ],
   "started_at": "2026-12-03T16:56:48.333107+00:00"
 }
