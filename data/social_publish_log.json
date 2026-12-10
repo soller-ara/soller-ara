@@ -10634,23 +10634,6 @@
     {
       "post_id": "c266a1fc31848a97d99f",
       "platform": "instagram",
-      "status": "publishing",
-      "remote_id": "",
-      "remote_url": "",
-      "title": "Inversió de 300.000 euros per renovar les voreres a onze carrers",
-      "post_url": "https://saveu.cat/noticies/inversio-de-300-000-euros-per-renovar-les-voreres-a-onze-carrers/",
-      "source": "Sa Veu de Sóller",
-      "source_id": "sa-veu-soller",
-      "mode": "automatic_collected",
-      "recorded_at": "2026-11-06T15:05:29.011034+00:00",
-      "error": "",
-      "retry_requested": true,
-      "container_id": "18124006747905740",
-      "stage": "media_publish"
-    },
-    {
-      "post_id": "c266a1fc31848a97d99f",
-      "platform": "instagram",
       "status": "success",
       "remote_id": "18137720233634254",
       "remote_url": "https://www.instagram.com/p/DfZ40PHD9FG/",
@@ -25488,6 +25471,20 @@
       "source_id": "watched-instagram-mucbosoller",
       "mode": "automatic_collected",
       "recorded_at": "2026-12-10T11:08:17.257029+00:00",
+      "error": "No se pudo consultar la vista previa en Meta (RuntimeError) [code=10, subcode=None]."
+    },
+    {
+      "post_id": "watch-ig-f2889bee38857b683f12",
+      "platform": "facebook",
+      "status": "review_required",
+      "remote_id": "",
+      "remote_url": "",
+      "title": "Publicación de Club Basquest Juventut Mariana",
+      "post_url": "https://www.instagram.com/p/Dgw_H_ujahw/",
+      "source": "Club Basquest Juventut Mariana",
+      "source_id": "watched-instagram-joventutmariana",
+      "mode": "automatic_collected",
+      "recorded_at": "2026-12-10T12:07:43.692382+00:00",
       "error": "No se pudo consultar la vista previa en Meta (RuntimeError) [code=10, subcode=None]."
     }
   ],
