@@ -25645,6 +25645,34 @@
       "mode": "automatic_collected",
       "recorded_at": "2026-12-10T21:07:00.385217+00:00",
       "error": "No se pudo consultar la vista previa en Meta (RuntimeError) [code=10, subcode=None]."
+    },
+    {
+      "post_id": "watch-ig-90139ba6346ef5728845",
+      "platform": "facebook",
+      "status": "review_required",
+      "remote_id": "",
+      "remote_url": "",
+      "title": "Publicación de Ajuntament de Sóller Instagram",
+      "post_url": "https://www.instagram.com/p/DgyFMl6gB6U/",
+      "source": "Ajuntament de Sóller Instagram",
+      "source_id": "watched-instagram-ajuntament_de_soller",
+      "mode": "automatic_collected",
+      "recorded_at": "2026-12-10T22:06:40.136715+00:00",
+      "error": "No se pudo consultar la vista previa en Meta (RuntimeError) [code=10, subcode=None]."
+    },
+    {
+      "post_id": "watch-ig-653c3a56e2acee1ec5c5",
+      "platform": "facebook",
+      "status": "review_required",
+      "remote_id": "",
+      "remote_url": "",
+      "title": "Publicación de Mes per Sóller Instagram",
+      "post_url": "https://www.instagram.com/reel/DgyCFssx3aQ/",
+      "source": "Mes per Sóller Instagram",
+      "source_id": "watched-instagram-mespersoller",
+      "mode": "automatic_collected",
+      "recorded_at": "2026-12-10T22:06:40.297920+00:00",
+      "error": "No se pudo consultar la vista previa en Meta (RuntimeError) [code=10, subcode=None]."
     }
   ],
   "cooldowns": {
