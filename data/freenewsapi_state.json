@@ -1,9 +1,9 @@
 {
   "version": 1,
   "month": "2026-12",
-  "requests_this_month": 642,
-  "credits": 0.9855267025000032,
-  "refilled_at": "2026-12-10T06:00:44.400269+00:00",
+  "requests_this_month": 645,
+  "credits": 0.23002870583333612,
+  "refilled_at": "2026-12-10T06:45:37.802673+00:00",
   "queries": {
     "Sóller": {
       "checked_at": "2026-12-10T06:00:44.400269+00:00",
@@ -191,7 +191,7 @@
       ]
     },
     "Port de Sóller": {
-      "checked_at": "2026-12-10T05:00:36.872371+00:00",
+      "checked_at": "2026-12-10T06:45:37.802673+00:00",
       "results": [
         {
           "title": "Un proyecto de reutilización de agua regenerada de Calvià 2000 recibe un premio de la FEMP",
@@ -213,7 +213,7 @@
       ]
     },
     "Biniaraix": {
-      "checked_at": "2026-12-10T05:00:36.872371+00:00",
+      "checked_at": "2026-12-10T06:45:37.802673+00:00",
       "results": []
     },
     "Deià": {
@@ -228,7 +228,7 @@
       ]
     },
     "Deia": {
-      "checked_at": "2026-12-10T05:00:36.872371+00:00",
+      "checked_at": "2026-12-10T06:45:37.802673+00:00",
       "results": []
     }
   }
