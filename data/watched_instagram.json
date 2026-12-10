@@ -2220,6 +2220,46 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true
+    },
+    {
+      "id": "watch-ig-653c3a56e2acee1ec5c5",
+      "source_id": "watched-instagram-mespersoller",
+      "source": "Mes per Sóller Instagram",
+      "source_type": "social",
+      "platform": "Instagram",
+      "account": "@mespersoller",
+      "language": "es",
+      "category": "news",
+      "locality": "Sóller",
+      "published_at": "2026-12-10T20:40:18+00:00",
+      "collected_at": "2026-12-10T22:06:17.427975+00:00",
+      "title": "Publicación de Mes per Sóller Instagram",
+      "summary": "La publicación menciona: vol, xerrar, túnel, Sóller, Xerrem-ne.",
+      "url": "https://www.instagram.com/reel/DgyCFssx3aQ/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "image_allowed": false,
+      "watch_instagram": true
+    },
+    {
+      "id": "watch-ig-90139ba6346ef5728845",
+      "source_id": "watched-instagram-ajuntament_de_soller",
+      "source": "Ajuntament de Sóller Instagram",
+      "source_type": "social",
+      "platform": "Instagram",
+      "account": "@ajuntament_de_soller",
+      "language": "es",
+      "category": "news",
+      "locality": "Sóller",
+      "published_at": "2026-12-10T21:06:45+00:00",
+      "collected_at": "2026-12-10T22:06:17.427975+00:00",
+      "title": "Publicación de Ajuntament de Sóller Instagram",
+      "summary": "La publicación trata de las inscripciones. Hora mencionada: 17.30 h.",
+      "url": "https://www.instagram.com/p/DgyFMl6gB6U/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "image_allowed": false,
+      "watch_instagram": true
     }
   ],
   "seen": [
@@ -2337,7 +2377,9 @@
     "DgxXWe7DWjN",
     "DgxXobejaVG",
     "DgxYWRFjfXU",
-    "DgxvZq-gDmM"
+    "DgxvZq-gDmM",
+    "DgyCFssx3aQ",
+    "DgyFMl6gB6U"
   ],
   "started_at": "2026-12-03T16:56:48.333107+00:00"
 }
