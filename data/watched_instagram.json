@@ -2200,6 +2200,26 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true
+    },
+    {
+      "id": "watch-ig-f821c01f4c1b09ce83a2",
+      "source_id": "watched-instagram-ajuntament_de_soller",
+      "source": "Ajuntament de Sóller Instagram",
+      "source_type": "social",
+      "platform": "Instagram",
+      "account": "@ajuntament_de_soller",
+      "language": "es",
+      "category": "news",
+      "locality": "Sóller",
+      "published_at": "2026-12-10T20:06:15+00:00",
+      "collected_at": "2026-12-10T21:06:36.826649+00:00",
+      "title": "Publicación de Ajuntament de Sóller Instagram",
+      "summary": "La publicación menciona: matí, fet, pausa, trobar-nos, plaça.",
+      "url": "https://www.instagram.com/p/Dgx-RiBjzAN/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "image_allowed": false,
+      "watch_instagram": true
     }
   ],
   "seen": [
@@ -2309,6 +2329,7 @@
     "Dgw_H_ujahw",
     "DgwuDVaAchR",
     "DgwyFJepXdh",
+    "Dgx-RiBjzAN",
     "DgxAvFXtTtb",
     "DgxIr_rgdkR",
     "DgxMcyBEYsk",
