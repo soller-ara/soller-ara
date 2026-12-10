@@ -10690,23 +10690,6 @@
     {
       "post_id": "3d15df1595864b4aee79",
       "platform": "instagram",
-      "status": "publishing",
-      "remote_id": "",
-      "remote_url": "",
-      "title": "Escolares de Palma y Fornalutx toman el Parlament para comprometerse a reducir el uso de pantallas",
-      "post_url": "https://www.fibwidiario.com/sociedad/escolares-palma-fornalutx-toman-parlament-comprometerse-reducir-uso-pantallas/20261106162617327466.html",
-      "source": "Fibwi Diario · Sóller",
-      "source_id": "fibwi-diario-soller",
-      "mode": "automatic_collected",
-      "recorded_at": "2026-11-06T17:25:01.820631+00:00",
-      "error": "",
-      "retry_requested": true,
-      "container_id": "18124031185905740",
-      "stage": "media_publish"
-    },
-    {
-      "post_id": "3d15df1595864b4aee79",
-      "platform": "instagram",
       "status": "success",
       "remote_id": "18062961542535671",
       "remote_url": "https://www.instagram.com/p/DfaIyd3jbjl/",
@@ -25541,6 +25524,20 @@
       "source_id": "watched-instagram-ajuntamentdefornalutx",
       "mode": "automatic_collected",
       "recorded_at": "2026-12-10T13:09:46.204217+00:00",
+      "error": "No se pudo consultar la vista previa en Meta (RuntimeError) [code=10, subcode=None]."
+    },
+    {
+      "post_id": "watch-ig-176d6d36abb7e1bf37b9",
+      "platform": "facebook",
+      "status": "review_required",
+      "remote_id": "",
+      "remote_url": "",
+      "title": "Publicación de Poliesportiu Son Angelats",
+      "post_url": "https://www.instagram.com/p/DgxMcyBEYsk/",
+      "source": "Poliesportiu Son Angelats",
+      "source_id": "watched-instagram-sonangelats_soller",
+      "mode": "automatic_collected",
+      "recorded_at": "2026-12-10T14:07:54.267599+00:00",
       "error": "No se pudo consultar la vista previa en Meta (RuntimeError) [code=10, subcode=None]."
     }
   ],
