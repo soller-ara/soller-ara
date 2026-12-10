@@ -25461,6 +25461,34 @@
       "mode": "automatic_collected",
       "recorded_at": "2026-12-10T10:10:03.760162+00:00",
       "error": "No se pudo consultar la vista previa en Meta (RuntimeError) [code=10, subcode=None]."
+    },
+    {
+      "post_id": "watch-ig-655dcce05d3bb3f169fb",
+      "platform": "facebook",
+      "status": "review_required",
+      "remote_id": "",
+      "remote_url": "",
+      "title": "Publicación de Aj Fornalutx Instagram",
+      "post_url": "https://www.instagram.com/p/Dgw6bv2NvWf/",
+      "source": "Aj Fornalutx Instagram",
+      "source_id": "watched-instagram-ajuntamentdefornalutx",
+      "mode": "automatic_collected",
+      "recorded_at": "2026-12-10T11:08:17.109727+00:00",
+      "error": "No se pudo consultar la vista previa en Meta (RuntimeError) [code=10, subcode=None]."
+    },
+    {
+      "post_id": "watch-ig-19d60fce724b7225f44d",
+      "platform": "facebook",
+      "status": "review_required",
+      "remote_id": "",
+      "remote_url": "",
+      "title": "Publicación de MUCBO Sóller",
+      "post_url": "https://www.instagram.com/p/Dgw5wE_iOd8/",
+      "source": "MUCBO Sóller",
+      "source_id": "watched-instagram-mucbosoller",
+      "mode": "automatic_collected",
+      "recorded_at": "2026-12-10T11:08:17.257029+00:00",
+      "error": "No se pudo consultar la vista previa en Meta (RuntimeError) [code=10, subcode=None]."
     }
   ],
   "cooldowns": {
