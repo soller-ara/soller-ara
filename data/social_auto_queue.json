@@ -1,48 +1,29 @@
 {
   "version": 1,
   "enabled": true,
-  "generated_at": "2026-12-10T17:06:34.389948+00:00",
+  "generated_at": "2026-12-10T18:06:27.342037+00:00",
   "entries": [
     {
-      "post_id": "a9f7526928f0f4592a73",
-      "title": "Bestard y el túnel de Sóller marcan el pleno del Consell de Mallorca",
-      "summary": "Vídeo publicat per Fibwi Diario · YouTube.",
-      "source": "Fibwi Diario · YouTube",
-      "source_id": "youtube-fibwi-diario-soller",
+      "post_id": "watch-ig-0f857b2b1c4ac2a6b5f1",
+      "title": "Publicación de Ajuntament de Sóller Instagram",
+      "summary": "La publicación menciona: Darrere, cada, èxit, esportiu, hores. Hora mencionada: 18:00h.",
+      "source": "Ajuntament de Sóller Instagram",
+      "source_id": "watched-instagram-ajuntament_de_soller",
       "source_type": "social",
-      "category": "news",
+      "category": "sports",
       "language": "es",
-      "published_at": "2026-12-10T16:12:28+00:00",
-      "original_url": "https://www.youtube.com/watch?v=T3y0aEkg9us",
+      "published_at": "2026-12-10T17:57:33+00:00",
+      "original_url": "https://www.instagram.com/p/DgxvZq-gDmM/",
       "content_policy": "generated_social_summary",
       "rights_status": "platform_embed",
       "platforms": [
-        "facebook",
-        "instagram"
+        "facebook"
       ],
-      "image_url": "https://soller-ara.github.io/soller-ara/assets/generated/social/a9f7526928f0f4592a73.jpg"
+      "image_url": "",
+      "watch_instagram": true
     },
     {
-      "post_id": "b5bbb4bf11d8fafe544d",
-      "title": "Bestard y el túnel de Sóller marcan el pleno del Consell de Mallorca",
-      "summary": "",
-      "source": "Fibwi Diario · Sóller",
-      "source_id": "fibwi-diario-soller",
-      "source_type": "media",
-      "category": "news",
-      "language": "es",
-      "published_at": "2026-12-10T17:11:16+01:00",
-      "original_url": "https://www.fibwidiario.com/baleares/mallorca/bestard-tunel-soller-marcan-pleno-consell-mallorca/20261210171116328735.html",
-      "content_policy": "headline_date_link_only",
-      "rights_status": "link_only_no_media_license",
-      "platforms": [
-        "facebook",
-        "instagram"
-      ],
-      "image_url": "https://soller-ara.github.io/soller-ara/assets/generated/social/b5bbb4bf11d8fafe544d.jpg"
-    },
-    {
-      "post_id": "watch-ig-f8ba2cadfb3b233b14cd",
+      "post_id": "watch-ig-3b6447e73eca29e5cf8f",
       "title": "Publicación de Veu de Sóller Instagram",
       "summary": "La publicación menciona: Soller, SaVeu, VeuDeSoller.",
       "source": "Veu de Sóller Instagram",
@@ -50,8 +31,8 @@
       "source_type": "social",
       "category": "news",
       "language": "es",
-      "published_at": "2026-12-10T14:28:48+00:00",
-      "original_url": "https://www.instagram.com/p/DgxXobejaVG/",
+      "published_at": "2026-12-10T14:26:23+00:00",
+      "original_url": "https://www.instagram.com/p/DgxXWe7DWjN/",
       "content_policy": "generated_social_summary",
       "rights_status": "platform_embed",
       "platforms": [

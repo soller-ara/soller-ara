@@ -2180,6 +2180,26 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true
+    },
+    {
+      "id": "watch-ig-0f857b2b1c4ac2a6b5f1",
+      "source_id": "watched-instagram-ajuntament_de_soller",
+      "source": "Ajuntament de Sóller Instagram",
+      "source_type": "social",
+      "platform": "Instagram",
+      "account": "@ajuntament_de_soller",
+      "language": "es",
+      "category": "sports",
+      "locality": "Sóller",
+      "published_at": "2026-12-10T17:57:33+00:00",
+      "collected_at": "2026-12-10T18:06:24.922196+00:00",
+      "title": "Publicación de Ajuntament de Sóller Instagram",
+      "summary": "La publicación menciona: Darrere, cada, èxit, esportiu, hores. Hora mencionada: 18:00h.",
+      "url": "https://www.instagram.com/p/DgxvZq-gDmM/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "image_allowed": false,
+      "watch_instagram": true
     }
   ],
   "seen": [
@@ -2295,7 +2315,8 @@
     "DgxQe4ljcyh",
     "DgxXWe7DWjN",
     "DgxXobejaVG",
-    "DgxYWRFjfXU"
+    "DgxYWRFjfXU",
+    "DgxvZq-gDmM"
   ],
   "started_at": "2026-12-03T16:56:48.333107+00:00"
 }

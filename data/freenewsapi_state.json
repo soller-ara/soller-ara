@@ -1,13 +1,19 @@
 {
   "version": 1,
   "month": "2026-12",
-  "requests_this_month": 675,
-  "credits": 0.9804950866666697,
-  "refilled_at": "2026-12-10T17:00:38.362330+00:00",
+  "requests_this_month": 678,
+  "credits": 0.9822875683333367,
+  "refilled_at": "2026-12-10T18:00:40.513308+00:00",
   "queries": {
     "Sóller": {
-      "checked_at": "2026-12-10T16:00:46.352839+00:00",
+      "checked_at": "2026-12-10T18:00:40.513308+00:00",
       "results": [
+        {
+          "title": "El escuadrón aéreo EVA 7 del Puig Major celebra la festividad de la Virgen de Loreto",
+          "url": "https://www.diariodemallorca.es/part-forana/2026/12/10/escuadron-aereo-eva-7-puig-137362622.html",
+          "published_at": "2026-12-10T16:15:50Z",
+          "lang": "es"
+        },
         {
           "title": "Mallorca vivió un noviembre excepcionalmente cálido y con un 75 % menos de lluvia de lo habitual",
           "url": "https://www.diariodemallorca.es/mallorca/2026/12/10/mallorca-vivio-noviembre-excepcionalmente-calido-137352551.html",
@@ -214,8 +220,14 @@
       ]
     },
     "Fornalutx": {
-      "checked_at": "2026-12-10T16:00:46.352839+00:00",
+      "checked_at": "2026-12-10T18:00:40.513308+00:00",
       "results": [
+        {
+          "title": "El escuadrón aéreo EVA 7 del Puig Major celebra la festividad de la Virgen de Loreto",
+          "url": "https://www.diariodemallorca.es/part-forana/2026/12/10/escuadron-aereo-eva-7-puig-137362622.html",
+          "published_at": "2026-12-10T16:15:50Z",
+          "lang": "es"
+        },
         {
           "title": "Todos los mercados y mercadillos de Navidad de los pueblos de Mallorca en 2026: fechas, horarios y dónde se celebran",
           "url": "https://www.diariodemallorca.es/part-forana/2026/12/03/mercados-mercadillos-navidad-pueblos-mallorca-dvl-137140653.html",
@@ -229,8 +241,14 @@
       "results": []
     },
     "Deià": {
-      "checked_at": "2026-12-10T16:00:46.352839+00:00",
+      "checked_at": "2026-12-10T18:00:40.513308+00:00",
       "results": [
+        {
+          "title": "Son Boter reabrirá en 2027 con visitas guiadas y concertadas para grupos reducidos",
+          "url": "https://www.diariodemallorca.es/cultura/2026/12/10/son-boter-reabrira-2027-visitas-137363936.html",
+          "published_at": "2026-12-10T16:49:11Z",
+          "lang": "es"
+        },
         {
           "title": "Deià impulsa la recuperación del camino des Grau tras una actuación urbanística en suelo protegido",
           "url": "https://www.diariodemallorca.es/part-forana/2026/12/06/deia-impulsa-recuperacion-camino-des-137218774.html",
