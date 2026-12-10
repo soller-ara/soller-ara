@@ -1,13 +1,19 @@
 {
   "version": 1,
   "month": "2026-12",
-  "requests_this_month": 663,
-  "credits": 0.978212550000003,
-  "refilled_at": "2026-12-10T13:00:35.623286+00:00",
+  "requests_this_month": 666,
+  "credits": 0.9794775708333363,
+  "refilled_at": "2026-12-10T14:00:37.141311+00:00",
   "queries": {
     "Sóller": {
-      "checked_at": "2026-12-10T12:00:35.956257+00:00",
+      "checked_at": "2026-12-10T14:00:37.141311+00:00",
       "results": [
+        {
+          "title": "Mallorca vivió un noviembre excepcionalmente cálido y con un 75 % menos de lluvia de lo habitual",
+          "url": "https://www.diariodemallorca.es/mallorca/2026/12/10/mallorca-vivio-noviembre-excepcionalmente-calido-137352551.html",
+          "published_at": "2026-12-10T12:47:48Z",
+          "lang": "es"
+        },
         {
           "title": "Maria del Mar Bonet, Juanjo Montserrat, Borja Penalva, la Coral UIB y La Maria actuarán en la Nit de la Cultura 2026",
           "url": "https://www.diariodemallorca.es/cultura/2026/12/09/maria-mar-bonet-juanjo-montserrat-137312091.html",
@@ -208,7 +214,7 @@
       ]
     },
     "Fornalutx": {
-      "checked_at": "2026-12-10T12:00:35.956257+00:00",
+      "checked_at": "2026-12-10T14:00:37.141311+00:00",
       "results": [
         {
           "title": "Todos los mercados y mercadillos de Navidad de los pueblos de Mallorca en 2026: fechas, horarios y dónde se celebran",
@@ -223,7 +229,7 @@
       "results": []
     },
     "Deià": {
-      "checked_at": "2026-12-10T12:00:35.956257+00:00",
+      "checked_at": "2026-12-10T14:00:37.141311+00:00",
       "results": [
         {
           "title": "Deià impulsa la recuperación del camino des Grau tras una actuación urbanística en suelo protegido",
