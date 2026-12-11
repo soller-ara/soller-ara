@@ -1,13 +1,19 @@
 {
   "version": 1,
   "month": "2026-12",
-  "requests_this_month": 711,
-  "credits": 0.977567175833336,
-  "refilled_at": "2026-12-11T05:00:34.848837+00:00",
+  "requests_this_month": 714,
+  "credits": 0.987577043333336,
+  "refilled_at": "2026-12-11T06:00:46.860678+00:00",
   "queries": {
     "Sóller": {
-      "checked_at": "2026-12-11T04:00:35.431394+00:00",
+      "checked_at": "2026-12-11T06:00:46.860678+00:00",
       "results": [
+        {
+          "title": "Sóller restaura el Monumento al Emigrante tras una inversión de más de 5.000 euros",
+          "url": "https://www.diariodemallorca.es/part-forana/2026/12/11/soller-restaura-monumento-emigrante-inversion-137344691.html",
+          "published_at": "2026-12-11T05:01:03Z",
+          "lang": "es"
+        },
         {
           "title": "El escuadrón aéreo EVA 7 del Puig Major celebra la festividad de la Virgen de Loreto",
           "url": "https://www.diariodemallorca.es/part-forana/2026/12/10/escuadron-aereo-eva-7-puig-137362622.html",
@@ -220,7 +226,7 @@
       ]
     },
     "Fornalutx": {
-      "checked_at": "2026-12-11T04:00:35.431394+00:00",
+      "checked_at": "2026-12-11T06:00:46.860678+00:00",
       "results": [
         {
           "title": "El escuadrón aéreo EVA 7 del Puig Major celebra la festividad de la Virgen de Loreto",
@@ -241,7 +247,7 @@
       "results": []
     },
     "Deià": {
-      "checked_at": "2026-12-11T04:00:35.431394+00:00",
+      "checked_at": "2026-12-11T06:00:46.860678+00:00",
       "results": [
         {
           "title": "Son Boter reabrirá en 2027 con visitas guiadas y concertadas para grupos reducidos",
