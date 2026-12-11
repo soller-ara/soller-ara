@@ -25941,6 +25941,34 @@
       "mode": "automatic_collected",
       "recorded_at": "2026-12-11T16:07:47.973980+00:00",
       "error": "No se pudo consultar la vista previa en Meta (RuntimeError) [code=10, subcode=None]."
+    },
+    {
+      "post_id": "watch-ig-3483a7eb04a0d5ee1d2f",
+      "platform": "facebook",
+      "status": "review_required",
+      "remote_id": "",
+      "remote_url": "",
+      "title": "Publicación de Setmanari Sóller Instagram",
+      "post_url": "https://www.instagram.com/p/Dg0H_rVlQia/",
+      "source": "Setmanari Sóller Instagram",
+      "source_id": "watched-instagram-setmanarisoller",
+      "mode": "automatic_collected",
+      "recorded_at": "2026-12-11T17:09:52.247557+00:00",
+      "error": "No se pudo consultar la vista previa en Meta (RuntimeError) [code=10, subcode=None]."
+    },
+    {
+      "post_id": "watch-ig-4165456fc7638dd028a6",
+      "platform": "facebook",
+      "status": "review_required",
+      "remote_id": "",
+      "remote_url": "",
+      "title": "Publicación de MUCBO Sóller",
+      "post_url": "https://www.instagram.com/p/Dg0CVg5I2RN/",
+      "source": "MUCBO Sóller",
+      "source_id": "watched-instagram-mucbosoller",
+      "mode": "automatic_collected",
+      "recorded_at": "2026-12-11T17:09:52.524936+00:00",
+      "error": "No se pudo consultar la vista previa en Meta (RuntimeError) [code=10, subcode=None]."
     }
   ],
   "cooldowns": {
