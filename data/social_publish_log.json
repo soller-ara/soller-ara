@@ -11209,23 +11209,6 @@
     {
       "post_id": "19c4cf061d3e47525d9b",
       "platform": "instagram",
-      "status": "publishing",
-      "remote_id": "",
-      "remote_url": "",
-      "title": "Programa SOIB Impulsa'T 2026-2027 de l'Ajuntament de Deià",
-      "post_url": "https://ajdeia.net/ca/noticies/programa-soib-impulsat-2026-2027-de-lajuntament-de-deia",
-      "source": "Ajuntament de Deià",
-      "source_id": "ajuntament-deia-noticies",
-      "mode": "automatic_collected",
-      "recorded_at": "2026-11-09T12:23:34.199948+00:00",
-      "error": "",
-      "retry_requested": true,
-      "container_id": "18124686664905740",
-      "stage": "media_publish"
-    },
-    {
-      "post_id": "19c4cf061d3e47525d9b",
-      "platform": "instagram",
       "status": "success",
       "remote_id": "18109764929220041",
       "remote_url": "https://www.instagram.com/p/DfhUrKUlKFr/",
@@ -26008,6 +25991,20 @@
       "source_id": "watched-instagram-ajuntament_de_soller",
       "mode": "automatic_collected",
       "recorded_at": "2026-12-11T21:06:58.975135+00:00",
+      "error": "No se pudo consultar la vista previa en Meta (RuntimeError) [code=10, subcode=None]."
+    },
+    {
+      "post_id": "watch-ig-a16d1b5137f78fdc36b9",
+      "platform": "facebook",
+      "status": "review_required",
+      "remote_id": "",
+      "remote_url": "",
+      "title": "Publicación de Club Volei Sóller",
+      "post_url": "https://www.instagram.com/p/Dg0pKqqNiAm/",
+      "source": "Club Volei Sóller",
+      "source_id": "watched-instagram-clubvoleisoller",
+      "mode": "automatic_collected",
+      "recorded_at": "2026-12-11T22:06:38.438460+00:00",
       "error": "No se pudo consultar la vista previa en Meta (RuntimeError) [code=10, subcode=None]."
     }
   ],
