@@ -1,45 +1,6 @@
 {
   "version": 1,
   "enabled": true,
-  "generated_at": "2026-12-11T06:06:45.484008+00:00",
-  "entries": [
-    {
-      "post_id": "d1508158ea61e4c0f903",
-      "title": "Galmés i Roca se’n riuen de Sóller",
-      "summary": "",
-      "source": "MÉS per Sóller",
-      "source_id": "mes-per-soller",
-      "source_type": "political_party",
-      "category": "politics",
-      "language": "ca",
-      "published_at": "2026-12-11T05:21:48+00:00",
-      "original_url": "https://mespersoller.cat/galmes-i-roca-sen-riuen-de-soller/",
-      "content_policy": "headline_date_link_only",
-      "rights_status": "official_party_source",
-      "platforms": [
-        "facebook",
-        "instagram"
-      ],
-      "image_url": "https://soller-ara.github.io/soller-ara/assets/generated/social/d1508158ea61e4c0f903.jpg"
-    },
-    {
-      "post_id": "57534d52c056cca59d90",
-      "title": "Sóller restaura el Monumento al Emigrante tras una inversión de más de 5.000 euros",
-      "summary": "",
-      "source": "Diario de Mallorca",
-      "source_id": "diario-mallorca-soller",
-      "source_type": "media",
-      "category": "news",
-      "language": "es",
-      "published_at": "2026-12-11T05:01:03+00:00",
-      "original_url": "https://www.diariodemallorca.es/part-forana/2026/12/11/soller-restaura-monumento-emigrante-inversion-137344691.html",
-      "content_policy": "headline_date_link_only",
-      "rights_status": "permission_pending",
-      "platforms": [
-        "facebook",
-        "instagram"
-      ],
-      "image_url": "https://soller-ara.github.io/soller-ara/assets/generated/social/57534d52c056cca59d90.jpg"
-    }
-  ]
+  "generated_at": null,
+  "entries": []
 }
