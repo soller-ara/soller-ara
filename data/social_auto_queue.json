@@ -1,10 +1,48 @@
 {
   "version": 1,
   "enabled": true,
-  "generated_at": "2026-12-11T10:06:15.802742+00:00",
+  "generated_at": "2026-12-11T11:07:04.593876+00:00",
   "entries": [
     {
-      "post_id": "watch-ig-361e79beebc02f02f978",
+      "post_id": "watch-ig-bfe26cf9c427314e9137",
+      "title": "Publicación de Setmanari Sóller Instagram",
+      "summary": "La publicación menciona: Serra, necessita, fer-se, neta, Joan.",
+      "source": "Setmanari Sóller Instagram",
+      "source_id": "watched-instagram-setmanarisoller",
+      "source_type": "social",
+      "category": "news",
+      "language": "es",
+      "published_at": "2026-12-11T10:31:26+00:00",
+      "original_url": "https://www.instagram.com/p/DgzhQAklXop/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "platforms": [
+        "facebook"
+      ],
+      "image_url": "",
+      "watch_instagram": true
+    },
+    {
+      "post_id": "watch-ig-c803b5d356b556c3670b",
+      "title": "Publicación de Poliesportiu Son Angelats",
+      "summary": "La publicación trata de una competición.",
+      "source": "Poliesportiu Son Angelats",
+      "source_id": "watched-instagram-sonangelats_soller",
+      "source_type": "social",
+      "category": "sports",
+      "language": "es",
+      "published_at": "2026-12-11T10:03:32+00:00",
+      "original_url": "https://www.instagram.com/p/DgzeCw3uDIN/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "platforms": [
+        "facebook"
+      ],
+      "image_url": "",
+      "watch_instagram": true
+    },
+    {
+      "post_id": "watch-ig-c07c2741a0fabf6f844d",
       "title": "Publicación de Veu de Sóller Instagram",
       "summary": "La publicación menciona: Soller, SaVeu, VeuDeSoller.",
       "source": "Veu de Sóller Instagram",
@@ -12,46 +50,8 @@
       "source_type": "social",
       "category": "news",
       "language": "es",
-      "published_at": "2026-12-11T09:31:23+00:00",
-      "original_url": "https://www.instagram.com/p/DgzaY8wjBnN/",
-      "content_policy": "generated_social_summary",
-      "rights_status": "platform_embed",
-      "platforms": [
-        "facebook"
-      ],
-      "image_url": "",
-      "watch_instagram": true
-    },
-    {
-      "post_id": "watch-ig-d81bbe6987564eed5bc8",
-      "title": "Publicación de Ajuntament de Sóller Instagram",
-      "summary": "La publicación trata de las inscripciones. Hora mencionada: 17.30 h.",
-      "source": "Ajuntament de Sóller Instagram",
-      "source_id": "watched-instagram-ajuntament_de_soller",
-      "source_type": "social",
-      "category": "news",
-      "language": "es",
-      "published_at": "2026-12-11T09:09:29+00:00",
-      "original_url": "https://www.instagram.com/p/DgzX0w-Aavg/",
-      "content_policy": "generated_social_summary",
-      "rights_status": "platform_embed",
-      "platforms": [
-        "facebook"
-      ],
-      "image_url": "",
-      "watch_instagram": true
-    },
-    {
-      "post_id": "watch-ig-9d5d29391206c585587a",
-      "title": "Publicación de Tren de Sóller",
-      "summary": "La publicación menciona: Today, International, Mountain, Day, few.",
-      "source": "Tren de Sóller",
-      "source_id": "watched-instagram-trendesoller",
-      "source_type": "social",
-      "category": "news",
-      "language": "es",
-      "published_at": "2026-12-11T09:00:11+00:00",
-      "original_url": "https://www.instagram.com/p/DgzW13thGLp/",
+      "published_at": "2026-12-11T08:46:16+00:00",
+      "original_url": "https://www.instagram.com/p/DgzVOeiDcxd/",
       "content_policy": "generated_social_summary",
       "rights_status": "platform_embed",
       "platforms": [
