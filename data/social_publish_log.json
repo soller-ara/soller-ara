@@ -11153,23 +11153,6 @@
     {
       "post_id": "bb2515719efe8d3ec37c",
       "platform": "instagram",
-      "status": "publishing",
-      "remote_id": "",
-      "remote_url": "",
-      "title": "El TIB guanya passatgers a Sóller i a la Serra, però retalla freqüències",
-      "post_url": "https://www.elsoller.cat/soller/reportatges/2026/11/09/354767/tib-guanya-passatgers-soller-serra-pero-retalla-frequencies.html",
-      "source": "Setmanari Sóller",
-      "source_id": "setmanari-soller",
-      "mode": "automatic_collected",
-      "recorded_at": "2026-11-09T10:08:25.931557+00:00",
-      "error": "",
-      "retry_requested": true,
-      "container_id": "18124664707905740",
-      "stage": "media_publish"
-    },
-    {
-      "post_id": "bb2515719efe8d3ec37c",
-      "platform": "instagram",
       "status": "success",
       "remote_id": "18133681444769326",
       "remote_url": "https://www.instagram.com/p/DfhFM3dlCz4/",
@@ -25968,6 +25951,20 @@
       "source_id": "watched-instagram-mucbosoller",
       "mode": "automatic_collected",
       "recorded_at": "2026-12-11T17:09:52.524936+00:00",
+      "error": "No se pudo consultar la vista previa en Meta (RuntimeError) [code=10, subcode=None]."
+    },
+    {
+      "post_id": "watch-ig-7daf79fa9b8ed6ce3c21",
+      "platform": "facebook",
+      "status": "review_required",
+      "remote_id": "",
+      "remote_url": "",
+      "title": "Publicación de Setmanari Sóller Instagram",
+      "post_url": "https://www.instagram.com/p/Dg0BYS_Fa3S/",
+      "source": "Setmanari Sóller Instagram",
+      "source_id": "watched-instagram-setmanarisoller",
+      "mode": "automatic_collected",
+      "recorded_at": "2026-12-11T18:06:42.152448+00:00",
       "error": "No se pudo consultar la vista previa en Meta (RuntimeError) [code=10, subcode=None]."
     }
   ],
