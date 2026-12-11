@@ -1,12 +1,12 @@
 {
   "version": 1,
   "month": "2026-12",
-  "requests_this_month": 705,
-  "credits": 0.9772914275000026,
-  "refilled_at": "2026-12-11T03:00:34.517939+00:00",
+  "requests_this_month": 708,
+  "credits": 0.9780526400000027,
+  "refilled_at": "2026-12-11T04:00:35.431394+00:00",
   "queries": {
     "Sóller": {
-      "checked_at": "2026-12-11T02:00:42.331070+00:00",
+      "checked_at": "2026-12-11T04:00:35.431394+00:00",
       "results": [
         {
           "title": "El escuadrón aéreo EVA 7 del Puig Major celebra la festividad de la Virgen de Loreto",
@@ -220,7 +220,7 @@
       ]
     },
     "Fornalutx": {
-      "checked_at": "2026-12-11T02:00:42.331070+00:00",
+      "checked_at": "2026-12-11T04:00:35.431394+00:00",
       "results": [
         {
           "title": "El escuadrón aéreo EVA 7 del Puig Major celebra la festividad de la Virgen de Loreto",
@@ -241,7 +241,7 @@
       "results": []
     },
     "Deià": {
-      "checked_at": "2026-12-11T02:00:42.331070+00:00",
+      "checked_at": "2026-12-11T04:00:35.431394+00:00",
       "results": [
         {
           "title": "Son Boter reabrirá en 2027 con visitas guiadas y concertadas para grupos reducidos",
