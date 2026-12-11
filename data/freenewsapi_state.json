@@ -1,9 +1,9 @@
 {
   "version": 1,
   "month": "2026-12",
-  "requests_this_month": 742,
-  "credits": 0.06055423666667048,
-  "refilled_at": "2026-12-11T15:02:14.433310+00:00",
+  "requests_this_month": 744,
+  "credits": 0.9887331316666703,
+  "refilled_at": "2026-12-11T16:00:48.247984+00:00",
   "queries": {
     "Sóller": {
       "checked_at": "2026-12-11T15:02:14.433310+00:00",
@@ -232,7 +232,7 @@
       ]
     },
     "Fornalutx": {
-      "checked_at": "2026-12-11T14:00:33.987711+00:00",
+      "checked_at": "2026-12-11T16:00:48.247984+00:00",
       "results": [
         {
           "title": "El escuadrón aéreo EVA 7 del Puig Major celebra la festividad de la Virgen de Loreto",
@@ -253,8 +253,14 @@
       "results": []
     },
     "Deià": {
-      "checked_at": "2026-12-11T14:00:33.987711+00:00",
+      "checked_at": "2026-12-11T16:00:48.247984+00:00",
       "results": [
+        {
+          "title": "Lluís Cerezo será el candidato del PP para intentar recuperar la alcaldía de Deià",
+          "url": "https://www.diariodemallorca.es/part-forana/2026/12/11/lluis-cerezo-sera-candidato-pp-137399988.html",
+          "published_at": "2026-12-11T15:11:32Z",
+          "lang": "es"
+        },
         {
           "title": "Son Boter reabrirá en 2027 con visitas guiadas y concertadas para grupos reducidos",
           "url": "https://www.diariodemallorca.es/cultura/2026/12/10/son-boter-reabrira-2027-visitas-137363936.html",
