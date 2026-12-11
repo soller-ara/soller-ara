@@ -1,13 +1,19 @@
 {
   "version": 1,
   "month": "2026-12",
-  "requests_this_month": 747,
-  "credits": 0.9774122658333368,
-  "refilled_at": "2026-12-11T17:00:34.662945+00:00",
+  "requests_this_month": 750,
+  "credits": 0.9850361708333368,
+  "refilled_at": "2026-12-11T18:00:43.811631+00:00",
   "queries": {
     "Sóller": {
-      "checked_at": "2026-12-11T15:02:14.433310+00:00",
+      "checked_at": "2026-12-11T18:00:43.811631+00:00",
       "results": [
+        {
+          "title": "Lluís Cerezo será el candidato del PP para intentar recuperar la alcaldía de Deià",
+          "url": "https://www.diariodemallorca.es/part-forana/2026/12/11/lluis-cerezo-sera-candidato-pp-137399988.html",
+          "published_at": "2026-12-11T15:11:32Z",
+          "lang": "es"
+        },
         {
           "title": "Un coche que circulaba en sentido contrario se estrella contra un autobús del TIB en Palma",
           "url": "https://www.diariodemallorca.es/sucesos/sucesos-mallorca/2026/12/11/coche-circulaba-sentido-contrario-estrella-137383880.html",
@@ -232,7 +238,7 @@
       ]
     },
     "Fornalutx": {
-      "checked_at": "2026-12-11T16:00:48.247984+00:00",
+      "checked_at": "2026-12-11T18:00:43.811631+00:00",
       "results": [
         {
           "title": "El escuadrón aéreo EVA 7 del Puig Major celebra la festividad de la Virgen de Loreto",
@@ -253,7 +259,7 @@
       "results": []
     },
     "Deià": {
-      "checked_at": "2026-12-11T16:00:48.247984+00:00",
+      "checked_at": "2026-12-11T18:00:43.811631+00:00",
       "results": [
         {
           "title": "Lluís Cerezo será el candidato del PP para intentar recuperar la alcaldía de Deià",
