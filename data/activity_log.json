@@ -2,6 +2,16 @@
   "version": 1,
   "entries": [
     {
+      "id": "46bba70045ff5d6d",
+      "timestamp": "2026-12-11T18:32:29.239392+00:00",
+      "action": "publish",
+      "area": "publications",
+      "target_id": "soller-ara-5f3344567007843f",
+      "title": "Benvinguda \"Chispa\" la nova agent de Sóller Ara",
+      "detail": "Publicación propia creada desde Administración",
+      "status": "success"
+    },
+    {
       "id": "01cfe40443cef7a5",
       "timestamp": "2026-12-08T17:23:48.202177+00:00",
       "action": "source-disable",
@@ -2489,16 +2499,6 @@
       "target_id": "soller-ara-8fa74fd10f10800c",
       "title": "Volem aules climatitzades",
       "detail": "Publicación propia editada desde Administración",
-      "status": "success"
-    },
-    {
-      "id": "16cb6f121c7f3a6e",
-      "timestamp": "2026-09-30T15:46:11.605398+00:00",
-      "action": "publish",
-      "area": "publications",
-      "target_id": "soller-ara-8fa74fd10f10800c",
-      "title": "Volem aules climatitzades",
-      "detail": "Publicación propia creada desde Administración",
       "status": "success"
     }
   ]

@@ -683,7 +683,7 @@ window.SOLLER_ARA_DATA = {
     }
   ],
   "social_integration_status": [],
-  "post_count": 594,
+  "post_count": 595,
   "related_pair_count": 134,
   "errors": [
     {
@@ -704,6 +704,27 @@ window.SOLLER_ARA_DATA = {
     }
   ],
   "posts": [
+    {
+      "id": "soller-ara-5f3344567007843f",
+      "category": "news",
+      "source_id": "manual-76f4080e9d60",
+      "source": "Sóller Ara",
+      "source_type": "own",
+      "language": "ca",
+      "locality": "Sóller",
+      "published_at": "2026-12-11T18:32:28.911886+00:00",
+      "show_in_now": true,
+      "content_type": "social_link",
+      "title": "Benvinguda \"Chispa\" la nova agent de Sóller Ara",
+      "summary": "🤖⚡ La intel·ligència artificial ja forma part de Sóller Ara: ens ajuda a treballar amb més agilitat i a tenir més a prop l’actualitat del nostre entorn.\n\nI avui donam la benvinguda a Chispa, l’agent de Muse, que ja s’ha incorporat a l’equip. ✨\n\nTecnologia amb mirada local i supervisió humana, per continuar explicant el que passa a Sóller i voltants.\n\n💚 Sóller Ara, més a prop del que passa.\n🌐 https://soller-ara.github.io/soller-ara/\n\n#SóllerAra #Sóller #Mallorca #Intel·ligènciaArtificial #IA",
+      "url": "https://soller-ara.github.io/soller-ara/noticies/soller-ara-5f3344567007843f.html",
+      "content_policy": "manual_link_reference",
+      "rights_status": "no_reuse_reference_only",
+      "image_allowed": true,
+      "original_url": "https://www.instagram.com/p/Dg0XRHGBzov/",
+      "media_url": "https://soller-ara.github.io/soller-ara/assets/generated/soller-ara-5f3344567007843f.jpg",
+      "media_type": "image"
+    },
     {
       "id": "watch-ig-3483a7eb04a0d5ee1d2f",
       "source_id": "watched-instagram-setmanarisoller",
@@ -15360,6 +15381,6 @@ window.SOLLER_ARA_DATA = {
     }
   ],
   "sources_checked_at": "2026-12-11T18:05:47.705158+00:00",
-  "fetched_at": "2026-12-11T18:05:47.705158+00:00",
+  "fetched_at": "2026-12-11T18:32:29.193169+00:00",
   "watch_scheduled_at": "2026-12-11T18:05:45.983048+00:00"
 };
