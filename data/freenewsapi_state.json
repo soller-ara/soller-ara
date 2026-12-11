@@ -1,12 +1,12 @@
 {
   "version": 1,
   "month": "2026-12",
-  "requests_this_month": 717,
-  "credits": 0.9760456541666693,
-  "refilled_at": "2026-12-11T07:00:33.023011+00:00",
+  "requests_this_month": 720,
+  "credits": 0.9761149541666696,
+  "refilled_at": "2026-12-11T08:00:33.106171+00:00",
   "queries": {
     "Sóller": {
-      "checked_at": "2026-12-11T06:00:46.860678+00:00",
+      "checked_at": "2026-12-11T08:00:33.106171+00:00",
       "results": [
         {
           "title": "Sóller restaura el Monumento al Emigrante tras una inversión de más de 5.000 euros",
@@ -226,7 +226,7 @@
       ]
     },
     "Fornalutx": {
-      "checked_at": "2026-12-11T06:00:46.860678+00:00",
+      "checked_at": "2026-12-11T08:00:33.106171+00:00",
       "results": [
         {
           "title": "El escuadrón aéreo EVA 7 del Puig Major celebra la festividad de la Virgen de Loreto",
@@ -247,7 +247,7 @@
       "results": []
     },
     "Deià": {
-      "checked_at": "2026-12-11T06:00:46.860678+00:00",
+      "checked_at": "2026-12-11T08:00:33.106171+00:00",
       "results": [
         {
           "title": "Son Boter reabrirá en 2027 con visitas guiadas y concertadas para grupos reducidos",
