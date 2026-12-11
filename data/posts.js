@@ -683,7 +683,7 @@ window.SOLLER_ARA_DATA = {
     }
   ],
   "social_integration_status": [],
-  "post_count": 595,
+  "post_count": 596,
   "related_pair_count": 134,
   "errors": [
     {
@@ -704,6 +704,27 @@ window.SOLLER_ARA_DATA = {
     }
   ],
   "posts": [
+    {
+      "id": "soller-ara-b4fd5d5d8a692f8c",
+      "category": "services",
+      "source_id": "manual-76f4080e9d60",
+      "source": "Sóller Ara",
+      "source_type": "own",
+      "language": "ca",
+      "locality": "Sóller",
+      "published_at": "2026-12-11T18:53:01.508470+00:00",
+      "show_in_now": true,
+      "content_type": "event_poster",
+      "title": "Mobilitat de Sóller, consulta.",
+      "summary": "Abans de sortir de casa, consulta quines afectacions hi ha a Sóller i al Port de Sóller.\n\n🚧 Talls de carrer i obres.\n🅿️ Reserves d’estacionament.\n📍 Ocupacions de la via pública.\n📅 Consulta per carrers, dates i tipus d’avís.\n🔄 Actualització automàtica a partir del llistat oficial.\n\nUna eina gratuïta, accessible i disponible en cinc idiomes.\n\n🗺️ Accés directe al mapa:\nhttps://soller-ara.github.io/soller-ara/mapa/\n\n🌐 La nostra web:\nhttps://soller-ara.github.io/soller-ara/\n\n📲 Segueix-nos a les nostres xarxes socials:\nInstagram: @soller.ara\nFacebook: Sóller Ara\n\nRecorda que el mapa és orientatiu. Consulta el llistat",
+      "url": "https://soller-ara.github.io/soller-ara/noticies/soller-ara-b4fd5d5d8a692f8c.html",
+      "content_policy": "manual_link_reference",
+      "rights_status": "no_reuse_reference_only",
+      "image_allowed": true,
+      "original_url": "https://soller-ara.github.io/soller-ara/mapa/",
+      "media_url": "https://soller-ara.github.io/soller-ara/mapa/",
+      "media_type": "image"
+    },
     {
       "id": "soller-ara-5f3344567007843f",
       "category": "news",
@@ -15381,6 +15402,6 @@ window.SOLLER_ARA_DATA = {
     }
   ],
   "sources_checked_at": "2026-12-11T18:05:47.705158+00:00",
-  "fetched_at": "2026-12-11T18:32:29.193169+00:00",
+  "fetched_at": "2026-12-11T18:53:01.525079+00:00",
   "watch_scheduled_at": "2026-12-11T18:05:45.983048+00:00"
 };

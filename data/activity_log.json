@@ -2,6 +2,16 @@
   "version": 1,
   "entries": [
     {
+      "id": "775ded20c48b75ec",
+      "timestamp": "2026-12-11T18:53:01.587307+00:00",
+      "action": "publish",
+      "area": "publications",
+      "target_id": "soller-ara-b4fd5d5d8a692f8c",
+      "title": "Mobilitat de Sóller, consulta.",
+      "detail": "Publicación propia creada desde Administración",
+      "status": "success"
+    },
+    {
       "id": "46bba70045ff5d6d",
       "timestamp": "2026-12-11T18:32:29.239392+00:00",
       "action": "publish",
@@ -2489,16 +2499,6 @@
       "target_id": "soller-ara-f4d8dca9bf645a7e",
       "title": "OFERTA DE FEINA AL MUCBO Jardí Botànic de Sóller-Museu Balear de Ciències Naturals🧐🧐",
       "detail": "Publicación propia creada desde Administración",
-      "status": "success"
-    },
-    {
-      "id": "60056a1970c2ed30",
-      "timestamp": "2026-09-30T15:49:30.105589+00:00",
-      "action": "edit",
-      "area": "publications",
-      "target_id": "soller-ara-8fa74fd10f10800c",
-      "title": "Volem aules climatitzades",
-      "detail": "Publicación propia editada desde Administración",
       "status": "success"
     }
   ]
