@@ -11181,23 +11181,6 @@
     {
       "post_id": "01194ba3bdcafd8682ed",
       "platform": "instagram",
-      "status": "publishing",
-      "remote_id": "",
-      "remote_url": "",
-      "title": "Armengol defiende los servicios públicos y la lucha contra el cambio climático en un mitin en Sóller",
-      "post_url": "https://www.ultimahora.es/noticias/part-forana/2026/11/09/2745967/armengol-defiende-servicios-publicos-lucha-contra-cambio-climatico.html",
-      "source": "Última Hora",
-      "source_id": "ultima-hora-soller",
-      "mode": "automatic_collected",
-      "recorded_at": "2026-11-09T10:08:45.136114+00:00",
-      "error": "",
-      "retry_requested": true,
-      "container_id": "18124664737905740",
-      "stage": "media_publish"
-    },
-    {
-      "post_id": "01194ba3bdcafd8682ed",
-      "platform": "instagram",
       "status": "success",
       "remote_id": "17954630406298732",
       "remote_url": "https://www.instagram.com/p/DfhFPMkFBxd/",
@@ -25984,6 +25967,34 @@
       "post_url": "https://soller-ara.github.io/soller-ara/noticies/soller-ara-b4fd5d5d8a692f8c.html",
       "recorded_at": "2026-12-11T18:54:26.643785+00:00",
       "error": "The image format is not supported. [code=36001, subcode=2207083]"
+    },
+    {
+      "post_id": "watch-ig-f1b2acd577acc22b5b81",
+      "platform": "facebook",
+      "status": "review_required",
+      "remote_id": "",
+      "remote_url": "",
+      "title": "Publicación de CF Sóller",
+      "post_url": "https://www.instagram.com/p/Dg0UKAPoQbp/",
+      "source": "CF Sóller",
+      "source_id": "watched-instagram-cfsoller",
+      "mode": "automatic_collected",
+      "recorded_at": "2026-12-11T19:07:41.577986+00:00",
+      "error": "No se pudo consultar la vista previa en Meta (RuntimeError) [code=10, subcode=None]."
+    },
+    {
+      "post_id": "watch-ig-04ecf2954e019a99c8c6",
+      "platform": "facebook",
+      "status": "review_required",
+      "remote_id": "",
+      "remote_url": "",
+      "title": "Publicación de Ajuntament de Sóller Instagram",
+      "post_url": "https://www.instagram.com/reel/Dg0TdgwAGDX/",
+      "source": "Ajuntament de Sóller Instagram",
+      "source_id": "watched-instagram-ajuntament_de_soller",
+      "mode": "automatic_collected",
+      "recorded_at": "2026-12-11T19:07:41.768927+00:00",
+      "error": "No se pudo consultar la vista previa en Meta (RuntimeError) [code=10, subcode=None]."
     }
   ],
   "cooldowns": {
