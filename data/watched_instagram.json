@@ -2540,6 +2540,26 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true
+    },
+    {
+      "id": "watch-ig-7a18976ccb2a86b98566",
+      "source_id": "watched-instagram-serveissocialssoller",
+      "source": "Serveis Socials de Sóller",
+      "source_type": "social",
+      "platform": "Instagram",
+      "account": "@serveissocialssoller",
+      "language": "es",
+      "category": "news",
+      "locality": "Sóller",
+      "published_at": "2026-12-11T12:32:54+00:00",
+      "collected_at": "2026-12-11T14:06:57.755256+00:00",
+      "title": "Publicación de Serveis Socials de Sóller",
+      "summary": "La publicación trata de los horarios. Referencias: Nadal, Patis, Oberts, continuen.",
+      "url": "https://www.instagram.com/p/DgzvL7hCB4q/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "image_allowed": false,
+      "watch_instagram": true
     }
   ],
   "seen": [
@@ -2673,7 +2693,8 @@
     "DgzhQYsDO1f",
     "DgzlKc-tx8H",
     "DgznBYWgwGQ",
-    "DgzoE-3FU8w"
+    "DgzoE-3FU8w",
+    "DgzvL7hCB4q"
   ],
   "started_at": "2026-12-03T16:56:48.333107+00:00"
 }

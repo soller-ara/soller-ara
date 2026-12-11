@@ -1,12 +1,12 @@
 {
   "version": 1,
   "month": "2026-12",
-  "requests_this_month": 735,
-  "credits": 0.977334017500004,
-  "refilled_at": "2026-12-11T13:00:34.569047+00:00",
+  "requests_this_month": 738,
+  "credits": 0.9768495708333371,
+  "refilled_at": "2026-12-11T14:00:33.987711+00:00",
   "queries": {
     "Sóller": {
-      "checked_at": "2026-12-11T11:49:49.294946+00:00",
+      "checked_at": "2026-12-11T14:00:33.987711+00:00",
       "results": [
         {
           "title": "Un coche que circulaba en sentido contrario se estrella contra un autobús del TIB en Palma",
@@ -232,7 +232,7 @@
       ]
     },
     "Fornalutx": {
-      "checked_at": "2026-12-11T11:49:49.294946+00:00",
+      "checked_at": "2026-12-11T14:00:33.987711+00:00",
       "results": [
         {
           "title": "El escuadrón aéreo EVA 7 del Puig Major celebra la festividad de la Virgen de Loreto",
@@ -253,7 +253,7 @@
       "results": []
     },
     "Deià": {
-      "checked_at": "2026-12-11T11:49:49.294946+00:00",
+      "checked_at": "2026-12-11T14:00:33.987711+00:00",
       "results": [
         {
           "title": "Son Boter reabrirá en 2027 con visitas guiadas y concertadas para grupos reducidos",
