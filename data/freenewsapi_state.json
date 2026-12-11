@@ -1,13 +1,19 @@
 {
   "version": 1,
   "month": "2026-12",
-  "requests_this_month": 729,
-  "credits": 0.9810958283333369,
-  "refilled_at": "2026-12-11T11:00:39.083220+00:00",
+  "requests_this_month": 732,
+  "credits": 0.4396056000000037,
+  "refilled_at": "2026-12-11T11:49:49.294946+00:00",
   "queries": {
     "Sóller": {
-      "checked_at": "2026-12-11T10:00:33.041872+00:00",
+      "checked_at": "2026-12-11T11:49:49.294946+00:00",
       "results": [
+        {
+          "title": "Un coche que circulaba en sentido contrario se estrella contra un autobús del TIB en Palma",
+          "url": "https://www.diariodemallorca.es/sucesos/sucesos-mallorca/2026/12/11/coche-circulaba-sentido-contrario-estrella-137383880.html",
+          "published_at": "2026-12-11T10:28:53Z",
+          "lang": "es"
+        },
         {
           "title": "Sóller restaura el Monumento al Emigrante tras una inversión de más de 5.000 euros",
           "url": "https://www.diariodemallorca.es/part-forana/2026/12/11/soller-restaura-monumento-emigrante-inversion-137344691.html",
@@ -226,7 +232,7 @@
       ]
     },
     "Fornalutx": {
-      "checked_at": "2026-12-11T10:00:33.041872+00:00",
+      "checked_at": "2026-12-11T11:49:49.294946+00:00",
       "results": [
         {
           "title": "El escuadrón aéreo EVA 7 del Puig Major celebra la festividad de la Virgen de Loreto",
@@ -247,7 +253,7 @@
       "results": []
     },
     "Deià": {
-      "checked_at": "2026-12-11T10:00:33.041872+00:00",
+      "checked_at": "2026-12-11T11:49:49.294946+00:00",
       "results": [
         {
           "title": "Son Boter reabrirá en 2027 con visitas guiadas y concertadas para grupos reducidos",
