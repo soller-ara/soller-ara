@@ -1,38 +1,38 @@
 {
   "version": 1,
   "enabled": true,
-  "generated_at": "2026-12-11T16:06:56.984386+00:00",
+  "generated_at": "2026-12-11T17:06:35.611632+00:00",
   "entries": [
     {
-      "post_id": "dd7a26a0f9810500e447",
-      "title": "Lluís Cerezo será el candidato del PP para intentar recuperar la alcaldía de Deià",
-      "summary": "",
-      "source": "Diario de Mallorca",
-      "source_id": "diario-mallorca-soller",
-      "source_type": "media",
-      "category": "news",
-      "language": "es",
-      "published_at": "2026-12-11T15:11:32+00:00",
-      "original_url": "https://www.diariodemallorca.es/part-forana/2026/12/11/lluis-cerezo-sera-candidato-pp-137399988.html",
-      "content_policy": "headline_date_link_only",
-      "rights_status": "permission_pending",
-      "platforms": [
-        "facebook",
-        "instagram"
-      ],
-      "image_url": "https://soller-ara.github.io/soller-ara/assets/generated/social/dd7a26a0f9810500e447.jpg"
-    },
-    {
-      "post_id": "watch-ig-dc3b4c15b105bcdeb79f",
-      "title": "Publicación de Ajuntament de Sóller Instagram",
-      "summary": "La publicación menciona: Demà, tots, aquests, bocinets, d’il·lusió. Hora mencionada: 12.00 h.",
-      "source": "Ajuntament de Sóller Instagram",
-      "source_id": "watched-instagram-ajuntament_de_soller",
+      "post_id": "watch-ig-3483a7eb04a0d5ee1d2f",
+      "title": "Publicación de Setmanari Sóller Instagram",
+      "summary": "La publicación menciona: infants, descobreixen, oasis, ocults, Balears.",
+      "source": "Setmanari Sóller Instagram",
+      "source_id": "watched-instagram-setmanarisoller",
       "source_type": "social",
       "category": "news",
       "language": "es",
-      "published_at": "2026-12-11T15:09:39+00:00",
-      "original_url": "https://www.instagram.com/p/Dg0Aw6Vg-9X/",
+      "published_at": "2026-12-11T16:09:58+00:00",
+      "original_url": "https://www.instagram.com/p/Dg0H_rVlQia/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "platforms": [
+        "facebook"
+      ],
+      "image_url": "",
+      "watch_instagram": true
+    },
+    {
+      "post_id": "watch-ig-4165456fc7638dd028a6",
+      "title": "Publicación de MUCBO Sóller",
+      "summary": "La publicación trata de una sesión de cuentacuentos y un taller. Hora mencionada: 10.30.",
+      "source": "MUCBO Sóller",
+      "source_id": "watched-instagram-mucbosoller",
+      "source_type": "social",
+      "category": "agenda",
+      "language": "es",
+      "published_at": "2026-12-11T15:22:09+00:00",
+      "original_url": "https://www.instagram.com/p/Dg0CVg5I2RN/",
       "content_policy": "generated_social_summary",
       "rights_status": "platform_embed",
       "platforms": [
