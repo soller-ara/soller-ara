@@ -1,6 +1,26 @@
 {
   "version": 1,
   "enabled": true,
-  "generated_at": null,
-  "entries": []
+  "generated_at": "2026-12-11T13:05:55.533829+00:00",
+  "entries": [
+    {
+      "post_id": "watch-ig-116566af0a552b108cee",
+      "title": "Publicación de Setmanari Sóller Instagram",
+      "summary": "La publicación trata de un taller. Referencias: corones, Nadal, decoren, cases.",
+      "source": "Setmanari Sóller Instagram",
+      "source_id": "watched-instagram-setmanarisoller",
+      "source_type": "social",
+      "category": "agenda",
+      "language": "es",
+      "published_at": "2026-12-11T11:30:54+00:00",
+      "original_url": "https://www.instagram.com/p/DgzoE-3FU8w/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "platforms": [
+        "facebook"
+      ],
+      "image_url": "",
+      "watch_instagram": true
+    }
+  ]
 }
