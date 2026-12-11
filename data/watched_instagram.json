@@ -2700,6 +2700,26 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true
+    },
+    {
+      "id": "watch-ig-a16d1b5137f78fdc36b9",
+      "source_id": "watched-instagram-clubvoleisoller",
+      "source": "Club Volei Sóller",
+      "source_type": "social",
+      "platform": "Instagram",
+      "account": "@clubvoleisoller",
+      "language": "es",
+      "category": "sports",
+      "locality": "Sóller",
+      "published_at": "2026-12-11T20:59:35+00:00",
+      "collected_at": "2026-12-11T22:06:14.505685+00:00",
+      "title": "Publicación de Club Volei Sóller",
+      "summary": "La publicación trata de una competición. Referencias: ALEVÍ, CVS, T-LINK, SÓLLER.",
+      "url": "https://www.instagram.com/p/Dg0pKqqNiAm/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "image_allowed": false,
+      "watch_instagram": true
     }
   ],
   "seen": [
@@ -2710,6 +2730,7 @@
     "Dg0TdgwAGDX",
     "Dg0UKAPoQbp",
     "Dg0mJdAkeL5",
+    "Dg0pKqqNiAm",
     "Dgf-aEnkThj",
     "Dgf35WBBJpc",
     "Dgf9j-YxEWT",

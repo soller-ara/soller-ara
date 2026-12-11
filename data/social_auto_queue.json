@@ -1,19 +1,19 @@
 {
   "version": 1,
   "enabled": true,
-  "generated_at": "2026-12-11T21:06:36.656253+00:00",
+  "generated_at": "2026-12-11T22:06:17.368654+00:00",
   "entries": [
     {
-      "post_id": "watch-ig-e5b840b9246153bd933f",
-      "title": "Publicación de Ajuntament de Sóller Instagram",
-      "summary": "La publicación menciona: Nadal, Sóller, desembre, Demà, veurem. Hora mencionada: 12.00 h.",
-      "source": "Ajuntament de Sóller Instagram",
-      "source_id": "watched-instagram-ajuntament_de_soller",
+      "post_id": "watch-ig-a16d1b5137f78fdc36b9",
+      "title": "Publicación de Club Volei Sóller",
+      "summary": "La publicación trata de una competición. Referencias: ALEVÍ, CVS, T-LINK, SÓLLER.",
+      "source": "Club Volei Sóller",
+      "source_id": "watched-instagram-clubvoleisoller",
       "source_type": "social",
-      "category": "news",
+      "category": "sports",
       "language": "es",
-      "published_at": "2026-12-11T20:33:09+00:00",
-      "original_url": "https://www.instagram.com/p/Dg0mJdAkeL5/",
+      "published_at": "2026-12-11T20:59:35+00:00",
+      "original_url": "https://www.instagram.com/p/Dg0pKqqNiAm/",
       "content_policy": "generated_social_summary",
       "rights_status": "platform_embed",
       "platforms": [
