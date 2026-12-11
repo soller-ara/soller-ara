@@ -2680,6 +2680,26 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true
+    },
+    {
+      "id": "watch-ig-e5b840b9246153bd933f",
+      "source_id": "watched-instagram-ajuntament_de_soller",
+      "source": "Ajuntament de Sóller Instagram",
+      "source_type": "social",
+      "platform": "Instagram",
+      "account": "@ajuntament_de_soller",
+      "language": "es",
+      "category": "news",
+      "locality": "Sóller",
+      "published_at": "2026-12-11T20:33:09+00:00",
+      "collected_at": "2026-12-11T21:06:34.122831+00:00",
+      "title": "Publicación de Ajuntament de Sóller Instagram",
+      "summary": "La publicación menciona: Nadal, Sóller, desembre, Demà, veurem. Hora mencionada: 12.00 h.",
+      "url": "https://www.instagram.com/p/Dg0mJdAkeL5/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "image_allowed": false,
+      "watch_instagram": true
     }
   ],
   "seen": [
@@ -2689,6 +2709,7 @@
     "Dg0H_rVlQia",
     "Dg0TdgwAGDX",
     "Dg0UKAPoQbp",
+    "Dg0mJdAkeL5",
     "Dgf-aEnkThj",
     "Dgf35WBBJpc",
     "Dgf9j-YxEWT",
