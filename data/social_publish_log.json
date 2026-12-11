@@ -25673,6 +25673,51 @@
       "mode": "automatic_collected",
       "recorded_at": "2026-12-10T22:06:40.297920+00:00",
       "error": "No se pudo consultar la vista previa en Meta (RuntimeError) [code=10, subcode=None]."
+    },
+    {
+      "post_id": "09592ad0f095ad98c587",
+      "platform": "facebook",
+      "status": "success",
+      "remote_id": "1384755221378998_122140330551467310",
+      "remote_url": "https://www.facebook.com/1384755221378998_122140330551467310",
+      "title": "«Tuve que ir en bus de Sóller a Son Llàtzer con dos costillas rotas», la peripecia de una vecina de 79 años tras una caída",
+      "post_url": "https://www.ultimahora.es/sucesos/ultimas/2026/12/11/2767437/tuve-irme-autobus-hasta-son-llatzer-dos-costillas-rotas-peripecia-vecina-anos-soller-tras-caida.html",
+      "source": "Última Hora",
+      "source_id": "ultima-hora-soller",
+      "mode": "automatic_collected",
+      "recorded_at": "2026-12-11T04:07:00.687634+00:00",
+      "error": ""
+    },
+    {
+      "post_id": "09592ad0f095ad98c587",
+      "platform": "instagram",
+      "status": "publishing",
+      "remote_id": "",
+      "remote_url": "",
+      "title": "«Tuve que ir en bus de Sóller a Son Llàtzer con dos costillas rotas», la peripecia de una vecina de 79 años tras una caída",
+      "post_url": "https://www.ultimahora.es/sucesos/ultimas/2026/12/11/2767437/tuve-irme-autobus-hasta-son-llatzer-dos-costillas-rotas-peripecia-vecina-anos-soller-tras-caida.html",
+      "source": "Última Hora",
+      "source_id": "ultima-hora-soller",
+      "mode": "automatic_collected",
+      "recorded_at": "2026-12-11T04:07:11.337538+00:00",
+      "error": "",
+      "retry_requested": true,
+      "container_id": "18130955644905740",
+      "stage": "media_publish"
+    },
+    {
+      "post_id": "09592ad0f095ad98c587",
+      "platform": "instagram",
+      "status": "success",
+      "remote_id": "17960618631292454",
+      "remote_url": "https://www.instagram.com/p/Dgy1TfvkaQN/",
+      "title": "«Tuve que ir en bus de Sóller a Son Llàtzer con dos costillas rotas», la peripecia de una vecina de 79 años tras una caída",
+      "post_url": "https://www.ultimahora.es/sucesos/ultimas/2026/12/11/2767437/tuve-irme-autobus-hasta-son-llatzer-dos-costillas-rotas-peripecia-vecina-anos-soller-tras-caida.html",
+      "source": "Última Hora",
+      "source_id": "ultima-hora-soller",
+      "mode": "automatic_collected",
+      "recorded_at": "2026-12-11T04:07:15.451715+00:00",
+      "error": ""
     }
   ],
   "cooldowns": {
