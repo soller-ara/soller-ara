@@ -2780,6 +2780,26 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true
+    },
+    {
+      "id": "watch-ig-79f759b42410aff49f08",
+      "source_id": "watched-instagram-setmanarisoller",
+      "source": "Setmanari Sóller Instagram",
+      "source_type": "social",
+      "platform": "Instagram",
+      "account": "@setmanarisoller",
+      "language": "es",
+      "category": "news",
+      "locality": "Sóller",
+      "published_at": "2026-12-12T09:06:26+00:00",
+      "collected_at": "2026-12-12T11:07:08.873173+00:00",
+      "title": "Publicación de Setmanari Sóller Instagram",
+      "summary": "La publicación menciona: famílies, d’Es, Puig, reclamen, camins.",
+      "url": "https://www.instagram.com/p/Dg18WNJlbB4/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "image_allowed": false,
+      "watch_instagram": true
     }
   ],
   "seen": [
@@ -2794,6 +2814,7 @@
     "Dg10xb5jKy6",
     "Dg13YbnAaWs",
     "Dg17oWDPUZ7",
+    "Dg18WNJlbB4",
     "Dgf-aEnkThj",
     "Dgf35WBBJpc",
     "Dgf9j-YxEWT",
