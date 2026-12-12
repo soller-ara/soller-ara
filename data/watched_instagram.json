@@ -2880,6 +2880,26 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true
+    },
+    {
+      "id": "watch-ig-563347da409ccc7d1eea",
+      "source_id": "watched-instagram-setmanarisoller",
+      "source": "Setmanari Sóller Instagram",
+      "source_type": "social",
+      "platform": "Instagram",
+      "account": "@setmanarisoller",
+      "language": "es",
+      "category": "news",
+      "locality": "Sóller",
+      "published_at": "2026-12-12T16:07:02+00:00",
+      "collected_at": "2026-12-12T18:06:30.290574+00:00",
+      "title": "Publicación de Setmanari Sóller Instagram",
+      "summary": "La publicación menciona: Sóller-Pollença, Port, diumenge, retrobar, camí.",
+      "url": "https://www.instagram.com/p/Dg2sczAF3k9/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "image_allowed": false,
+      "watch_instagram": true
     }
   ],
   "seen": [
@@ -2899,6 +2919,7 @@
     "Dg2KzFCAhU6",
     "Dg2TYRZAOwh",
     "Dg2iF2hAN5d",
+    "Dg2sczAF3k9",
     "Dgf-aEnkThj",
     "Dgf35WBBJpc",
     "Dgf9j-YxEWT",
