@@ -1,13 +1,19 @@
 {
   "version": 1,
   "month": "2026-12",
-  "requests_this_month": 831,
-  "credits": 0.9757085583333356,
-  "refilled_at": "2026-12-12T21:00:32.618496+00:00",
+  "requests_this_month": 834,
+  "credits": 0.9799337350000021,
+  "refilled_at": "2026-12-12T22:00:37.688708+00:00",
   "queries": {
     "Sóller": {
-      "checked_at": "2026-12-12T20:00:29.693315+00:00",
+      "checked_at": "2026-12-12T22:00:37.688708+00:00",
       "results": [
+        {
+          "title": "Nit de la Cultura: La Obra Cultural Balear reclama un Pacte per la Llengua para garantizar el futuro del catalán",
+          "url": "https://www.diariodemallorca.es/cultura/2026/12/12/nit-cultura-obra-cultural-balear-137425847.html",
+          "published_at": "2026-12-12T20:53:00Z",
+          "lang": "es"
+        },
         {
           "title": "Vorera, del huerto y del mar a la mesa con todo el sabor de Mallorca",
           "url": "https://www.diariodemallorca.es/mallorca-delicia/2026/12/12/vorera-huerto-mar-mesa-sabor-bc-137102897.html",
@@ -268,7 +274,7 @@
       ]
     },
     "Fornalutx": {
-      "checked_at": "2026-12-12T20:00:29.693315+00:00",
+      "checked_at": "2026-12-12T22:00:37.688708+00:00",
       "results": [
         {
           "title": "El escuadrón aéreo EVA 7 del Puig Major celebra la festividad de la Virgen de Loreto",
@@ -289,7 +295,7 @@
       "results": []
     },
     "Deià": {
-      "checked_at": "2026-12-12T20:00:29.693315+00:00",
+      "checked_at": "2026-12-12T22:00:37.688708+00:00",
       "results": [
         {
           "title": "Lluís Cerezo será el candidato del PP para intentar recuperar la alcaldía de Deià",

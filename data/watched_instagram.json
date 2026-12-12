@@ -2920,6 +2920,26 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true
+    },
+    {
+      "id": "watch-ig-8964c8f8659f220d38ef",
+      "source_id": "watched-instagram-seny_i_sentit",
+      "source": "Seny i Sentit Sóller",
+      "source_type": "social",
+      "platform": "Instagram",
+      "account": "@seny_i_sentit",
+      "language": "es",
+      "category": "news",
+      "locality": "Sóller",
+      "published_at": "2026-12-12T20:28:49+00:00",
+      "collected_at": "2026-12-12T22:05:35.419919+00:00",
+      "title": "Publicación de Seny i Sentit Sóller",
+      "summary": "La publicación trata de las inscripciones. Referencias: Seny, Sentit, tengut, plaer.",
+      "url": "https://www.instagram.com/p/Dg3KcnnkVdo/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "image_allowed": false,
+      "watch_instagram": true
     }
   ],
   "seen": [
@@ -2941,6 +2961,7 @@
     "Dg2TYRZAOwh",
     "Dg2iF2hAN5d",
     "Dg2sczAF3k9",
+    "Dg3KcnnkVdo",
     "Dgf-aEnkThj",
     "Dgf35WBBJpc",
     "Dgf9j-YxEWT",
