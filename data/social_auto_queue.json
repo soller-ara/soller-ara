@@ -1,6 +1,45 @@
 {
   "version": 1,
   "enabled": true,
-  "generated_at": null,
-  "entries": []
+  "generated_at": "2026-12-12T20:05:56.861610+00:00",
+  "entries": [
+    {
+      "post_id": "ed0257bb975bf1b0d07a",
+      "title": "Les obres del Mercat de Sóller s'enllestiran al febrer",
+      "summary": "Vídeo publicat per IB3 Notícies · YouTube.",
+      "source": "IB3 Notícies · YouTube",
+      "source_id": "youtube-ib3-noticies-soller",
+      "source_type": "social",
+      "category": "commerce",
+      "language": "ca",
+      "published_at": "2026-12-12T19:00:10+00:00",
+      "original_url": "https://www.youtube.com/watch?v=IV1h9j7cuJ4",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "platforms": [
+        "facebook",
+        "instagram"
+      ],
+      "image_url": "https://soller-ara.github.io/soller-ara/assets/generated/social/ed0257bb975bf1b0d07a.jpg"
+    },
+    {
+      "post_id": "watch-ig-04e9dd5125b517a95891",
+      "title": "Publicación de Ajuntament de Sóller Instagram",
+      "summary": "La publicación trata de las inscripciones y una competición. Hora mencionada: 09.00 h.",
+      "source": "Ajuntament de Sóller Instagram",
+      "source_id": "watched-instagram-ajuntament_de_soller",
+      "source_type": "social",
+      "category": "sports",
+      "language": "es",
+      "published_at": "2026-12-12T18:34:20+00:00",
+      "original_url": "https://www.instagram.com/p/Dg29WB7gMoE/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "platforms": [
+        "facebook"
+      ],
+      "image_url": "",
+      "watch_instagram": true
+    }
+  ]
 }
