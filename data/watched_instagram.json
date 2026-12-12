@@ -2800,6 +2800,26 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true
+    },
+    {
+      "id": "watch-ig-8781fc1fc4235bd43bb7",
+      "source_id": "watched-instagram-setmanarisoller",
+      "source": "Setmanari Sóller Instagram",
+      "source_type": "social",
+      "platform": "Instagram",
+      "account": "@setmanarisoller",
+      "language": "es",
+      "category": "news",
+      "locality": "Sóller",
+      "published_at": "2026-12-12T11:04:45+00:00",
+      "collected_at": "2026-12-12T12:06:15.154527+00:00",
+      "title": "Publicación de Setmanari Sóller Instagram",
+      "summary": "La publicación menciona: Sóller, inèdit, llum, pròxim, dijous.",
+      "url": "https://www.instagram.com/p/Dg2J41OlZfk/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "image_allowed": false,
+      "watch_instagram": true
     }
   ],
   "seen": [
@@ -2815,6 +2835,7 @@
     "Dg13YbnAaWs",
     "Dg17oWDPUZ7",
     "Dg18WNJlbB4",
+    "Dg2J41OlZfk",
     "Dgf-aEnkThj",
     "Dgf35WBBJpc",
     "Dgf9j-YxEWT",

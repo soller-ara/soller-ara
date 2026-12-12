@@ -1,12 +1,12 @@
 {
   "version": 1,
   "month": "2026-12",
-  "requests_this_month": 801,
-  "credits": 0.9722173283333344,
-  "refilled_at": "2026-12-12T11:00:28.429020+00:00",
+  "requests_this_month": 804,
+  "credits": 0.9792883266666674,
+  "refilled_at": "2026-12-12T12:00:36.914218+00:00",
   "queries": {
     "Sóller": {
-      "checked_at": "2026-12-12T10:00:31.915682+00:00",
+      "checked_at": "2026-12-12T12:00:36.914218+00:00",
       "results": [
         {
           "title": "Vorera, del huerto y del mar a la mesa con todo el sabor de Mallorca",
@@ -268,7 +268,7 @@
       ]
     },
     "Fornalutx": {
-      "checked_at": "2026-12-12T10:00:31.915682+00:00",
+      "checked_at": "2026-12-12T12:00:36.914218+00:00",
       "results": [
         {
           "title": "El escuadrón aéreo EVA 7 del Puig Major celebra la festividad de la Virgen de Loreto",
@@ -289,7 +289,7 @@
       "results": []
     },
     "Deià": {
-      "checked_at": "2026-12-12T10:00:31.915682+00:00",
+      "checked_at": "2026-12-12T12:00:36.914218+00:00",
       "results": [
         {
           "title": "Lluís Cerezo será el candidato del PP para intentar recuperar la alcaldía de Deià",
