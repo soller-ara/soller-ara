@@ -1,13 +1,19 @@
 {
   "version": 1,
   "month": "2026-12",
-  "requests_this_month": 795,
-  "credits": 0.9801684741666681,
-  "refilled_at": "2026-12-12T09:00:37.970395+00:00",
+  "requests_this_month": 798,
+  "credits": 0.9751228800000011,
+  "refilled_at": "2026-12-12T10:00:31.915682+00:00",
   "queries": {
     "Sóller": {
-      "checked_at": "2026-12-12T08:00:34.680195+00:00",
+      "checked_at": "2026-12-12T10:00:31.915682+00:00",
       "results": [
+        {
+          "title": "Vorera, del huerto y del mar a la mesa con todo el sabor de Mallorca",
+          "url": "https://www.diariodemallorca.es/mallorca-delicia/2026/12/12/vorera-huerto-mar-mesa-sabor-bc-137102897.html",
+          "published_at": "2026-12-12T08:00:00Z",
+          "lang": "es"
+        },
         {
           "title": "Pilotades | El argentino Marco Alarcón refuerza al Porreres de Tercera",
           "url": "https://www.diariodemallorca.es/deportes/2026/12/12/pilotades-argentino-marco-alarcon-refuerza-137408459.html",
@@ -262,7 +268,7 @@
       ]
     },
     "Fornalutx": {
-      "checked_at": "2026-12-12T08:00:34.680195+00:00",
+      "checked_at": "2026-12-12T10:00:31.915682+00:00",
       "results": [
         {
           "title": "El escuadrón aéreo EVA 7 del Puig Major celebra la festividad de la Virgen de Loreto",
@@ -283,7 +289,7 @@
       "results": []
     },
     "Deià": {
-      "checked_at": "2026-12-12T08:00:34.680195+00:00",
+      "checked_at": "2026-12-12T10:00:31.915682+00:00",
       "results": [
         {
           "title": "Lluís Cerezo será el candidato del PP para intentar recuperar la alcaldía de Deià",
