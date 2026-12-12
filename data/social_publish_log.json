@@ -11321,23 +11321,6 @@
     {
       "post_id": "37f3c2a31be3fa52f8ee",
       "platform": "instagram",
-      "status": "publishing",
-      "remote_id": "",
-      "remote_url": "",
-      "title": "Sóller se suma a la campanya de vacunació contra la grip",
-      "post_url": "https://ajsoller.net/ca/noticies/soller-se-suma-la-campanya-de-vacunacio-contra-la-grip",
-      "source": "Ajuntament de Sóller",
-      "source_id": "ajuntament-soller-noticies",
-      "mode": "automatic_collected",
-      "recorded_at": "2026-11-09T14:39:07.688147+00:00",
-      "error": "",
-      "retry_requested": true,
-      "container_id": "18124708072905740",
-      "stage": "media_publish"
-    },
-    {
-      "post_id": "37f3c2a31be3fa52f8ee",
-      "platform": "instagram",
       "status": "success",
       "remote_id": "18162488785537803",
       "remote_url": "https://www.instagram.com/p/DfhkLjXF9mo/",
@@ -26111,6 +26094,20 @@
       "source_id": "watched-instagram-ajuntament_de_soller",
       "mode": "automatic_collected",
       "recorded_at": "2026-12-12T15:08:53.738040+00:00",
+      "error": "No se pudo consultar la vista previa en Meta (RuntimeError) [code=10, subcode=None]."
+    },
+    {
+      "post_id": "watch-ig-563347da409ccc7d1eea",
+      "platform": "facebook",
+      "status": "review_required",
+      "remote_id": "",
+      "remote_url": "",
+      "title": "Publicación de Setmanari Sóller Instagram",
+      "post_url": "https://www.instagram.com/p/Dg2sczAF3k9/",
+      "source": "Setmanari Sóller Instagram",
+      "source_id": "watched-instagram-setmanarisoller",
+      "mode": "automatic_collected",
+      "recorded_at": "2026-12-12T18:06:55.991336+00:00",
       "error": "No se pudo consultar la vista previa en Meta (RuntimeError) [code=10, subcode=None]."
     }
   ],
