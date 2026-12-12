@@ -2840,6 +2840,26 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true
+    },
+    {
+      "id": "watch-ig-d3b4d080718caea4fc63",
+      "source_id": "watched-instagram-ajuntament_de_soller",
+      "source": "Ajuntament de Sóller Instagram",
+      "source_type": "social",
+      "platform": "Instagram",
+      "account": "@ajuntament_de_soller",
+      "language": "es",
+      "category": "news",
+      "locality": "Sóller",
+      "published_at": "2026-12-12T12:29:04+00:00",
+      "collected_at": "2026-12-12T14:06:40.257231+00:00",
+      "title": "Publicación de Ajuntament de Sóller Instagram",
+      "summary": "La publicación trata de las inscripciones. Hora mencionada: 17.00 h.",
+      "url": "https://www.instagram.com/p/Dg2TYRZAOwh/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "image_allowed": false,
+      "watch_instagram": true
     }
   ],
   "seen": [
@@ -2857,6 +2877,7 @@
     "Dg18WNJlbB4",
     "Dg2J41OlZfk",
     "Dg2KzFCAhU6",
+    "Dg2TYRZAOwh",
     "Dgf-aEnkThj",
     "Dgf35WBBJpc",
     "Dgf9j-YxEWT",
