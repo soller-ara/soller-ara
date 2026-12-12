@@ -26059,6 +26059,20 @@
       "mode": "automatic_collected",
       "recorded_at": "2026-12-12T10:09:45.863789+00:00",
       "error": "No se pudo consultar la vista previa en Meta (RuntimeError) [code=10, subcode=None]."
+    },
+    {
+      "post_id": "watch-ig-79f759b42410aff49f08",
+      "platform": "facebook",
+      "status": "review_required",
+      "remote_id": "",
+      "remote_url": "",
+      "title": "Publicación de Setmanari Sóller Instagram",
+      "post_url": "https://www.instagram.com/p/Dg18WNJlbB4/",
+      "source": "Setmanari Sóller Instagram",
+      "source_id": "watched-instagram-setmanarisoller",
+      "mode": "automatic_collected",
+      "recorded_at": "2026-12-12T11:07:30.415745+00:00",
+      "error": "No se pudo consultar la vista previa en Meta (RuntimeError) [code=10, subcode=None]."
     }
   ],
   "cooldowns": {
