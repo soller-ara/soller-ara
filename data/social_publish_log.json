@@ -11265,23 +11265,6 @@
     {
       "post_id": "a66b74e885092b61a298",
       "platform": "instagram",
-      "status": "publishing",
-      "remote_id": "",
-      "remote_url": "",
-      "title": "Més de 300 persones participen en una iniciativa de divulgació a bord del Tren de Sóller",
-      "post_url": "https://saveu.cat/noticies/mes-de-300-persones-participen-en-una-iniciativa-de-divulgacio-a-bord-del-tren-de-soller/",
-      "source": "Sa Veu de Sóller",
-      "source_id": "sa-veu-soller",
-      "mode": "automatic_collected",
-      "recorded_at": "2026-11-09T14:38:31.717455+00:00",
-      "error": "",
-      "retry_requested": true,
-      "container_id": "18124707976905740",
-      "stage": "media_publish"
-    },
-    {
-      "post_id": "a66b74e885092b61a298",
-      "platform": "instagram",
       "status": "success",
       "remote_id": "18127082992903284",
       "remote_url": "https://www.instagram.com/p/DfhkHpWF-LU/",
@@ -26034,6 +26017,48 @@
       "mode": "automatic_collected",
       "recorded_at": "2026-12-12T06:07:16.100258+00:00",
       "error": ""
+    },
+    {
+      "post_id": "watch-ig-c2a4a8be24d107915b21",
+      "platform": "facebook",
+      "status": "review_required",
+      "remote_id": "",
+      "remote_url": "",
+      "title": "Publicación de Tren de Sóller",
+      "post_url": "https://www.instagram.com/p/Dg17oWDPUZ7/",
+      "source": "Tren de Sóller",
+      "source_id": "watched-instagram-trendesoller",
+      "mode": "automatic_collected",
+      "recorded_at": "2026-12-12T10:09:45.263581+00:00",
+      "error": "No se pudo consultar la vista previa en Meta (RuntimeError) [code=10, subcode=None]."
+    },
+    {
+      "post_id": "watch-ig-b71dd96f1eb1e366f456",
+      "platform": "facebook",
+      "status": "review_required",
+      "remote_id": "",
+      "remote_url": "",
+      "title": "Publicación de Ajuntament de Sóller Instagram",
+      "post_url": "https://www.instagram.com/p/Dg13YbnAaWs/",
+      "source": "Ajuntament de Sóller Instagram",
+      "source_id": "watched-instagram-ajuntament_de_soller",
+      "mode": "automatic_collected",
+      "recorded_at": "2026-12-12T10:09:45.569365+00:00",
+      "error": "No se pudo consultar la vista previa en Meta (RuntimeError) [code=10, subcode=None]."
+    },
+    {
+      "post_id": "watch-ig-8b5cd2c26b4736f91008",
+      "platform": "facebook",
+      "status": "review_required",
+      "remote_id": "",
+      "remote_url": "",
+      "title": "Publicación de Veu de Sóller Instagram",
+      "post_url": "https://www.instagram.com/p/Dg10xb5jKy6/",
+      "source": "Veu de Sóller Instagram",
+      "source_id": "watched-instagram-veudesoller",
+      "mode": "automatic_collected",
+      "recorded_at": "2026-12-12T10:09:45.863789+00:00",
+      "error": "No se pudo consultar la vista previa en Meta (RuntimeError) [code=10, subcode=None]."
     }
   ],
   "cooldowns": {
