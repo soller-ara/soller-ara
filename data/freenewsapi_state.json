@@ -1,13 +1,31 @@
 {
   "version": 1,
   "month": "2026-12",
-  "requests_this_month": 783,
-  "credits": 0.9832238983333355,
-  "refilled_at": "2026-12-12T05:00:41.636904+00:00",
+  "requests_this_month": 786,
+  "credits": 0.9749506725000021,
+  "refilled_at": "2026-12-12T06:00:31.709033+00:00",
   "queries": {
     "Sóller": {
-      "checked_at": "2026-12-12T04:00:28.780127+00:00",
+      "checked_at": "2026-12-12T06:00:31.709033+00:00",
       "results": [
+        {
+          "title": "Pilotades | El argentino Marco Alarcón refuerza al Porreres de Tercera",
+          "url": "https://www.diariodemallorca.es/deportes/2026/12/12/pilotades-argentino-marco-alarcon-refuerza-137408459.html",
+          "published_at": "2026-12-12T05:00:53Z",
+          "lang": "es"
+        },
+        {
+          "title": "Presupuestos del Consell 2027: más inversión en patrimonio histórico y primeros pasos hacia el centro de arqueología de Mallorca",
+          "url": "https://www.diariodemallorca.es/cultura/2026/12/12/presupuestos-consell-2027-inversion-patrimonio-137404970.html",
+          "published_at": "2026-12-12T05:00:44Z",
+          "lang": "es"
+        },
+        {
+          "title": "Sóller celebra la limitación de vehículos en la isla y confía que reduzca los atascos en la carretera",
+          "url": "https://www.diariodemallorca.es/part-forana/2026/12/12/soller-celebra-limitacion-vehiculos-isla-137399573.html",
+          "published_at": "2026-12-12T05:00:34Z",
+          "lang": "es"
+        },
         {
           "title": "Lluís Cerezo será el candidato del PP para intentar recuperar la alcaldía de Deià",
           "url": "https://www.diariodemallorca.es/part-forana/2026/12/11/lluis-cerezo-sera-candidato-pp-137399988.html",
@@ -238,7 +256,7 @@
       ]
     },
     "Fornalutx": {
-      "checked_at": "2026-12-12T04:00:28.780127+00:00",
+      "checked_at": "2026-12-12T06:00:31.709033+00:00",
       "results": [
         {
           "title": "El escuadrón aéreo EVA 7 del Puig Major celebra la festividad de la Virgen de Loreto",
@@ -259,7 +277,7 @@
       "results": []
     },
     "Deià": {
-      "checked_at": "2026-12-12T04:00:28.780127+00:00",
+      "checked_at": "2026-12-12T06:00:31.709033+00:00",
       "results": [
         {
           "title": "Lluís Cerezo será el candidato del PP para intentar recuperar la alcaldía de Deià",

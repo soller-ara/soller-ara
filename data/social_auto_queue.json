@@ -1,6 +1,26 @@
 {
   "version": 1,
   "enabled": true,
-  "generated_at": null,
-  "entries": []
+  "generated_at": "2026-12-12T06:06:38.008034+00:00",
+  "entries": [
+    {
+      "post_id": "0985b7b06cc5b5f1779d",
+      "title": "Sóller celebra la limitación de vehículos en la isla y confía que reduzca los atascos en la carretera",
+      "summary": "",
+      "source": "Diario de Mallorca",
+      "source_id": "diario-mallorca-soller",
+      "source_type": "media",
+      "category": "services",
+      "language": "es",
+      "published_at": "2026-12-12T05:00:34+00:00",
+      "original_url": "https://www.diariodemallorca.es/part-forana/2026/12/12/soller-celebra-limitacion-vehiculos-isla-137399573.html",
+      "content_policy": "headline_date_link_only",
+      "rights_status": "permission_pending",
+      "platforms": [
+        "facebook",
+        "instagram"
+      ],
+      "image_url": "https://soller-ara.github.io/soller-ara/assets/generated/social/0985b7b06cc5b5f1779d.jpg"
+    }
+  ]
 }
