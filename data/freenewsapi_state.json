@@ -1,9 +1,9 @@
 {
   "version": 1,
   "month": "2026-12",
-  "requests_this_month": 786,
-  "credits": 0.9749506725000021,
-  "refilled_at": "2026-12-12T06:00:31.709033+00:00",
+  "requests_this_month": 789,
+  "credits": 0.9758047125000018,
+  "refilled_at": "2026-12-12T07:00:32.733881+00:00",
   "queries": {
     "Sóller": {
       "checked_at": "2026-12-12T06:00:31.709033+00:00",
@@ -239,8 +239,14 @@
       ]
     },
     "Port de Sóller": {
-      "checked_at": "2026-12-12T05:00:41.636904+00:00",
+      "checked_at": "2026-12-12T07:00:32.733881+00:00",
       "results": [
+        {
+          "title": "Pilotades | El argentino Marco Alarcón refuerza al Porreres de Tercera",
+          "url": "https://www.diariodemallorca.es/deportes/2026/12/12/pilotades-argentino-marco-alarcon-refuerza-137408459.html",
+          "published_at": "2026-12-12T05:00:53Z",
+          "lang": "es"
+        },
         {
           "title": "Mallorca vivió un noviembre excepcionalmente cálido y con un 75 % menos de lluvia de lo habitual",
           "url": "https://www.diariodemallorca.es/mallorca/2026/12/10/mallorca-vivio-noviembre-excepcionalmente-calido-137352551.html",
@@ -273,7 +279,7 @@
       ]
     },
     "Biniaraix": {
-      "checked_at": "2026-12-12T05:00:41.636904+00:00",
+      "checked_at": "2026-12-12T07:00:32.733881+00:00",
       "results": []
     },
     "Deià": {
@@ -300,7 +306,7 @@
       ]
     },
     "Deia": {
-      "checked_at": "2026-12-12T05:00:41.636904+00:00",
+      "checked_at": "2026-12-12T07:00:32.733881+00:00",
       "results": []
     }
   }
