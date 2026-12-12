@@ -11293,23 +11293,6 @@
     {
       "post_id": "6db647793da6d4711b46",
       "platform": "instagram",
-      "status": "publishing",
-      "remote_id": "",
-      "remote_url": "",
-      "title": "Ara Més-Front Ampli proposa un límit per als preus dels aliments bàsics",
-      "post_url": "https://www.elsoller.cat/soller/local/2026/11/09/354769/ara-mes-front-ampli-proposa-limit-per-als-preus-dels-aliments-basics.html",
-      "source": "Setmanari Sóller",
-      "source_id": "setmanari-soller",
-      "mode": "automatic_collected",
-      "recorded_at": "2026-11-09T14:38:48.734141+00:00",
-      "error": "",
-      "retry_requested": true,
-      "container_id": "18124708012905740",
-      "stage": "media_publish"
-    },
-    {
-      "post_id": "6db647793da6d4711b46",
-      "platform": "instagram",
       "status": "success",
       "remote_id": "18120554680997506",
       "remote_url": "https://www.instagram.com/p/DfhkJJ8lysa/",
@@ -26086,6 +26069,20 @@
       "source_id": "watched-instagram-setmanarisoller",
       "mode": "automatic_collected",
       "recorded_at": "2026-12-12T12:06:41.980576+00:00",
+      "error": "No se pudo consultar la vista previa en Meta (RuntimeError) [code=10, subcode=None]."
+    },
+    {
+      "post_id": "watch-ig-0e0772f668b27a07721a",
+      "platform": "facebook",
+      "status": "review_required",
+      "remote_id": "",
+      "remote_url": "",
+      "title": "Publicación de CF Port de Sóller",
+      "post_url": "https://www.instagram.com/p/Dg2KzFCAhU6/",
+      "source": "CF Port de Sóller",
+      "source_id": "watched-instagram-cfportdesoller",
+      "mode": "automatic_collected",
+      "recorded_at": "2026-12-12T13:06:12.571579+00:00",
       "error": "No se pudo consultar la vista previa en Meta (RuntimeError) [code=10, subcode=None]."
     }
   ],
