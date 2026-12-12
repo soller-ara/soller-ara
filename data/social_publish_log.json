@@ -26151,6 +26151,20 @@
       "mode": "automatic_collected",
       "recorded_at": "2026-12-12T20:06:43.498489+00:00",
       "error": "No se pudo consultar la vista previa en Meta (RuntimeError) [code=10, subcode=None]."
+    },
+    {
+      "post_id": "watch-ig-8964c8f8659f220d38ef",
+      "platform": "facebook",
+      "status": "review_required",
+      "remote_id": "",
+      "remote_url": "",
+      "title": "Publicación de Seny i Sentit Sóller",
+      "post_url": "https://www.instagram.com/p/Dg3KcnnkVdo/",
+      "source": "Seny i Sentit Sóller",
+      "source_id": "watched-instagram-seny_i_sentit",
+      "mode": "automatic_collected",
+      "recorded_at": "2026-12-12T22:05:54.109310+00:00",
+      "error": "No se pudo consultar la vista previa en Meta (RuntimeError) [code=10, subcode=None]."
     }
   ],
   "cooldowns": {
