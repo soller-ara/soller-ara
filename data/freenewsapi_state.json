@@ -1,9 +1,9 @@
 {
   "version": 1,
   "month": "2026-12",
-  "requests_this_month": 768,
-  "credits": 0.9793786441666694,
-  "refilled_at": "2026-12-12T00:00:37.022599+00:00",
+  "requests_this_month": 771,
+  "credits": 0.9846244191666695,
+  "refilled_at": "2026-12-12T01:00:43.317529+00:00",
   "queries": {
     "Sóller": {
       "checked_at": "2026-12-12T00:00:37.022599+00:00",
@@ -221,7 +221,7 @@
       ]
     },
     "Port de Sóller": {
-      "checked_at": "2026-12-11T23:00:35.963659+00:00",
+      "checked_at": "2026-12-12T01:00:43.317529+00:00",
       "results": [
         {
           "title": "Mallorca vivió un noviembre excepcionalmente cálido y con un 75 % menos de lluvia de lo habitual",
@@ -255,7 +255,7 @@
       ]
     },
     "Biniaraix": {
-      "checked_at": "2026-12-11T23:00:35.963659+00:00",
+      "checked_at": "2026-12-12T01:00:43.317529+00:00",
       "results": []
     },
     "Deià": {
@@ -282,7 +282,7 @@
       ]
     },
     "Deia": {
-      "checked_at": "2026-12-11T23:00:35.963659+00:00",
+      "checked_at": "2026-12-12T01:00:43.317529+00:00",
       "results": []
     }
   }
