@@ -3220,6 +3220,26 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true
+    },
+    {
+      "id": "watch-ig-81223485c72e0d4dd4f2",
+      "source_id": "watched-instagram-ajuntament_de_soller",
+      "source": "Ajuntament de Sóller Instagram",
+      "source_type": "social",
+      "platform": "Instagram",
+      "account": "@ajuntament_de_soller",
+      "language": "es",
+      "category": "sports",
+      "locality": "Sóller",
+      "published_at": "2026-12-13T10:01:36+00:00",
+      "collected_at": "2026-12-13T10:46:30.364199+00:00",
+      "title": "Publicación de Ajuntament de Sóller Instagram",
+      "summary": "La publicación trata de las inscripciones y una competición. Hora mencionada: 09.00 h.",
+      "url": "https://www.instagram.com/p/Dg4nZg0AyT_/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "image_allowed": false,
+      "watch_instagram": true
     }
   ],
   "seen": [
@@ -3256,6 +3276,7 @@
     "Dg4e209jdd-",
     "Dg4gbW8BjGG",
     "Dg4hG6-FeYz",
+    "Dg4nZg0AyT_",
     "Dgf-aEnkThj",
     "Dgf35WBBJpc",
     "Dgf9j-YxEWT",

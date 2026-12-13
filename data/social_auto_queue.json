@@ -1,57 +1,38 @@
 {
   "version": 1,
   "enabled": true,
-  "generated_at": "2026-12-13T10:06:05.426309+00:00",
+  "generated_at": "2026-12-13T10:46:32.347661+00:00",
   "entries": [
     {
-      "post_id": "watch-ig-bbca105868f79ababe1d",
-      "title": "Publicación de Setmanari Sóller Instagram",
-      "summary": "La publicación menciona: Novembre, registra, episodis, contaminació, l’any.",
-      "source": "Setmanari Sóller Instagram",
-      "source_id": "watched-instagram-setmanarisoller",
-      "source_type": "social",
-      "category": "news",
-      "language": "es",
-      "published_at": "2026-12-13T09:06:08+00:00",
-      "original_url": "https://www.instagram.com/p/Dg4hG6-FeYz/",
-      "content_policy": "generated_social_summary",
-      "rights_status": "platform_embed",
-      "platforms": [
-        "facebook"
-      ],
-      "image_url": "",
-      "watch_instagram": true
-    },
-    {
-      "post_id": "watch-ig-47170e3002201a51243d",
-      "title": "Publicación de Tren de Sóller",
-      "summary": "La publicación trata de el transporte. Referencias: tranvía, une, Sóller, Port.",
-      "source": "Tren de Sóller",
-      "source_id": "watched-instagram-trendesoller",
-      "source_type": "social",
-      "category": "services",
-      "language": "es",
-      "published_at": "2026-12-13T09:00:09+00:00",
-      "original_url": "https://www.instagram.com/p/Dg4gbW8BjGG/",
-      "content_policy": "generated_social_summary",
-      "rights_status": "platform_embed",
-      "platforms": [
-        "facebook"
-      ],
-      "image_url": "",
-      "watch_instagram": true
-    },
-    {
-      "post_id": "watch-ig-67e699dbd9f7da1302c5",
-      "title": "Publicación de Club Volei Sóller",
-      "summary": "La publicación trata de una competición. Referencias: CADET, PRIMERA, DIVISIÓ, cadets.",
-      "source": "Club Volei Sóller",
-      "source_id": "watched-instagram-clubvoleisoller",
+      "post_id": "watch-ig-81223485c72e0d4dd4f2",
+      "title": "Publicación de Ajuntament de Sóller Instagram",
+      "summary": "La publicación trata de las inscripciones y una competición. Hora mencionada: 09.00 h.",
+      "source": "Ajuntament de Sóller Instagram",
+      "source_id": "watched-instagram-ajuntament_de_soller",
       "source_type": "social",
       "category": "sports",
       "language": "es",
-      "published_at": "2026-12-13T08:46:24+00:00",
-      "original_url": "https://www.instagram.com/p/Dg4e209jdd-/",
+      "published_at": "2026-12-13T10:01:36+00:00",
+      "original_url": "https://www.instagram.com/p/Dg4nZg0AyT_/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "platforms": [
+        "facebook"
+      ],
+      "image_url": "",
+      "watch_instagram": true
+    },
+    {
+      "post_id": "watch-ig-f5daefcd109648e29f4a",
+      "title": "Publicación de Club Volei Sóller",
+      "summary": "La publicación menciona: INFANTIL, SEGONA, DIVISIÓ, CVS, PINTURES.",
+      "source": "Club Volei Sóller",
+      "source_id": "watched-instagram-clubvoleisoller",
+      "source_type": "social",
+      "category": "news",
+      "language": "es",
+      "published_at": "2026-12-13T08:35:16+00:00",
+      "original_url": "https://www.instagram.com/p/Dg4dk7Wtyd5/",
       "content_policy": "generated_social_summary",
       "rights_status": "platform_embed",
       "platforms": [
