@@ -1,8 +1,27 @@
 {
   "version": 1,
   "enabled": true,
-  "generated_at": "2026-12-13T20:05:47.519826+00:00",
+  "generated_at": "2026-12-13T21:06:36.966780+00:00",
   "entries": [
+    {
+      "post_id": "watch-ig-366865596d258c2da51b",
+      "title": "Publicación de Can Prunera",
+      "summary": "La publicación menciona: AQUESTES, FESTES, NADAL, FES-TE, AMIC.",
+      "source": "Can Prunera",
+      "source_id": "watched-instagram-canprunerasoller",
+      "source_type": "social",
+      "category": "culture",
+      "language": "es",
+      "published_at": "2026-12-13T20:03:29+00:00",
+      "original_url": "https://www.instagram.com/p/Dg5sOUTDOk0/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "platforms": [
+        "facebook"
+      ],
+      "image_url": "",
+      "watch_instagram": true
+    },
     {
       "post_id": "78a2cd4a03ec79bdc1fc",
       "title": "LLIURAMENT de PREMIS als Millors Esportistes de Sóller – 2025.",

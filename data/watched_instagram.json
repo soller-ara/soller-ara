@@ -3460,6 +3460,26 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true
+    },
+    {
+      "id": "watch-ig-366865596d258c2da51b",
+      "source_id": "watched-instagram-canprunerasoller",
+      "source": "Can Prunera",
+      "source_type": "social",
+      "platform": "Instagram",
+      "account": "@canprunerasoller",
+      "language": "es",
+      "category": "culture",
+      "locality": "Sóller",
+      "published_at": "2026-12-13T20:03:29+00:00",
+      "collected_at": "2026-12-13T21:06:33.799863+00:00",
+      "title": "Publicación de Can Prunera",
+      "summary": "La publicación menciona: AQUESTES, FESTES, NADAL, FES-TE, AMIC.",
+      "url": "https://www.instagram.com/p/Dg5sOUTDOk0/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "image_allowed": false,
+      "watch_instagram": true
     }
   ],
   "seen": [
@@ -3508,6 +3528,7 @@
     "Dg5XQA3DTXd",
     "Dg5XxSFtN2n",
     "Dg5eq2pkbX5",
+    "Dg5sOUTDOk0",
     "Dgf-aEnkThj",
     "Dgf35WBBJpc",
     "Dgf9j-YxEWT",
