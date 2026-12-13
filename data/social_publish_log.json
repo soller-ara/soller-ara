@@ -26237,6 +26237,34 @@
       "mode": "automatic_collected",
       "recorded_at": "2026-12-13T10:46:51.678358+00:00",
       "error": "No se pudo consultar la vista previa en Meta (RuntimeError) [code=10, subcode=None]."
+    },
+    {
+      "post_id": "watch-ig-3ecc644e37f7c129c411",
+      "platform": "facebook",
+      "status": "review_required",
+      "remote_id": "",
+      "remote_url": "",
+      "title": "Publicación de PP Sóller Instagram",
+      "post_url": "https://www.instagram.com/reel/Dg4nxIbIiir/",
+      "source": "PP Sóller Instagram",
+      "source_id": "watched-instagram-ppdesoller",
+      "mode": "automatic_collected",
+      "recorded_at": "2026-12-13T11:06:43.450471+00:00",
+      "error": "No se pudo consultar la vista previa en Meta (RuntimeError) [code=10, subcode=None]."
+    },
+    {
+      "post_id": "watch-ig-ab0ada9382307317464b",
+      "platform": "facebook",
+      "status": "review_required",
+      "remote_id": "",
+      "remote_url": "",
+      "title": "Publicación de Club Volei Sóller",
+      "post_url": "https://www.instagram.com/p/Dg4ctKntJI5/",
+      "source": "Club Volei Sóller",
+      "source_id": "watched-instagram-clubvoleisoller",
+      "mode": "automatic_collected",
+      "recorded_at": "2026-12-13T11:06:43.626219+00:00",
+      "error": "No se pudo consultar la vista previa en Meta (RuntimeError) [code=10, subcode=None]."
     }
   ],
   "cooldowns": {
