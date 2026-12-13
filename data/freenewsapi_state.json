@@ -1,12 +1,12 @@
 {
   "version": 1,
   "month": "2026-12",
-  "requests_this_month": 897,
-  "credits": 0.9785103425000026,
-  "refilled_at": "2026-12-13T19:00:35.980637+00:00",
+  "requests_this_month": 900,
+  "credits": 0.9761859325000026,
+  "refilled_at": "2026-12-13T20:00:33.191345+00:00",
   "queries": {
     "Sóller": {
-      "checked_at": "2026-12-13T18:00:29.907804+00:00",
+      "checked_at": "2026-12-13T20:00:33.191345+00:00",
       "results": [
         {
           "title": "La Feria de Producto de Mallorca llena de sabor e identidad el fin de semana en Palma: \"Venimos a enseñar nuestra tradición\"",
@@ -292,7 +292,7 @@
       ]
     },
     "Fornalutx": {
-      "checked_at": "2026-12-13T18:00:29.907804+00:00",
+      "checked_at": "2026-12-13T20:00:33.191345+00:00",
       "results": [
         {
           "title": "El escuadrón aéreo EVA 7 del Puig Major celebra la festividad de la Virgen de Loreto",
@@ -313,7 +313,7 @@
       "results": []
     },
     "Deià": {
-      "checked_at": "2026-12-13T18:00:29.907804+00:00",
+      "checked_at": "2026-12-13T20:00:33.191345+00:00",
       "results": [
         {
           "title": "La espada talayótica de Puigpunyent se expone por primera vez entre los 120 tesoros arqueológicos del Museu de Mallorca",

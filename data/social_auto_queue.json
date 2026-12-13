@@ -1,7 +1,7 @@
 {
   "version": 1,
   "enabled": true,
-  "generated_at": "2026-12-13T19:06:01.057758+00:00",
+  "generated_at": "2026-12-13T20:05:47.519826+00:00",
   "entries": [
     {
       "post_id": "78a2cd4a03ec79bdc1fc",
@@ -21,6 +21,25 @@
         "instagram"
       ],
       "image_url": "https://soller-ara.github.io/soller-ara/assets/generated/social/78a2cd4a03ec79bdc1fc.jpg"
+    },
+    {
+      "post_id": "watch-ig-8fab5b6514b8f67066d7",
+      "title": "Publicación de Mes per Sóller Instagram",
+      "summary": "La publicación trata de un taller y un concierto. Referencias: cap, setmana, Sóller, fet.",
+      "source": "Mes per Sóller Instagram",
+      "source_id": "watched-instagram-mespersoller",
+      "source_type": "social",
+      "category": "culture",
+      "language": "es",
+      "published_at": "2026-12-13T18:04:01+00:00",
+      "original_url": "https://www.instagram.com/p/Dg5eq2pkbX5/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "platforms": [
+        "facebook"
+      ],
+      "image_url": "",
+      "watch_instagram": true
     },
     {
       "post_id": "watch-ig-65998f318b4337a99eac",
