@@ -1,9 +1,9 @@
 {
   "version": 1,
   "month": "2026-12",
-  "requests_this_month": 888,
-  "credits": 0.9815361341666695,
-  "refilled_at": "2026-12-13T16:00:39.611587+00:00",
+  "requests_this_month": 891,
+  "credits": 0.9818420941666695,
+  "refilled_at": "2026-12-13T17:00:39.978739+00:00",
   "queries": {
     "Sóller": {
       "checked_at": "2026-12-13T16:00:39.611587+00:00",
@@ -263,7 +263,7 @@
       ]
     },
     "Port de Sóller": {
-      "checked_at": "2026-12-13T15:00:34.137766+00:00",
+      "checked_at": "2026-12-13T17:00:39.978739+00:00",
       "results": [
         {
           "title": "La espada talayótica de Puigpunyent se expone por primera vez entre los 120 tesoros arqueológicos del Museu de Mallorca",
@@ -309,7 +309,7 @@
       ]
     },
     "Biniaraix": {
-      "checked_at": "2026-12-13T15:00:34.137766+00:00",
+      "checked_at": "2026-12-13T17:00:39.978739+00:00",
       "results": []
     },
     "Deià": {
@@ -342,7 +342,7 @@
       ]
     },
     "Deia": {
-      "checked_at": "2026-12-13T15:00:34.137766+00:00",
+      "checked_at": "2026-12-13T17:00:39.978739+00:00",
       "results": [
         {
           "title": "La llum de desembre",
