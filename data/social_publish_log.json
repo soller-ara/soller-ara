@@ -11377,23 +11377,6 @@
     {
       "post_id": "5e3e194a216a26683e3c",
       "platform": "instagram",
-      "status": "publishing",
-      "remote_id": "",
-      "remote_url": "",
-      "title": "Armengol situa l’habitatge i els serveis públics al centre en la seva visita a Sóller",
-      "post_url": "https://www.elsoller.cat/soller/local/2026/11/09/354771/armengol-situa-habitatge-els-serveis-publics-centre-seva-visita-soller.html",
-      "source": "Setmanari Sóller",
-      "source_id": "setmanari-soller",
-      "mode": "automatic_collected",
-      "recorded_at": "2026-11-09T16:52:32.975407+00:00",
-      "error": "",
-      "retry_requested": true,
-      "container_id": "18124735786905740",
-      "stage": "media_publish"
-    },
-    {
-      "post_id": "5e3e194a216a26683e3c",
-      "platform": "instagram",
       "status": "success",
       "remote_id": "18110082890622337",
       "remote_url": "https://www.instagram.com/p/DfhzdFmjhLJ/",
@@ -26164,6 +26147,20 @@
       "source_id": "watched-instagram-seny_i_sentit",
       "mode": "automatic_collected",
       "recorded_at": "2026-12-12T22:05:54.109310+00:00",
+      "error": "No se pudo consultar la vista previa en Meta (RuntimeError) [code=10, subcode=None]."
+    },
+    {
+      "post_id": "watch-ig-d055e985f6d301d94a01",
+      "platform": "facebook",
+      "status": "review_required",
+      "remote_id": "",
+      "remote_url": "",
+      "title": "Publicación de Escola de Música de Sóller",
+      "post_url": "https://www.instagram.com/p/Dg3ZOe_Ja5d/",
+      "source": "Escola de Música de Sóller",
+      "source_id": "watched-instagram-musica.soller",
+      "mode": "automatic_collected",
+      "recorded_at": "2026-12-13T00:09:13.062145+00:00",
       "error": "No se pudo consultar la vista previa en Meta (RuntimeError) [code=10, subcode=None]."
     }
   ],
