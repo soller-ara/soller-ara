@@ -11685,23 +11685,6 @@
     {
       "post_id": "19c24c45b5d81b9f850d",
       "platform": "instagram",
-      "status": "publishing",
-      "remote_id": "",
-      "remote_url": "",
-      "title": "El Consell de Mallorca recorre la Serra de Tramuntana con «La Serra té nom» para poner rostro a las personas que conservan el paisaje cultural",
-      "post_url": "https://www.conselldemallorca.es/es/todas-las-noticias/-/asset_publisher/bqOupoVYvgPA/content/el-consell-de-mallorca-recorr-la-serra-de-tramuntana-amb-%C2%ABla-serra-t%C3%A9-nom%C2%BB-per-posar-cara-a-les-persones-que-conserven-el-paisatge-cultural/695139",
-      "source": "Consell de Mallorca",
-      "source_id": "consell-mallorca-soller",
-      "mode": "automatic_collected",
-      "recorded_at": "2026-11-10T14:09:33.524638+00:00",
-      "error": "",
-      "retry_requested": true,
-      "container_id": "18124941982905740",
-      "stage": "media_publish"
-    },
-    {
-      "post_id": "19c24c45b5d81b9f850d",
-      "platform": "instagram",
       "status": "success",
       "remote_id": "18108943646213018",
       "remote_url": "https://www.instagram.com/p/DfkFmHOk8rU/",
@@ -26431,6 +26414,34 @@
       "source_id": "watched-instagram-ajuntament_de_soller",
       "mode": "automatic_collected",
       "recorded_at": "2026-12-13T22:06:04.644969+00:00",
+      "error": "No se pudo consultar la vista previa en Meta (RuntimeError) [code=10, subcode=None]."
+    },
+    {
+      "post_id": "watch-ig-b63d323e299cca9536f6",
+      "platform": "facebook",
+      "status": "review_required",
+      "remote_id": "",
+      "remote_url": "",
+      "title": "Publicación de Club Volei Sóller",
+      "post_url": "https://www.instagram.com/p/Dg5xaHINsJI/",
+      "source": "Club Volei Sóller",
+      "source_id": "watched-instagram-clubvoleisoller",
+      "mode": "automatic_collected",
+      "recorded_at": "2026-12-13T23:07:16.104828+00:00",
+      "error": "No se pudo consultar la vista previa en Meta (RuntimeError) [code=10, subcode=None]."
+    },
+    {
+      "post_id": "watch-ig-38d65ed2fb9a7af656c9",
+      "platform": "facebook",
+      "status": "review_required",
+      "remote_id": "",
+      "remote_url": "",
+      "title": "Publicación de Ajuntament de Sóller Instagram",
+      "post_url": "https://www.instagram.com/p/Dg5t8zRR1TW/",
+      "source": "Ajuntament de Sóller Instagram",
+      "source_id": "watched-instagram-ajuntament_de_soller",
+      "mode": "automatic_collected",
+      "recorded_at": "2026-12-13T23:07:16.246236+00:00",
       "error": "No se pudo consultar la vista previa en Meta (RuntimeError) [code=10, subcode=None]."
     }
   ],
