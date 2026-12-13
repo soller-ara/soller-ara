@@ -11657,23 +11657,6 @@
     {
       "post_id": "aef59571736fa6beda9a",
       "platform": "instagram",
-      "status": "publishing",
-      "remote_id": "",
-      "remote_url": "",
-      "title": "INFORMACIÓ IMPORTANT DAVANT LA CONVOCATÒRIA DE VAGA GENERAL",
-      "post_url": "https://ajbunyola.net/ca/noticies/informacio-important-davant-la-convocatoria-de-vaga-general",
-      "source": "Ajuntament de Bunyola",
-      "source_id": "ajuntament-bunyola-noticies",
-      "mode": "automatic_collected",
-      "recorded_at": "2026-11-10T14:09:12.239712+00:00",
-      "error": "",
-      "retry_requested": true,
-      "container_id": "18124941754905740",
-      "stage": "media_publish"
-    },
-    {
-      "post_id": "aef59571736fa6beda9a",
-      "platform": "instagram",
       "status": "success",
       "remote_id": "18108457025567164",
       "remote_url": "https://www.instagram.com/p/DfkFjENkzMg/",
@@ -26420,6 +26403,34 @@
       "source_id": "watched-instagram-clubvoleisoller",
       "mode": "automatic_collected",
       "recorded_at": "2026-12-13T21:07:25.079054+00:00",
+      "error": "No se pudo consultar la vista previa en Meta (RuntimeError) [code=10, subcode=None]."
+    },
+    {
+      "post_id": "watch-ig-106e475998860e936f59",
+      "platform": "facebook",
+      "status": "review_required",
+      "remote_id": "",
+      "remote_url": "",
+      "title": "Publicación de Club Volei Sóller",
+      "post_url": "https://www.instagram.com/p/Dg5zuztNukX/",
+      "source": "Club Volei Sóller",
+      "source_id": "watched-instagram-clubvoleisoller",
+      "mode": "automatic_collected",
+      "recorded_at": "2026-12-13T22:06:04.393292+00:00",
+      "error": "No se pudo consultar la vista previa en Meta (RuntimeError) [code=10, subcode=None]."
+    },
+    {
+      "post_id": "watch-ig-2648ff42b5050e58b4d2",
+      "platform": "facebook",
+      "status": "review_required",
+      "remote_id": "",
+      "remote_url": "",
+      "title": "Publicación de Ajuntament de Sóller Instagram",
+      "post_url": "https://www.instagram.com/p/Dg5xD1QkYOj/",
+      "source": "Ajuntament de Sóller Instagram",
+      "source_id": "watched-instagram-ajuntament_de_soller",
+      "mode": "automatic_collected",
+      "recorded_at": "2026-12-13T22:06:04.644969+00:00",
       "error": "No se pudo consultar la vista previa en Meta (RuntimeError) [code=10, subcode=None]."
     }
   ],
