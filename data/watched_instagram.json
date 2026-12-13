@@ -3300,6 +3300,26 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true
+    },
+    {
+      "id": "watch-ig-3310acb5775a62854ff6",
+      "source_id": "watched-instagram-ppdesoller",
+      "source": "PP Sóller Instagram",
+      "source_type": "social",
+      "platform": "Instagram",
+      "account": "@ppdesoller",
+      "language": "es",
+      "category": "news",
+      "locality": "Sóller",
+      "published_at": "2026-12-13T11:35:15+00:00",
+      "collected_at": "2026-12-13T13:07:20.819809+00:00",
+      "title": "Publicación de PP Sóller Instagram",
+      "summary": "La publicación menciona: QUÈ, TANT, CONEIXES, NOSTRA, VALL.",
+      "url": "https://www.instagram.com/p/Dg4yKAoImqS/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "image_allowed": false,
+      "watch_instagram": true
     }
   ],
   "seen": [
@@ -3340,6 +3360,7 @@
     "Dg4nhEVCroQ",
     "Dg4nxIbIiir",
     "Dg4xsTjxN0m",
+    "Dg4yKAoImqS",
     "Dgf-aEnkThj",
     "Dgf35WBBJpc",
     "Dgf9j-YxEWT",

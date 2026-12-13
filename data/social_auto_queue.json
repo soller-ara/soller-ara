@@ -1,38 +1,19 @@
 {
   "version": 1,
   "enabled": true,
-  "generated_at": "2026-12-13T12:06:38.945775+00:00",
+  "generated_at": "2026-12-13T13:07:23.295674+00:00",
   "entries": [
     {
-      "post_id": "1bdb2c9c8eb91768f34a",
-      "title": "IB3N | Les obres del Mercat de Sóller s’enllestiran pel febrer",
-      "summary": "",
-      "source": "IB3 Notícies",
-      "source_id": "ib3-noticies-soller",
-      "source_type": "media",
-      "category": "commerce",
-      "language": "ca",
-      "published_at": "2026-12-13T12:00:00+00:00",
-      "original_url": "https://ib3.org/les-obres-del-mercat-de-soller-senllestiran-al-febrer",
-      "content_policy": "headline_date_link_only",
-      "rights_status": "permission_pending",
-      "platforms": [
-        "facebook",
-        "instagram"
-      ],
-      "image_url": "https://soller-ara.github.io/soller-ara/assets/generated/social/1bdb2c9c8eb91768f34a.jpg"
-    },
-    {
-      "post_id": "watch-ig-7e0a24f1db9edb7f6cee",
-      "title": "Publicación de Corriola Teatre",
-      "summary": "La publicación menciona: Vos, enrecordau, personatge, interpretava, elenadesoller.",
-      "source": "Corriola Teatre",
-      "source_id": "watched-instagram-corriolateatresoller",
+      "post_id": "watch-ig-3310acb5775a62854ff6",
+      "title": "Publicación de PP Sóller Instagram",
+      "summary": "La publicación menciona: QUÈ, TANT, CONEIXES, NOSTRA, VALL.",
+      "source": "PP Sóller Instagram",
+      "source_id": "watched-instagram-ppdesoller",
       "source_type": "social",
       "category": "news",
       "language": "es",
-      "published_at": "2026-12-13T11:31:02+00:00",
-      "original_url": "https://www.instagram.com/p/Dg4xsTjxN0m/",
+      "published_at": "2026-12-13T11:35:15+00:00",
+      "original_url": "https://www.instagram.com/p/Dg4yKAoImqS/",
       "content_policy": "generated_social_summary",
       "rights_status": "platform_embed",
       "platforms": [
@@ -42,35 +23,16 @@
       "watch_instagram": true
     },
     {
-      "post_id": "watch-ig-4b14c4106587d4ab5350",
-      "title": "Publicación de Sollerics i Solleriques d’un temps",
-      "summary": "La publicación menciona: ANDREU, PASTOR, OLIVER, metge, Roques.",
-      "source": "Sollerics i Solleriques d’un temps",
-      "source_id": "watched-instagram-solleriques_d_un_temps",
-      "source_type": "social",
-      "category": "news",
-      "language": "es",
-      "published_at": "2026-12-13T10:02:33+00:00",
-      "original_url": "https://www.instagram.com/p/Dg4nhEVCroQ/",
-      "content_policy": "generated_social_summary",
-      "rights_status": "platform_embed",
-      "platforms": [
-        "facebook"
-      ],
-      "image_url": "",
-      "watch_instagram": true
-    },
-    {
-      "post_id": "watch-ig-95dbe8b5ddc8e7b143ce",
+      "post_id": "watch-ig-f8ae40ac374e1ca857c4",
       "title": "Publicación de Club Volei Sóller",
-      "summary": "La publicación menciona: BENJAMÍ, CVS, MÓN, NÀUTIC, SÓLLER.",
+      "summary": "La publicación trata de una competición. Referencias: ALEVÍ, ESPORLES, CVS, PISCINAS.",
       "source": "Club Volei Sóller",
       "source_id": "watched-instagram-clubvoleisoller",
       "source_type": "social",
-      "category": "news",
+      "category": "sports",
       "language": "es",
-      "published_at": "2026-12-13T07:55:52+00:00",
-      "original_url": "https://www.instagram.com/p/Dg4ZEXUN94n/",
+      "published_at": "2026-12-13T06:59:22+00:00",
+      "original_url": "https://www.instagram.com/p/Dg4Smc9NSds/",
       "content_policy": "generated_social_summary",
       "rights_status": "platform_embed",
       "platforms": [

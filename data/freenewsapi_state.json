@@ -1,9 +1,9 @@
 {
   "version": 1,
   "month": "2026-12",
-  "requests_this_month": 876,
-  "credits": 0.9769920608333362,
-  "refilled_at": "2026-12-13T12:00:34.158699+00:00",
+  "requests_this_month": 879,
+  "credits": 0.9781116466666697,
+  "refilled_at": "2026-12-13T13:00:35.502202+00:00",
   "queries": {
     "Sóller": {
       "checked_at": "2026-12-13T12:00:34.158699+00:00",
@@ -251,8 +251,14 @@
       ]
     },
     "Port de Sóller": {
-      "checked_at": "2026-12-13T10:41:05.065755+00:00",
+      "checked_at": "2026-12-13T13:00:35.502202+00:00",
       "results": [
+        {
+          "title": "La espada talayótica de Puigpunyent se expone por primera vez entre los 120 tesoros arqueológicos del Museu de Mallorca",
+          "url": "https://www.diariodemallorca.es/cultura/2026/12/13/espada-talayotica-puigpunyent-expone-primera-museu-mallorca-dvl-137439843.html",
+          "published_at": "2026-12-13T12:40:58Z",
+          "lang": "es"
+        },
         {
           "title": "Pilotades | El argentino Marco Alarcón refuerza al Porreres de Tercera",
           "url": "https://www.diariodemallorca.es/deportes/2026/12/12/pilotades-argentino-marco-alarcon-refuerza-137408459.html",
@@ -291,7 +297,7 @@
       ]
     },
     "Biniaraix": {
-      "checked_at": "2026-12-13T10:41:05.065755+00:00",
+      "checked_at": "2026-12-13T13:00:35.502202+00:00",
       "results": []
     },
     "Deià": {
@@ -318,7 +324,7 @@
       ]
     },
     "Deia": {
-      "checked_at": "2026-12-13T10:41:05.065755+00:00",
+      "checked_at": "2026-12-13T13:00:35.502202+00:00",
       "results": [
         {
           "title": "La llum de desembre",
