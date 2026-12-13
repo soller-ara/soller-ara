@@ -11461,23 +11461,6 @@
     {
       "post_id": "613726f2cc063bd0e582",
       "platform": "instagram",
-      "status": "publishing",
-      "remote_id": "",
-      "remote_url": "",
-      "title": "Entra en obres d’embelliment el parc infantil dels Estiradors",
-      "post_url": "https://saveu.cat/noticies/entra-en-obres-dembelliment-el-parc-infantil-dels-estiradors/",
-      "source": "Sa Veu de Sóller",
-      "source_id": "sa-veu-soller",
-      "mode": "automatic_collected",
-      "recorded_at": "2026-11-09T18:48:10.272943+00:00",
-      "error": "",
-      "retry_requested": true,
-      "container_id": "18124755856905740",
-      "stage": "media_publish"
-    },
-    {
-      "post_id": "613726f2cc063bd0e582",
-      "platform": "instagram",
       "status": "success",
       "remote_id": "17968502262234910",
       "remote_url": "https://www.instagram.com/p/DfiAripl4mR/",
@@ -26225,6 +26208,34 @@
       "source_id": "watched-instagram-clubvoleisoller",
       "mode": "automatic_collected",
       "recorded_at": "2026-12-13T10:06:24.366023+00:00",
+      "error": "No se pudo consultar la vista previa en Meta (RuntimeError) [code=10, subcode=None]."
+    },
+    {
+      "post_id": "watch-ig-81223485c72e0d4dd4f2",
+      "platform": "facebook",
+      "status": "review_required",
+      "remote_id": "",
+      "remote_url": "",
+      "title": "Publicación de Ajuntament de Sóller Instagram",
+      "post_url": "https://www.instagram.com/p/Dg4nZg0AyT_/",
+      "source": "Ajuntament de Sóller Instagram",
+      "source_id": "watched-instagram-ajuntament_de_soller",
+      "mode": "automatic_collected",
+      "recorded_at": "2026-12-13T10:46:51.512768+00:00",
+      "error": "No se pudo consultar la vista previa en Meta (RuntimeError) [code=10, subcode=None]."
+    },
+    {
+      "post_id": "watch-ig-f5daefcd109648e29f4a",
+      "platform": "facebook",
+      "status": "review_required",
+      "remote_id": "",
+      "remote_url": "",
+      "title": "Publicación de Club Volei Sóller",
+      "post_url": "https://www.instagram.com/p/Dg4dk7Wtyd5/",
+      "source": "Club Volei Sóller",
+      "source_id": "watched-instagram-clubvoleisoller",
+      "mode": "automatic_collected",
+      "recorded_at": "2026-12-13T10:46:51.678358+00:00",
       "error": "No se pudo consultar la vista previa en Meta (RuntimeError) [code=10, subcode=None]."
     }
   ],
