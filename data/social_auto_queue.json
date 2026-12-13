@@ -1,76 +1,38 @@
 {
   "version": 1,
   "enabled": true,
-  "generated_at": "2026-12-13T21:06:36.966780+00:00",
+  "generated_at": "2026-12-13T22:05:42.216788+00:00",
   "entries": [
     {
-      "post_id": "watch-ig-366865596d258c2da51b",
-      "title": "Publicación de Can Prunera",
-      "summary": "La publicación menciona: AQUESTES, FESTES, NADAL, FES-TE, AMIC.",
-      "source": "Can Prunera",
-      "source_id": "watched-instagram-canprunerasoller",
-      "source_type": "social",
-      "category": "culture",
-      "language": "es",
-      "published_at": "2026-12-13T20:03:29+00:00",
-      "original_url": "https://www.instagram.com/p/Dg5sOUTDOk0/",
-      "content_policy": "generated_social_summary",
-      "rights_status": "platform_embed",
-      "platforms": [
-        "facebook"
-      ],
-      "image_url": "",
-      "watch_instagram": true
-    },
-    {
-      "post_id": "78a2cd4a03ec79bdc1fc",
-      "title": "LLIURAMENT de PREMIS als Millors Esportistes de Sóller – 2025.",
-      "summary": "",
-      "source": "Esport Balear · Sóller",
-      "source_id": "esport-balear-soller",
-      "source_type": "media",
-      "category": "sports",
-      "language": "es",
-      "published_at": "2026-12-13T18:20:25+00:00",
-      "original_url": "https://esportbalear.com/lliurament-de-premis-als-millors-esportistes-de-soller-2025?utm_source=rss&utm_medium=rss&utm_campaign=lliurament-de-premis-als-millors-esportistes-de-soller-2025",
-      "content_policy": "headline_date_link_only",
-      "rights_status": "link_only_no_media_license",
-      "platforms": [
-        "facebook",
-        "instagram"
-      ],
-      "image_url": "https://soller-ara.github.io/soller-ara/assets/generated/social/78a2cd4a03ec79bdc1fc.jpg"
-    },
-    {
-      "post_id": "watch-ig-8fab5b6514b8f67066d7",
-      "title": "Publicación de Mes per Sóller Instagram",
-      "summary": "La publicación trata de un taller y un concierto. Referencias: cap, setmana, Sóller, fet.",
-      "source": "Mes per Sóller Instagram",
-      "source_id": "watched-instagram-mespersoller",
-      "source_type": "social",
-      "category": "culture",
-      "language": "es",
-      "published_at": "2026-12-13T18:04:01+00:00",
-      "original_url": "https://www.instagram.com/p/Dg5eq2pkbX5/",
-      "content_policy": "generated_social_summary",
-      "rights_status": "platform_embed",
-      "platforms": [
-        "facebook"
-      ],
-      "image_url": "",
-      "watch_instagram": true
-    },
-    {
-      "post_id": "watch-ig-65998f318b4337a99eac",
+      "post_id": "watch-ig-106e475998860e936f59",
       "title": "Publicación de Club Volei Sóller",
-      "summary": "La publicación trata de el transporte y una competición. Referencias: JUVENIL, juvenils, CVS, Tren.",
+      "summary": "La publicación trata de una competición. Referencias: SUPERLLIGA, JORNADA, HUKLA, ESPLUGUES.",
       "source": "Club Volei Sóller",
       "source_id": "watched-instagram-clubvoleisoller",
       "source_type": "social",
       "category": "sports",
       "language": "es",
-      "published_at": "2026-12-13T16:59:11+00:00",
-      "original_url": "https://www.instagram.com/p/Dg5XQA3DTXd/",
+      "published_at": "2026-12-13T21:08:07+00:00",
+      "original_url": "https://www.instagram.com/p/Dg5zuztNukX/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "platforms": [
+        "facebook"
+      ],
+      "image_url": "",
+      "watch_instagram": true
+    },
+    {
+      "post_id": "watch-ig-2648ff42b5050e58b4d2",
+      "title": "Publicación de Ajuntament de Sóller Instagram",
+      "summary": "La publicación trata de un taller. Hora mencionada: 16.00.",
+      "source": "Ajuntament de Sóller Instagram",
+      "source_id": "watched-instagram-ajuntament_de_soller",
+      "source_type": "social",
+      "category": "agenda",
+      "language": "es",
+      "published_at": "2026-12-13T20:44:43+00:00",
+      "original_url": "https://www.instagram.com/p/Dg5xD1QkYOj/",
       "content_policy": "generated_social_summary",
       "rights_status": "platform_embed",
       "platforms": [
