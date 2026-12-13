@@ -11573,23 +11573,6 @@
     {
       "post_id": "79615b7c4a2b8a5ec305",
       "platform": "instagram",
-      "status": "publishing",
-      "remote_id": "",
-      "remote_url": "",
-      "title": "Aviso. Nivel amarillo. Vientos. Sierra Tramontana",
-      "post_url": "https://www.aemet.es/documentos_d/eltiempo/prediccion/avisos/cap/Z_CAP_C_LEMM_20261110105441_AFAZ645401VIRM1223.xml",
-      "source": "AEMET · Serra de Tramuntana",
-      "source_id": "aemet-avisos-mallorca",
-      "mode": "automatic_collected",
-      "recorded_at": "2026-11-10T11:52:17.950604+00:00",
-      "error": "",
-      "retry_requested": true,
-      "container_id": "18124914598905740",
-      "stage": "media_publish"
-    },
-    {
-      "post_id": "79615b7c4a2b8a5ec305",
-      "platform": "instagram",
       "status": "success",
       "remote_id": "18203125486391353",
       "remote_url": "https://www.instagram.com/p/Dfj14NxFyb-/",
@@ -26342,6 +26325,20 @@
       "source_id": "watched-instagram-clubvoleisoller",
       "mode": "automatic_collected",
       "recorded_at": "2026-12-13T14:06:23.878193+00:00",
+      "error": "No se pudo consultar la vista previa en Meta (RuntimeError) [code=10, subcode=None]."
+    },
+    {
+      "post_id": "watch-ig-03d17868f719f8d537cb",
+      "platform": "facebook",
+      "status": "review_required",
+      "remote_id": "",
+      "remote_url": "",
+      "title": "Publicación de Club Volei Sóller",
+      "post_url": "https://www.instagram.com/p/Dg4RiXRNVHN/",
+      "source": "Club Volei Sóller",
+      "source_id": "watched-instagram-clubvoleisoller",
+      "mode": "automatic_collected",
+      "recorded_at": "2026-12-13T15:07:50.277899+00:00",
       "error": "No se pudo consultar la vista previa en Meta (RuntimeError) [code=10, subcode=None]."
     }
   ],
