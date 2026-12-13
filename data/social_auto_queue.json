@@ -1,19 +1,38 @@
 {
   "version": 1,
   "enabled": true,
-  "generated_at": "2026-12-13T18:05:37.632145+00:00",
+  "generated_at": "2026-12-13T19:06:01.057758+00:00",
   "entries": [
     {
-      "post_id": "watch-ig-bedc7a2fbccfeb5f177f",
+      "post_id": "78a2cd4a03ec79bdc1fc",
+      "title": "LLIURAMENT de PREMIS als Millors Esportistes de Sóller – 2025.",
+      "summary": "",
+      "source": "Esport Balear · Sóller",
+      "source_id": "esport-balear-soller",
+      "source_type": "media",
+      "category": "sports",
+      "language": "es",
+      "published_at": "2026-12-13T18:20:25+00:00",
+      "original_url": "https://esportbalear.com/lliurament-de-premis-als-millors-esportistes-de-soller-2025?utm_source=rss&utm_medium=rss&utm_campaign=lliurament-de-premis-als-millors-esportistes-de-soller-2025",
+      "content_policy": "headline_date_link_only",
+      "rights_status": "link_only_no_media_license",
+      "platforms": [
+        "facebook",
+        "instagram"
+      ],
+      "image_url": "https://soller-ara.github.io/soller-ara/assets/generated/social/78a2cd4a03ec79bdc1fc.jpg"
+    },
+    {
+      "post_id": "watch-ig-65998f318b4337a99eac",
       "title": "Publicación de Club Volei Sóller",
-      "summary": "La publicación menciona: SEGONA, NACIONAL, CVS, BAR, SON.",
+      "summary": "La publicación trata de el transporte y una competición. Referencias: JUVENIL, juvenils, CVS, Tren.",
       "source": "Club Volei Sóller",
       "source_id": "watched-instagram-clubvoleisoller",
       "source_type": "social",
-      "category": "news",
+      "category": "sports",
       "language": "es",
-      "published_at": "2026-12-13T17:03:46+00:00",
-      "original_url": "https://www.instagram.com/p/Dg5XxSFtN2n/",
+      "published_at": "2026-12-13T16:59:11+00:00",
+      "original_url": "https://www.instagram.com/p/Dg5XQA3DTXd/",
       "content_policy": "generated_social_summary",
       "rights_status": "platform_embed",
       "platforms": [
