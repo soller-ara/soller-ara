@@ -2940,6 +2940,26 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true
+    },
+    {
+      "id": "watch-ig-d055e985f6d301d94a01",
+      "source_id": "watched-instagram-musica.soller",
+      "source": "Escola de Música de Sóller",
+      "source_type": "social",
+      "platform": "Instagram",
+      "account": "@musica.soller",
+      "language": "es",
+      "category": "news",
+      "locality": "Sóller",
+      "published_at": "2026-12-12T22:37:58+00:00",
+      "collected_at": "2026-12-13T00:08:52.176545+00:00",
+      "title": "Publicación de Escola de Música de Sóller",
+      "summary": "La publicación menciona: Així, sonat, Nadal, matí, Sóller.",
+      "url": "https://www.instagram.com/p/Dg3ZOe_Ja5d/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "image_allowed": false,
+      "watch_instagram": true
     }
   ],
   "seen": [
@@ -2962,6 +2982,7 @@
     "Dg2iF2hAN5d",
     "Dg2sczAF3k9",
     "Dg3KcnnkVdo",
+    "Dg3ZOe_Ja5d",
     "Dgf-aEnkThj",
     "Dgf35WBBJpc",
     "Dgf9j-YxEWT",
