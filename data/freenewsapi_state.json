@@ -1,13 +1,25 @@
 {
   "version": 1,
   "month": "2026-12",
-  "requests_this_month": 879,
-  "credits": 0.9781116466666697,
-  "refilled_at": "2026-12-13T13:00:35.502202+00:00",
+  "requests_this_month": 882,
+  "credits": 0.9752585041666695,
+  "refilled_at": "2026-12-13T14:00:32.078431+00:00",
   "queries": {
     "Sóller": {
-      "checked_at": "2026-12-13T12:00:34.158699+00:00",
+      "checked_at": "2026-12-13T14:00:32.078431+00:00",
       "results": [
+        {
+          "title": "La Feria de Producto de Mallorca llena de sabor e identidad el fin de semana en Palma: \"Venimos a enseñar nuestra tradición\"",
+          "url": "https://www.diariodemallorca.es/mallorca/2026/12/13/feria-producto-mallorca-llena-sabor-tradicion-producto-de-proximidad-137440028.html",
+          "published_at": "2026-12-13T13:07:13Z",
+          "lang": "es"
+        },
+        {
+          "title": "La espada talayótica de Puigpunyent se expone por primera vez entre los 120 tesoros arqueológicos del Museu de Mallorca",
+          "url": "https://www.diariodemallorca.es/cultura/2026/12/13/espada-talayotica-puigpunyent-expone-primera-museu-mallorca-dvl-137439843.html",
+          "published_at": "2026-12-13T12:40:58Z",
+          "lang": "es"
+        },
         {
           "title": "Nit de la Cultura: La Obra Cultural Balear reclama un Pacte per la Llengua para garantizar el futuro del catalán",
           "url": "https://www.diariodemallorca.es/cultura/2026/12/12/nit-cultura-obra-cultural-balear-137425847.html",
@@ -280,7 +292,7 @@
       ]
     },
     "Fornalutx": {
-      "checked_at": "2026-12-13T12:00:34.158699+00:00",
+      "checked_at": "2026-12-13T14:00:32.078431+00:00",
       "results": [
         {
           "title": "El escuadrón aéreo EVA 7 del Puig Major celebra la festividad de la Virgen de Loreto",
@@ -301,8 +313,14 @@
       "results": []
     },
     "Deià": {
-      "checked_at": "2026-12-13T12:00:34.158699+00:00",
+      "checked_at": "2026-12-13T14:00:32.078431+00:00",
       "results": [
+        {
+          "title": "La espada talayótica de Puigpunyent se expone por primera vez entre los 120 tesoros arqueológicos del Museu de Mallorca",
+          "url": "https://www.diariodemallorca.es/cultura/2026/12/13/espada-talayotica-puigpunyent-expone-primera-museu-mallorca-dvl-137439843.html",
+          "published_at": "2026-12-13T12:40:58Z",
+          "lang": "es"
+        },
         {
           "title": "Lluís Cerezo será el candidato del PP para intentar recuperar la alcaldía de Deià",
           "url": "https://www.diariodemallorca.es/part-forana/2026/12/11/lluis-cerezo-sera-candidato-pp-137399988.html",
