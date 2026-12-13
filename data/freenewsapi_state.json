@@ -1,9 +1,9 @@
 {
   "version": 1,
   "month": "2026-12",
-  "requests_this_month": 846,
-  "credits": 0.9761654575000027,
-  "refilled_at": "2026-12-13T02:00:33.166775+00:00",
+  "requests_this_month": 849,
+  "credits": 0.9766911716666695,
+  "refilled_at": "2026-12-13T03:00:33.797632+00:00",
   "queries": {
     "Sóller": {
       "checked_at": "2026-12-13T02:00:33.166775+00:00",
@@ -251,7 +251,7 @@
       ]
     },
     "Port de Sóller": {
-      "checked_at": "2026-12-13T00:03:32.170632+00:00",
+      "checked_at": "2026-12-13T03:00:33.797632+00:00",
       "results": [
         {
           "title": "Pilotades | El argentino Marco Alarcón refuerza al Porreres de Tercera",
@@ -291,7 +291,7 @@
       ]
     },
     "Biniaraix": {
-      "checked_at": "2026-12-13T01:00:39.437948+00:00",
+      "checked_at": "2026-12-13T03:00:33.797632+00:00",
       "results": []
     },
     "Deià": {
@@ -318,7 +318,7 @@
       ]
     },
     "Deia": {
-      "checked_at": "2026-12-13T01:00:39.437948+00:00",
+      "checked_at": "2026-12-13T03:00:33.797632+00:00",
       "results": []
     }
   }
