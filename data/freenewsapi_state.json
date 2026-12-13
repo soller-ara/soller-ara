@@ -1,12 +1,12 @@
 {
   "version": 1,
   "month": "2026-12",
-  "requests_this_month": 861,
-  "credits": 0.981501743333336,
-  "refilled_at": "2026-12-13T07:00:39.570318+00:00",
+  "requests_this_month": 864,
+  "credits": 0.9799682675000025,
+  "refilled_at": "2026-12-13T08:00:37.730147+00:00",
   "queries": {
     "Sóller": {
-      "checked_at": "2026-12-13T06:00:36.828215+00:00",
+      "checked_at": "2026-12-13T08:00:37.730147+00:00",
       "results": [
         {
           "title": "Nit de la Cultura: La Obra Cultural Balear reclama un Pacte per la Llengua para garantizar el futuro del catalán",
@@ -274,7 +274,7 @@
       ]
     },
     "Fornalutx": {
-      "checked_at": "2026-12-13T06:00:36.828215+00:00",
+      "checked_at": "2026-12-13T08:00:37.730147+00:00",
       "results": [
         {
           "title": "El escuadrón aéreo EVA 7 del Puig Major celebra la festividad de la Virgen de Loreto",
@@ -295,7 +295,7 @@
       "results": []
     },
     "Deià": {
-      "checked_at": "2026-12-13T06:00:36.828215+00:00",
+      "checked_at": "2026-12-13T08:00:37.730147+00:00",
       "results": [
         {
           "title": "Lluís Cerezo será el candidato del PP para intentar recuperar la alcaldía de Deià",

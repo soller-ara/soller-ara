@@ -1,6 +1,26 @@
 {
   "version": 1,
   "enabled": true,
-  "generated_at": null,
-  "entries": []
+  "generated_at": "2026-12-13T08:06:25.159736+00:00",
+  "entries": [
+    {
+      "post_id": "watch-ig-c5b70990b505111dd128",
+      "title": "Publicación de Club Volei Sóller",
+      "summary": "La publicación trata de una competición. Referencias: JUVENIL, TERCERA, DIVISIÓ, POLLENÇA.",
+      "source": "Club Volei Sóller",
+      "source_id": "watched-instagram-clubvoleisoller",
+      "source_type": "social",
+      "category": "sports",
+      "language": "es",
+      "published_at": "2026-12-13T07:49:11+00:00",
+      "original_url": "https://www.instagram.com/p/Dg4YTZ1tlKE/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "platforms": [
+        "facebook"
+      ],
+      "image_url": "",
+      "watch_instagram": true
+    }
+  ]
 }
