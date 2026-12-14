@@ -1,26 +1,6 @@
 {
   "version": 1,
   "enabled": true,
-  "generated_at": "2026-12-14T02:06:52.500001+00:00",
-  "entries": [
-    {
-      "post_id": "watch-ig-25bdcb1128d55fb1565d",
-      "title": "Publicación de Club Volei Sóller",
-      "summary": "La publicación trata de una competición. Referencias: CADET, CIUTADELLA, CVS, BAR.",
-      "source": "Club Volei Sóller",
-      "source_id": "watched-instagram-clubvoleisoller",
-      "source_type": "social",
-      "category": "sports",
-      "language": "es",
-      "published_at": "2026-12-13T15:12:42+00:00",
-      "original_url": "https://www.instagram.com/p/Dg5LDxONcQ0/",
-      "content_policy": "generated_social_summary",
-      "rights_status": "platform_embed",
-      "platforms": [
-        "facebook"
-      ],
-      "image_url": "",
-      "watch_instagram": true
-    }
-  ]
+  "generated_at": null,
+  "entries": []
 }
