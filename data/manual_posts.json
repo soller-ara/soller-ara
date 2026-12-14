@@ -3588,6 +3588,25 @@
       "rights_status": "no_reuse_reference_only",
       "image_allowed": false,
       "original_url": "https://soller-ara.github.io/soller-ara/mapa/"
+    },
+    {
+      "id": "soller-ara-ae33bdb9b4f069a9",
+      "category": "agenda",
+      "source_id": "manual-8af0f8a160aa",
+      "source": "Ajuntament de Deià",
+      "source_type": "own",
+      "language": "ca",
+      "locality": "Sóller",
+      "published_at": "2026-12-14T17:10:00.664505+00:00",
+      "show_in_now": true,
+      "content_type": "social_link",
+      "title": "",
+      "summary": "",
+      "url": "https://soller-ara.github.io/soller-ara/noticies/soller-ara-ae33bdb9b4f069a9.html",
+      "content_policy": "manual_link_reference",
+      "rights_status": "no_reuse_reference_only",
+      "image_allowed": false,
+      "original_url": "https://www.instagram.com/p/Dg750idqNld/?knvt=MW54cnlnbXVzdzZueA=="
     }
   ]
 }

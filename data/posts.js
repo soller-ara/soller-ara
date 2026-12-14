@@ -683,7 +683,7 @@ window.SOLLER_ARA_DATA = {
     }
   ],
   "social_integration_status": [],
-  "post_count": 660,
+  "post_count": 661,
   "related_pair_count": 211,
   "errors": [
     {
@@ -728,6 +728,25 @@ window.SOLLER_ARA_DATA = {
     }
   ],
   "posts": [
+    {
+      "id": "soller-ara-ae33bdb9b4f069a9",
+      "category": "agenda",
+      "source_id": "manual-8af0f8a160aa",
+      "source": "Ajuntament de Deià",
+      "source_type": "own",
+      "language": "ca",
+      "locality": "Sóller",
+      "published_at": "2026-12-14T17:10:00.664505+00:00",
+      "show_in_now": true,
+      "content_type": "social_link",
+      "title": "",
+      "summary": "",
+      "url": "https://soller-ara.github.io/soller-ara/noticies/soller-ara-ae33bdb9b4f069a9.html",
+      "content_policy": "manual_link_reference",
+      "rights_status": "no_reuse_reference_only",
+      "image_allowed": false,
+      "original_url": "https://www.instagram.com/p/Dg750idqNld/?knvt=MW54cnlnbXVzdzZueA=="
+    },
     {
       "id": "watch-ig-596e9d65b32ae83b796b",
       "source_id": "watched-instagram-aquaticssoller",
@@ -18095,6 +18114,6 @@ window.SOLLER_ARA_DATA = {
     }
   ],
   "sources_checked_at": "2026-12-14T17:08:59.619024+00:00",
-  "fetched_at": "2026-12-14T17:08:59.619024+00:00",
+  "fetched_at": "2026-12-14T17:10:00.679563+00:00",
   "watch_scheduled_at": "2026-12-14T17:08:57.188166+00:00"
 };

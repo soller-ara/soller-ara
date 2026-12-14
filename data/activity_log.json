@@ -2,6 +2,16 @@
   "version": 1,
   "entries": [
     {
+      "id": "bd4af246c0b04fc4",
+      "timestamp": "2026-12-14T17:10:00.739046+00:00",
+      "action": "publish",
+      "area": "publications",
+      "target_id": "soller-ara-ae33bdb9b4f069a9",
+      "title": "soller-ara-ae33bdb9b4f069a9",
+      "detail": "Publicación propia creada desde Administración",
+      "status": "success"
+    },
+    {
       "id": "775ded20c48b75ec",
       "timestamp": "2026-12-11T18:53:01.587307+00:00",
       "action": "publish",
@@ -2488,16 +2498,6 @@
       "area": "publications",
       "target_id": "soller-ara-5d6dc8c23b2feeae",
       "title": "Oferta de feina al Port de Sóller",
-      "detail": "Publicación propia creada desde Administración",
-      "status": "success"
-    },
-    {
-      "id": "74fb6b582c198930",
-      "timestamp": "2026-10-01T07:20:28.648832+00:00",
-      "action": "publish",
-      "area": "publications",
-      "target_id": "soller-ara-f4d8dca9bf645a7e",
-      "title": "OFERTA DE FEINA AL MUCBO Jardí Botànic de Sóller-Museu Balear de Ciències Naturals🧐🧐",
       "detail": "Publicación propia creada desde Administración",
       "status": "success"
     }
