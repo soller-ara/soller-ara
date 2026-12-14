@@ -1,9 +1,9 @@
 {
   "version": 1,
   "month": "2026-12",
-  "requests_this_month": 928,
-  "credits": 0.1227629000000019,
-  "refilled_at": "2026-12-14T05:03:29.083706+00:00",
+  "requests_this_month": 930,
+  "credits": 0.9761907583333351,
+  "refilled_at": "2026-12-14T06:00:33.197136+00:00",
   "queries": {
     "Sóller": {
       "checked_at": "2026-12-14T05:03:29.083706+00:00",
@@ -292,7 +292,7 @@
       ]
     },
     "Fornalutx": {
-      "checked_at": "2026-12-14T04:00:36.744327+00:00",
+      "checked_at": "2026-12-14T06:00:33.197136+00:00",
       "results": [
         {
           "title": "El escuadrón aéreo EVA 7 del Puig Major celebra la festividad de la Virgen de Loreto",
@@ -313,7 +313,7 @@
       "results": []
     },
     "Deià": {
-      "checked_at": "2026-12-14T04:00:36.744327+00:00",
+      "checked_at": "2026-12-14T06:00:33.197136+00:00",
       "results": [
         {
           "title": "La espada talayótica de Puigpunyent se expone por primera vez entre los 120 tesoros arqueológicos del Museu de Mallorca",
