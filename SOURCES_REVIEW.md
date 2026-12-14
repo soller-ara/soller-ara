@@ -259,3 +259,16 @@ Les dues webs anuncien oEmbed oficial i retornen una targeta del seu propi domin
 Les dues fonts tenen regles explícites per a Facebook i Instagram, igual que les fonts actuals. Es conserven els límits de cinc enviaments per execució, un per font i sis hores d'antiguitat. Les dues referències inicials superen aquest termini social: no s'han de reenviar ara com a novetats. No es modifiquen el cron, el Worker, els permisos de Meta, la moderació, les publicacions manuals ni els registres de confirmació.
 
 Validació local: **150 proves Python, 15 bateries JavaScript i les comprovacions de sintaxi** superades. La lectura real amb les funcions del recopilador selecciona les dues referències anteriors. La prova aïllada de la cua social, sense enviaments ni generació de targetes, n'exclou totes dues pel límit de sis hores. La comparació estructural confirma que totes les fonts i regles socials anteriors es conserven. S'actualitza únicament la llista d'opt-in de la prova existent, sense canvis en el codi compartit. La recopilació i el desplegament posteriors s'han de contrastar amb les execucions de GitHub i les dades publicades actuals.
+
+
+## Accesos manuals per a comptes amb consulta limitada — 14 de desembre de 2026
+
+S'incorporen tres accessos oficials al bloc de consulta manual d'Administració. No s'activen com a fonts automàtiques perquè no s'ha verificat, per a aquestes pàgines, un feed que retorni publicacions individuals amb dates originals fiables.
+
+| Entitat | Accés | Tractament |
+| --- | --- | --- |
+| CMES · Sóller | [Web oficial](https://cmesoller.com/) | Revisar cada publicació al web i confirmar-ne la data original abans de preparar-la. |
+| OCB Sóller | [Agenda oficial](https://ocb.cat/activitats/categoria/ocbsoller/avui/) | Verificar l'enllaç i la data de publicació de l'anunci; la data de l'acte no la substitueix. |
+| Foment de Cultura de la Dona | [Programació oficial](https://fomentdeculturadeladona.weebly.com/programacioacute.html) | Revisar cada anunci a la pàgina original; la data de l'activitat no acredita quan es va publicar. |
+
+APIMA Sagrats Cors no s'afegeix com a entrada nova: el feed automàtic actiu `sagrats-cors-soller` ja recull el web oficial del Col·legi Sagrats Cors, inclosa la informació institucional publicada allí. Això evita duplicar la mateixa font. La resta de comptes de consulta manual es mantenen sense canvis.
