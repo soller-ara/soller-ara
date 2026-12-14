@@ -1,9 +1,9 @@
 {
   "version": 1,
   "month": "2026-12",
-  "requests_this_month": 966,
-  "credits": 0.9785442050000026,
-  "refilled_at": "2026-12-14T18:00:36.021272+00:00",
+  "requests_this_month": 969,
+  "credits": 0.9852820016666692,
+  "refilled_at": "2026-12-14T19:00:44.106628+00:00",
   "queries": {
     "Sóller": {
       "checked_at": "2026-12-14T18:00:36.021272+00:00",
@@ -269,7 +269,7 @@
       ]
     },
     "Port de Sóller": {
-      "checked_at": "2026-12-14T17:00:41.200225+00:00",
+      "checked_at": "2026-12-14T19:00:44.106628+00:00",
       "results": [
         {
           "title": "La espada talayótica de Puigpunyent se expone por primera vez entre los 120 tesoros arqueológicos del Museu de Mallorca",
@@ -315,7 +315,7 @@
       ]
     },
     "Biniaraix": {
-      "checked_at": "2026-12-14T17:00:41.200225+00:00",
+      "checked_at": "2026-12-14T19:00:44.106628+00:00",
       "results": []
     },
     "Deià": {
@@ -348,7 +348,7 @@
       ]
     },
     "Deia": {
-      "checked_at": "2026-12-14T17:00:41.200225+00:00",
+      "checked_at": "2026-12-14T19:00:44.106628+00:00",
       "results": [
         {
           "title": "Carmen de Falla, a l’ombra del germà, en el 150è aniversari del compositor",
