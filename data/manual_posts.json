@@ -3586,10 +3586,8 @@
       "url": "https://soller-ara.github.io/soller-ara/noticies/soller-ara-b4fd5d5d8a692f8c.html",
       "content_policy": "manual_link_reference",
       "rights_status": "no_reuse_reference_only",
-      "image_allowed": true,
-      "original_url": "https://soller-ara.github.io/soller-ara/mapa/",
-      "media_url": "https://soller-ara.github.io/soller-ara/mapa/",
-      "media_type": "image"
+      "image_allowed": false,
+      "original_url": "https://soller-ara.github.io/soller-ara/mapa/"
     }
   ]
 }
