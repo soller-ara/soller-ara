@@ -1,45 +1,6 @@
 {
   "version": 1,
   "enabled": true,
-  "generated_at": "2026-12-14T10:07:48.847456+00:00",
-  "entries": [
-    {
-      "post_id": "watch-ig-a3dc49445e07ae346e2d",
-      "title": "Publicación de Tren de Sóller",
-      "summary": "La publicación menciona: For, many, travellers, journey, began.",
-      "source": "Tren de Sóller",
-      "source_id": "watched-instagram-trendesoller",
-      "source_type": "social",
-      "category": "news",
-      "language": "es",
-      "published_at": "2026-12-14T09:00:10+00:00",
-      "original_url": "https://www.instagram.com/p/Dg7FOSiIN4h/",
-      "content_policy": "generated_social_summary",
-      "rights_status": "platform_embed",
-      "platforms": [
-        "facebook"
-      ],
-      "image_url": "",
-      "watch_instagram": true
-    },
-    {
-      "post_id": "watch-ig-75f6dd88255060796798",
-      "title": "Publicación de Aquàtics Sóller",
-      "summary": "La publicación menciona: JUVENILES.",
-      "source": "Aquàtics Sóller",
-      "source_id": "watched-instagram-aquaticssoller",
-      "source_type": "social",
-      "category": "news",
-      "language": "es",
-      "published_at": "2026-12-14T08:54:31+00:00",
-      "original_url": "https://www.instagram.com/reel/Dg7EhD7xPAQ/",
-      "content_policy": "generated_social_summary",
-      "rights_status": "platform_embed",
-      "platforms": [
-        "facebook"
-      ],
-      "image_url": "",
-      "watch_instagram": true
-    }
-  ]
+  "generated_at": null,
+  "entries": []
 }
