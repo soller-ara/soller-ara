@@ -1,10 +1,29 @@
 {
   "version": 1,
   "enabled": true,
-  "generated_at": "2026-12-14T17:08:59.716442+00:00",
+  "generated_at": "2026-12-14T18:07:46.929206+00:00",
   "entries": [
     {
-      "post_id": "watch-ig-596e9d65b32ae83b796b",
+      "post_id": "watch-ig-d8b78391780db1a43b18",
+      "title": "Publicación de Ajuntament de Sóller Instagram",
+      "summary": "La publicación menciona: Ahir, projecció, Polar, Express, ens.",
+      "source": "Ajuntament de Sóller Instagram",
+      "source_id": "watched-instagram-ajuntament_de_soller",
+      "source_type": "social",
+      "category": "news",
+      "language": "es",
+      "published_at": "2026-12-14T16:27:43+00:00",
+      "original_url": "https://www.instagram.com/p/Dg74cdcALfz/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "platforms": [
+        "facebook"
+      ],
+      "image_url": "",
+      "watch_instagram": true
+    },
+    {
+      "post_id": "watch-ig-8963cfd46e6838e9ed27",
       "title": "Publicación de Aquàtics Sóller",
       "summary": "Publicación sin descripción de la fuente.",
       "source": "Aquàtics Sóller",
@@ -12,8 +31,8 @@
       "source_type": "social",
       "category": "news",
       "language": "es",
-      "published_at": "2026-12-14T15:53:26+00:00",
-      "original_url": "https://www.instagram.com/p/Dg70g14IG8C/",
+      "published_at": "2026-12-14T15:52:09+00:00",
+      "original_url": "https://www.instagram.com/p/Dg70XgVIAGn/",
       "content_policy": "generated_social_summary",
       "rights_status": "platform_embed",
       "platforms": [
@@ -23,26 +42,7 @@
       "watch_instagram": true
     },
     {
-      "post_id": "watch-ig-214d20a73c17cf31f180",
-      "title": "Publicación de Col.legi Sagrats Cors Sóller",
-      "summary": "La publicación menciona: Durant, mes, desembre, nostre, calendari.",
-      "source": "Col.legi Sagrats Cors Sóller",
-      "source_id": "watched-instagram-col.legisagratscorssoller",
-      "source_type": "social",
-      "category": "news",
-      "language": "es",
-      "published_at": "2026-12-14T15:25:00+00:00",
-      "original_url": "https://www.instagram.com/reel/Dg7xJINIEvT/",
-      "content_policy": "generated_social_summary",
-      "rights_status": "platform_embed",
-      "platforms": [
-        "facebook"
-      ],
-      "image_url": "",
-      "watch_instagram": true
-    },
-    {
-      "post_id": "watch-ig-3788a1a731b92b89edd8",
+      "post_id": "watch-ig-f21e9049948170ae21f5",
       "title": "Publicación de Veu de Sóller Instagram",
       "summary": "La publicación menciona: Soller, SaVeu, VeuDeSoller.",
       "source": "Veu de Sóller Instagram",
@@ -50,8 +50,8 @@
       "source_type": "social",
       "category": "news",
       "language": "es",
-      "published_at": "2026-12-14T14:45:39+00:00",
-      "original_url": "https://www.instagram.com/p/Dg7swdAIZWn/",
+      "published_at": "2026-12-14T14:41:42+00:00",
+      "original_url": "https://www.instagram.com/p/Dg7sTiloZ5K/",
       "content_policy": "generated_social_summary",
       "rights_status": "platform_embed",
       "platforms": [
