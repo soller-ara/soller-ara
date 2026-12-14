@@ -1,19 +1,38 @@
 {
   "version": 1,
   "enabled": true,
-  "generated_at": "2026-12-14T21:05:45.558072+00:00",
+  "generated_at": "2026-12-14T22:07:17.125190+00:00",
   "entries": [
     {
-      "post_id": "watch-ig-ca516243a4bdaa94899d",
+      "post_id": "45efb9e16b593155d607",
+      "title": "LOU BASTIMEN",
+      "summary": "Vídeo publicat per Xeremiers de Sóller · YouTube.",
+      "source": "Xeremiers de Sóller · YouTube",
+      "source_id": "youtube-xeremiers-soller",
+      "source_type": "social",
+      "category": "culture",
+      "language": "ca",
+      "published_at": "2026-12-14T21:42:55+00:00",
+      "original_url": "https://www.youtube.com/watch?v=W2YVVHzVGjs",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "platforms": [
+        "facebook",
+        "instagram"
+      ],
+      "image_url": "https://soller-ara.github.io/soller-ara/assets/generated/social/45efb9e16b593155d607.jpg"
+    },
+    {
+      "post_id": "watch-ig-fbeb6fd6e88dd51a0e29",
       "title": "Publicación de Ajuntament de Sóller Instagram",
-      "summary": "La publicación menciona: Nadal, vos, convidam, compartir, estona. Hora mencionada: 19.30 h.",
+      "summary": "La publicación trata de un taller. Hora mencionada: 11.00 h.",
       "source": "Ajuntament de Sóller Instagram",
       "source_id": "watched-instagram-ajuntament_de_soller",
       "source_type": "social",
-      "category": "news",
+      "category": "agenda",
       "language": "es",
-      "published_at": "2026-12-14T20:03:50+00:00",
-      "original_url": "https://www.instagram.com/p/Dg8QwzBxz3m/",
+      "published_at": "2026-12-14T18:47:05+00:00",
+      "original_url": "https://www.instagram.com/p/Dg8IZKjkenr/",
       "content_policy": "generated_social_summary",
       "rights_status": "platform_embed",
       "platforms": [
