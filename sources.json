@@ -1,5 +1,5 @@
 {
-  "version": 58,
+  "version": 59,
   "sources": [
     {
       "id": "ajuntament-soller-noticies",
@@ -1811,7 +1811,7 @@
       "name": "CMES · Sóller",
       "url": "https://cmesoller.com/",
       "locality": "Sóller",
-      "category": "sports",
+      "category": "news",
       "review_note": "Consulta l'actualitat de l'entitat i comprova la data original de cada publicació. No s'ha verificat un feed automàtic fiable.",
       "verification_method": "official_website_manual_review"
     },
@@ -1827,7 +1827,7 @@
       "name": "OCB Sóller",
       "url": "https://ocb.cat/activitats/categoria/ocbsoller/avui/",
       "locality": "Sóller",
-      "category": "culture",
+      "category": "agenda",
       "review_note": "Consulta les activitats d'OCB Sóller i comprova enllaç i data de publicació de l'anunci; la data de l'acte no és la data de publicació.",
       "verification_method": "official_organization_event_page_manual_review"
     },
@@ -1843,7 +1843,7 @@
       "name": "Foment de Cultura de la Dona",
       "url": "https://fomentdeculturadeladona.weebly.com/programacioacute.html",
       "locality": "Sóller",
-      "category": "culture",
+      "category": "agenda",
       "review_note": "Consulta la programació i verifica cada anunci a la pàgina original. La data de l'activitat no acredita la data de publicació.",
       "verification_method": "official_association_programme_manual_review"
     }
