@@ -1,9 +1,9 @@
 {
   "version": 1,
   "month": "2026-12",
-  "requests_this_month": 930,
-  "credits": 0.9761907583333351,
-  "refilled_at": "2026-12-14T06:00:33.197136+00:00",
+  "requests_this_month": 933,
+  "credits": 0.9784303208333354,
+  "refilled_at": "2026-12-14T07:00:35.884611+00:00",
   "queries": {
     "Sóller": {
       "checked_at": "2026-12-14T05:03:29.083706+00:00",
@@ -263,7 +263,7 @@
       ]
     },
     "Port de Sóller": {
-      "checked_at": "2026-12-14T04:57:49.661992+00:00",
+      "checked_at": "2026-12-14T07:00:35.884611+00:00",
       "results": [
         {
           "title": "La espada talayótica de Puigpunyent se expone por primera vez entre los 120 tesoros arqueológicos del Museu de Mallorca",
@@ -309,7 +309,7 @@
       ]
     },
     "Biniaraix": {
-      "checked_at": "2026-12-14T04:57:49.661992+00:00",
+      "checked_at": "2026-12-14T07:00:35.884611+00:00",
       "results": []
     },
     "Deià": {
@@ -342,8 +342,14 @@
       ]
     },
     "Deia": {
-      "checked_at": "2026-12-14T04:57:49.661992+00:00",
+      "checked_at": "2026-12-14T07:00:35.884611+00:00",
       "results": [
+        {
+          "title": "Carmen de Falla, a l’ombra del germà, en el 150è aniversari del compositor",
+          "url": "https://www.diariodemallorca.es/opinion/2026/12/14/carmen-falla-l-ombra-germa-137362878.html",
+          "published_at": "2026-12-14T05:00:56Z",
+          "lang": "es"
+        },
         {
           "title": "La llum de desembre",
           "url": "https://www.diariodemallorca.es/cultura/2026/12/13/llum-desembre-137426403.html",
