@@ -11,6 +11,7 @@ on:
       - "worker/**"
       - "scripts/**"
       - "tests/**"
+      - "data/manual_posts.json"
       - ".github/actions/**"
       - "*.json"
       - ".github/workflows/**"
