@@ -26493,6 +26493,34 @@
       "mode": "automatic_collected",
       "recorded_at": "2026-12-14T08:06:21.574165+00:00",
       "error": "No se pudo consultar la vista previa en Meta (RuntimeError) [code=10, subcode=None]."
+    },
+    {
+      "post_id": "watch-ig-a3dc49445e07ae346e2d",
+      "platform": "facebook",
+      "status": "review_required",
+      "remote_id": "",
+      "remote_url": "",
+      "title": "Publicación de Tren de Sóller",
+      "post_url": "https://www.instagram.com/p/Dg7FOSiIN4h/",
+      "source": "Tren de Sóller",
+      "source_id": "watched-instagram-trendesoller",
+      "mode": "automatic_collected",
+      "recorded_at": "2026-12-14T10:08:08.682405+00:00",
+      "error": "No se pudo consultar la vista previa en Meta (RuntimeError) [code=10, subcode=None]."
+    },
+    {
+      "post_id": "watch-ig-75f6dd88255060796798",
+      "platform": "facebook",
+      "status": "review_required",
+      "remote_id": "",
+      "remote_url": "",
+      "title": "Publicación de Aquàtics Sóller",
+      "post_url": "https://www.instagram.com/reel/Dg7EhD7xPAQ/",
+      "source": "Aquàtics Sóller",
+      "source_id": "watched-instagram-aquaticssoller",
+      "mode": "automatic_collected",
+      "recorded_at": "2026-12-14T10:08:08.825889+00:00",
+      "error": "No se pudo consultar la vista previa en Meta (RuntimeError) [code=10, subcode=None]."
     }
   ],
   "cooldowns": {
