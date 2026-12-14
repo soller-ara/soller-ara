@@ -4000,6 +4000,26 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true
+    },
+    {
+      "id": "watch-ig-1aa6805f25e0a822fb7b",
+      "source_id": "watched-instagram-clubvoleisoller",
+      "source": "Club Volei Sóller",
+      "source_type": "social",
+      "platform": "Instagram",
+      "account": "@clubvoleisoller",
+      "language": "es",
+      "category": "news",
+      "locality": "Sóller",
+      "published_at": "2026-12-14T19:06:06+00:00",
+      "collected_at": "2026-12-14T20:06:15.090305+00:00",
+      "title": "Publicación de Club Volei Sóller",
+      "summary": "La publicación menciona: JUGAM, L'ÈLIT, CEIP, MARJADES, passat.",
+      "url": "https://www.instagram.com/p/Dg8Kkhzjc-L/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "image_allowed": false,
+      "watch_instagram": true
     }
   ],
   "seen": [
@@ -4075,6 +4095,7 @@
     "Dg7tCiGCR7N",
     "Dg7xJINIEvT",
     "Dg8DodOkeOD",
+    "Dg8Kkhzjc-L",
     "Dgf-aEnkThj",
     "Dgf35WBBJpc",
     "Dgf9j-YxEWT",

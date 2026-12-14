@@ -1,57 +1,19 @@
 {
   "version": 1,
   "enabled": true,
-  "generated_at": "2026-12-14T19:07:19.633869+00:00",
+  "generated_at": "2026-12-14T20:06:17.929852+00:00",
   "entries": [
     {
-      "post_id": "watch-ig-c8cc56fef5f966770e0f",
-      "title": "Publicación de Setmanari Sóller Instagram",
-      "summary": "La publicación menciona: Foment, Cultura, Dona, presenta, llibre.",
-      "source": "Setmanari Sóller Instagram",
-      "source_id": "watched-instagram-setmanarisoller",
-      "source_type": "social",
-      "category": "culture",
-      "language": "es",
-      "published_at": "2026-12-14T18:05:29+00:00",
-      "original_url": "https://www.instagram.com/p/Dg8DodOkeOD/",
-      "content_policy": "generated_social_summary",
-      "rights_status": "platform_embed",
-      "platforms": [
-        "facebook"
-      ],
-      "image_url": "",
-      "watch_instagram": true
-    },
-    {
-      "post_id": "watch-ig-8bff03f55d478019c0a8",
-      "title": "Publicación de Ajuntament de Sóller Instagram",
-      "summary": "La publicación menciona: carta, entre, mans, tota, il·lusió. Hora mencionada: 16.30.",
-      "source": "Ajuntament de Sóller Instagram",
-      "source_id": "watched-instagram-ajuntament_de_soller",
+      "post_id": "watch-ig-1aa6805f25e0a822fb7b",
+      "title": "Publicación de Club Volei Sóller",
+      "summary": "La publicación menciona: JUGAM, L'ÈLIT, CEIP, MARJADES, passat.",
+      "source": "Club Volei Sóller",
+      "source_id": "watched-instagram-clubvoleisoller",
       "source_type": "social",
       "category": "news",
       "language": "es",
-      "published_at": "2026-12-14T17:25:24+00:00",
-      "original_url": "https://www.instagram.com/p/Dg7-2YBAUAD/",
-      "content_policy": "generated_social_summary",
-      "rights_status": "platform_embed",
-      "platforms": [
-        "facebook"
-      ],
-      "image_url": "",
-      "watch_instagram": true
-    },
-    {
-      "post_id": "watch-ig-07c709a3c9aa91b66adc",
-      "title": "Publicación de Aquàtics Sóller",
-      "summary": "Publicación sin descripción de la fuente.",
-      "source": "Aquàtics Sóller",
-      "source_id": "watched-instagram-aquaticssoller",
-      "source_type": "social",
-      "category": "news",
-      "language": "es",
-      "published_at": "2026-12-14T15:51:34+00:00",
-      "original_url": "https://www.instagram.com/p/Dg70TLTo3Tt/",
+      "published_at": "2026-12-14T19:06:06+00:00",
+      "original_url": "https://www.instagram.com/p/Dg8Kkhzjc-L/",
       "content_policy": "generated_social_summary",
       "rights_status": "platform_embed",
       "platforms": [
