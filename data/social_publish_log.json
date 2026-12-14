@@ -11965,23 +11965,6 @@
     {
       "post_id": "3dd940ca8590c28624f6",
       "platform": "instagram",
-      "status": "publishing",
-      "remote_id": "",
-      "remote_url": "",
-      "title": "Ple extraordinari de l'Ajuntament de Sóller, celebray el 11/11/2026",
-      "post_url": "https://www.youtube.com/watch?v=wpV5AzpIkyU",
-      "source": "Ajuntament de Sóller · YouTube",
-      "source_id": "youtube-ajuntament-soller",
-      "mode": "automatic_collected",
-      "recorded_at": "2026-11-11T09:57:27.889941+00:00",
-      "error": "",
-      "retry_requested": true,
-      "container_id": "18125154187905740",
-      "stage": "media_publish"
-    },
-    {
-      "post_id": "3dd940ca8590c28624f6",
-      "platform": "instagram",
       "status": "success",
       "remote_id": "18117825329520572",
       "remote_url": "https://www.instagram.com/p/DfmNiKhDTFw/",
@@ -26698,6 +26681,20 @@
       "source_id": "watched-instagram-clubvoleisoller",
       "mode": "automatic_collected",
       "recorded_at": "2026-12-14T20:06:41.190588+00:00",
+      "error": "No se pudo consultar la vista previa en Meta (RuntimeError) [code=10, subcode=None]."
+    },
+    {
+      "post_id": "watch-ig-ca516243a4bdaa94899d",
+      "platform": "facebook",
+      "status": "review_required",
+      "remote_id": "",
+      "remote_url": "",
+      "title": "Publicación de Ajuntament de Sóller Instagram",
+      "post_url": "https://www.instagram.com/p/Dg8QwzBxz3m/",
+      "source": "Ajuntament de Sóller Instagram",
+      "source_id": "watched-instagram-ajuntament_de_soller",
+      "mode": "automatic_collected",
+      "recorded_at": "2026-12-14T21:06:04.992517+00:00",
       "error": "No se pudo consultar la vista previa en Meta (RuntimeError) [code=10, subcode=None]."
     }
   ],
