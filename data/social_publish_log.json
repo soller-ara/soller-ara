@@ -11853,23 +11853,6 @@
     {
       "post_id": "217fdd95effc928e9a30",
       "platform": "instagram",
-      "status": "publishing",
-      "remote_id": "",
-      "remote_url": "",
-      "title": "Noves pantalles informatives a la carretera de Sóller",
-      "post_url": "https://saveu.cat/noticies/noves-pantalles-informatives-a-la-carretera-de-soller/",
-      "source": "Sa Veu de Sóller",
-      "source_id": "sa-veu-soller",
-      "mode": "automatic_collected",
-      "recorded_at": "2026-11-10T19:52:58.451663+00:00",
-      "error": "",
-      "retry_requested": true,
-      "container_id": "18125012866905740",
-      "stage": "media_publish"
-    },
-    {
-      "post_id": "217fdd95effc928e9a30",
-      "platform": "instagram",
       "status": "success",
       "remote_id": "18140101942710373",
       "remote_url": "https://www.instagram.com/p/Dfks4sxmmTI/",
@@ -26598,6 +26581,20 @@
       "source_id": "watched-instagram-ascpcandulce",
       "mode": "automatic_collected",
       "recorded_at": "2026-12-14T13:08:17.591772+00:00",
+      "error": "No se pudo consultar la vista previa en Meta (RuntimeError) [code=10, subcode=None]."
+    },
+    {
+      "post_id": "watch-ig-0b96287c4652422a21cb",
+      "platform": "facebook",
+      "status": "review_required",
+      "remote_id": "",
+      "remote_url": "",
+      "title": "Publicación de Ajuntament de Sóller Instagram",
+      "post_url": "https://www.instagram.com/p/Dg7HgySgguI/",
+      "source": "Ajuntament de Sóller Instagram",
+      "source_id": "watched-instagram-ajuntament_de_soller",
+      "mode": "automatic_collected",
+      "recorded_at": "2026-12-14T14:06:09.772138+00:00",
       "error": "No se pudo consultar la vista previa en Meta (RuntimeError) [code=10, subcode=None]."
     }
   ],
