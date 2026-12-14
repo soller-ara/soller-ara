@@ -1,64 +1,6 @@
 {
   "version": 1,
   "enabled": true,
-  "generated_at": "2026-12-14T08:06:02.842468+00:00",
-  "entries": [
-    {
-      "post_id": "watch-ig-fe9240670daa9fd1c8fc",
-      "title": "Publicación de CC Sant Vicenç de Paül Instagram",
-      "summary": "La publicación menciona: Tercera, setmana, d’Advent, Continuam, camí.",
-      "source": "CC Sant Vicenç de Paül Instagram",
-      "source_id": "watched-instagram-ccsantvicencdepaulsoller",
-      "source_type": "social",
-      "category": "news",
-      "language": "es",
-      "published_at": "2026-12-14T07:32:22+00:00",
-      "original_url": "https://www.instagram.com/p/Dg66zWeNUOL/",
-      "content_policy": "generated_social_summary",
-      "rights_status": "platform_embed",
-      "platforms": [
-        "facebook"
-      ],
-      "image_url": "",
-      "watch_instagram": true
-    },
-    {
-      "post_id": "watch-ig-189235c8ba07adb397ab",
-      "title": "Publicación de Biblio Sóller",
-      "summary": "La publicación menciona: tenim, aquí, últimes, novetats, editorials.",
-      "source": "Biblio Sóller",
-      "source_id": "watched-instagram-bibliosoller",
-      "source_type": "social",
-      "category": "news",
-      "language": "es",
-      "published_at": "2026-12-14T07:00:17+00:00",
-      "original_url": "https://www.instagram.com/p/Dg63gdigT06/",
-      "content_policy": "generated_social_summary",
-      "rights_status": "platform_embed",
-      "platforms": [
-        "facebook"
-      ],
-      "image_url": "",
-      "watch_instagram": true
-    },
-    {
-      "post_id": "watch-ig-360c6472f3c25b9d6ce7",
-      "title": "Publicación de Club Basquest Juventut Mariana",
-      "summary": "La publicación menciona: passada, setmana, nostres, Mini, joventutmariana.",
-      "source": "Club Basquest Juventut Mariana",
-      "source_id": "watched-instagram-joventutmariana",
-      "source_type": "social",
-      "category": "news",
-      "language": "es",
-      "published_at": "2026-12-14T06:30:25+00:00",
-      "original_url": "https://www.instagram.com/p/Dg60FryFR-G/",
-      "content_policy": "generated_social_summary",
-      "rights_status": "platform_embed",
-      "platforms": [
-        "facebook"
-      ],
-      "image_url": "",
-      "watch_instagram": true
-    }
-  ]
+  "generated_at": null,
+  "entries": []
 }
