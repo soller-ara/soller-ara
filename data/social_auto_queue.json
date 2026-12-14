@@ -1,38 +1,19 @@
 {
   "version": 1,
   "enabled": true,
-  "generated_at": "2026-12-14T13:07:55.999186+00:00",
+  "generated_at": "2026-12-14T14:05:49.254136+00:00",
   "entries": [
     {
-      "post_id": "watch-ig-b3e02977c79d446dc328",
+      "post_id": "watch-ig-0b96287c4652422a21cb",
       "title": "Publicación de Ajuntament de Sóller Instagram",
-      "summary": "La publicación menciona: història, escrita, dones, llegat, continua.",
+      "summary": "La publicación trata de un taller. Hora mencionada: 16.00.",
       "source": "Ajuntament de Sóller Instagram",
       "source_id": "watched-instagram-ajuntament_de_soller",
       "source_type": "social",
-      "category": "news",
+      "category": "agenda",
       "language": "es",
-      "published_at": "2026-12-14T12:37:39+00:00",
-      "original_url": "https://www.instagram.com/p/Dg7eHWMgA-6/",
-      "content_policy": "generated_social_summary",
-      "rights_status": "platform_embed",
-      "platforms": [
-        "facebook"
-      ],
-      "image_url": "",
-      "watch_instagram": true
-    },
-    {
-      "post_id": "watch-ig-56f904cf8ea78a37ea75",
-      "title": "Publicación de ASCP Can Dulce",
-      "summary": "La publicación menciona: Arriba, Nadal, torna, concurs, taules.",
-      "source": "ASCP Can Dulce",
-      "source_id": "watched-instagram-ascpcandulce",
-      "source_type": "social",
-      "category": "news",
-      "language": "es",
-      "published_at": "2026-12-14T12:04:13+00:00",
-      "original_url": "https://www.instagram.com/p/Dg7aSjHCH8G/",
+      "published_at": "2026-12-14T09:21:03+00:00",
+      "original_url": "https://www.instagram.com/p/Dg7HgySgguI/",
       "content_policy": "generated_social_summary",
       "rights_status": "platform_embed",
       "platforms": [
