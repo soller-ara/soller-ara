@@ -11769,23 +11769,6 @@
     {
       "post_id": "f7e7950beb60f9a499d2",
       "platform": "instagram",
-      "status": "publishing",
-      "remote_id": "",
-      "remote_url": "",
-      "title": "SERVEIS MÍNIMS MUNICIPALS PER LA VAGA DEL 11 DE NOVEMBRE",
-      "post_url": "https://ajbunyola.net/ca/noticies/serveis-minims-municipals-la-vaga-del-11-de-novembre",
-      "source": "Ajuntament de Bunyola",
-      "source_id": "ajuntament-bunyola-noticies",
-      "mode": "automatic_collected",
-      "recorded_at": "2026-11-10T16:21:32.752207+00:00",
-      "error": "",
-      "retry_requested": true,
-      "container_id": "18124971802905740",
-      "stage": "media_publish"
-    },
-    {
-      "post_id": "f7e7950beb60f9a499d2",
-      "platform": "instagram",
       "status": "success",
       "remote_id": "18138758617684587",
       "remote_url": "https://www.instagram.com/p/DfkUsaqjZWn/",
@@ -26520,6 +26503,34 @@
       "source_id": "watched-instagram-aquaticssoller",
       "mode": "automatic_collected",
       "recorded_at": "2026-12-14T10:08:08.825889+00:00",
+      "error": "No se pudo consultar la vista previa en Meta (RuntimeError) [code=10, subcode=None]."
+    },
+    {
+      "post_id": "watch-ig-f9a1dff0a43f597a3bb1",
+      "platform": "facebook",
+      "status": "review_required",
+      "remote_id": "",
+      "remote_url": "",
+      "title": "Publicación de Ajuntament de Sóller Instagram",
+      "post_url": "https://www.instagram.com/p/Dg7Hw-2AAoN/",
+      "source": "Ajuntament de Sóller Instagram",
+      "source_id": "watched-instagram-ajuntament_de_soller",
+      "mode": "automatic_collected",
+      "recorded_at": "2026-12-14T11:07:44.196345+00:00",
+      "error": "No se pudo consultar la vista previa en Meta (RuntimeError) [code=10, subcode=None]."
+    },
+    {
+      "post_id": "watch-ig-55a1e41a4c7434c9f772",
+      "platform": "facebook",
+      "status": "review_required",
+      "remote_id": "",
+      "remote_url": "",
+      "title": "Publicación de CF Sóller",
+      "post_url": "https://www.instagram.com/p/Dg7GeaFiK9G/",
+      "source": "CF Sóller",
+      "source_id": "watched-instagram-cfsoller",
+      "mode": "automatic_collected",
+      "recorded_at": "2026-12-14T11:07:44.370588+00:00",
       "error": "No se pudo consultar la vista previa en Meta (RuntimeError) [code=10, subcode=None]."
     }
   ],
