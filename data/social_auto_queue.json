@@ -1,19 +1,95 @@
 {
   "version": 1,
   "enabled": true,
-  "generated_at": "2026-12-15T10:06:45.303706+00:00",
+  "generated_at": "2026-12-15T11:07:00.967515+00:00",
   "entries": [
     {
-      "post_id": "watch-ig-33992f3250046dbec094",
-      "title": "Publicación de CF Sóller",
-      "summary": "La publicación menciona: NOSTRES, CAMPIONS, passat, dissabte, celebrar.",
-      "source": "CF Sóller",
-      "source_id": "watched-instagram-cfsoller",
+      "post_id": "3a9c07af84f5e42aac8f",
+      "title": "Inauguració del betlem",
+      "summary": "",
+      "source": "Ajuntament de Deià · Agenda",
+      "source_id": "ajuntament-deia-agenda",
+      "source_type": "institution",
+      "category": "agenda",
+      "language": "ca",
+      "published_at": "2026-12-15T10:57:50+00:00",
+      "original_url": "https://ajdeia.net/ca/agenda/inauguracio-del-betlem",
+      "content_policy": "headline_date_link_only",
+      "rights_status": "link_only_no_media_license",
+      "platforms": [
+        "facebook",
+        "instagram"
+      ],
+      "image_url": "https://soller-ara.github.io/soller-ara/assets/generated/social/3a9c07af84f5e42aac8f.jpg"
+    },
+    {
+      "post_id": "a625e415426a47b26f32",
+      "title": "Festes de Nadal 2026-27",
+      "summary": "",
+      "source": "Ajuntament de Deià",
+      "source_id": "ajuntament-deia-noticies",
+      "source_type": "official",
+      "category": "culture",
+      "language": "ca",
+      "published_at": "2026-12-15T10:55:07+00:00",
+      "original_url": "https://ajdeia.net/ca/noticies/festes-de-nadal-2026-27",
+      "content_policy": "headline_date_link_only",
+      "rights_status": "official_public_source",
+      "platforms": [
+        "facebook",
+        "instagram"
+      ],
+      "image_url": "https://soller-ara.github.io/soller-ara/assets/generated/social/a625e415426a47b26f32.jpg"
+    },
+    {
+      "post_id": "watch-ig-3b5a7049678b5192e390",
+      "title": "Publicación de Poliesportiu Son Angelats",
+      "summary": "La publicación trata de una competición. Referencias: PARTITS, VOLEIBOL, d’aquest, cap.",
+      "source": "Poliesportiu Son Angelats",
+      "source_id": "watched-instagram-sonangelats_soller",
+      "source_type": "social",
+      "category": "sports",
+      "language": "es",
+      "published_at": "2026-12-15T10:25:08+00:00",
+      "original_url": "https://www.instagram.com/p/Dg9zvoBiETx/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "platforms": [
+        "facebook"
+      ],
+      "image_url": "",
+      "watch_instagram": true
+    },
+    {
+      "post_id": "watch-ig-1c041420d52cfd3a7bc3",
+      "title": "Publicación de Ajuntament de Sóller Instagram",
+      "summary": "La publicación menciona: Nadal, ens, regala, estones, seure. Hora mencionada: 18.00 h.",
+      "source": "Ajuntament de Sóller Instagram",
+      "source_id": "watched-instagram-ajuntament_de_soller",
       "source_type": "social",
       "category": "news",
       "language": "es",
-      "published_at": "2026-12-15T07:45:56+00:00",
-      "original_url": "https://www.instagram.com/p/Dg9hXRHsQqk/",
+      "published_at": "2026-12-15T09:26:12+00:00",
+      "original_url": "https://www.instagram.com/p/Dg9sDJzAuiW/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "platforms": [
+        "facebook"
+      ],
+      "image_url": "",
+      "watch_instagram": true
+    },
+    {
+      "post_id": "watch-ig-517d2d220b4dc86defc5",
+      "title": "Publicación de Tren de Sóller",
+      "summary": "La publicación trata de el transporte. Referencias: Records, temporada, darrers, viatges.",
+      "source": "Tren de Sóller",
+      "source_id": "watched-instagram-trendesoller",
+      "source_type": "social",
+      "category": "services",
+      "language": "es",
+      "published_at": "2026-12-15T09:00:39+00:00",
+      "original_url": "https://www.instagram.com/p/Dg9qEnzBrtu/",
       "content_policy": "generated_social_summary",
       "rights_status": "platform_embed",
       "platforms": [
