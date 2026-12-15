@@ -1,19 +1,38 @@
 {
   "version": 1,
   "enabled": true,
-  "generated_at": "2026-12-15T15:06:18.961125+00:00",
+  "generated_at": "2026-12-15T16:06:48.667804+00:00",
   "entries": [
     {
-      "post_id": "watch-ig-6dec2ad4314e32e9e256",
-      "title": "Publicación de Setmanari Sóller Instagram",
-      "summary": "La publicación menciona: incendi, forestal, Sóller, afecta, metres.",
-      "source": "Setmanari Sóller Instagram",
-      "source_id": "watched-instagram-setmanarisoller",
+      "post_id": "97c1d12fedf7bc4bf317",
+      "title": "CVS Fustes ca'n Vaquer - Portol. Infantil Femení 1° '26-'27. Jornada 11",
+      "summary": "Vídeo publicat per Club Vòlei Sóller · YouTube.",
+      "source": "Club Vòlei Sóller · YouTube",
+      "source_id": "youtube-club-volei-soller",
       "source_type": "social",
-      "category": "alerts",
+      "category": "sports",
+      "language": "ca",
+      "published_at": "2026-12-15T15:46:19+00:00",
+      "original_url": "https://www.youtube.com/watch?v=byzhZE3UGlE",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "platforms": [
+        "facebook",
+        "instagram"
+      ],
+      "image_url": "https://soller-ara.github.io/soller-ara/assets/generated/social/97c1d12fedf7bc4bf317.jpg"
+    },
+    {
+      "post_id": "watch-ig-0477614d5f4a2709a135",
+      "title": "Publicación de Veu de Sóller Instagram",
+      "summary": "La publicación menciona: Soller, SaVeu, VeuDeSoller.",
+      "source": "Veu de Sóller Instagram",
+      "source_id": "watched-instagram-veudesoller",
+      "source_type": "social",
+      "category": "news",
       "language": "es",
-      "published_at": "2026-12-15T12:57:26+00:00",
-      "original_url": "https://www.instagram.com/p/Dg-FKlaozBI/",
+      "published_at": "2026-12-15T15:31:45+00:00",
+      "original_url": "https://www.instagram.com/p/Dg-Wz5OF-0n/",
       "content_policy": "generated_social_summary",
       "rights_status": "platform_embed",
       "platforms": [
@@ -23,23 +42,42 @@
       "watch_instagram": true
     },
     {
-      "post_id": "1ca17ceea48a1c359af2",
-      "title": "L'ADORACIÓ DELS REIS",
+      "post_id": "watch-ig-e09384d9045aefa27e17",
+      "title": "Publicación de Ajuntament de Sóller Instagram",
+      "summary": "La publicación trata de un taller. Referencias: sabors, passen, generació, famílies.",
+      "source": "Ajuntament de Sóller Instagram",
+      "source_id": "watched-instagram-ajuntament_de_soller",
+      "source_type": "social",
+      "category": "agenda",
+      "language": "es",
+      "published_at": "2026-12-15T14:35:02+00:00",
+      "original_url": "https://www.instagram.com/p/Dg-QV9dgNjx/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "platforms": [
+        "facebook"
+      ],
+      "image_url": "",
+      "watch_instagram": true
+    },
+    {
+      "post_id": "980ea06e4057b87bbfa9",
+      "title": "CAMPANADES DE CAP D'ANY",
       "summary": "",
       "source": "Ajuntament de Deià · Agenda",
       "source_id": "ajuntament-deia-agenda",
       "source_type": "institution",
       "category": "agenda",
       "language": "ca",
-      "published_at": "2026-12-15T12:18:40+00:00",
-      "original_url": "https://ajdeia.net/ca/agenda/ladoracio-dels-reis",
+      "published_at": "2026-12-15T12:17:54+00:00",
+      "original_url": "https://ajdeia.net/ca/agenda/campanades-de-cap-dany-0",
       "content_policy": "headline_date_link_only",
       "rights_status": "link_only_no_media_license",
       "platforms": [
         "facebook",
         "instagram"
       ],
-      "image_url": "https://soller-ara.github.io/soller-ara/assets/generated/social/1ca17ceea48a1c359af2.jpg"
+      "image_url": "https://soller-ara.github.io/soller-ara/assets/generated/social/980ea06e4057b87bbfa9.jpg"
     }
   ]
 }
