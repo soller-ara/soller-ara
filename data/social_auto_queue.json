@@ -1,29 +1,10 @@
 {
   "version": 1,
   "enabled": true,
-  "generated_at": "2026-12-15T16:06:48.667804+00:00",
+  "generated_at": "2026-12-15T17:07:56.532372+00:00",
   "entries": [
     {
-      "post_id": "97c1d12fedf7bc4bf317",
-      "title": "CVS Fustes ca'n Vaquer - Portol. Infantil Femení 1° '26-'27. Jornada 11",
-      "summary": "Vídeo publicat per Club Vòlei Sóller · YouTube.",
-      "source": "Club Vòlei Sóller · YouTube",
-      "source_id": "youtube-club-volei-soller",
-      "source_type": "social",
-      "category": "sports",
-      "language": "ca",
-      "published_at": "2026-12-15T15:46:19+00:00",
-      "original_url": "https://www.youtube.com/watch?v=byzhZE3UGlE",
-      "content_policy": "generated_social_summary",
-      "rights_status": "platform_embed",
-      "platforms": [
-        "facebook",
-        "instagram"
-      ],
-      "image_url": "https://soller-ara.github.io/soller-ara/assets/generated/social/97c1d12fedf7bc4bf317.jpg"
-    },
-    {
-      "post_id": "watch-ig-0477614d5f4a2709a135",
+      "post_id": "watch-ig-0a771787313c9f46ddcb",
       "title": "Publicación de Veu de Sóller Instagram",
       "summary": "La publicación menciona: Soller, SaVeu, VeuDeSoller.",
       "source": "Veu de Sóller Instagram",
@@ -31,27 +12,8 @@
       "source_type": "social",
       "category": "news",
       "language": "es",
-      "published_at": "2026-12-15T15:31:45+00:00",
-      "original_url": "https://www.instagram.com/p/Dg-Wz5OF-0n/",
-      "content_policy": "generated_social_summary",
-      "rights_status": "platform_embed",
-      "platforms": [
-        "facebook"
-      ],
-      "image_url": "",
-      "watch_instagram": true
-    },
-    {
-      "post_id": "watch-ig-e09384d9045aefa27e17",
-      "title": "Publicación de Ajuntament de Sóller Instagram",
-      "summary": "La publicación trata de un taller. Referencias: sabors, passen, generació, famílies.",
-      "source": "Ajuntament de Sóller Instagram",
-      "source_id": "watched-instagram-ajuntament_de_soller",
-      "source_type": "social",
-      "category": "agenda",
-      "language": "es",
-      "published_at": "2026-12-15T14:35:02+00:00",
-      "original_url": "https://www.instagram.com/p/Dg-QV9dgNjx/",
+      "published_at": "2026-12-15T16:05:19+00:00",
+      "original_url": "https://www.instagram.com/p/Dg-apu6FzeM/",
       "content_policy": "generated_social_summary",
       "rights_status": "platform_embed",
       "platforms": [
@@ -74,10 +36,28 @@
       "content_policy": "headline_date_link_only",
       "rights_status": "link_only_no_media_license",
       "platforms": [
-        "facebook",
         "instagram"
       ],
       "image_url": "https://soller-ara.github.io/soller-ara/assets/generated/social/980ea06e4057b87bbfa9.jpg"
+    },
+    {
+      "post_id": "babf7fb360a3cfafb3d8",
+      "title": "El Consell de Mallorca concede una subvención para rehabilitar y poner en funcionamiento el Teatre Defensora de Sóller",
+      "summary": "",
+      "source": "Consell de Mallorca",
+      "source_id": "consell-mallorca-soller",
+      "source_type": "official",
+      "category": "culture",
+      "language": "ca",
+      "published_at": "2026-12-15T12:00:00+00:00",
+      "original_url": "https://www.conselldemallorca.es/es/todas-las-noticias/-/asset_publisher/bqOupoVYvgPA/content/el-consell-de-mallorca-concedeix-una-subvenci%C3%B3-per-rehabilitar-i-posar-en-funcionament-el-teatre-defensora-de-s%C3%B3ller/695139",
+      "content_policy": "short_factual_excerpt",
+      "rights_status": "official_public_source",
+      "platforms": [
+        "facebook",
+        "instagram"
+      ],
+      "image_url": "https://soller-ara.github.io/soller-ara/assets/generated/social/babf7fb360a3cfafb3d8.jpg"
     }
   ]
 }
