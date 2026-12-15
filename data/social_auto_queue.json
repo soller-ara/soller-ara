@@ -1,83 +1,26 @@
 {
   "version": 1,
   "enabled": true,
-  "generated_at": "2026-12-15T18:07:02.081992+00:00",
+  "generated_at": "2026-12-15T19:06:36.722608+00:00",
   "entries": [
     {
-      "post_id": "88deecb60b41ecbb5e6e",
-      "title": "Subvenció per rehabilitar el Teatre Defensora de Sóller",
+      "post_id": "5f93dc48cb0cc525575b",
+      "title": "El Consell de Mallorca destinará 100.000 euros a rehabilitar el Teatre Defensora de Sóller",
       "summary": "",
-      "source": "UEP! Mallorca · Sóller i Fornalutx",
-      "source_id": "uep-mallorca-soller",
-      "source_type": "media",
-      "category": "culture",
-      "language": "ca",
-      "published_at": "2026-12-15T17:50:28+00:00",
-      "original_url": "https://uepmallorca.app/subvencio-per-rehabilitar-el-teatre-defensora-de-soller/",
-      "content_policy": "headline_date_link_only",
-      "rights_status": "link_only_no_media_license",
-      "platforms": [
-        "facebook",
-        "instagram"
-      ],
-      "image_url": "https://soller-ara.github.io/soller-ara/assets/generated/social/88deecb60b41ecbb5e6e.jpg"
-    },
-    {
-      "post_id": "f6fea8992dd76b80b97d",
-      "title": "Primer paso para rehabilitar y poner en funcionamiento el Teatre Defensora de Sóller",
-      "summary": "",
-      "source": "Mallorcadiario · Sóller",
-      "source_id": "mallorcadiario-soller",
+      "source": "Última Hora",
+      "source_id": "ultima-hora-soller",
       "source_type": "media",
       "category": "culture",
       "language": "es",
-      "published_at": "2026-12-15T17:39:34+00:00",
-      "original_url": "https://www.mallorcadiario.com/primer-paso-para-rehabilitar-y-poner-en-funcionamiento-el-teatre-defensora-de-soller",
+      "published_at": "2026-12-15T19:58:45+01:00",
+      "original_url": "https://www.ultimahora.es/noticias/part-forana/2026/12/15/2770779/consell-mallorca-destinara-100000-euros-rehabilitar-teatre-defensora-soller.html",
       "content_policy": "headline_date_link_only",
-      "rights_status": "link_only_no_media_license",
+      "rights_status": "permission_pending",
       "platforms": [
         "facebook",
         "instagram"
       ],
-      "image_url": "https://soller-ara.github.io/soller-ara/assets/generated/social/f6fea8992dd76b80b97d.jpg"
-    },
-    {
-      "post_id": "watch-ig-5705f3946034135f5488",
-      "title": "Publicación de Veu de Sóller Instagram",
-      "summary": "La publicación menciona: Soller, SaVeu, VeuDeSoller.",
-      "source": "Veu de Sóller Instagram",
-      "source_id": "watched-instagram-veudesoller",
-      "source_type": "social",
-      "category": "news",
-      "language": "es",
-      "published_at": "2026-12-15T15:37:36+00:00",
-      "original_url": "https://www.instagram.com/p/Dg-XercF5K1/",
-      "content_policy": "generated_social_summary",
-      "rights_status": "platform_embed",
-      "platforms": [
-        "facebook"
-      ],
-      "image_url": "",
-      "watch_instagram": true
-    },
-    {
-      "post_id": "4eed9ba945a4ea292bf7",
-      "title": "FOGUERÓ I NADALES",
-      "summary": "",
-      "source": "Ajuntament de Deià · Agenda",
-      "source_id": "ajuntament-deia-agenda",
-      "source_type": "institution",
-      "category": "agenda",
-      "language": "ca",
-      "published_at": "2026-12-15T12:17:12+00:00",
-      "original_url": "https://ajdeia.net/ca/agenda/foguero-i-nadales-1",
-      "content_policy": "headline_date_link_only",
-      "rights_status": "link_only_no_media_license",
-      "platforms": [
-        "facebook",
-        "instagram"
-      ],
-      "image_url": "https://soller-ara.github.io/soller-ara/assets/generated/social/4eed9ba945a4ea292bf7.jpg"
+      "image_url": "https://soller-ara.github.io/soller-ara/assets/generated/social/5f93dc48cb0cc525575b.jpg"
     }
   ]
 }
