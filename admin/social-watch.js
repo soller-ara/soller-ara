@@ -21,6 +21,12 @@
       return day>=firstDay;
     });
   }
+  const searchText=value=>String(value||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().trim();
+  function accountMatches(account,query){
+    const terms=searchText(query).split(/\s+/).filter(Boolean);
+    const text=searchText([account.label,account.handle,"@"+(account.handle||""),account.profile,account.network].join(" "));
+    return terms.every(term=>text.includes(term));
+  }
   function profile(input){
     let u;try{u=new URL(input.profile);}catch{}
     const bad=()=>{throw Error("Pega el enlace al perfil o a la página, no al grupo ni a una publicación.");};
@@ -61,7 +67,7 @@
     frame.searchParams.set("href",clean.href);frame.searchParams.set("show_text","true");frame.searchParams.set("width","500");
     return frame.href;
   }
-  if(typeof document==="undefined"){globalThis.socialWatchTest={period,dayKey,profile,stateText,previewUrl,recentConfirmations};return;}
+  if(typeof document==="undefined"){globalThis.socialWatchTest={period,dayKey,profile,stateText,previewUrl,recentConfirmations,accountMatches};return;}
   const el=id=>document.getElementById(id), panel=el("social-watch");if(!panel)return;
   const tabs=[...panel.querySelectorAll(".watch-tabs [role=tab]")];
   function selectTab(selected) {
@@ -274,6 +280,21 @@
   }
   el("watchPendingReload").addEventListener("click",loadPending);
   shareGroups.forEach(group=>group.more.addEventListener("click",()=>{group.limit+=20;renderPending();}));
+  function renderAccounts(){
+    const query=el("watchAccountSearch").value.trim();
+    const matching=entries.filter(a=>accountMatches(a,query));
+    const status=el("watchAccountSearchStatus");
+    status.hidden=!query;
+    status.textContent=query?(matching.length?matching.length+" de "+entries.length+" cuentas encontradas.":"No hay cuentas que coincidan con la búsqueda."):"";
+    accounts.replaceChildren();for(const a of matching){const card=node("article",undefined,"watch-card"),controls=node("div",undefined,"watch-controls"),link=anchor("Abrir perfil",a.profile,a.network);
+      if(link)controls.append(link);
+      if(storeMode==="server"){const check=button("Comprobar lectura",()=>act(async()=>{const result=await request(null,{action:"check",id:a.id});return stateText[result.state]||"Revisión solicitada.";}));check.disabled=busy;controls.append(check);}
+      const remove=button("Quitar",()=>{if(!window.confirm("¿Quitar "+a.label+" de esta lista y de su archivo de seguimiento? Las publicaciones de Sóller Ara no cambian."))return;
+        act(async()=>{if(storeMode==="server")await request(null,{action:"remove",id:a.id});else saveLocal(readLocal().filter(x=>x.id!==a.id));return "Cuenta retirada de esta lista.";});});remove.disabled=busy||!["server","device"].includes(storeMode);controls.append(remove);
+      card.append(node("h3",a.label),node("small",a.network==="instagram"?"Instagram":"Facebook"),node("p",stateText[a.status]||"Pendiente de comprobación."),controls);
+      if(batchResults.has(a.id))card.append(node("p","Comprobación conjunta: "+batchResults.get(a.id),"hint"));
+      if(a.attempted)card.append(node("small","Último intento: "+time.format(new Date(a.attempted))+(a.completed?" · Última lectura: "+time.format(new Date(a.completed)):"")));accounts.append(card);}
+  }
   function render(){
     const p=filters(),local=readLocal();
     const overdue=el("watchOverdue");
@@ -297,14 +318,7 @@
       addPreviewButton(controls,p);
       controls.append(a,button("Preparar en Enlaces de redes",()=>{try{window.SOLLER_ARA_WATCH_DRAFT(p.label,p.url);}catch(e){msg(e.message,true);}}));
       card.append(node("small",time.format(new Date(p.stamp))+" · "+(p.network==="instagram"?"Instagram":"Facebook")),node("h3",p.label),node("p",p.brief),controls);list.append(card);}
-    accounts.replaceChildren();for(const a of entries){const card=node("article",undefined,"watch-card"),controls=node("div",undefined,"watch-controls"),link=anchor("Abrir perfil",a.profile,a.network);
-      if(link)controls.append(link);
-      if(storeMode==="server"){const check=button("Comprobar lectura",()=>act(async()=>{const result=await request(null,{action:"check",id:a.id});return stateText[result.state]||"Revisión solicitada.";}));check.disabled=busy;controls.append(check);}
-      const remove=button("Quitar",()=>{if(!window.confirm("¿Quitar "+a.label+" de esta lista y de su archivo de seguimiento? Las publicaciones de Sóller Ara no cambian."))return;
-        act(async()=>{if(storeMode==="server")await request(null,{action:"remove",id:a.id});else saveLocal(readLocal().filter(x=>x.id!==a.id));return "Cuenta retirada de esta lista.";});});remove.disabled=busy||!["server","device"].includes(storeMode);controls.append(remove);
-      card.append(node("h3",a.label),node("small",a.network==="instagram"?"Instagram":"Facebook"),node("p",stateText[a.status]||"Pendiente de comprobación."),controls);
-      if(batchResults.has(a.id))card.append(node("p","Comprobación conjunta: "+batchResults.get(a.id),"hint"));
-      if(a.attempted)card.append(node("small","Último intento: "+time.format(new Date(a.attempted))+(a.completed?" · Última lectura: "+time.format(new Date(a.completed)):"")));accounts.append(card);}
+    renderAccounts();
   }
   async function load(more=false){
     if(!current())return;const version=++generation,p=filters(),cursor=next;
@@ -346,6 +360,10 @@
       }
     }finally{batch=null;busy=false;if(current())render();}
   }
+  el("watchAccountSearch").addEventListener("input",()=>{
+    if(el("watchAccountSearch").value.trim())el("watchAccountsBox").open=true;
+    renderAccounts();
+  });
   checkAll.addEventListener("click",checkEveryAccount);
   form.addEventListener("submit",e=>{e.preventDefault();act(async()=>{const data={profile:form.elements.profile.value,name:form.elements.name.value,page_id:form.elements.page_id.value},a=profile(data);let existing=false;
     if(storeMode==="server"){existing=(await request(null,{action:"add",...data})).existing;}
@@ -359,7 +377,7 @@
   panel.querySelectorAll("[data-watch-period]").forEach(b=>b.addEventListener("click",()=>{if(mode==="today"||b.dataset.watchPeriod==="today")date.value=dayKey();mode=b.dataset.watchPeriod;load();}));
   date.value=dayKey();date.addEventListener("change",()=>{if(valid(date.value)){load();}else msg("Selecciona una fecha válida.",true);});
   el("watchReload").addEventListener("click",()=>{msg("");load();});el("watchMore").addEventListener("click",()=>{if(next)load(true);});
-  const visible=()=>{if(current()){load();loadPending();}else{generation++;pendingGeneration++;closePreview();if(batch)batch.cancelled=true;if(el("adminView").hidden){entries=[];items=[];pending=[];history=null;shareGroups.forEach(group=>{group.limit=20;});renderPending();pendingMessage.textContent="";next="";storeMode="loading";batchResults.clear();batchProgress.hidden=true;accounts.replaceChildren();list.replaceChildren();msg("");form.reset();}}};
+  const visible=()=>{if(current()){load();loadPending();}else{generation++;pendingGeneration++;closePreview();if(batch)batch.cancelled=true;if(el("adminView").hidden){entries=[];items=[];pending=[];history=null;shareGroups.forEach(group=>{group.limit=20;});renderPending();pendingMessage.textContent="";next="";storeMode="loading";batchResults.clear();batchProgress.hidden=true;accounts.replaceChildren();list.replaceChildren();el("watchAccountSearch").value="";el("watchAccountSearchStatus").hidden=true;el("watchAccountSearchStatus").textContent="";msg("");form.reset();}}};
   new MutationObserver(visible).observe(panel,{attributes:true,attributeFilter:["class"]});
   new MutationObserver(visible).observe(el("adminView"),{attributes:true,attributeFilter:["hidden"]});
   const openBookmark=()=>{if(window.location.hash==="#cuentas-que-sigo")document.querySelector('.nav-button[data-view="social-watch"]')?.click();};
