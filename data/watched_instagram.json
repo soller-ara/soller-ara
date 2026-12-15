@@ -4240,6 +4240,26 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true
+    },
+    {
+      "id": "watch-ig-4a1edb4359e8598efd96",
+      "source_id": "watched-instagram-cfportdesoller",
+      "source": "CF Port de Sóller",
+      "source_type": "social",
+      "platform": "Instagram",
+      "account": "@cfportdesoller",
+      "language": "es",
+      "category": "sports",
+      "locality": "Sóller",
+      "published_at": "2026-12-15T11:02:12+00:00",
+      "collected_at": "2026-12-15T12:05:44.211961+00:00",
+      "title": "Publicación de CF Port de Sóller",
+      "summary": "La publicación trata de una competición. Hora mencionada: 12:45.",
+      "url": "https://www.instagram.com/p/Dg93_MCAHDX/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "image_allowed": false,
+      "watch_instagram": true
     }
   ],
   "seen": [
@@ -4318,6 +4338,7 @@
     "Dg8IZKjkenr",
     "Dg8Kkhzjc-L",
     "Dg8QwzBxz3m",
+    "Dg93_MCAHDX",
     "Dg9aS5IsmQq",
     "Dg9d6c2sa-U",
     "Dg9fcWbA6Qy",
