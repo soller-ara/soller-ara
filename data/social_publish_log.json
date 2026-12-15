@@ -12021,23 +12021,6 @@
     {
       "post_id": "c3ccd8c27718952af720",
       "platform": "instagram",
-      "status": "publishing",
-      "remote_id": "",
-      "remote_url": "",
-      "title": "Normalitat a Sóller durant les primeres hores de vaga",
-      "post_url": "https://saveu.cat/noticies/normalitat-a-soller-durant-les-primeres-hores-de-vaga/",
-      "source": "Sa Veu de Sóller",
-      "source_id": "sa-veu-soller",
-      "mode": "automatic_collected",
-      "recorded_at": "2026-11-11T09:58:15.600739+00:00",
-      "error": "",
-      "retry_requested": true,
-      "container_id": "18125154274905740",
-      "stage": "media_publish"
-    },
-    {
-      "post_id": "c3ccd8c27718952af720",
-      "platform": "instagram",
       "status": "success",
       "remote_id": "18134051959750803",
       "remote_url": "https://www.instagram.com/p/DfmNoBTF_nP/",
@@ -26751,6 +26734,20 @@
       "source_id": "watched-instagram-policialocaldesoller",
       "mode": "automatic_collected",
       "recorded_at": "2026-12-15T08:06:41.998754+00:00",
+      "error": "No se pudo consultar la vista previa en Meta (RuntimeError) [code=10, subcode=None]."
+    },
+    {
+      "post_id": "watch-ig-db8108d6da16fdcd2e33",
+      "platform": "facebook",
+      "status": "review_required",
+      "remote_id": "",
+      "remote_url": "",
+      "title": "Publicación de Policia Local Sóller Instagram",
+      "post_url": "https://www.instagram.com/p/Dg9aS5IsmQq/",
+      "source": "Policia Local Sóller Instagram",
+      "source_id": "watched-instagram-policialocaldesoller",
+      "mode": "automatic_collected",
+      "recorded_at": "2026-12-15T08:18:17.771192+00:00",
       "error": "No se pudo consultar la vista previa en Meta (RuntimeError) [code=10, subcode=None]."
     }
   ],
