@@ -1,26 +1,6 @@
 {
   "version": 1,
   "enabled": true,
-  "generated_at": "2026-12-15T19:06:36.722608+00:00",
-  "entries": [
-    {
-      "post_id": "5f93dc48cb0cc525575b",
-      "title": "El Consell de Mallorca destinará 100.000 euros a rehabilitar el Teatre Defensora de Sóller",
-      "summary": "",
-      "source": "Última Hora",
-      "source_id": "ultima-hora-soller",
-      "source_type": "media",
-      "category": "culture",
-      "language": "es",
-      "published_at": "2026-12-15T19:58:45+01:00",
-      "original_url": "https://www.ultimahora.es/noticias/part-forana/2026/12/15/2770779/consell-mallorca-destinara-100000-euros-rehabilitar-teatre-defensora-soller.html",
-      "content_policy": "headline_date_link_only",
-      "rights_status": "permission_pending",
-      "platforms": [
-        "facebook",
-        "instagram"
-      ],
-      "image_url": "https://soller-ara.github.io/soller-ara/assets/generated/social/5f93dc48cb0cc525575b.jpg"
-    }
-  ]
+  "generated_at": null,
+  "entries": []
 }
