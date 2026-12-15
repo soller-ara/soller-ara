@@ -12579,23 +12579,6 @@
     {
       "post_id": "7fbcce6b7fb0552f6720",
       "platform": "instagram",
-      "status": "publishing",
-      "remote_id": "",
-      "remote_url": "",
-      "title": "Creu Roja traslladarà els pacients del Port al centre de salut",
-      "post_url": "https://saveu.cat/noticies/creu-roja-traslladara-els-pacients-del-port-al-centre-de-salut/",
-      "source": "Sa Veu de Sóller",
-      "source_id": "sa-veu-soller",
-      "mode": "automatic_collected",
-      "recorded_at": "2026-11-12T13:08:54.645103+00:00",
-      "error": "",
-      "retry_requested": true,
-      "container_id": "18125444008905740",
-      "stage": "media_publish"
-    },
-    {
-      "post_id": "7fbcce6b7fb0552f6720",
-      "platform": "instagram",
       "status": "success",
       "remote_id": "18113539265463982",
       "remote_url": "https://www.instagram.com/p/DfpIPyBF2do/",
@@ -27284,6 +27267,20 @@
       "source_id": "watched-instagram-ajuntament_de_soller",
       "mode": "automatic_collected",
       "recorded_at": "2026-12-15T21:06:43.786631+00:00",
+      "error": "No se pudo consultar la vista previa en Meta (RuntimeError) [code=10, subcode=None]."
+    },
+    {
+      "post_id": "watch-ig-24a872f32d9777743b7c",
+      "platform": "facebook",
+      "status": "review_required",
+      "remote_id": "",
+      "remote_url": "",
+      "title": "Publicación de Ajuntament de Sóller Instagram",
+      "post_url": "https://www.instagram.com/p/Dg-uFjhxSkD/",
+      "source": "Ajuntament de Sóller Instagram",
+      "source_id": "watched-instagram-ajuntament_de_soller",
+      "mode": "automatic_collected",
+      "recorded_at": "2026-12-15T22:06:59.144664+00:00",
       "error": "No se pudo consultar la vista previa en Meta (RuntimeError) [code=10, subcode=None]."
     }
   ],
