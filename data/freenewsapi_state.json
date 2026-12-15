@@ -1,9 +1,9 @@
 {
   "version": 1,
   "month": "2026-12",
-  "requests_this_month": 1009,
-  "credits": 0.5745615058333358,
-  "refilled_at": "2026-12-15T08:12:31.242033+00:00",
+  "requests_this_month": 1011,
+  "credits": 0.9839025200000027,
+  "refilled_at": "2026-12-15T09:00:42.451250+00:00",
   "queries": {
     "Sóller": {
       "checked_at": "2026-12-15T08:00:35.748304+00:00",
@@ -315,7 +315,7 @@
       ]
     },
     "Biniaraix": {
-      "checked_at": "2026-12-15T07:00:28.074035+00:00",
+      "checked_at": "2026-12-15T09:00:42.451250+00:00",
       "results": []
     },
     "Deià": {
@@ -348,7 +348,7 @@
       ]
     },
     "Deia": {
-      "checked_at": "2026-12-15T07:00:28.074035+00:00",
+      "checked_at": "2026-12-15T09:00:42.451250+00:00",
       "results": [
         {
           "title": "Carmen de Falla, a l’ombra del germà, en el 150è aniversari del compositor",

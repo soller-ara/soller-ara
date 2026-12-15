@@ -1,19 +1,38 @@
 {
   "version": 1,
   "enabled": true,
-  "generated_at": "2026-12-15T08:17:58.247684+00:00",
+  "generated_at": "2026-12-15T09:07:03.704343+00:00",
   "entries": [
     {
-      "post_id": "watch-ig-db8108d6da16fdcd2e33",
-      "title": "Publicación de Policia Local Sóller Instagram",
-      "summary": "La publicación menciona: Previsió, Reserves, d’estacionament, Tancaments, Ocupacions.",
-      "source": "Policia Local Sóller Instagram",
-      "source_id": "watched-instagram-policialocaldesoller",
+      "post_id": "watch-ig-4bea6e1b4555f89127c3",
+      "title": "Publicación de Aj Fornalutx Instagram",
+      "summary": "Publicación sin descripción de la fuente.",
+      "source": "Aj Fornalutx Instagram",
+      "source_id": "watched-instagram-ajuntamentdefornalutx",
       "source_type": "social",
-      "category": "alerts",
+      "category": "news",
       "language": "es",
-      "published_at": "2026-12-15T06:42:48+00:00",
-      "original_url": "https://www.instagram.com/p/Dg9aS5IsmQq/",
+      "published_at": "2026-12-15T07:32:58+00:00",
+      "original_url": "https://www.instagram.com/p/Dg9gCRNBPc5/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "platforms": [
+        "facebook"
+      ],
+      "image_url": "",
+      "watch_instagram": true
+    },
+    {
+      "post_id": "watch-ig-c29b28ab47ddb26034b4",
+      "title": "Publicación de Ajuntament de Sóller Instagram",
+      "summary": "La publicación trata de un taller. Hora mencionada: 11.00 h.",
+      "source": "Ajuntament de Sóller Instagram",
+      "source_id": "watched-instagram-ajuntament_de_soller",
+      "source_type": "social",
+      "category": "agenda",
+      "language": "es",
+      "published_at": "2026-12-15T07:28:28+00:00",
+      "original_url": "https://www.instagram.com/p/Dg9fcWbA6Qy/",
       "content_policy": "generated_social_summary",
       "rights_status": "platform_embed",
       "platforms": [
