@@ -1,19 +1,19 @@
 {
   "version": 1,
   "enabled": true,
-  "generated_at": "2026-12-15T14:05:49.289199+00:00",
+  "generated_at": "2026-12-15T15:06:18.961125+00:00",
   "entries": [
     {
-      "post_id": "watch-ig-875e7edbf6ae9ebac4df",
+      "post_id": "watch-ig-6dec2ad4314e32e9e256",
       "title": "Publicación de Setmanari Sóller Instagram",
-      "summary": "La publicación menciona: Sembren, cinc, arbres, nous, als.",
+      "summary": "La publicación menciona: incendi, forestal, Sóller, afecta, metres.",
       "source": "Setmanari Sóller Instagram",
       "source_id": "watched-instagram-setmanarisoller",
       "source_type": "social",
-      "category": "news",
+      "category": "alerts",
       "language": "es",
-      "published_at": "2026-12-15T13:01:26+00:00",
-      "original_url": "https://www.instagram.com/p/Dg-FobciGt0/",
+      "published_at": "2026-12-15T12:57:26+00:00",
+      "original_url": "https://www.instagram.com/p/Dg-FKlaozBI/",
       "content_policy": "generated_social_summary",
       "rights_status": "platform_embed",
       "platforms": [
@@ -23,42 +23,23 @@
       "watch_instagram": true
     },
     {
-      "post_id": "watch-ig-e6c36fee2c75ea706ca8",
-      "title": "Publicación de MUCBO Sóller",
-      "summary": "La publicación menciona: nit, plena, d’aventures, MUCBO, dies.",
-      "source": "MUCBO Sóller",
-      "source_id": "watched-instagram-mucbosoller",
-      "source_type": "social",
-      "category": "news",
-      "language": "es",
-      "published_at": "2026-12-15T12:39:38+00:00",
-      "original_url": "https://www.instagram.com/p/Dg-DIxRiCzs/",
-      "content_policy": "generated_social_summary",
-      "rights_status": "platform_embed",
-      "platforms": [
-        "facebook"
-      ],
-      "image_url": "",
-      "watch_instagram": true
-    },
-    {
-      "post_id": "c2feaaaa2c0d1c780501",
-      "title": "EXCURSIÓ A TOSSALS",
+      "post_id": "1ca17ceea48a1c359af2",
+      "title": "L'ADORACIÓ DELS REIS",
       "summary": "",
       "source": "Ajuntament de Deià · Agenda",
       "source_id": "ajuntament-deia-agenda",
       "source_type": "institution",
       "category": "agenda",
       "language": "ca",
-      "published_at": "2026-12-15T12:19:31+00:00",
-      "original_url": "https://ajdeia.net/ca/agenda/excursio-tossals",
+      "published_at": "2026-12-15T12:18:40+00:00",
+      "original_url": "https://ajdeia.net/ca/agenda/ladoracio-dels-reis",
       "content_policy": "headline_date_link_only",
       "rights_status": "link_only_no_media_license",
       "platforms": [
         "facebook",
         "instagram"
       ],
-      "image_url": "https://soller-ara.github.io/soller-ara/assets/generated/social/c2feaaaa2c0d1c780501.jpg"
+      "image_url": "https://soller-ara.github.io/soller-ara/assets/generated/social/1ca17ceea48a1c359af2.jpg"
     }
   ]
 }
