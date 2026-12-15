@@ -1,10 +1,48 @@
 {
   "version": 1,
   "enabled": true,
-  "generated_at": "2026-12-15T17:07:56.532372+00:00",
+  "generated_at": "2026-12-15T18:07:02.081992+00:00",
   "entries": [
     {
-      "post_id": "watch-ig-0a771787313c9f46ddcb",
+      "post_id": "88deecb60b41ecbb5e6e",
+      "title": "Subvenció per rehabilitar el Teatre Defensora de Sóller",
+      "summary": "",
+      "source": "UEP! Mallorca · Sóller i Fornalutx",
+      "source_id": "uep-mallorca-soller",
+      "source_type": "media",
+      "category": "culture",
+      "language": "ca",
+      "published_at": "2026-12-15T17:50:28+00:00",
+      "original_url": "https://uepmallorca.app/subvencio-per-rehabilitar-el-teatre-defensora-de-soller/",
+      "content_policy": "headline_date_link_only",
+      "rights_status": "link_only_no_media_license",
+      "platforms": [
+        "facebook",
+        "instagram"
+      ],
+      "image_url": "https://soller-ara.github.io/soller-ara/assets/generated/social/88deecb60b41ecbb5e6e.jpg"
+    },
+    {
+      "post_id": "f6fea8992dd76b80b97d",
+      "title": "Primer paso para rehabilitar y poner en funcionamiento el Teatre Defensora de Sóller",
+      "summary": "",
+      "source": "Mallorcadiario · Sóller",
+      "source_id": "mallorcadiario-soller",
+      "source_type": "media",
+      "category": "culture",
+      "language": "es",
+      "published_at": "2026-12-15T17:39:34+00:00",
+      "original_url": "https://www.mallorcadiario.com/primer-paso-para-rehabilitar-y-poner-en-funcionamiento-el-teatre-defensora-de-soller",
+      "content_policy": "headline_date_link_only",
+      "rights_status": "link_only_no_media_license",
+      "platforms": [
+        "facebook",
+        "instagram"
+      ],
+      "image_url": "https://soller-ara.github.io/soller-ara/assets/generated/social/f6fea8992dd76b80b97d.jpg"
+    },
+    {
+      "post_id": "watch-ig-5705f3946034135f5488",
       "title": "Publicación de Veu de Sóller Instagram",
       "summary": "La publicación menciona: Soller, SaVeu, VeuDeSoller.",
       "source": "Veu de Sóller Instagram",
@@ -12,8 +50,8 @@
       "source_type": "social",
       "category": "news",
       "language": "es",
-      "published_at": "2026-12-15T16:05:19+00:00",
-      "original_url": "https://www.instagram.com/p/Dg-apu6FzeM/",
+      "published_at": "2026-12-15T15:37:36+00:00",
+      "original_url": "https://www.instagram.com/p/Dg-XercF5K1/",
       "content_policy": "generated_social_summary",
       "rights_status": "platform_embed",
       "platforms": [
@@ -23,41 +61,23 @@
       "watch_instagram": true
     },
     {
-      "post_id": "980ea06e4057b87bbfa9",
-      "title": "CAMPANADES DE CAP D'ANY",
+      "post_id": "4eed9ba945a4ea292bf7",
+      "title": "FOGUERÓ I NADALES",
       "summary": "",
       "source": "Ajuntament de Deià · Agenda",
       "source_id": "ajuntament-deia-agenda",
       "source_type": "institution",
       "category": "agenda",
       "language": "ca",
-      "published_at": "2026-12-15T12:17:54+00:00",
-      "original_url": "https://ajdeia.net/ca/agenda/campanades-de-cap-dany-0",
+      "published_at": "2026-12-15T12:17:12+00:00",
+      "original_url": "https://ajdeia.net/ca/agenda/foguero-i-nadales-1",
       "content_policy": "headline_date_link_only",
       "rights_status": "link_only_no_media_license",
-      "platforms": [
-        "instagram"
-      ],
-      "image_url": "https://soller-ara.github.io/soller-ara/assets/generated/social/980ea06e4057b87bbfa9.jpg"
-    },
-    {
-      "post_id": "babf7fb360a3cfafb3d8",
-      "title": "El Consell de Mallorca concede una subvención para rehabilitar y poner en funcionamiento el Teatre Defensora de Sóller",
-      "summary": "",
-      "source": "Consell de Mallorca",
-      "source_id": "consell-mallorca-soller",
-      "source_type": "official",
-      "category": "culture",
-      "language": "ca",
-      "published_at": "2026-12-15T12:00:00+00:00",
-      "original_url": "https://www.conselldemallorca.es/es/todas-las-noticias/-/asset_publisher/bqOupoVYvgPA/content/el-consell-de-mallorca-concedeix-una-subvenci%C3%B3-per-rehabilitar-i-posar-en-funcionament-el-teatre-defensora-de-s%C3%B3ller/695139",
-      "content_policy": "short_factual_excerpt",
-      "rights_status": "official_public_source",
       "platforms": [
         "facebook",
         "instagram"
       ],
-      "image_url": "https://soller-ara.github.io/soller-ara/assets/generated/social/babf7fb360a3cfafb3d8.jpg"
+      "image_url": "https://soller-ara.github.io/soller-ara/assets/generated/social/4eed9ba945a4ea292bf7.jpg"
     }
   ]
 }
