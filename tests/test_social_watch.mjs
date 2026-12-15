@@ -55,6 +55,13 @@ async function request(body,options={}){const req=new Request(options.url||path,
 assert.equal((await request(undefined,{noAuth:true}))[0],401);
 assert.deepEqual((await request())[1].posts,[]);
 const api=run('globalThis.socialWatchTest'), plain=x=>JSON.parse(JSON.stringify(x));
+const searchable={label:'Col·legi Sagrats Cors',handle:'sagrats_cors',profile:'https://www.instagram.com/sagrats_cors/',network:'instagram'};
+assert.equal(api.accountMatches(searchable,'SAGRATS'),true);
+assert.equal(api.accountMatches(searchable,'col·legi instagram'),true);
+assert.equal(api.accountMatches(searchable,'@sagrats_cors'),true);
+assert.equal(api.accountMatches({label:'Sóller',network:'facebook'},'soller'),true);
+assert.equal(api.accountMatches(searchable,'facebook'),false);
+assert.equal(api.accountMatches(searchable,''),true);
 assert.equal(api.previewUrl('https://www.instagram.com/reel/Example_27/?igsh=tracking','instagram'),
   'https://www.instagram.com/p/Example_27/embed/captioned/');
 assert.equal(api.previewUrl('https://www.instagram.com/p/Example_28/','instagram'),
