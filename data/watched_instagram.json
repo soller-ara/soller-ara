@@ -4140,6 +4140,26 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true
+    },
+    {
+      "id": "watch-ig-33992f3250046dbec094",
+      "source_id": "watched-instagram-cfsoller",
+      "source": "CF Sóller",
+      "source_type": "social",
+      "platform": "Instagram",
+      "account": "@cfsoller",
+      "language": "es",
+      "category": "news",
+      "locality": "Sóller",
+      "published_at": "2026-12-15T07:45:56+00:00",
+      "collected_at": "2026-12-15T10:06:41.325444+00:00",
+      "title": "Publicación de CF Sóller",
+      "summary": "La publicación menciona: NOSTRES, CAMPIONS, passat, dissabte, celebrar.",
+      "url": "https://www.instagram.com/p/Dg9hXRHsQqk/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "image_allowed": false,
+      "watch_instagram": true
     }
   ],
   "seen": [
@@ -4222,6 +4242,7 @@
     "Dg9d6c2sa-U",
     "Dg9fcWbA6Qy",
     "Dg9gCRNBPc5",
+    "Dg9hXRHsQqk",
     "Dgf-aEnkThj",
     "Dgf35WBBJpc",
     "Dgf9j-YxEWT",
