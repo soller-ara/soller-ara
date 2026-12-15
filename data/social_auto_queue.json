@@ -1,45 +1,64 @@
 {
   "version": 1,
   "enabled": true,
-  "generated_at": "2026-12-15T13:06:34.497689+00:00",
+  "generated_at": "2026-12-15T14:05:49.289199+00:00",
   "entries": [
     {
-      "post_id": "9aa8d19064078bbe35fe",
-      "title": "Una nit al Museu: una aventura entre ciència, natura i diversió al MUCBO",
-      "summary": "",
-      "source": "MUCBO · Jardí Botànic i Museu de Ciències Naturals",
-      "source_id": "mucbo-noticies",
-      "source_type": "institution",
-      "category": "culture",
-      "language": "ca",
-      "published_at": "2026-12-15T12:32:47+00:00",
-      "original_url": "https://mucbo.org/una-nit-al-museu-una-aventura-entre-ciencia-natura-i-diversio-al-mucbo/",
-      "content_policy": "headline_date_link_only",
-      "rights_status": "link_only_no_media_license",
+      "post_id": "watch-ig-875e7edbf6ae9ebac4df",
+      "title": "Publicación de Setmanari Sóller Instagram",
+      "summary": "La publicación menciona: Sembren, cinc, arbres, nous, als.",
+      "source": "Setmanari Sóller Instagram",
+      "source_id": "watched-instagram-setmanarisoller",
+      "source_type": "social",
+      "category": "news",
+      "language": "es",
+      "published_at": "2026-12-15T13:01:26+00:00",
+      "original_url": "https://www.instagram.com/p/Dg-FobciGt0/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
       "platforms": [
-        "facebook",
-        "instagram"
+        "facebook"
       ],
-      "image_url": "https://soller-ara.github.io/soller-ara/assets/generated/social/9aa8d19064078bbe35fe.jpg"
+      "image_url": "",
+      "watch_instagram": true
     },
     {
-      "post_id": "b804b72fd6ea62dddbb1",
-      "title": "NIT DE REIS",
+      "post_id": "watch-ig-e6c36fee2c75ea706ca8",
+      "title": "Publicación de MUCBO Sóller",
+      "summary": "La publicación menciona: nit, plena, d’aventures, MUCBO, dies.",
+      "source": "MUCBO Sóller",
+      "source_id": "watched-instagram-mucbosoller",
+      "source_type": "social",
+      "category": "news",
+      "language": "es",
+      "published_at": "2026-12-15T12:39:38+00:00",
+      "original_url": "https://www.instagram.com/p/Dg-DIxRiCzs/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "platforms": [
+        "facebook"
+      ],
+      "image_url": "",
+      "watch_instagram": true
+    },
+    {
+      "post_id": "c2feaaaa2c0d1c780501",
+      "title": "EXCURSIÓ A TOSSALS",
       "summary": "",
       "source": "Ajuntament de Deià · Agenda",
       "source_id": "ajuntament-deia-agenda",
       "source_type": "institution",
       "category": "agenda",
       "language": "ca",
-      "published_at": "2026-12-15T12:20:21+00:00",
-      "original_url": "https://ajdeia.net/ca/agenda/nit-de-reis",
+      "published_at": "2026-12-15T12:19:31+00:00",
+      "original_url": "https://ajdeia.net/ca/agenda/excursio-tossals",
       "content_policy": "headline_date_link_only",
       "rights_status": "link_only_no_media_license",
       "platforms": [
         "facebook",
         "instagram"
       ],
-      "image_url": "https://soller-ara.github.io/soller-ara/assets/generated/social/b804b72fd6ea62dddbb1.jpg"
+      "image_url": "https://soller-ara.github.io/soller-ara/assets/generated/social/c2feaaaa2c0d1c780501.jpg"
     }
   ]
 }

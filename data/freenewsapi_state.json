@@ -1,12 +1,12 @@
 {
   "version": 1,
   "month": "2026-12",
-  "requests_this_month": 1023,
-  "credits": 0.9804789183333367,
-  "refilled_at": "2026-12-15T13:00:38.342928+00:00",
+  "requests_this_month": 1026,
+  "credits": 0.9775129400000035,
+  "refilled_at": "2026-12-15T14:00:34.783754+00:00",
   "queries": {
     "Sóller": {
-      "checked_at": "2026-12-15T12:00:32.402435+00:00",
+      "checked_at": "2026-12-15T14:00:34.783754+00:00",
       "results": [
         {
           "title": "Nace la fundación Vicens Mas, que gestionará el ‘casal’ de Can Mas como centro cultural",
@@ -298,7 +298,7 @@
       ]
     },
     "Fornalutx": {
-      "checked_at": "2026-12-15T12:00:32.402435+00:00",
+      "checked_at": "2026-12-15T14:00:34.783754+00:00",
       "results": [
         {
           "title": "El escuadrón aéreo EVA 7 del Puig Major celebra la festividad de la Virgen de Loreto",
@@ -319,7 +319,7 @@
       "results": []
     },
     "Deià": {
-      "checked_at": "2026-12-15T12:00:32.402435+00:00",
+      "checked_at": "2026-12-15T14:00:34.783754+00:00",
       "results": [
         {
           "title": "La espada talayótica de Puigpunyent se expone por primera vez entre los 120 tesoros arqueológicos del Museu de Mallorca",
