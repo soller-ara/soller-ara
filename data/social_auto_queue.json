@@ -1,19 +1,19 @@
 {
   "version": 1,
   "enabled": true,
-  "generated_at": "2026-12-15T08:06:15.337163+00:00",
+  "generated_at": "2026-12-15T08:17:58.247684+00:00",
   "entries": [
     {
-      "post_id": "watch-ig-17b87938676732b0f96f",
+      "post_id": "watch-ig-db8108d6da16fdcd2e33",
       "title": "Publicación de Policia Local Sóller Instagram",
-      "summary": "La publicación trata de la circulación o el aparcamiento. Referencias: Bon, dia, facilitam, recull.",
+      "summary": "La publicación menciona: Previsió, Reserves, d’estacionament, Tancaments, Ocupacions.",
       "source": "Policia Local Sóller Instagram",
       "source_id": "watched-instagram-policialocaldesoller",
       "source_type": "social",
-      "category": "news",
+      "category": "alerts",
       "language": "es",
-      "published_at": "2026-12-15T07:14:24+00:00",
-      "original_url": "https://www.instagram.com/p/Dg9d6c2sa-U/",
+      "published_at": "2026-12-15T06:42:48+00:00",
+      "original_url": "https://www.instagram.com/p/Dg9aS5IsmQq/",
       "content_policy": "generated_social_summary",
       "rights_status": "platform_embed",
       "platforms": [
