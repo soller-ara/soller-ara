@@ -1,45 +1,45 @@
 {
   "version": 1,
   "enabled": true,
-  "generated_at": "2026-12-15T12:05:47.226092+00:00",
+  "generated_at": "2026-12-15T13:06:34.497689+00:00",
   "entries": [
     {
-      "post_id": "watch-ig-4a1edb4359e8598efd96",
-      "title": "Publicación de CF Port de Sóller",
-      "summary": "La publicación trata de una competición. Hora mencionada: 12:45.",
-      "source": "CF Port de Sóller",
-      "source_id": "watched-instagram-cfportdesoller",
-      "source_type": "social",
-      "category": "sports",
-      "language": "es",
-      "published_at": "2026-12-15T11:02:12+00:00",
-      "original_url": "https://www.instagram.com/p/Dg93_MCAHDX/",
-      "content_policy": "generated_social_summary",
-      "rights_status": "platform_embed",
+      "post_id": "9aa8d19064078bbe35fe",
+      "title": "Una nit al Museu: una aventura entre ciència, natura i diversió al MUCBO",
+      "summary": "",
+      "source": "MUCBO · Jardí Botànic i Museu de Ciències Naturals",
+      "source_id": "mucbo-noticies",
+      "source_type": "institution",
+      "category": "culture",
+      "language": "ca",
+      "published_at": "2026-12-15T12:32:47+00:00",
+      "original_url": "https://mucbo.org/una-nit-al-museu-una-aventura-entre-ciencia-natura-i-diversio-al-mucbo/",
+      "content_policy": "headline_date_link_only",
+      "rights_status": "link_only_no_media_license",
       "platforms": [
-        "facebook"
+        "facebook",
+        "instagram"
       ],
-      "image_url": "",
-      "watch_instagram": true
+      "image_url": "https://soller-ara.github.io/soller-ara/assets/generated/social/9aa8d19064078bbe35fe.jpg"
     },
     {
-      "post_id": "watch-ig-cd834bb1aec4186b1ffe",
-      "title": "Publicación de Poliesportiu Son Angelats",
-      "summary": "La publicación trata de los horarios. Referencias: HORARIS, ESPECIALS, NADAL, 2026-2027.",
-      "source": "Poliesportiu Son Angelats",
-      "source_id": "watched-instagram-sonangelats_soller",
-      "source_type": "social",
-      "category": "news",
-      "language": "es",
-      "published_at": "2026-12-15T09:43:28+00:00",
-      "original_url": "https://www.instagram.com/p/Dg9u5ElOGlV/",
-      "content_policy": "generated_social_summary",
-      "rights_status": "platform_embed",
+      "post_id": "b804b72fd6ea62dddbb1",
+      "title": "NIT DE REIS",
+      "summary": "",
+      "source": "Ajuntament de Deià · Agenda",
+      "source_id": "ajuntament-deia-agenda",
+      "source_type": "institution",
+      "category": "agenda",
+      "language": "ca",
+      "published_at": "2026-12-15T12:20:21+00:00",
+      "original_url": "https://ajdeia.net/ca/agenda/nit-de-reis",
+      "content_policy": "headline_date_link_only",
+      "rights_status": "link_only_no_media_license",
       "platforms": [
-        "facebook"
+        "facebook",
+        "instagram"
       ],
-      "image_url": "",
-      "watch_instagram": true
+      "image_url": "https://soller-ara.github.io/soller-ara/assets/generated/social/b804b72fd6ea62dddbb1.jpg"
     }
   ]
 }
