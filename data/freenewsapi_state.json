@@ -1,9 +1,9 @@
 {
   "version": 1,
   "month": "2026-12",
-  "requests_this_month": 1074,
-  "credits": 0.9767413100000009,
-  "refilled_at": "2026-12-16T06:00:33.857798+00:00",
+  "requests_this_month": 1077,
+  "credits": 0.9859004100000011,
+  "refilled_at": "2026-12-16T07:00:44.848718+00:00",
   "queries": {
     "Sóller": {
       "checked_at": "2026-12-16T06:00:33.857798+00:00",
@@ -269,7 +269,7 @@
       ]
     },
     "Port de Sóller": {
-      "checked_at": "2026-12-16T05:00:35.033197+00:00",
+      "checked_at": "2026-12-16T07:00:44.848718+00:00",
       "results": [
         {
           "title": "La espada talayótica de Puigpunyent se expone por primera vez entre los 120 tesoros arqueológicos del Museu de Mallorca",
@@ -315,7 +315,7 @@
       ]
     },
     "Biniaraix": {
-      "checked_at": "2026-12-16T05:00:35.033197+00:00",
+      "checked_at": "2026-12-16T07:00:44.848718+00:00",
       "results": []
     },
     "Deià": {
@@ -348,8 +348,14 @@
       ]
     },
     "Deia": {
-      "checked_at": "2026-12-16T05:00:35.033197+00:00",
+      "checked_at": "2026-12-16T07:00:44.848718+00:00",
       "results": [
+        {
+          "title": "Gràcies, Xisco",
+          "url": "https://www.diariodemallorca.es/opinion/2026/12/16/gracies-xisco-137502968.html",
+          "published_at": "2026-12-16T05:00:37Z",
+          "lang": "es"
+        },
         {
           "title": "Carmen de Falla, a l’ombra del germà, en el 150è aniversari del compositor",
           "url": "https://www.diariodemallorca.es/opinion/2026/12/14/carmen-falla-l-ombra-germa-137362878.html",
