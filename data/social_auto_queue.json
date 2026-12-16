@@ -1,19 +1,38 @@
 {
   "version": 1,
   "enabled": true,
-  "generated_at": "2026-12-16T13:06:43.333425+00:00",
+  "generated_at": "2026-12-16T14:06:22.592350+00:00",
   "entries": [
     {
-      "post_id": "watch-ig-9026cde10c957a438369",
+      "post_id": "watch-ig-534a1798390329debd4f",
+      "title": "Publicación de Setmanari Sóller Instagram",
+      "summary": "La publicación menciona: Deià, obté, euros, d’ajuda, afrontar.",
+      "source": "Setmanari Sóller Instagram",
+      "source_id": "watched-instagram-setmanarisoller",
+      "source_type": "social",
+      "category": "news",
+      "language": "es",
+      "published_at": "2026-12-16T13:09:49+00:00",
+      "original_url": "https://www.instagram.com/p/DhArYMrohsP/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "platforms": [
+        "facebook"
+      ],
+      "image_url": "",
+      "watch_instagram": true
+    },
+    {
+      "post_id": "watch-ig-222f020d590b45cdd118",
       "title": "Publicación de Ajuntament de Sóller Instagram",
-      "summary": "La publicación menciona: Nadal, Sóller, desembre, Veure, nostres. Hora mencionada: 11.30 h.",
+      "summary": "La publicación menciona: èxits, són, resultat, moltes, petites.",
       "source": "Ajuntament de Sóller Instagram",
       "source_id": "watched-instagram-ajuntament_de_soller",
       "source_type": "social",
       "category": "news",
       "language": "es",
-      "published_at": "2026-12-16T09:32:52+00:00",
-      "original_url": "https://www.instagram.com/p/DhASaofgeBy/",
+      "published_at": "2026-12-16T12:05:50+00:00",
+      "original_url": "https://www.instagram.com/reel/DhAjzdfgy1E/",
       "content_policy": "generated_social_summary",
       "rights_status": "platform_embed",
       "platforms": [
