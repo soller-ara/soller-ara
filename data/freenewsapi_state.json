@@ -1,9 +1,9 @@
 {
   "version": 1,
   "month": "2026-12",
-  "requests_this_month": 1080,
-  "credits": 0.28147321750000165,
-  "refilled_at": "2026-12-16T07:46:39.536087+00:00",
+  "requests_this_month": 1081,
+  "credits": 0.2008347516666682,
+  "refilled_at": "2026-12-16T08:05:02.769928+00:00",
   "queries": {
     "Sóller": {
       "checked_at": "2026-12-16T07:46:39.536087+00:00",
@@ -269,7 +269,7 @@
       ]
     },
     "Port de Sóller": {
-      "checked_at": "2026-12-16T07:00:44.848718+00:00",
+      "checked_at": "2026-12-16T08:05:02.769928+00:00",
       "results": [
         {
           "title": "La espada talayótica de Puigpunyent se expone por primera vez entre los 120 tesoros arqueológicos del Museu de Mallorca",
