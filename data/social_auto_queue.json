@@ -1,60 +1,19 @@
 {
   "version": 1,
   "enabled": true,
-  "generated_at": "2026-12-16T11:06:17.587581+00:00",
+  "generated_at": "2026-12-16T12:06:48.894477+00:00",
   "entries": [
     {
-      "post_id": "f5a4c216fbefa3a18d9d",
-      "title": "Aviso. Nivel amarillo. Costeros. Sierra Tramontana",
-      "summary": "Aviso de costeros de nivel amarillo de 06:00 18-12-2026 CET (UTC+1) a 19:59 18-12-2026 CET (UTC+1).",
-      "source": "AEMET · Serra de Tramuntana",
-      "source_id": "aemet-avisos-mallorca",
-      "source_type": "official",
-      "category": "alerts",
-      "language": "es",
-      "published_at": "2026-12-16T10:34:19+00:00",
-      "alert_status": "scheduled",
-      "alert_valid_from": "2026-12-18T05:00:00+00:00",
-      "alert_valid_until": "2026-12-18T18:59:00+00:00",
-      "original_url": "https://www.aemet.es/documentos_d/eltiempo/prediccion/avisos/cap/Z_CAP_C_LEMM_20261216103419_AFAZ645401COCO1819.xml",
-      "content_policy": "short_factual_excerpt",
-      "rights_status": "reuse_authorized_with_attribution",
-      "platforms": [
-        "facebook",
-        "instagram"
-      ],
-      "image_url": "https://soller-ara.github.io/soller-ara/assets/generated/social/f5a4c216fbefa3a18d9d.jpg"
-    },
-    {
-      "post_id": "watch-ig-3e0917fb729901f6e76a",
+      "post_id": "watch-ig-ddbfa029b42ab661147b",
       "title": "Publicación de Ajuntament de Sóller Instagram",
-      "summary": "La publicación menciona: Abans, Nadal, ens, trobam, plaça. Hora mencionada: 21.30 h.",
+      "summary": "La publicación menciona: horabaixa, tenim, aventura, plaça, vos. Hora mencionada: 16.00.",
       "source": "Ajuntament de Sóller Instagram",
       "source_id": "watched-instagram-ajuntament_de_soller",
       "source_type": "social",
       "category": "news",
       "language": "es",
-      "published_at": "2026-12-16T09:41:14+00:00",
-      "original_url": "https://www.instagram.com/p/DhATRBpA7G5/",
-      "content_policy": "generated_social_summary",
-      "rights_status": "platform_embed",
-      "platforms": [
-        "facebook"
-      ],
-      "image_url": "",
-      "watch_instagram": true
-    },
-    {
-      "post_id": "watch-ig-2a0afd249a2f7abcb256",
-      "title": "Publicación de Tren de Sóller",
-      "summary": "La publicación trata de el transporte. Referencias: Pocas, plazas, ven, pasar.",
-      "source": "Tren de Sóller",
-      "source_id": "watched-instagram-trendesoller",
-      "source_type": "social",
-      "category": "services",
-      "language": "es",
-      "published_at": "2026-12-16T09:00:10+00:00",
-      "original_url": "https://www.instagram.com/p/DhAOz2XCzHh/",
+      "published_at": "2026-12-16T11:11:58+00:00",
+      "original_url": "https://www.instagram.com/p/DhAdpoDAkMo/",
       "content_policy": "generated_social_summary",
       "rights_status": "platform_embed",
       "platforms": [
