@@ -4680,6 +4680,26 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true
+    },
+    {
+      "id": "watch-ig-daf6dde2b49c8a2514b0",
+      "source_id": "watched-instagram-espaijovesoller",
+      "source": "Joves de Sóller",
+      "source_type": "social",
+      "platform": "Instagram",
+      "account": "@espaijovesoller",
+      "language": "es",
+      "category": "news",
+      "locality": "Sóller",
+      "published_at": "2026-12-16T15:55:51+00:00",
+      "collected_at": "2026-12-16T17:06:40.691607+00:00",
+      "title": "Publicación de Joves de Sóller",
+      "summary": "La publicación menciona: NADAL, COMPRA, SÓLLER, PARTICIPA, SORTEIG.",
+      "url": "https://www.instagram.com/p/DhA-YwcDV20/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "image_allowed": false,
+      "watch_instagram": true
     }
   ],
   "seen": [
@@ -4911,6 +4931,7 @@
     "DgznBYWgwGQ",
     "DgzoE-3FU8w",
     "DgzvL7hCB4q",
+    "DhA-YwcDV20",
     "DhA1zhfDeJO",
     "DhA2OX_jE6n",
     "DhACBKHFH2f",
