@@ -12775,23 +12775,6 @@
     {
       "post_id": "a72aea3d70251e6547f2",
       "platform": "instagram",
-      "status": "publishing",
-      "remote_id": "",
-      "remote_url": "",
-      "title": "Physella acuta",
-      "post_url": "https://mucbo.org/physella-acuta/",
-      "source": "MUCBO · Jardí Botànic i Museu de Ciències Naturals",
-      "source_id": "mucbo-noticies",
-      "mode": "automatic_collected",
-      "recorded_at": "2026-11-13T09:03:54.532059+00:00",
-      "error": "",
-      "retry_requested": true,
-      "container_id": "18125647954905740",
-      "stage": "media_publish"
-    },
-    {
-      "post_id": "a72aea3d70251e6547f2",
-      "platform": "instagram",
       "status": "success",
       "remote_id": "18140519389730412",
       "remote_url": "https://www.instagram.com/p/DfrQ_tjlO5i/",
@@ -27465,6 +27448,20 @@
       "source_id": "watched-instagram-ajuntament_de_soller",
       "mode": "automatic_collected",
       "recorded_at": "2026-12-16T18:07:56.328301+00:00",
+      "error": "No se pudo consultar la vista previa en Meta (RuntimeError) [code=10, subcode=None]."
+    },
+    {
+      "post_id": "watch-ig-9bdcc906fffd7c0de949",
+      "platform": "facebook",
+      "status": "review_required",
+      "remote_id": "",
+      "remote_url": "",
+      "title": "Publicación de Mes per Sóller Instagram",
+      "post_url": "https://www.instagram.com/p/DhBVgYakXRF/",
+      "source": "Mes per Sóller Instagram",
+      "source_id": "watched-instagram-mespersoller",
+      "mode": "automatic_collected",
+      "recorded_at": "2026-12-16T20:08:29.995039+00:00",
       "error": "No se pudo consultar la vista previa en Meta (RuntimeError) [code=10, subcode=None]."
     }
   ],
