@@ -1,9 +1,9 @@
 {
   "version": 1,
   "month": "2026-12",
-  "requests_this_month": 1082,
-  "credits": 0.3593002925000015,
-  "refilled_at": "2026-12-16T08:28:12.928577+00:00",
+  "requests_this_month": 1083,
+  "credits": 0.9808097275000016,
+  "refilled_at": "2026-12-16T09:00:38.739899+00:00",
   "queries": {
     "Sóller": {
       "checked_at": "2026-12-16T07:46:39.536087+00:00",
@@ -348,7 +348,7 @@
       ]
     },
     "Deia": {
-      "checked_at": "2026-12-16T07:00:44.848718+00:00",
+      "checked_at": "2026-12-16T09:00:38.739899+00:00",
       "results": [
         {
           "title": "Gràcies, Xisco",
