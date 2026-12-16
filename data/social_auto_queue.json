@@ -1,19 +1,41 @@
 {
   "version": 1,
   "enabled": true,
-  "generated_at": "2026-12-16T22:08:21.185539+00:00",
+  "generated_at": "2026-12-16T23:06:04.647701+00:00",
   "entries": [
     {
-      "post_id": "watch-ig-1d319c9063026cdb78ad",
+      "post_id": "f0eafa4edc7d0a08e5b7",
+      "title": "Aviso. Nivel amarillo. Costeros. Sierra Tramontana",
+      "summary": "Aviso de costeros de nivel amarillo de 14:00 19-12-2026 CET (UTC+1) a 23:59 19-12-2026 CET (UTC+1).",
+      "source": "AEMET · Serra de Tramuntana",
+      "source_id": "aemet-avisos-mallorca",
+      "source_type": "official",
+      "category": "alerts",
+      "language": "es",
+      "published_at": "2026-12-16T22:50:01+00:00",
+      "alert_status": "scheduled",
+      "alert_valid_from": "2026-12-19T13:00:00+00:00",
+      "alert_valid_until": "2026-12-19T22:59:00+00:00",
+      "original_url": "https://www.aemet.es/documentos_d/eltiempo/prediccion/avisos/cap/Z_CAP_C_LEMM_20261216225001_AFAZ645401COCO1923.xml",
+      "content_policy": "short_factual_excerpt",
+      "rights_status": "reuse_authorized_with_attribution",
+      "platforms": [
+        "facebook",
+        "instagram"
+      ],
+      "image_url": "https://soller-ara.github.io/soller-ara/assets/generated/social/f0eafa4edc7d0a08e5b7.jpg"
+    },
+    {
+      "post_id": "watch-ig-aa2313804d8ec0b78bbc",
       "title": "Publicación de Ajuntament de Sóller Instagram",
-      "summary": "La publicación menciona: Nadal, Sóller, desembre, Entre, trobades. Hora mencionada: 19.30 h.",
+      "summary": "La publicación menciona: setmana, l’artesania, sollerica, ens, donat.",
       "source": "Ajuntament de Sóller Instagram",
       "source_id": "watched-instagram-ajuntament_de_soller",
       "source_type": "social",
       "category": "news",
       "language": "es",
-      "published_at": "2026-12-16T20:59:37+00:00",
-      "original_url": "https://www.instagram.com/p/DhBhJoskdar/",
+      "published_at": "2026-12-16T20:32:03+00:00",
+      "original_url": "https://www.instagram.com/p/DhBd_uOEQV8/",
       "content_policy": "generated_social_summary",
       "rights_status": "platform_embed",
       "platforms": [
