@@ -1,9 +1,9 @@
 {
   "version": 1,
   "month": "2026-12",
-  "requests_this_month": 1086,
-  "credits": 0.9799365175000014,
-  "refilled_at": "2026-12-16T10:00:37.692047+00:00",
+  "requests_this_month": 1089,
+  "credits": 0.9788901733333346,
+  "refilled_at": "2026-12-16T11:00:36.436434+00:00",
   "queries": {
     "Sóller": {
       "checked_at": "2026-12-16T10:00:37.692047+00:00",
@@ -269,7 +269,7 @@
       ]
     },
     "Port de Sóller": {
-      "checked_at": "2026-12-16T08:05:02.769928+00:00",
+      "checked_at": "2026-12-16T11:00:36.436434+00:00",
       "results": [
         {
           "title": "La espada talayótica de Puigpunyent se expone por primera vez entre los 120 tesoros arqueológicos del Museu de Mallorca",
@@ -315,7 +315,7 @@
       ]
     },
     "Biniaraix": {
-      "checked_at": "2026-12-16T08:28:12.928577+00:00",
+      "checked_at": "2026-12-16T11:00:36.436434+00:00",
       "results": []
     },
     "Deià": {
@@ -348,7 +348,7 @@
       ]
     },
     "Deia": {
-      "checked_at": "2026-12-16T09:00:38.739899+00:00",
+      "checked_at": "2026-12-16T11:00:36.436434+00:00",
       "results": [
         {
           "title": "Gràcies, Xisco",

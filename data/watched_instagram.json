@@ -4500,6 +4500,66 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true
+    },
+    {
+      "id": "watch-ig-2a0afd249a2f7abcb256",
+      "source_id": "watched-instagram-trendesoller",
+      "source": "Tren de Sóller",
+      "source_type": "social",
+      "platform": "Instagram",
+      "account": "@trendesoller",
+      "language": "es",
+      "category": "services",
+      "locality": "Sóller",
+      "published_at": "2026-12-16T09:00:10+00:00",
+      "collected_at": "2026-12-16T11:06:14.842028+00:00",
+      "title": "Publicación de Tren de Sóller",
+      "summary": "La publicación trata de el transporte. Referencias: Pocas, plazas, ven, pasar.",
+      "url": "https://www.instagram.com/p/DhAOz2XCzHh/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "image_allowed": false,
+      "watch_instagram": true
+    },
+    {
+      "id": "watch-ig-9026cde10c957a438369",
+      "source_id": "watched-instagram-ajuntament_de_soller",
+      "source": "Ajuntament de Sóller Instagram",
+      "source_type": "social",
+      "platform": "Instagram",
+      "account": "@ajuntament_de_soller",
+      "language": "es",
+      "category": "news",
+      "locality": "Sóller",
+      "published_at": "2026-12-16T09:32:52+00:00",
+      "collected_at": "2026-12-16T11:06:14.842028+00:00",
+      "title": "Publicación de Ajuntament de Sóller Instagram",
+      "summary": "La publicación menciona: Nadal, Sóller, desembre, Veure, nostres. Hora mencionada: 11.30 h.",
+      "url": "https://www.instagram.com/p/DhASaofgeBy/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "image_allowed": false,
+      "watch_instagram": true
+    },
+    {
+      "id": "watch-ig-3e0917fb729901f6e76a",
+      "source_id": "watched-instagram-ajuntament_de_soller",
+      "source": "Ajuntament de Sóller Instagram",
+      "source_type": "social",
+      "platform": "Instagram",
+      "account": "@ajuntament_de_soller",
+      "language": "es",
+      "category": "news",
+      "locality": "Sóller",
+      "published_at": "2026-12-16T09:41:14+00:00",
+      "collected_at": "2026-12-16T11:06:14.842028+00:00",
+      "title": "Publicación de Ajuntament de Sóller Instagram",
+      "summary": "La publicación menciona: Abans, Nadal, ens, trobam, plaça. Hora mencionada: 21.30 h.",
+      "url": "https://www.instagram.com/p/DhATRBpA7G5/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "image_allowed": false,
+      "watch_instagram": true
     }
   ],
   "seen": [
@@ -4731,7 +4791,10 @@
     "DgznBYWgwGQ",
     "DgzoE-3FU8w",
     "DgzvL7hCB4q",
-    "DhACBKHFH2f"
+    "DhACBKHFH2f",
+    "DhAOz2XCzHh",
+    "DhASaofgeBy",
+    "DhATRBpA7G5"
   ],
   "started_at": "2026-12-03T16:56:48.333107+00:00"
 }
