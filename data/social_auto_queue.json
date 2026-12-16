@@ -1,6 +1,45 @@
 {
   "version": 1,
   "enabled": true,
-  "generated_at": null,
-  "entries": []
+  "generated_at": "2026-12-16T16:06:59.773504+00:00",
+  "entries": [
+    {
+      "post_id": "watch-ig-2d629cbe249d12ba4693",
+      "title": "Publicación de Veu de Sóller Instagram",
+      "summary": "La publicación menciona: Soller, SaVeu, VeuDeSoller.",
+      "source": "Veu de Sóller Instagram",
+      "source_id": "watched-instagram-veudesoller",
+      "source_type": "social",
+      "category": "news",
+      "language": "es",
+      "published_at": "2026-12-16T14:44:34+00:00",
+      "original_url": "https://www.instagram.com/p/DhA2OX_jE6n/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "platforms": [
+        "facebook"
+      ],
+      "image_url": "",
+      "watch_instagram": true
+    },
+    {
+      "post_id": "watch-ig-e6fd85498bf9345a1f86",
+      "title": "Publicación de Setmanari Sóller Instagram",
+      "summary": "La publicación menciona: Bartolomé, Pieras, Roa, Adaeze, Christina.",
+      "source": "Setmanari Sóller Instagram",
+      "source_id": "watched-instagram-setmanarisoller",
+      "source_type": "social",
+      "category": "news",
+      "language": "es",
+      "published_at": "2026-12-16T14:24:25+00:00",
+      "original_url": "https://www.instagram.com/p/DhAz7ISCGea/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "platforms": [
+        "facebook"
+      ],
+      "image_url": "",
+      "watch_instagram": true
+    }
+  ]
 }
