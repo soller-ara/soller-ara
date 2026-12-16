@@ -12719,23 +12719,6 @@
     {
       "post_id": "47e4357515c431c8d434",
       "platform": "instagram",
-      "status": "publishing",
-      "remote_id": "",
-      "remote_url": "",
-      "title": "La campanya electoral arranca aquesta mitjanit amb la mirada posada en les urnes del 29 de novembre",
-      "post_url": "https://saveu.cat/noticies/la-campanya-electoral-arranca-aquesta-mitjanit-amb-la-mirada-posada-en-les-urnes-del-29-de-novembre/",
-      "source": "Sa Veu de Sóller",
-      "source_id": "sa-veu-soller",
-      "mode": "automatic_collected",
-      "recorded_at": "2026-11-12T17:37:12.244752+00:00",
-      "error": "",
-      "retry_requested": true,
-      "container_id": "18125500411905740",
-      "stage": "media_publish"
-    },
-    {
-      "post_id": "47e4357515c431c8d434",
-      "platform": "instagram",
       "status": "success",
       "remote_id": "17866509378692454",
       "remote_url": "https://www.instagram.com/p/Dfpm8uNDWAL/",
@@ -27401,6 +27384,34 @@
       "source_id": "watched-instagram-ajuntament_de_soller",
       "mode": "automatic_collected",
       "recorded_at": "2026-12-16T13:07:07.958599+00:00",
+      "error": "No se pudo consultar la vista previa en Meta (RuntimeError) [code=10, subcode=None]."
+    },
+    {
+      "post_id": "watch-ig-534a1798390329debd4f",
+      "platform": "facebook",
+      "status": "review_required",
+      "remote_id": "",
+      "remote_url": "",
+      "title": "Publicación de Setmanari Sóller Instagram",
+      "post_url": "https://www.instagram.com/p/DhArYMrohsP/",
+      "source": "Setmanari Sóller Instagram",
+      "source_id": "watched-instagram-setmanarisoller",
+      "mode": "automatic_collected",
+      "recorded_at": "2026-12-16T14:06:51.257981+00:00",
+      "error": "No se pudo consultar la vista previa en Meta (RuntimeError) [code=10, subcode=None]."
+    },
+    {
+      "post_id": "watch-ig-222f020d590b45cdd118",
+      "platform": "facebook",
+      "status": "review_required",
+      "remote_id": "",
+      "remote_url": "",
+      "title": "Publicación de Ajuntament de Sóller Instagram",
+      "post_url": "https://www.instagram.com/reel/DhAjzdfgy1E/",
+      "source": "Ajuntament de Sóller Instagram",
+      "source_id": "watched-instagram-ajuntament_de_soller",
+      "mode": "automatic_collected",
+      "recorded_at": "2026-12-16T14:06:51.697512+00:00",
       "error": "No se pudo consultar la vista previa en Meta (RuntimeError) [code=10, subcode=None]."
     }
   ],
