@@ -1,13 +1,19 @@
 {
   "version": 1,
   "month": "2026-12",
-  "requests_this_month": 1107,
-  "credits": 0.9847854666666689,
-  "refilled_at": "2026-12-16T17:00:43.510786+00:00",
+  "requests_this_month": 1110,
+  "credits": 0.9954933541666686,
+  "refilled_at": "2026-12-16T18:00:56.360251+00:00",
   "queries": {
     "Sóller": {
-      "checked_at": "2026-12-16T16:00:36.965547+00:00",
+      "checked_at": "2026-12-16T18:00:56.360251+00:00",
       "results": [
+        {
+          "title": "¿Dónde has comprado tu décimo? Estos son los municipios de Mallorca donde nunca ha tocado el Gordo de Navidad",
+          "url": "https://www.diariodemallorca.es/sociedad/2026/12/16/has-comprado-decimo-son-municipios-dvl-137521331.html",
+          "published_at": "2026-12-16T16:29:31Z",
+          "lang": "es"
+        },
         {
           "title": "Nace la fundación Vicens Mas, que gestionará el ‘casal’ de Can Mas como centro cultural",
           "url": "https://www.diariodemallorca.es/part-forana/2026/12/14/nace-fundacion-vicens-gestionara-casal-137451223.html",
@@ -298,8 +304,14 @@
       ]
     },
     "Fornalutx": {
-      "checked_at": "2026-12-16T16:00:36.965547+00:00",
+      "checked_at": "2026-12-16T18:00:56.360251+00:00",
       "results": [
+        {
+          "title": "¿Dónde has comprado tu décimo? Estos son los municipios de Mallorca donde nunca ha tocado el Gordo de Navidad",
+          "url": "https://www.diariodemallorca.es/sociedad/2026/12/16/has-comprado-decimo-son-municipios-dvl-137521331.html",
+          "published_at": "2026-12-16T16:29:31Z",
+          "lang": "es"
+        },
         {
           "title": "El escuadrón aéreo EVA 7 del Puig Major celebra la festividad de la Virgen de Loreto",
           "url": "https://www.diariodemallorca.es/part-forana/2026/12/10/escuadron-aereo-eva-7-puig-137362622.html",
@@ -319,8 +331,14 @@
       "results": []
     },
     "Deià": {
-      "checked_at": "2026-12-16T16:00:36.965547+00:00",
+      "checked_at": "2026-12-16T18:00:56.360251+00:00",
       "results": [
+        {
+          "title": "¿Dónde has comprado tu décimo? Estos son los municipios de Mallorca donde nunca ha tocado el Gordo de Navidad",
+          "url": "https://www.diariodemallorca.es/sociedad/2026/12/16/has-comprado-decimo-son-municipios-dvl-137521331.html",
+          "published_at": "2026-12-16T16:29:31Z",
+          "lang": "es"
+        },
         {
           "title": "La espada talayótica de Puigpunyent se expone por primera vez entre los 120 tesoros arqueológicos del Museu de Mallorca",
           "url": "https://www.diariodemallorca.es/cultura/2026/12/13/espada-talayotica-puigpunyent-expone-primera-museu-mallorca-dvl-137439843.html",
