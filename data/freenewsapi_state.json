@@ -1,9 +1,9 @@
 {
   "version": 1,
   "month": "2026-12",
-  "requests_this_month": 1128,
-  "credits": 0.9771271391666692,
-  "refilled_at": "2026-12-17T00:00:34.320793+00:00",
+  "requests_this_month": 1131,
+  "credits": 0.5696539541666694,
+  "refilled_at": "2026-12-17T00:52:25.352971+00:00",
   "queries": {
     "Sóller": {
       "checked_at": "2026-12-17T00:00:34.320793+00:00",
@@ -327,11 +327,11 @@
       ]
     },
     "Biniaraix": {
-      "checked_at": "2026-12-16T23:00:31.536193+00:00",
+      "checked_at": "2026-12-17T00:52:25.352971+00:00",
       "results": []
     },
     "Deià": {
-      "checked_at": "2026-12-16T22:02:00.557021+00:00",
+      "checked_at": "2026-12-17T00:52:25.352971+00:00",
       "results": [
         {
           "title": "¿Dónde has comprado tu décimo? Estos son los municipios de Mallorca donde nunca ha tocado el Gordo de Navidad",
@@ -366,7 +366,7 @@
       ]
     },
     "Deia": {
-      "checked_at": "2026-12-16T23:00:31.536193+00:00",
+      "checked_at": "2026-12-17T00:52:25.352971+00:00",
       "results": [
         {
           "title": "Gràcies, Xisco",
