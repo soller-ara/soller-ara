@@ -46,13 +46,17 @@ assert.match(officialPreview, /class="origin-link" href="https:\/\/publisher\.te
 assert.doesNotMatch(officialPreview, /data-embed-toggle|embed-scroll-guard/);
 
 context.post = { ...base, platform: 'instagram', url: 'https://www.instagram.com/reel/ABC123/',
-  watch_instagram: true, summary: 'La publicación menciona: Agenda, Fira.' };
+  watch_instagram: true, summary: 'La publicación menciona: Agenda & <Fira>.' };
 const watchedEmbed = run('renderPostCard(post)');
 assert.match(watchedEmbed, /data-instagram-caption/);
 assert.doesNotMatch(watchedEmbed, /data-instgrm-captioned/);
 assert.match(run('renderPlatformEmbed(post, {captioned: true})'), /data-instgrm-captioned/);
 assert.match(watchedEmbed, /class="origin-link" href="https:\/\/www\.instagram\.com\/reel\/ABC123\//);
-assert.doesNotMatch(watchedEmbed, /La publicación menciona/);
+const excerptIndex = watchedEmbed.indexOf('class="instagram-summary"');
+const instagramMediaIndex = watchedEmbed.indexOf('class="social-embed social-embed-instagram"');
+assert.ok(excerptIndex > instagramMediaIndex, 'Instagram excerpt appears after the photo or video');
+assert.match(watchedEmbed, /La publicación menciona: Agenda &amp; &lt;Fira&gt;\./);
+assert.ok(watchedEmbed.indexOf('data-instagram-caption') > excerptIndex, 'Full-caption button follows the excerpt');
 context.post.watch_instagram = false;
 assert.doesNotMatch(run('renderPostCard(post)'), /data-instagram-caption/);
 assert.match(run('renderPostCard(post)'), /La publicación menciona/);
