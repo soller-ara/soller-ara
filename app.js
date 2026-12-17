@@ -315,6 +315,19 @@ const translations = {
   }
 };
 
+const extraLocaleText = { de:["Alles, was in Sóller passiert, an einem Ort.","Aktualisieren","Alle","Jetzt","Nachrichten","Veranstaltungen","Hinweise","Aktuelle offizielle Hinweise","Von der Quelle angegebene Uhrzeit · Ortszeit Mallorca","Weitere aktuelle Hinweise","Dienstleistungen","Kultur","Sport","Lokales Gewerbe","Soziale Netzwerke","Politik","Wischen, um weitere Kategorien zu sehen →","Heute in Sóller","Aktuelles aus Sóller, ganz in deiner Nähe.","Nachrichten, Hinweise und lokales Leben.","Lokale Quellen verbunden","Lokale Quellen + AEMET + YouTube","{ok}/{total} Quellen aktualisiert","Alle Quellen haben korrekt geantwortet.","{ok}/{total} Quellen verfügbar","Mindestens eine Quelle hat bei der letzten Aktualisierung nicht geantwortet.","Aktuelles","Ausgewählte Beiträge","Mehr anzeigen","{shown} von {total} Beiträgen angezeigt","Aktualisierung wird geladen …","Zuletzt aktualisiert","Demodaten: Die automatische Quelle ist noch nicht verfügbar.","Suchen …","Nach Datum filtern","Von","Bis","Datumsangaben löschen","Veröffentlichungsdatum · Mallorca-Zeit · Die ausgewählten Tage sind eingeschlossen","Das Enddatum muss am oder nach dem Startdatum liegen.","Quelle","Alle Quellen","Quelle nicht angegeben","Nützliche Zugänge","Alle Dienste, Mobilität und Wetter","TIB-Busse","Mobilität und offizielle Dienste","Direkte Links zu offiziellen Diensten, ohne Fahrpläne, Tarife oder geschützte Inhalte zu kopieren.","Zug und Straßenbahn","Offizielle Fahrpläne","TIB in Sóller:","Nächste Abfahrten · Zentrum von Sóller","Apotheke im Bereitschaftsdienst","Offizielle Suche nach der diensthabenden Apotheke in Sóller","AEMET-Vorhersage und Warnungen für Sóller","Wetter in Sóller","Zwei-Tages-Vorhersage und offizielle AEMET-Warnungen.","Vollständige Vorhersage bei AEMET ansehen ↗","Mobilität jetzt","Prüfe Störungen und Hinweise direkt bei den offiziellen Quellen.","Straßen · VISICAR","Sperrungen, Einschränkungen und Störungen in Echtzeit","TIB-Warnungen und Hinweise","Verspätungen, Haltestellenänderungen und Änderungen des Dienstes","ZBE-Navigator · Prototyp","Unverbindliche Routenauskunft; beachte immer die Beschilderung","Notfälle und Wetter","Automatische offizielle Warnungen und direkter Zugang zu sozialen Kanälen, die oft sofortige Aktualisierungen veröffentlichen.","AEMET · Serra de Tramuntana","Offizielle Wetterwarnungen","Notruf 112 · Balearen","Offizielle Information und Prävention","Offizielle Kanäle für Hinweise:","Sóller Ara kopiert diese Beiträge nicht automatisch: Soziale Netzwerke bleiben ein ergänzender Kanal, da viele Warnungen zuerst dort verbreitet werden.","Soziale Netzwerke live","Beiträge direkt von den offiziellen Plattformen","Dieser Bereich zeigt öffentliche Inhalte direkt von X und Facebook. Wir erstellen noch keine einzelnen Zusammenfassungen unter Alle/Jetzt, da dafür ein offizieller API-Zugang erforderlich ist.","Policía Tutor de Sóller","Offizielles lokales Instagram, verifiziert über die Website der Gemeinde:","Soziale Quellen","Offizielle Konten und eingebundene Inhalte","Beiträge, die wir zuverlässig abrufen können, erscheinen als Karten. Andere offizielle Konten bleiben direkte Links, bis eine stabile Integration verfügbar ist.","YouTube · eingebundene Beiträge","Instagram · offizieller Zugang","Facebook · offizieller Zugang","X · offizieller Zugang","Policía Tutor de Sóller","Wir zeigen keine eingebetteten Fenster, die ausfallen oder blockiert werden könnten. Beiträge werden nur integriert, wenn die Quelle zuverlässig verfügbar ist.","ORA und Parken","Offizielle Informationen","Kommunalpolizei","Offizieller Kontakt","Radio Taxis Sóller","Offizieller Kontakt","Gemeinnütziges Projekt","Original ansehen","Instagram-Text lesen","Schließen","Teilen","Verwandte Inhalte","Neu","Keine Beiträge entsprechen der Suche."], fr:["Tout ce qui se passe à Sóller, au même endroit.","Actualiser","Tout","Maintenant","Actualités","Agenda","Avis","Avis officiels en cours","Horaire indiqué par la source · Heure de Majorque","Autres avis en cours","Services","Culture","Sports","Commerces","Réseaux sociaux","Politique","Faites défiler pour voir les autres catégories →","Aujourd’hui à Sóller","L’actualité de Sóller, près de vous.","Actualités, avis et vie locale.","Sources locales connectées","Sources locales + AEMET + YouTube","{ok}/{total} sources mises à jour","Toutes les sources ont répondu correctement.","{ok}/{total} sources disponibles","Certaines sources n’ont pas répondu lors de la dernière mise à jour.","Actualité","Publications à la une","Voir plus","{shown} sur {total} publications affichées","Chargement de la mise à jour…","Dernière mise à jour","Données de démonstration : la source automatique n’est pas encore disponible.","Rechercher…","Filtrer par date","Du","Au","Effacer les dates","Date de publication · Heure de Majorque · Jours sélectionnés inclus","La date de fin doit être égale ou postérieure à la date de début.","Source","Toutes les sources","Source non indiquée","Accès utiles","Tous les services, mobilité et météo","Bus TIB","Mobilité et services officiels","Liens directs vers les services officiels, sans copier les horaires, tarifs ni contenus protégés.","Train et tramway","Horaires officiels","TIB à Sóller :","Prochains départs · centre de Sóller","Pharmacie de garde","Consulter les pharmacies de garde officielles de Sóller","Prévisions et alertes AEMET pour Sóller","La météo à Sóller","Prévisions sur deux jours et alertes officielles AEMET.","Voir toutes les prévisions sur AEMET ↗","Mobilité en ce moment","Consultez les incidents et avis directement auprès des sources officielles.","Routes · VISICAR","Fermetures, restrictions et incidents en temps réel","Alertes et avis TIB","Retards, changements d’arrêt et modifications du service","Navigateur ZBE · prototype","Itinéraires indicatifs ; respectez toujours la signalisation","Urgences et météo","Alertes officielles automatiques et accès direct aux réseaux qui publient souvent des mises à jour immédiates.","AEMET · Serra de Tramuntana","Alertes météo officielles","Urgences 112 · Îles Baléares","Informations et prévention officielles","Réseaux officiels d’alertes :","Sóller Ara ne copie pas automatiquement ces publications : les réseaux sociaux restent un canal complémentaire, car de nombreuses alertes y sont diffusées en premier.","Réseaux sociaux en direct","Publications diffusées par les plateformes officielles","Ce bloc affiche du contenu public directement depuis X et Facebook. Nous ne le transformons pas encore en résumés individuels dans Tout/Maintenant, car cela nécessite un accès officiel aux API.","Policía Tutor de Sóller","Instagram officiel local vérifié sur le site municipal :","Sources sociales","Comptes officiels et contenus intégrés","Les publications récupérées de manière fiable apparaissent sous forme de cartes. Les autres comptes officiels restent accessibles par des liens directs en attendant une intégration stable.","YouTube · publications intégrées","Instagram · accès officiel","Facebook · accès officiel","X · accès officiel","Policía Tutor de Sóller","Nous n’affichons pas de fenêtres intégrées susceptibles de tomber en panne ou d’être bloquées. Les publications sont intégrées uniquement si la source est fiable.","ORA et stationnement","Informations officielles","Police locale","Contact officiel","Radio Taxis Sóller","Contact officiel","Projet à but non lucratif","Voir l’original","Lire le texte d’Instagram","Fermer","Partager","Contenu associé","Nouveau","Aucune publication ne correspond à la recherche."] };
+const extraLocaleCategories = {
+  de: { now:"Jetzt",news:"Nachrichten",agenda:"Veranstaltungen",alerts:"Hinweise",services:"Dienstleistungen",culture:"Kultur",sports:"Sport",commerce:"Lokales Gewerbe",politics:"Politik",social:"Soziale Netzwerke" },
+  fr: { now:"Maintenant",news:"Actualités",agenda:"Agenda",alerts:"Avis",services:"Services",culture:"Culture",sports:"Sports",commerce:"Commerces",politics:"Politique",social:"Réseaux sociaux" }
+};
+const localeKeys = Object.keys(translations.en).filter(key => key !== "categories");
+for (const locale of ["de", "fr"]) {
+  translations[locale] = Object.fromEntries([
+    ...localeKeys.map((key, index) => [key, extraLocaleText[locale][index]]),
+    ["categories", extraLocaleCategories[locale]],
+  ]);
+}
+
 const demoPosts = [
   {
     id: "demo-1",
@@ -336,7 +349,7 @@ let usingDemoData = false;
 let currentLanguage = "ca";
 try {
   const savedLanguage = localStorage.getItem("sollerAraLanguage");
-  if (["ca", "es", "en"].includes(savedLanguage)) currentLanguage = savedLanguage;
+  if (["ca", "es", "en", "de", "fr"].includes(savedLanguage)) currentLanguage = savedLanguage;
 } catch (_) {}
 const initialFeedUrl = new URL(window.location?.href || "https://soller-ara.github.io/soller-ara/");
 const validFeedCategories = new Set(["now", "all", "news", "agenda", "alerts", "services", "culture", "sports", "commerce", "politics", "social"]);
@@ -411,7 +424,7 @@ function formatDate(value) {
   if (!value) return "";
   const date = new Date(value);
   if (Number.isNaN(date.getTime())) return value;
-  const locale = currentLanguage === "ca" ? "ca-ES" : currentLanguage === "es" ? "es-ES" : "en-GB";
+  const locale = ({ ca: "ca-ES", es: "es-ES", en: "en-GB", de: "de-DE", fr: "fr-FR" })[currentLanguage] || "ca-ES";
   return new Intl.DateTimeFormat(locale, { day: "2-digit", month: "short", year: "numeric" }).format(date);
 }
 
@@ -555,12 +568,13 @@ function applyTranslations() {
 
   const aemetWidget = document.getElementById("aemetWidget");
   if (aemetWidget) {
+    const weatherLanguage = ["ca", "es", "en"].includes(currentLanguage) ? currentLanguage : "en";
     const widgetUrl = new URL(aemetWidget.src);
-    widgetUrl.pathname = widgetUrl.pathname.replace(/^\/(ca|es|en)\//, `/${currentLanguage}/`);
+    widgetUrl.pathname = widgetUrl.pathname.replace(/^\/(ca|es|en|de|fr)\//, `/${weatherLanguage}/`);
     if (aemetWidget.src !== widgetUrl.href) aemetWidget.src = widgetUrl.href;
     aemetWidget.title = t("weather.frameTitle");
     const aemetLink = document.querySelector(".weather-source");
-    if (aemetLink) aemetLink.href = `https://www.aemet.es/${currentLanguage}/eltiempo/prediccion/municipios/soller-id07061`;
+    if (aemetLink) aemetLink.href = `https://www.aemet.es/${weatherLanguage}/eltiempo/prediccion/municipios/soller-id07061`;
   }
 
   populateSourceSelect();
