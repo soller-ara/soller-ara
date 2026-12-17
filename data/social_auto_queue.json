@@ -1,26 +1,6 @@
 {
   "version": 1,
   "enabled": true,
-  "generated_at": "2026-12-17T20:06:39.180032+00:00",
-  "entries": [
-    {
-      "post_id": "watch-ig-65a82866c0bf537f3c1d",
-      "title": "Publicación de Ajuntament de Sóller Instagram",
-      "summary": "La publicación trata de los horarios y el transporte. Hora mencionada: 21.30.",
-      "source": "Ajuntament de Sóller Instagram",
-      "source_id": "watched-instagram-ajuntament_de_soller",
-      "source_type": "social",
-      "category": "services",
-      "language": "es",
-      "published_at": "2026-12-17T17:25:30+00:00",
-      "original_url": "https://www.instagram.com/p/DhDtN49giS5/",
-      "content_policy": "generated_social_summary",
-      "rights_status": "platform_embed",
-      "platforms": [
-        "facebook"
-      ],
-      "image_url": "",
-      "watch_instagram": true
-    }
-  ]
+  "generated_at": null,
+  "entries": []
 }

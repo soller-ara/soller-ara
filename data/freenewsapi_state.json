@@ -1,9 +1,9 @@
 {
   "version": 1,
   "month": "2026-12",
-  "requests_this_month": 1188,
-  "credits": 0.9805977533333361,
-  "refilled_at": "2026-12-17T20:00:38.485530+00:00",
+  "requests_this_month": 1191,
+  "credits": 0.9979380850000026,
+  "refilled_at": "2026-12-17T21:00:59.293928+00:00",
   "queries": {
     "Sóller": {
       "checked_at": "2026-12-17T20:00:38.485530+00:00",
@@ -339,11 +339,11 @@
       ]
     },
     "Biniaraix": {
-      "checked_at": "2026-12-17T19:00:32.098697+00:00",
+      "checked_at": "2026-12-17T21:00:59.293928+00:00",
       "results": []
     },
     "Deià": {
-      "checked_at": "2026-12-17T19:00:32.098697+00:00",
+      "checked_at": "2026-12-17T21:00:59.293928+00:00",
       "results": [
         {
           "title": "¿Dónde has comprado tu décimo? Estos son los municipios de Mallorca donde nunca ha tocado el Gordo de Navidad",
@@ -378,14 +378,8 @@
       ]
     },
     "Deia": {
-      "checked_at": "2026-12-17T19:00:32.098697+00:00",
+      "checked_at": "2026-12-17T21:00:59.293928+00:00",
       "results": [
-        {
-          "title": "Una personalitat i una gran persona felanitxera",
-          "url": "https://www.diariodemallorca.es/bellver/2026/12/17/personalitat-gran-persona-felanitxera-137568114.html",
-          "published_at": "2026-12-17T06:30:07Z",
-          "lang": "es"
-        },
         {
           "title": "Gràcies, Xisco",
           "url": "https://www.diariodemallorca.es/opinion/2026/12/16/gracies-xisco-137502968.html",
