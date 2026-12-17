@@ -34,6 +34,15 @@ function lateCheck(last,now) {
 const format = value => new Intl.DateTimeFormat(lang,{dateStyle:'medium',timeStyle:'short',timeZone:'Europe/Madrid'}).format(new Date(value));
 const formatDay = value => new Intl.DateTimeFormat(lang,{dateStyle:'medium',timeZone:'Europe/Madrid'}).format(new Date(value));
 const matches = new Set(Object.keys(options));
+const initialMapUrl = new URL(window.location.href);
+const initialTypes = (initialMapUrl.searchParams.get('types') || '').split(',').filter(type => Object.hasOwn(options,type));
+if(initialMapUrl.searchParams.has('types')) { matches.clear(); initialTypes.forEach(type => matches.add(type)); }
+const initialQuery=(initialMapUrl.searchParams.get('q')||'').slice(0,100);
+const initialPeriod=['all','active','upcoming'].includes(initialMapUrl.searchParams.get('period'))?initialMapUrl.searchParams.get('period'):'all';
+const initialDate=/^\d{4}-\d{2}-\d{2}$/.test(initialMapUrl.searchParams.get('date')||'')?initialMapUrl.searchParams.get('date'):'';
+$('query').value=initialQuery;
+$('period').value=initialPeriod;
+$('notice-date').value=initialDate;
 let dataset = null, streetIndex = [], displayed = '', personal = null, loadError = false, note = '';
 let map, pins, pointer, personLayer, retryBasemap;
 function fitOverview() {
@@ -145,7 +154,18 @@ function addNotice(item,status) {
     marker.openPopup();
   });
 }
+function syncMapUrl() {
+  const url=new URL(mapURL);
+  const query=$('query').value.trim(), date=$('notice-date').value, period=$('period').value;
+  const allTypes=matches.size===Object.keys(options).length;
+  if(query) url.searchParams.set('q',query); else url.searchParams.delete('q');
+  if(date) url.searchParams.set('date',date); else url.searchParams.delete('date');
+  if(period!=='all') url.searchParams.set('period',period); else url.searchParams.delete('period');
+  if(!allTypes) url.searchParams.set('types',[...matches].sort().join(',')); else url.searchParams.delete('types');
+  history.replaceState(null,'',url.toString());
+}
 function render(force=false) {
+  syncMapUrl();
   const now=Date.now(), period=$('period').value, query=streetKey($('query').value);
   const date=$('notice-date').value;
   const selectedDay=date ? Date.parse(date+'T00:00:00Z') : null;
@@ -231,8 +251,9 @@ $('lang').value=lang;
 $('lang').addEventListener('change',()=>{lang=$('lang').value;putPref('soller-mobility-language',lang);renderLanguage();});
 $('share').addEventListener('click',async()=>{
   try {
-    if(navigator.share) {await navigator.share({title:document.title,url:mapURL});return;}
-    await navigator.clipboard.writeText(mapURL);setMessage('copied');
+    const shareUrl=location.href;
+    if(navigator.share) {await navigator.share({title:document.title,url:shareUrl});return;}
+    await navigator.clipboard.writeText(shareUrl);setMessage('copied');
   } catch(error) {if(error.name!=='AbortError')setMessage('shareFail');}
 });
 const welcome = $('welcome');

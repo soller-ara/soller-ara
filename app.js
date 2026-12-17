@@ -16,6 +16,7 @@ const translations = {
     "nav.commerce": "Comerç",
     "nav.social": "Xarxes",
     "nav.politics": "Política",
+    "nav.scrollHint": "Desliza para ver más categorías →",
     "hero.eyebrow": "Avui a Sóller",
     "hero.title": "L’actualitat de Sóller, a prop teu.",
     "hero.body": "Notícies, avisos i vida local.",
@@ -224,6 +225,7 @@ const translations = {
     "nav.commerce": "Local business",
     "nav.social": "Social",
     "nav.politics": "Politics",
+    "nav.scrollHint": "Swipe to see more categories →",
     "hero.eyebrow": "Today in Sóller",
     "hero.title": "Sóller news, close to you.",
     "hero.body": "News, alerts and local life.",
@@ -336,11 +338,14 @@ try {
   const savedLanguage = localStorage.getItem("sollerAraLanguage");
   if (["ca", "es", "en"].includes(savedLanguage)) currentLanguage = savedLanguage;
 } catch (_) {}
-let currentCategory = "now";
-let currentSource = "all";
-let currentSearch = "";
-let currentDateFrom = "";
-let currentDateUntil = "";
+const initialFeedUrl = new URL(window.location?.href || "https://soller-ara.github.io/soller-ara/");
+const validFeedCategories = new Set(["now", "all", "news", "agenda", "alerts", "services", "culture", "sports", "commerce", "politics", "social"]);
+const validIsoDate = value => /^\d{4}-\d{2}-\d{2}$/.test(value) && !Number.isNaN(Date.parse(value + "T12:00:00Z"));
+let currentCategory = validFeedCategories.has(initialFeedUrl.searchParams.get("category")) ? initialFeedUrl.searchParams.get("category") : "now";
+let currentSource = initialFeedUrl.searchParams.get("source") || "all";
+let currentSearch = (initialFeedUrl.searchParams.get("q") || "").slice(0, 120);
+let currentDateFrom = validIsoDate(initialFeedUrl.searchParams.get("from") || "") ? initialFeedUrl.searchParams.get("from") : "";
+let currentDateUntil = validIsoDate(initialFeedUrl.searchParams.get("until") || "") ? initialFeedUrl.searchParams.get("until") : "";
 let sourceStatus = [];
 let sourcesCheckedAt = null;
 let configuredSources = [];
@@ -369,6 +374,34 @@ const dateFilterError = document.getElementById("dateFilterError");
 const publicationDayFormatter = new Intl.DateTimeFormat("en-GB", {
   timeZone: "Europe/Madrid", year: "numeric", month: "2-digit", day: "2-digit",
 });
+
+function syncFeedUrl() {
+  if (!window.history?.replaceState || !window.location?.href) return;
+  const url = new URL(window.location.href);
+  const values = { category: currentCategory === "now" ? "" : currentCategory, source: currentSource === "all" ? "" : currentSource,
+    q: currentSearch.trim(), from: currentDateFrom, until: currentDateUntil };
+  for (const [key, value] of Object.entries(values)) {
+    if (value) url.searchParams.set(key, value);
+    else url.searchParams.delete(key);
+  }
+  window.history.replaceState(null, "", url.toString());
+}
+
+function updateCategoryScrollHint() {
+  const nav = document.querySelector(".category-nav");
+  const hint = document.getElementById("categoryScrollHint");
+  if (nav && hint) hint.hidden = nav.scrollWidth <= nav.clientWidth + 2;
+}
+
+window.addEventListener?.("resize", updateCategoryScrollHint);
+
+function updateCategoryScrollHint() {
+  const nav = document.querySelector(".category-nav");
+  const hint = document.getElementById("categoryScrollHint");
+  if (nav && hint) hint.hidden = nav.scrollWidth <= nav.clientWidth + 2;
+}
+
+window.addEventListener?.("resize", updateCategoryScrollHint);
 
 function t(key) {
   return translations[currentLanguage][key] ?? translations.ca[key] ?? key;
@@ -508,6 +541,8 @@ function iconFor(category) {
 
 function applyTranslations() {
   document.documentElement.lang = currentLanguage;
+  updateCategoryScrollHint();
+  updateCategoryScrollHint();
   languageSelect.value = currentLanguage;
 
   document.querySelectorAll("[data-i18n]").forEach((element) => {
@@ -630,6 +665,11 @@ function populateSourceSelect() {
 
   sourceSelect.value = options.some(source => source.id === currentValue) ? currentValue : "all";
   currentSource = sourceSelect.value;
+  if (searchInput) searchInput.value = currentSearch;
+  if (dateFromInput) dateFromInput.value = currentDateFrom;
+  if (dateUntilInput) dateUntilInput.value = currentDateUntil;
+  document.querySelectorAll(".category").forEach(button => button.classList.toggle("active", button.dataset.category === currentCategory));
+  syncFeedUrl();
 }
 
 function normalizedSearchText(value) {
@@ -679,6 +719,7 @@ function handleDateFilterChange() {
   currentDateFrom = dateFromInput?.value || "";
   currentDateUntil = dateUntilInput?.value || "";
   updateDateFilters();
+  syncFeedUrl();
   renderFeed();
 }
 
@@ -1208,6 +1249,7 @@ clearDatesButton?.addEventListener("click", () => {
 
 sourceSelect.addEventListener("change", (event) => {
   currentSource = event.target.value;
+  syncFeedUrl();
   renderFeed();
 });
 
@@ -1219,6 +1261,7 @@ languageSelect.addEventListener("change", (event) => {
 
 searchInput.addEventListener("input", (event) => {
   currentSearch = event.target.value;
+  syncFeedUrl();
   renderFeed();
 });
 
@@ -1234,8 +1277,26 @@ document.querySelectorAll(".category").forEach((button) => {
     document.querySelectorAll(".category").forEach((item) => item.classList.remove("active"));
     button.classList.add("active");
     currentCategory = button.dataset.category;
+    syncFeedUrl();
     renderFeed();
   });
+});
+
+window.addEventListener?.("popstate", () => {
+  const url = new URL(window.location.href);
+  currentCategory = validFeedCategories.has(url.searchParams.get("category")) ? url.searchParams.get("category") : "now";
+  currentSearch = (url.searchParams.get("q") || "").slice(0, 120);
+  currentDateFrom = validIsoDate(url.searchParams.get("from") || "") ? url.searchParams.get("from") : "";
+  currentDateUntil = validIsoDate(url.searchParams.get("until") || "") ? url.searchParams.get("until") : "";
+  const requestedSource = url.searchParams.get("source") || "all";
+  currentSource = [...sourceSelect.options].some(option => option.value === requestedSource) ? requestedSource : "all";
+  sourceSelect.value = currentSource;
+  searchInput.value = currentSearch;
+  dateFromInput.value = currentDateFrom;
+  dateUntilInput.value = currentDateUntil;
+  document.querySelectorAll(".category").forEach(button => button.classList.toggle("active", button.dataset.category === currentCategory));
+  updateDateFilters();
+  renderFeed();
 });
 
 applyTranslations();

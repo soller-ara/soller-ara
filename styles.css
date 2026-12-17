@@ -180,6 +180,14 @@ a { color: inherit; }
   scrollbar-width: none;
 }
 .category-nav::-webkit-scrollbar { display: none; }
+.category-nav:focus-visible { outline: 2px solid var(--primary); outline-offset: -2px; }
+.category-scroll-hint {
+  margin: 0;
+  padding: 0 clamp(18px, 4vw, 56px) 8px;
+  color: var(--muted);
+  font-size: .78rem;
+}
+.category-scroll-hint[hidden] { display: none; }
 .category {
   white-space: nowrap;
   border: 1px solid var(--border);
@@ -1138,6 +1146,8 @@ a { color: inherit; }
   .brand-wrap h1 { font-size: 1.05rem; }
   .brand-mark { width: 42px; height: 42px; flex-basis: 42px; border-radius: 13px; }
   .topbar { padding-inline: 12px; }
+  .category-nav { scroll-snap-type: x proximity; }
+  .category { scroll-snap-align: start; }
   .own-link-card {
     grid-template-columns: 84px 1fr;
   }
