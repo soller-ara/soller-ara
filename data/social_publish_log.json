@@ -13083,23 +13083,6 @@
     {
       "post_id": "0a29ecfffdedff8489a4",
       "platform": "instagram",
-      "status": "publishing",
-      "remote_id": "",
-      "remote_url": "",
-      "title": "Visita Tirme",
-      "post_url": "https://ajdeia.net/ca/agenda/visita-tirme",
-      "source": "Ajuntament de Deià · Agenda",
-      "source_id": "ajuntament-deia-agenda",
-      "mode": "automatic_collected",
-      "recorded_at": "2026-11-13T15:54:50.763265+00:00",
-      "error": "",
-      "retry_requested": true,
-      "container_id": "18125736898905740",
-      "stage": "media_publish"
-    },
-    {
-      "post_id": "0a29ecfffdedff8489a4",
-      "platform": "instagram",
       "status": "success",
       "remote_id": "17981590230130828",
       "remote_url": "https://www.instagram.com/p/DfsACFWFy1X/",
@@ -27741,6 +27724,34 @@
       "source_id": "watched-instagram-ajuntament_de_soller",
       "mode": "automatic_collected",
       "recorded_at": "2026-12-17T12:06:42.620755+00:00",
+      "error": "No se pudo consultar la vista previa en Meta (RuntimeError) [code=10, subcode=None]."
+    },
+    {
+      "post_id": "watch-ig-4aabb5d471160ffa9d92",
+      "platform": "facebook",
+      "status": "review_required",
+      "remote_id": "",
+      "remote_url": "",
+      "title": "Publicación de Club Basquest Juventut Mariana",
+      "post_url": "https://www.instagram.com/p/DhDHeLaFDaN/",
+      "source": "Club Basquest Juventut Mariana",
+      "source_id": "watched-instagram-joventutmariana",
+      "mode": "automatic_collected",
+      "recorded_at": "2026-12-17T13:06:55.988979+00:00",
+      "error": "No se pudo consultar la vista previa en Meta (RuntimeError) [code=10, subcode=None]."
+    },
+    {
+      "post_id": "watch-ig-d13b0dae27c8d6bf4b47",
+      "platform": "facebook",
+      "status": "review_required",
+      "remote_id": "",
+      "remote_url": "",
+      "title": "Publicación de Col.legi Sagrats Cors Sóller",
+      "post_url": "https://www.instagram.com/p/DhDDFGpCBzF/",
+      "source": "Col.legi Sagrats Cors Sóller",
+      "source_id": "watched-instagram-col.legisagratscorssoller",
+      "mode": "automatic_collected",
+      "recorded_at": "2026-12-17T13:06:56.122987+00:00",
       "error": "No se pudo consultar la vista previa en Meta (RuntimeError) [code=10, subcode=None]."
     }
   ],
