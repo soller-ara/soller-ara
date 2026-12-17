@@ -5060,6 +5060,46 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true
+    },
+    {
+      "id": "watch-ig-d13b0dae27c8d6bf4b47",
+      "source_id": "watched-instagram-col.legisagratscorssoller",
+      "source": "Col.legi Sagrats Cors Sóller",
+      "source_type": "social",
+      "platform": "Instagram",
+      "account": "@col.legisagratscorssoller",
+      "language": "es",
+      "category": "news",
+      "locality": "Sóller",
+      "published_at": "2026-12-17T11:15:20+00:00",
+      "collected_at": "2026-12-17T13:06:32.084779+00:00",
+      "title": "Publicación de Col.legi Sagrats Cors Sóller",
+      "summary": "La publicación menciona: tenim, gran, sort, tenir, meravellós.",
+      "url": "https://www.instagram.com/p/DhDDFGpCBzF/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "image_allowed": false,
+      "watch_instagram": true
+    },
+    {
+      "id": "watch-ig-4aabb5d471160ffa9d92",
+      "source_id": "watched-instagram-joventutmariana",
+      "source": "Club Basquest Juventut Mariana",
+      "source_type": "social",
+      "platform": "Instagram",
+      "account": "@joventutmariana",
+      "language": "es",
+      "category": "agenda",
+      "locality": "Sóller",
+      "published_at": "2026-12-17T11:53:43+00:00",
+      "collected_at": "2026-12-17T13:06:32.084779+00:00",
+      "title": "Publicación de Club Basquest Juventut Mariana",
+      "summary": "La publicación trata de los horarios. Referencias: HORARIS, JORNADA, d’aquest, cap.",
+      "url": "https://www.instagram.com/p/DhDHeLaFDaN/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "image_allowed": false,
+      "watch_instagram": true
     }
   ],
   "seen": [
@@ -5319,7 +5359,9 @@
     "DhCswyNIYCx",
     "DhCzoszIbKb",
     "DhCzqOAxC5a",
-    "DhDGZ6pAr5c"
+    "DhDDFGpCBzF",
+    "DhDGZ6pAr5c",
+    "DhDHeLaFDaN"
   ],
   "started_at": "2026-12-03T16:56:48.333107+00:00"
 }
