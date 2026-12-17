@@ -5340,6 +5340,26 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true
+    },
+    {
+      "id": "watch-ig-269ee7c43af81c090727",
+      "source_id": "watched-instagram-clubvoleisoller",
+      "source": "Club Volei Sóller",
+      "source_type": "social",
+      "platform": "Instagram",
+      "account": "@clubvoleisoller",
+      "language": "es",
+      "category": "news",
+      "locality": "Sóller",
+      "published_at": "2026-12-17T21:44:25+00:00",
+      "collected_at": "2026-12-17T23:05:42.143391+00:00",
+      "title": "Publicación de Club Volei Sóller",
+      "summary": "La publicación menciona: CANTADA, NADALES, any, vos, convidam. Hora mencionada: 17:00 h.",
+      "url": "https://www.instagram.com/p/DhELENTtrOa/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "image_allowed": false,
+      "watch_instagram": true
     }
   ],
   "seen": [
@@ -5613,7 +5633,8 @@
     "DhDuHM7jVHz",
     "DhDz8WexEqa",
     "DhEB8y4ke9H",
-    "DhEBgs6kTVD"
+    "DhEBgs6kTVD",
+    "DhELENTtrOa"
   ],
   "started_at": "2026-12-03T16:56:48.333107+00:00"
 }
