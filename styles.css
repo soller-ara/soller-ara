@@ -887,6 +887,16 @@ a { color: inherit; }
   place-items: start center;
   background: var(--surface);
 }
+.instagram-summary {
+  max-width: 62ch;
+  margin: 12px auto 4px;
+  color: var(--text);
+  line-height: 1.5;
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
 .muted-button.caption-button {
   justify-self: start;
   min-height: 44px;

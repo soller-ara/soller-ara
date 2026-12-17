@@ -46,6 +46,8 @@ const translations = {
     "quick.eyebrow": "Accessos útils",
     "quick.more": "Tots els serveis, mobilitat i temps",
     "quick.bus": "Autobusos TIB",
+    "quick.mobility": "Mapa de mobilitat",
+    "quick.zbe": "Navegador ZBE",
     "quick.title": "Mobilitat i serveis oficials",
     "quick.body": "Enllaços directes a serveis oficials, sense copiar horaris, tarifes ni continguts protegits.",
     "quick.train.title": "Tren i tramvia",
@@ -150,6 +152,8 @@ const translations = {
     "quick.eyebrow": "Accesos útiles",
     "quick.more": "Todos los servicios, movilidad y tiempo",
     "quick.bus": "Autobuses TIB",
+    "quick.mobility": "Mapa de movilidad",
+    "quick.zbe": "Navegador ZBE",
     "quick.title": "Movilidad y servicios oficiales",
     "quick.body": "Enlaces directos a servicios oficiales, sin copiar horarios, tarifas ni contenidos protegidos.",
     "quick.train.title": "Tren y tranvía",
@@ -255,6 +259,8 @@ const translations = {
     "quick.eyebrow": "Useful links",
     "quick.more": "All services, transport and weather",
     "quick.bus": "TIB buses",
+    "quick.mobility": "Mobility map",
+    "quick.zbe": "ZBE navigator",
     "quick.title": "Mobility and official services",
     "quick.body": "Direct links to official services without copying schedules, fares or protected content.",
     "quick.train.title": "Train and tram",
@@ -835,6 +841,7 @@ function renderPostCard(post) {
     const socialEmbed = renderSocialEmbed(post);
     const captionSource = usesOriginalEmbed ? originalUrl : post.watch_instagram ? safeUrl : "";
     const captionUrl = captionSource && getEmbeddablePlatform(captionSource) === "instagram" ? captionSource : "";
+    const instagramExcerpt = captionUrl && post.summary ? `<p class="instagram-summary">${escapeHtml(post.summary)}</p>` : "";
     const socialLabel = post.source_type === "social" && post.platform
       ? `<span class="social-platform">${escapeHtml(post.platform)}</span>`
       : "";
@@ -854,11 +861,12 @@ function renderPostCard(post) {
           ${renderAlertStatus(post)}
           ${usesOriginalEmbed ? "" : `<h3>${escapeHtml(post.title || "")}</h3>`}
           ${!usesOriginalEmbed && !post.watch_instagram && post.summary ? `<p${post.source_type === "own" && post.original_url ? ' class="manual-link-summary"' : ""}>${escapeHtml(post.summary)}</p>` : ""}
-          ${captionUrl ? `<button class="muted-button caption-button" type="button" aria-haspopup="dialog" data-instagram-caption="${escapeAttribute(captionUrl)}">${t("card.caption")}</button>` : ""}
           ${officialPreview}
           ${authorizedPoster}
           ${originalEmbed}
           ${socialEmbed}
+          ${instagramExcerpt}
+          ${captionUrl ? `<button class="muted-button caption-button" type="button" aria-haspopup="dialog" data-instagram-caption="${escapeAttribute(captionUrl)}">${t("card.caption")}</button>` : ""}
           ${relatedHtml}
           <div class="card-actions">
             ${originalUrl ? `<a class="origin-link" href="${escapeAttribute(originalUrl)}" target="_blank" rel="noopener noreferrer">${t("card.original")} →</a>` : (post.source_type === "own" ? "" : `<a class="origin-link" href="${escapeAttribute(safeUrl)}" target="_blank" rel="noopener noreferrer">${t("card.original")} →</a>`)}
