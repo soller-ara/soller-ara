@@ -574,6 +574,7 @@ const demoPosts = [
 ];
 
 let posts = [];
+let loadingFeed = true;
 let fetchedAt = null;
 let usingDemoData = false;
 let currentLanguage = "ca";
@@ -803,7 +804,7 @@ function applyTranslations() {
     if (aemetLink) aemetLink.href = `https://www.aemet.es/${weatherLanguage}/eltiempo/prediccion/municipios/soller-id07061`;
   }
 
-  populateSourceSelect();
+  populateSourceSelect({ loading: loadingFeed });
   updateSourceHealth();
   updateLastUpdated();
   updateDateFilters();
@@ -884,7 +885,7 @@ function sourceNameForFilter(post) {
   return configured?.name || post.source || "";
 }
 
-function populateSourceSelect() {
+function populateSourceSelect({ loading = false } = {}) {
   const currentValue = currentSource;
   const groups = new Map();
   function add(name) {
@@ -905,7 +906,7 @@ function populateSourceSelect() {
 
   sourceSelect.value = options.some(source => source.id === currentValue) ? currentValue : "all";
   // The initial translation pass runs before the source list arrives.
-  if (options.length) currentSource = sourceSelect.value;
+  if (!loading) currentSource = sourceSelect.value;
   if (searchInput) searchInput.value = currentSearch;
   if (dateFromInput) dateFromInput.value = currentDateFrom;
   if (dateUntilInput) dateUntilInput.value = currentDateUntil;
@@ -1410,6 +1411,7 @@ async function loadPosts() {
   if (window.location.protocol === "file:" && embeddedPayload) {
     try {
       applyPostsPayload(embeddedPayload);
+      loadingFeed = false;
       populateSourceSelect();
       updateLastUpdated();
       renderFeed();
@@ -1443,6 +1445,7 @@ async function loadPosts() {
   }
 
   await loadConfiguredSources();
+  loadingFeed = false;
   populateSourceSelect();
   updateSourceHealth();
   updateLastUpdated();

@@ -98,7 +98,7 @@ for (const [lang, pharmacy, map, share] of [
 }
 context.window.location = { href: 'https://example.test/?source=name%3Atren+de+soller&q=tren' };
 context.window.history = { replaceState(_, __, href) { context.window.location.href = href; } };
-run('currentSource = sourceFilterKey("Tren de Sóller"); currentSearch = "tren"; populateSourceSelect()');
+run('currentSource = sourceFilterKey("Tren de Sóller"); currentSearch = "tren"; populateSourceSelect({ loading: true })');
 assert.equal(new URL(context.window.location.href).searchParams.get('source'), 'name:tren de soller');
 run('configuredSources = [{id:"tren",name:"Tren de Sóller"}]; populateSourceSelect()');
 assert.equal(node('sourceSelect').value, 'name:tren de soller');
