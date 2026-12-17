@@ -52,11 +52,15 @@ assert.match(watchedEmbed, /data-instagram-caption/);
 assert.doesNotMatch(watchedEmbed, /data-instgrm-captioned/);
 assert.match(run('renderPlatformEmbed(post, {captioned: true})'), /data-instgrm-captioned/);
 assert.match(watchedEmbed, /class="origin-link" href="https:\/\/www\.instagram\.com\/reel\/ABC123\//);
-const excerptIndex = watchedEmbed.indexOf('class="instagram-summary"');
+assert.doesNotMatch(watchedEmbed, /La publicación menciona|instagram-summary/);
+context.post.instagram_caption = 'Agenda & <Fira>.';
+const withCaption = run('renderPostCard(post)');
+delete context.post.instagram_caption;
+const excerptIndex = withCaption.indexOf('class="instagram-summary"');
 const instagramMediaIndex = watchedEmbed.indexOf('class="social-embed social-embed-instagram"');
 assert.ok(excerptIndex > instagramMediaIndex, 'Instagram excerpt appears after the photo or video');
-assert.match(watchedEmbed, /La publicación menciona: Agenda &amp; &lt;Fira&gt;\./);
-assert.ok(watchedEmbed.indexOf('data-instagram-caption') > excerptIndex, 'Full-caption button follows the excerpt');
+assert.match(withCaption, /Agenda &amp; &lt;Fira&gt;\./);
+assert.ok(withCaption.indexOf('data-instagram-caption') > excerptIndex, 'Full-caption button follows the excerpt');
 context.post.watch_instagram = false;
 assert.doesNotMatch(run('renderPostCard(post)'), /data-instagram-caption/);
 assert.match(run('renderPostCard(post)'), /La publicación menciona/);
@@ -81,3 +85,22 @@ context.post = { ...base, source_type: 'own', url: 'https://example.test/own',
   media_type: 'image', media_url: 'https://example.test/authorized.jpg' };
 assert.match(run('renderPostCard(post)'), /<img src="https:\/\/example\.test\/authorized\.jpg"/);
 console.log('PASS: direct embeds, non-scrolling frames, original link and native images.');
+
+for (const [lang, pharmacy, map, share] of [
+  ['de', 'Apotheke im Bereitschaftsdienst', 'Mobilitätskarte', 'Teilen'],
+  ['fr', 'Pharmacie de garde', 'Carte de mobilité', 'Partager'],
+]) {
+  const dictionary = run('translations')[lang];
+  assert.equal(dictionary['quick.pharmacy.title'], pharmacy);
+  assert.equal(dictionary['quick.mobility'], map);
+  assert.equal(dictionary['card.share'], share);
+  for (const key of Object.keys(run('translations.en'))) assert.ok(dictionary[key], key);
+}
+context.window.location = { href: 'https://example.test/?source=name%3Atren+de+soller&q=tren' };
+context.window.history = { replaceState(_, __, href) { context.window.location.href = href; } };
+run('currentSource = sourceFilterKey("Tren de Sóller"); currentSearch = "tren"; populateSourceSelect()');
+assert.equal(new URL(context.window.location.href).searchParams.get('source'), 'name:tren de soller');
+run('configuredSources = [{id:"tren",name:"Tren de Sóller"}]; populateSourceSelect()');
+assert.equal(node('sourceSelect').value, 'name:tren de soller');
+run('currentSource = "missing"; populateSourceSelect()');
+assert.equal(run('currentSource'), 'all');
