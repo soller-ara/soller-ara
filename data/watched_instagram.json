@@ -5300,6 +5300,46 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true
+    },
+    {
+      "id": "watch-ig-adee262d62e567c9c470",
+      "source_id": "watched-instagram-ajuntament_de_soller",
+      "source": "Ajuntament de Sóller Instagram",
+      "source_type": "social",
+      "platform": "Instagram",
+      "account": "@ajuntament_de_soller",
+      "language": "es",
+      "category": "news",
+      "locality": "Sóller",
+      "published_at": "2026-12-17T20:20:52+00:00",
+      "collected_at": "2026-12-17T22:06:59.504679+00:00",
+      "title": "Publicación de Ajuntament de Sóller Instagram",
+      "summary": "La publicación menciona: fotografies, ens, ajuden, recordar, d’altres.",
+      "url": "https://www.instagram.com/p/DhEBgs6kTVD/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "image_allowed": false,
+      "watch_instagram": true
+    },
+    {
+      "id": "watch-ig-af3aae38de31e624eec9",
+      "source_id": "watched-instagram-ajuntament_de_soller",
+      "source": "Ajuntament de Sóller Instagram",
+      "source_type": "social",
+      "platform": "Instagram",
+      "account": "@ajuntament_de_soller",
+      "language": "es",
+      "category": "news",
+      "locality": "Sóller",
+      "published_at": "2026-12-17T20:24:42+00:00",
+      "collected_at": "2026-12-17T22:06:59.504679+00:00",
+      "title": "Publicación de Ajuntament de Sóller Instagram",
+      "summary": "La publicación menciona: Nadal, Sóller, desembre, Demà, encetam. Hora mencionada: 18.00 h.",
+      "url": "https://www.instagram.com/p/DhEB8y4ke9H/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "image_allowed": false,
+      "watch_instagram": true
     }
   ],
   "seen": [
@@ -5571,7 +5611,9 @@
     "DhDpoHhg62k",
     "DhDtN49giS5",
     "DhDuHM7jVHz",
-    "DhDz8WexEqa"
+    "DhDz8WexEqa",
+    "DhEB8y4ke9H",
+    "DhEBgs6kTVD"
   ],
   "started_at": "2026-12-03T16:56:48.333107+00:00"
 }
