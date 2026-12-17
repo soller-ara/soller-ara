@@ -1,19 +1,19 @@
 {
   "version": 1,
   "enabled": true,
-  "generated_at": "2026-12-17T18:06:10.781564+00:00",
+  "generated_at": "2026-12-17T19:06:43.449387+00:00",
   "entries": [
     {
-      "post_id": "watch-ig-e90fc0762d57d36974a3",
-      "title": "Publicación de Joves de Sóller",
-      "summary": "La publicación menciona: dissabte, passat, vàrem, gaudir, d’una.",
-      "source": "Joves de Sóller",
-      "source_id": "watched-instagram-espaijovesoller",
+      "post_id": "watch-ig-fb806e38b35c3a1eab39",
+      "title": "Publicación de Ajuntament de Sóller Instagram",
+      "summary": "La publicación trata de un taller. Hora mencionada: 16.30.",
+      "source": "Ajuntament de Sóller Instagram",
+      "source_id": "watched-instagram-ajuntament_de_soller",
       "source_type": "social",
-      "category": "news",
+      "category": "agenda",
       "language": "es",
-      "published_at": "2026-12-17T17:31:22+00:00",
-      "original_url": "https://www.instagram.com/p/DhDuHM7jVHz/",
+      "published_at": "2026-12-17T18:24:02+00:00",
+      "original_url": "https://www.instagram.com/p/DhDz8WexEqa/",
       "content_policy": "generated_social_summary",
       "rights_status": "platform_embed",
       "platforms": [
@@ -23,23 +23,26 @@
       "watch_instagram": true
     },
     {
-      "post_id": "watch-ig-bf490da293d3008dc5c9",
-      "title": "Publicación de Ajuntament de Sóller Instagram",
-      "summary": "La publicación menciona: teniu, carta, preparada, Pare, Noel. Hora mencionada: 16.30.",
-      "source": "Ajuntament de Sóller Instagram",
-      "source_id": "watched-instagram-ajuntament_de_soller",
-      "source_type": "social",
-      "category": "news",
+      "post_id": "2c07df43c81e2e1cc7dc",
+      "title": "Aviso. Nivel amarillo. Costeros. Sierra Tramontana",
+      "summary": "Aviso de costeros de nivel amarillo de 10:00 19-12-2026 CET (UTC+1) a 23:59 19-12-2026 CET (UTC+1).",
+      "source": "AEMET · Serra de Tramuntana",
+      "source_id": "aemet-avisos-mallorca",
+      "source_type": "official",
+      "category": "alerts",
       "language": "es",
-      "published_at": "2026-12-17T16:53:01+00:00",
-      "original_url": "https://www.instagram.com/p/DhDpoHhg62k/",
-      "content_policy": "generated_social_summary",
-      "rights_status": "platform_embed",
+      "published_at": "2026-12-17T18:04:38+00:00",
+      "alert_status": "scheduled",
+      "alert_valid_from": "2026-12-19T09:00:00+00:00",
+      "alert_valid_until": "2026-12-19T22:59:00+00:00",
+      "original_url": "https://www.aemet.es/documentos_d/eltiempo/prediccion/avisos/cap/Z_CAP_C_LEMM_20261217180438_AFAZ645401COCO1923.xml",
+      "content_policy": "short_factual_excerpt",
+      "rights_status": "reuse_authorized_with_attribution",
       "platforms": [
-        "facebook"
+        "facebook",
+        "instagram"
       ],
-      "image_url": "",
-      "watch_instagram": true
+      "image_url": "https://soller-ara.github.io/soller-ara/assets/generated/social/2c07df43c81e2e1cc7dc.jpg"
     }
   ]
 }

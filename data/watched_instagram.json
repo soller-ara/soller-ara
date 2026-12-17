@@ -5260,6 +5260,46 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true
+    },
+    {
+      "id": "watch-ig-65a82866c0bf537f3c1d",
+      "source_id": "watched-instagram-ajuntament_de_soller",
+      "source": "Ajuntament de Sóller Instagram",
+      "source_type": "social",
+      "platform": "Instagram",
+      "account": "@ajuntament_de_soller",
+      "language": "es",
+      "category": "services",
+      "locality": "Sóller",
+      "published_at": "2026-12-17T17:25:30+00:00",
+      "collected_at": "2026-12-17T19:06:39.543361+00:00",
+      "title": "Publicación de Ajuntament de Sóller Instagram",
+      "summary": "La publicación trata de los horarios y el transporte. Hora mencionada: 21.30.",
+      "url": "https://www.instagram.com/p/DhDtN49giS5/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "image_allowed": false,
+      "watch_instagram": true
+    },
+    {
+      "id": "watch-ig-fb806e38b35c3a1eab39",
+      "source_id": "watched-instagram-ajuntament_de_soller",
+      "source": "Ajuntament de Sóller Instagram",
+      "source_type": "social",
+      "platform": "Instagram",
+      "account": "@ajuntament_de_soller",
+      "language": "es",
+      "category": "agenda",
+      "locality": "Sóller",
+      "published_at": "2026-12-17T18:24:02+00:00",
+      "collected_at": "2026-12-17T19:06:39.543361+00:00",
+      "title": "Publicación de Ajuntament de Sóller Instagram",
+      "summary": "La publicación trata de un taller. Hora mencionada: 16.30.",
+      "url": "https://www.instagram.com/p/DhDz8WexEqa/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "image_allowed": false,
+      "watch_instagram": true
     }
   ],
   "seen": [
@@ -5529,7 +5569,9 @@
     "DhDY7KJHcJj",
     "DhDiJLnAFOi",
     "DhDpoHhg62k",
-    "DhDuHM7jVHz"
+    "DhDtN49giS5",
+    "DhDuHM7jVHz",
+    "DhDz8WexEqa"
   ],
   "started_at": "2026-12-03T16:56:48.333107+00:00"
 }
