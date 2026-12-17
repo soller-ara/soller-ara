@@ -17,7 +17,7 @@
   <link rel="manifest" href="manifest.webmanifest" />
   <link rel="sitemap" type="application/xml" href="sitemap.xml" />
   <link rel="preload" as="image" href="assets/brand/logo-soller-ara-web.png" />
-  <link rel="stylesheet" href="styles.css?v=0.90.13" />
+  <link rel="stylesheet" href="styles.css?v=0.90.14" />
   <meta property="og:type" content="website" />
   <meta property="og:locale" content="ca_ES" />
   <meta property="og:site_name" content="Sóller Ara" />
@@ -105,7 +105,7 @@
     </div>
   </header>
 
-  <nav class="category-nav" aria-label="Categories">
+  <nav class="category-nav" aria-label="Categories" tabindex="0">
     <button class="category active" data-category="now" data-i18n="nav.now">Ara</button>
     <button class="category" data-category="all" data-i18n="nav.all">Tot</button>
     <button class="category" data-category="news" data-i18n="nav.news">Notícies</button>
@@ -118,6 +118,7 @@
     <button class="category" data-category="politics" data-i18n="nav.politics">Política</button>
     <button class="category" type="button" data-category="social" data-i18n="nav.social">Xarxes</button>
   </nav>
+  <p id="categoryScrollHint" class="category-scroll-hint" data-i18n="nav.scrollHint" hidden>Desliza para ver más categorías →</p>
 
   <main class="layout">
     <section class="hero">
@@ -414,7 +415,7 @@
   </footer>
 
   <script src="data/posts.js?v=0.39" defer></script>
-  <script src="app.js?v=0.90.14" defer></script>
+  <script src="app.js?v=0.90.15" defer></script>
   <script src="analytics.js?v=1" defer></script>
 </body>
 </html>
