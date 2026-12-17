@@ -1224,3 +1224,22 @@ a { color: inherit; }
 
 /* AEMET history must not look like a current weather warning. */
 .alert-state { background: #e8eef0; color: #334155; border: 1px solid #cbd5e1; margin-left: 6px; }
+
+/* Keep the network badge intact even in narrow two-column cards. */
+.social-platform { flex: none; white-space: nowrap; }
+.social-account { min-width: 0; overflow: hidden; text-overflow: ellipsis; }
+.meta:has(.social-platform) { flex-wrap: wrap; row-gap: 5px; }
+.meta:has(.social-platform) .post-meta-right { margin-left: auto; }
+
+@media (max-width: 560px) {
+  .meta:has(.social-account):has(.social-platform):not(:has(.official-dot)) {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    grid-template-areas: "source date" "account platform";
+  }
+  .meta:has(.social-account):has(.social-platform):not(:has(.official-dot)) .source-wrap { display: contents; }
+  .meta .source-name { grid-area: source; }
+  .meta .social-account { grid-area: account; white-space: normal; overflow-wrap: anywhere; }
+  .meta .social-platform { grid-area: platform; justify-self: end; }
+  .meta .post-meta-right { grid-area: date; }
+}
