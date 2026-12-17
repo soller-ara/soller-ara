@@ -1,57 +1,41 @@
 {
   "version": 1,
   "enabled": true,
-  "generated_at": "2026-12-17T09:06:59.711805+00:00",
+  "generated_at": "2026-12-17T10:07:01.925247+00:00",
   "entries": [
     {
-      "post_id": "watch-ig-d113a5ffbc0826b72bc2",
+      "post_id": "05d5c07bd177a64257b1",
+      "title": "Aviso. Nivel amarillo. Vientos. Sierra Tramontana",
+      "summary": "Aviso de rachas máximas de nivel amarillo de 14:00 17-12-2026 CET (UTC+1) a 19:59 17-12-2026 CET (UTC+1).",
+      "source": "AEMET · Serra de Tramuntana",
+      "source_id": "aemet-avisos-mallorca",
+      "source_type": "official",
+      "category": "alerts",
+      "language": "es",
+      "published_at": "2026-12-17T09:51:32+00:00",
+      "alert_status": "scheduled",
+      "alert_valid_from": "2026-12-17T13:00:00+00:00",
+      "alert_valid_until": "2026-12-17T18:59:00+00:00",
+      "original_url": "https://www.aemet.es/documentos_d/eltiempo/prediccion/avisos/cap/Z_CAP_C_LEMM_20261217095132_AFAZ645401VIRM1719.xml",
+      "content_policy": "short_factual_excerpt",
+      "rights_status": "reuse_authorized_with_attribution",
+      "platforms": [
+        "facebook",
+        "instagram"
+      ],
+      "image_url": "https://soller-ara.github.io/soller-ara/assets/generated/social/05d5c07bd177a64257b1.jpg"
+    },
+    {
+      "post_id": "watch-ig-67a9df22649631b2ee53",
       "title": "Publicación de MUCBO Sóller",
-      "summary": "La publicación menciona: Peça, mes, desembre, siurelleta, Utetheisa.",
+      "summary": "La publicación menciona: PLANTA, MES, DESEMBRE, joia, laurisilva.",
       "source": "MUCBO Sóller",
       "source_id": "watched-instagram-mucbosoller",
       "source_type": "social",
       "category": "news",
       "language": "es",
-      "published_at": "2026-12-17T08:01:46+00:00",
-      "original_url": "https://www.instagram.com/p/DhCswyNIYCx/",
-      "content_policy": "generated_social_summary",
-      "rights_status": "platform_embed",
-      "platforms": [
-        "facebook"
-      ],
-      "image_url": "",
-      "watch_instagram": true
-    },
-    {
-      "post_id": "watch-ig-cae6359acef27ef3cd2f",
-      "title": "Publicación de Som joves Instagram",
-      "summary": "Publicación sin descripción de la fuente.",
-      "source": "Som joves Instagram",
-      "source_id": "watched-instagram-cijsoller",
-      "source_type": "social",
-      "category": "news",
-      "language": "es",
-      "published_at": "2026-12-17T07:58:38+00:00",
-      "original_url": "https://www.instagram.com/p/DhCskY6jKrf/",
-      "content_policy": "generated_social_summary",
-      "rights_status": "platform_embed",
-      "platforms": [
-        "facebook"
-      ],
-      "image_url": "",
-      "watch_instagram": true
-    },
-    {
-      "post_id": "watch-ig-15f5bc47677c5310315e",
-      "title": "Publicación de Veu de Sóller Instagram",
-      "summary": "La publicación menciona: soller, saveu, veudesoller.",
-      "source": "Veu de Sóller Instagram",
-      "source_id": "watched-instagram-veudesoller",
-      "source_type": "social",
-      "category": "news",
-      "language": "es",
-      "published_at": "2026-12-17T07:36:11+00:00",
-      "original_url": "https://www.instagram.com/p/DhCp_ZODxJ4/",
+      "published_at": "2026-12-17T07:48:58+00:00",
+      "original_url": "https://www.instagram.com/p/DhCrdrzCMzt/",
       "content_policy": "generated_social_summary",
       "rights_status": "platform_embed",
       "platforms": [
