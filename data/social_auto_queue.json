@@ -1,6 +1,45 @@
 {
   "version": 1,
   "enabled": true,
-  "generated_at": null,
-  "entries": []
+  "generated_at": "2026-12-17T16:06:38.578451+00:00",
+  "entries": [
+    {
+      "post_id": "watch-ig-a850146c50cd8eb9ba5f",
+      "title": "Publicación de Ajuntament de Sóller Instagram",
+      "summary": "La publicación menciona: talent, nostra, vall, continua, traspassant.",
+      "source": "Ajuntament de Sóller Instagram",
+      "source_id": "watched-instagram-ajuntament_de_soller",
+      "source_type": "social",
+      "category": "news",
+      "language": "es",
+      "published_at": "2026-12-17T15:46:46+00:00",
+      "original_url": "https://www.instagram.com/p/DhDiJLnAFOi/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "platforms": [
+        "facebook"
+      ],
+      "image_url": "",
+      "watch_instagram": true
+    },
+    {
+      "post_id": "watch-ig-cc3e2026de28fb89f07b",
+      "title": "Publicación de Veu de Sóller Instagram",
+      "summary": "La publicación menciona: soller, saveu, veudesoller.",
+      "source": "Veu de Sóller Instagram",
+      "source_id": "watched-instagram-veudesoller",
+      "source_type": "social",
+      "category": "news",
+      "language": "es",
+      "published_at": "2026-12-17T14:26:18+00:00",
+      "original_url": "https://www.instagram.com/p/DhDY7KJHcJj/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "platforms": [
+        "facebook"
+      ],
+      "image_url": "",
+      "watch_instagram": true
+    }
+  ]
 }

@@ -1,12 +1,12 @@
 {
   "version": 1,
   "month": "2026-12",
-  "requests_this_month": 1173,
-  "credits": 0.982899775833336,
-  "refilled_at": "2026-12-17T15:00:41.247957+00:00",
+  "requests_this_month": 1177,
+  "credits": 0.013805685833336412,
+  "refilled_at": "2026-12-17T16:01:18.335049+00:00",
   "queries": {
     "Sóller": {
-      "checked_at": "2026-12-17T14:00:34.356585+00:00",
+      "checked_at": "2026-12-17T16:01:18.335049+00:00",
       "results": [
         {
           "title": "Arranca la campaña de la naranja marcada por la incidencia de la mosca de la fruta",
@@ -281,7 +281,7 @@
       ]
     },
     "Port de Sóller": {
-      "checked_at": "2026-12-17T14:00:34.356585+00:00",
+      "checked_at": "2026-12-17T16:01:18.335049+00:00",
       "results": [
         {
           "title": "La espada talayótica de Puigpunyent se expone por primera vez entre los 120 tesoros arqueológicos del Museu de Mallorca",
@@ -310,7 +310,7 @@
       ]
     },
     "Fornalutx": {
-      "checked_at": "2026-12-17T14:00:34.356585+00:00",
+      "checked_at": "2026-12-17T16:01:18.335049+00:00",
       "results": [
         {
           "title": "¿Dónde has comprado tu décimo? Estos son los municipios de Mallorca donde nunca ha tocado el Gordo de Navidad",
@@ -333,7 +333,7 @@
       ]
     },
     "Biniaraix": {
-      "checked_at": "2026-12-17T15:00:41.247957+00:00",
+      "checked_at": "2026-12-17T16:01:18.335049+00:00",
       "results": []
     },
     "Deià": {
