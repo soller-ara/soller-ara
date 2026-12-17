@@ -4820,6 +4820,46 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true
+    },
+    {
+      "id": "watch-ig-6041cd76021c5b6c4d44",
+      "source_id": "watched-instagram-clubvoleisoller",
+      "source": "Club Volei Sóller",
+      "source_type": "social",
+      "platform": "Instagram",
+      "account": "@clubvoleisoller",
+      "language": "es",
+      "category": "agenda",
+      "locality": "Sóller",
+      "published_at": "2026-12-17T07:01:31+00:00",
+      "collected_at": "2026-12-17T08:05:59.397149+00:00",
+      "title": "Publicación de Club Volei Sóller",
+      "summary": "La publicación trata de el transporte y una competición. Referencias: AGENDA, PARTITS, DESEMBRE, res.",
+      "url": "https://www.instagram.com/p/DhCmCDzjYpc/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "image_allowed": false,
+      "watch_instagram": true
+    },
+    {
+      "id": "watch-ig-30be4c979c4ec75d906e",
+      "source_id": "watched-instagram-cfsoller",
+      "source": "CF Sóller",
+      "source_type": "social",
+      "platform": "Instagram",
+      "account": "@cfsoller",
+      "language": "es",
+      "category": "news",
+      "locality": "Sóller",
+      "published_at": "2026-12-17T07:25:59+00:00",
+      "collected_at": "2026-12-17T08:05:59.397149+00:00",
+      "title": "Publicación de CF Sóller",
+      "summary": "La publicación menciona: Calendari, setmana.",
+      "url": "https://www.instagram.com/p/DhCo1RmiKHR/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "image_allowed": false,
+      "watch_instagram": true
     }
   ],
   "seen": [
@@ -5067,7 +5107,9 @@
     "DhBcQ7SEf8L",
     "DhBdHLskTh8",
     "DhBd_uOEQV8",
-    "DhBhJoskdar"
+    "DhBhJoskdar",
+    "DhCmCDzjYpc",
+    "DhCo1RmiKHR"
   ],
   "started_at": "2026-12-03T16:56:48.333107+00:00"
 }
