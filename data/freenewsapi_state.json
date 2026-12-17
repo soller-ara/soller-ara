@@ -1,9 +1,9 @@
 {
   "version": 1,
   "month": "2026-12",
-  "requests_this_month": 1177,
-  "credits": 0.013805685833336412,
-  "refilled_at": "2026-12-17T16:01:18.335049+00:00",
+  "requests_this_month": 1179,
+  "credits": 0.9799474350000033,
+  "refilled_at": "2026-12-17T17:00:37.705148+00:00",
   "queries": {
     "Sóller": {
       "checked_at": "2026-12-17T16:01:18.335049+00:00",
@@ -337,7 +337,7 @@
       "results": []
     },
     "Deià": {
-      "checked_at": "2026-12-17T15:00:41.247957+00:00",
+      "checked_at": "2026-12-17T17:00:37.705148+00:00",
       "results": [
         {
           "title": "¿Dónde has comprado tu décimo? Estos son los municipios de Mallorca donde nunca ha tocado el Gordo de Navidad",
@@ -372,7 +372,7 @@
       ]
     },
     "Deia": {
-      "checked_at": "2026-12-17T15:00:41.247957+00:00",
+      "checked_at": "2026-12-17T17:00:37.705148+00:00",
       "results": [
         {
           "title": "Una personalitat i una gran persona felanitxera",
