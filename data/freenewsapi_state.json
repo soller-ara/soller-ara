@@ -1,13 +1,19 @@
 {
   "version": 1,
   "month": "2026-12",
-  "requests_this_month": 1179,
-  "credits": 0.9799474350000033,
-  "refilled_at": "2026-12-17T17:00:37.705148+00:00",
+  "requests_this_month": 1182,
+  "credits": 0.97613111416667,
+  "refilled_at": "2026-12-17T18:00:33.125563+00:00",
   "queries": {
     "Sóller": {
-      "checked_at": "2026-12-17T16:01:18.335049+00:00",
+      "checked_at": "2026-12-17T18:00:33.125563+00:00",
       "results": [
+        {
+          "title": "Muere Matías Oliver, el responsable de que TV3 llegara a Baleares",
+          "url": "https://www.diariodemallorca.es/mallorca/2026/12/17/muere-matias-oliver-responsable-tv3-137605393.html",
+          "published_at": "2026-12-17T15:59:39Z",
+          "lang": "es"
+        },
         {
           "title": "Arranca la campaña de la naranja marcada por la incidencia de la mosca de la fruta",
           "url": "https://www.diariodemallorca.es/part-forana/2026/12/17/arranca-campana-naranja-marcada-incidencia-137563279.html",
@@ -281,7 +287,7 @@
       ]
     },
     "Port de Sóller": {
-      "checked_at": "2026-12-17T16:01:18.335049+00:00",
+      "checked_at": "2026-12-17T18:00:33.125563+00:00",
       "results": [
         {
           "title": "La espada talayótica de Puigpunyent se expone por primera vez entre los 120 tesoros arqueológicos del Museu de Mallorca",
@@ -310,7 +316,7 @@
       ]
     },
     "Fornalutx": {
-      "checked_at": "2026-12-17T16:01:18.335049+00:00",
+      "checked_at": "2026-12-17T18:00:33.125563+00:00",
       "results": [
         {
           "title": "¿Dónde has comprado tu décimo? Estos son los municipios de Mallorca donde nunca ha tocado el Gordo de Navidad",

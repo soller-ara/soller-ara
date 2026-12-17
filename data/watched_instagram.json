@@ -5220,6 +5220,46 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true
+    },
+    {
+      "id": "watch-ig-bf490da293d3008dc5c9",
+      "source_id": "watched-instagram-ajuntament_de_soller",
+      "source": "Ajuntament de Sóller Instagram",
+      "source_type": "social",
+      "platform": "Instagram",
+      "account": "@ajuntament_de_soller",
+      "language": "es",
+      "category": "news",
+      "locality": "Sóller",
+      "published_at": "2026-12-17T16:53:01+00:00",
+      "collected_at": "2026-12-17T18:06:06.912242+00:00",
+      "title": "Publicación de Ajuntament de Sóller Instagram",
+      "summary": "La publicación menciona: teniu, carta, preparada, Pare, Noel. Hora mencionada: 16.30.",
+      "url": "https://www.instagram.com/p/DhDpoHhg62k/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "image_allowed": false,
+      "watch_instagram": true
+    },
+    {
+      "id": "watch-ig-e90fc0762d57d36974a3",
+      "source_id": "watched-instagram-espaijovesoller",
+      "source": "Joves de Sóller",
+      "source_type": "social",
+      "platform": "Instagram",
+      "account": "@espaijovesoller",
+      "language": "es",
+      "category": "news",
+      "locality": "Sóller",
+      "published_at": "2026-12-17T17:31:22+00:00",
+      "collected_at": "2026-12-17T18:06:06.912242+00:00",
+      "title": "Publicación de Joves de Sóller",
+      "summary": "La publicación menciona: dissabte, passat, vàrem, gaudir, d’una.",
+      "url": "https://www.instagram.com/p/DhDuHM7jVHz/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "image_allowed": false,
+      "watch_instagram": true
     }
   ],
   "seen": [
@@ -5487,7 +5527,9 @@
     "DhDNlBCoeCp",
     "DhDUzmHxNhl",
     "DhDY7KJHcJj",
-    "DhDiJLnAFOi"
+    "DhDiJLnAFOi",
+    "DhDpoHhg62k",
+    "DhDuHM7jVHz"
   ],
   "started_at": "2026-12-03T16:56:48.333107+00:00"
 }

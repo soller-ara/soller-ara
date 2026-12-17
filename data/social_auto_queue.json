@@ -1,6 +1,45 @@
 {
   "version": 1,
   "enabled": true,
-  "generated_at": null,
-  "entries": []
+  "generated_at": "2026-12-17T18:06:10.781564+00:00",
+  "entries": [
+    {
+      "post_id": "watch-ig-e90fc0762d57d36974a3",
+      "title": "Publicación de Joves de Sóller",
+      "summary": "La publicación menciona: dissabte, passat, vàrem, gaudir, d’una.",
+      "source": "Joves de Sóller",
+      "source_id": "watched-instagram-espaijovesoller",
+      "source_type": "social",
+      "category": "news",
+      "language": "es",
+      "published_at": "2026-12-17T17:31:22+00:00",
+      "original_url": "https://www.instagram.com/p/DhDuHM7jVHz/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "platforms": [
+        "facebook"
+      ],
+      "image_url": "",
+      "watch_instagram": true
+    },
+    {
+      "post_id": "watch-ig-bf490da293d3008dc5c9",
+      "title": "Publicación de Ajuntament de Sóller Instagram",
+      "summary": "La publicación menciona: teniu, carta, preparada, Pare, Noel. Hora mencionada: 16.30.",
+      "source": "Ajuntament de Sóller Instagram",
+      "source_id": "watched-instagram-ajuntament_de_soller",
+      "source_type": "social",
+      "category": "news",
+      "language": "es",
+      "published_at": "2026-12-17T16:53:01+00:00",
+      "original_url": "https://www.instagram.com/p/DhDpoHhg62k/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "platforms": [
+        "facebook"
+      ],
+      "image_url": "",
+      "watch_instagram": true
+    }
+  ]
 }
