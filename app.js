@@ -16,7 +16,7 @@ const translations = {
     "nav.commerce": "Comerç",
     "nav.social": "Xarxes",
     "nav.politics": "Política",
-    "nav.scrollHint": "Desliza para ver más categorías →",
+    "nav.scrollHint": "Llisca per veure més categories →",
     "hero.eyebrow": "Avui a Sóller",
     "hero.title": "L’actualitat de Sóller, a prop teu.",
     "hero.body": "Notícies, avisos i vida local.",
@@ -123,6 +123,7 @@ const translations = {
     "nav.commerce": "Comercio",
     "nav.social": "Redes",
     "nav.politics": "Política",
+    "nav.scrollHint": "Desliza para ver más categorías →",
     "hero.eyebrow": "Hoy en Sóller",
     "hero.title": "La actualidad de Sóller, cerca de ti.",
     "hero.body": "Noticias, avisos y vida local.",
@@ -318,21 +319,244 @@ const translations = {
     "card.new": "New",
     "empty": "No posts match your search.",
     categories: { now: "Now", news: "News", agenda: "Events", alerts: "Alerts", services: "Services", culture: "Culture", sports: "Sports", commerce: "Local business", politics: "Politics", social: "Social" }
+  },
+  de: {
+    "tagline": "Alles, was in Sóller passiert, an einem Ort.",
+    "refresh.button": "Aktualisieren",
+    "nav.all": "Alle",
+    "nav.now": "Jetzt",
+    "nav.news": "Nachrichten",
+    "nav.agenda": "Veranstaltungen",
+    "nav.alerts": "Hinweise",
+    "alerts.current": "Aktuelle offizielle Hinweise",
+    "alerts.context": "Von der Quelle angegebene Uhrzeit · Ortszeit Mallorca",
+    "alerts.more": "Weitere aktuelle Hinweise",
+    "nav.services": "Dienstleistungen",
+    "nav.culture": "Kultur",
+    "nav.sports": "Sport",
+    "nav.commerce": "Lokales Gewerbe",
+    "nav.social": "Soziale Netzwerke",
+    "nav.politics": "Politik",
+    "nav.scrollHint": "Wischen, um weitere Kategorien zu sehen →",
+    "hero.eyebrow": "Heute in Sóller",
+    "hero.title": "Aktuelles aus Sóller, ganz in deiner Nähe.",
+    "hero.body": "Nachrichten, Hinweise und lokales Leben.",
+    "hero.statusTitle": "Lokale Quellen verbunden",
+    "hero.statusBody": "Lokale Quellen + AEMET + YouTube",
+    "hero.statusHealthy": "{ok}/{total} Quellen aktualisiert",
+    "hero.statusHealthyBody": "Alle Quellen haben korrekt geantwortet.",
+    "hero.statusPartial": "{ok}/{total} Quellen verfügbar",
+    "hero.statusPartialBody": "Mindestens eine Quelle hat bei der letzten Aktualisierung nicht geantwortet.",
+    "feed.eyebrow": "Aktuelles",
+    "feed.title": "Ausgewählte Beiträge",
+    "feed.more": "Mehr anzeigen",
+    "feed.progress": "{shown} von {total} Beiträgen angezeigt",
+    "feed.loading": "Aktualisierung wird geladen …",
+    "feed.updated": "Zuletzt aktualisiert",
+    "feed.demo": "Demodaten: Die automatische Quelle ist noch nicht verfügbar.",
+    "search.placeholder": "Suchen …",
+    "date.filter": "Nach Datum filtern",
+    "date.from": "Von",
+    "date.until": "Bis",
+    "date.clear": "Datumsangaben löschen",
+    "date.help": "Veröffentlichungsdatum · Mallorca-Zeit · Die ausgewählten Tage sind eingeschlossen",
+    "date.invalid": "Das Enddatum muss am oder nach dem Startdatum liegen.",
+    "source.label": "Quelle",
+    "source.all": "Alle Quellen",
+    "source.unknown": "Quelle nicht angegeben",
+    "quick.eyebrow": "Nützliche Zugänge",
+    "quick.more": "Alle Dienste, Mobilität und Wetter",
+    "quick.bus": "TIB-Busse",
+    "quick.title": "Mobilität und offizielle Dienste",
+    "quick.body": "Direkte Links zu offiziellen Diensten, ohne Fahrpläne, Tarife oder geschützte Inhalte zu kopieren.",
+    "quick.train.title": "Zug und Straßenbahn",
+    "quick.train.body": "Offizielle Fahrpläne",
+    "quick.tib.shortcuts": "TIB in Sóller:",
+    "quick.tib.stop": "Nächste Abfahrten · Zentrum von Sóller",
+    "quick.pharmacy.title": "Apotheke im Bereitschaftsdienst",
+    "quick.pharmacy.body": "Offizielle Suche nach der diensthabenden Apotheke in Sóller",
+    "weather.frameTitle": "AEMET-Vorhersage und Warnungen für Sóller",
+    "weather.title": "Wetter in Sóller",
+    "weather.body": "Zwei-Tages-Vorhersage und offizielle AEMET-Warnungen.",
+    "weather.source": "Vollständige Vorhersage bei AEMET ansehen ↗",
+    "mobility.title": "Mobilität jetzt",
+    "mobility.body": "Prüfe Störungen und Hinweise direkt bei den offiziellen Quellen.",
+    "mobility.visicar.title": "Straßen · VISICAR",
+    "mobility.visicar.body": "Sperrungen, Einschränkungen und Störungen in Echtzeit",
+    "mobility.tib.title": "TIB-Warnungen und Hinweise",
+    "mobility.tib.body": "Verspätungen, Haltestellenänderungen und Änderungen des Dienstes",
+    "mobility.zbe.title": "ZBE-Navigator · Prototyp",
+    "mobility.zbe.body": "Unverbindliche Routenauskunft; beachte immer die Beschilderung",
+    "emergency.title": "Notfälle und Wetter",
+    "emergency.body": "Automatische offizielle Warnungen und direkter Zugang zu sozialen Kanälen, die oft sofortige Aktualisierungen veröffentlichen.",
+    "emergency.aemet.title": "AEMET · Serra de Tramuntana",
+    "emergency.aemet.body": "Offizielle Wetterwarnungen",
+    "emergency.112.title": "Notruf 112 · Balearen",
+    "emergency.112.body": "Offizielle Information und Prävention",
+    "social.official": "Offizielle Kanäle für Hinweise:",
+    "social.note": "Sóller Ara kopiert diese Beiträge nicht automatisch: Soziale Netzwerke bleiben ein ergänzender Kanal, da viele Warnungen zuerst dort verbreitet werden.",
+    "liveSocial.eyebrow": "Soziale Netzwerke live",
+    "liveSocial.title": "Beiträge direkt von den offiziellen Plattformen",
+    "liveSocial.body": "Dieser Bereich zeigt öffentliche Inhalte direkt von X und Facebook. Wir erstellen noch keine einzelnen Zusammenfassungen unter Alle/Jetzt, da dafür ein offizieller API-Zugang erforderlich ist.",
+    "liveSocial.policeTutor": "Policía Tutor de Sóller",
+    "liveSocial.instagramNote": "Offizielles lokales Instagram, verifiziert über die Website der Gemeinde:",
+    "socialSources.eyebrow": "Soziale Quellen",
+    "socialSources.title": "Offizielle Konten und eingebundene Inhalte",
+    "socialSources.body": "Beiträge, die wir zuverlässig abrufen können, erscheinen als Karten. Andere offizielle Konten bleiben direkte Links, bis eine stabile Integration verfügbar ist.",
+    "socialSources.youtube": "YouTube · eingebundene Beiträge",
+    "socialSources.instagram": "Instagram · offizieller Zugang",
+    "socialSources.facebook": "Facebook · offizieller Zugang",
+    "socialSources.x": "X · offizieller Zugang",
+    "socialSources.policeTutor": "Policía Tutor de Sóller",
+    "socialSources.note": "Wir zeigen keine eingebetteten Fenster, die ausfallen oder blockiert werden könnten. Beiträge werden nur integriert, wenn die Quelle zuverlässig verfügbar ist.",
+    "quick.ora.title": "ORA und Parken",
+    "quick.ora.body": "Offizielle Informationen",
+    "quick.police.title": "Kommunalpolizei",
+    "quick.police.body": "Offizieller Kontakt",
+    "quick.taxi.title": "Radio Taxis Sóller",
+    "quick.taxi.body": "Offizieller Kontakt",
+    "footer.nonprofit": "Gemeinnütziges Projekt",
+    "card.original": "Original ansehen",
+    "card.caption": "Instagram-Text lesen",
+    "card.closeCaption": "Schließen",
+    "card.share": "Teilen",
+    "card.related": "Verwandte Inhalte",
+    "card.new": "Neu",
+    "empty": "Keine Beiträge entsprechen der Suche.",
+    "quick.mobility": "Mobilitätskarte",
+    "quick.zbe": "ZBE-Navigator",
+    "categories": {
+      "now": "Jetzt",
+      "news": "Nachrichten",
+      "agenda": "Veranstaltungen",
+      "alerts": "Hinweise",
+      "services": "Dienstleistungen",
+      "culture": "Kultur",
+      "sports": "Sport",
+      "commerce": "Lokales Gewerbe",
+      "politics": "Politik",
+      "social": "Soziale Netzwerke"
+    }
+  },
+  fr: {
+    "tagline": "Tout ce qui se passe à Sóller, au même endroit.",
+    "refresh.button": "Actualiser",
+    "nav.all": "Tout",
+    "nav.now": "Maintenant",
+    "nav.news": "Actualités",
+    "nav.agenda": "Agenda",
+    "nav.alerts": "Avis",
+    "alerts.current": "Avis officiels en cours",
+    "alerts.context": "Horaire indiqué par la source · Heure de Majorque",
+    "alerts.more": "Autres avis en cours",
+    "nav.services": "Services",
+    "nav.culture": "Culture",
+    "nav.sports": "Sports",
+    "nav.commerce": "Commerces",
+    "nav.social": "Réseaux sociaux",
+    "nav.politics": "Politique",
+    "nav.scrollHint": "Faites défiler pour voir les autres catégories →",
+    "hero.eyebrow": "Aujourd’hui à Sóller",
+    "hero.title": "L’actualité de Sóller, près de vous.",
+    "hero.body": "Actualités, avis et vie locale.",
+    "hero.statusTitle": "Sources locales connectées",
+    "hero.statusBody": "Sources locales + AEMET + YouTube",
+    "hero.statusHealthy": "{ok}/{total} sources mises à jour",
+    "hero.statusHealthyBody": "Toutes les sources ont répondu correctement.",
+    "hero.statusPartial": "{ok}/{total} sources disponibles",
+    "hero.statusPartialBody": "Certaines sources n’ont pas répondu lors de la dernière mise à jour.",
+    "feed.eyebrow": "Actualité",
+    "feed.title": "Publications à la une",
+    "feed.more": "Voir plus",
+    "feed.progress": "{shown} sur {total} publications affichées",
+    "feed.loading": "Chargement de la mise à jour…",
+    "feed.updated": "Dernière mise à jour",
+    "feed.demo": "Données de démonstration : la source automatique n’est pas encore disponible.",
+    "search.placeholder": "Rechercher…",
+    "date.filter": "Filtrer par date",
+    "date.from": "Du",
+    "date.until": "Au",
+    "date.clear": "Effacer les dates",
+    "date.help": "Date de publication · Heure de Majorque · Jours sélectionnés inclus",
+    "date.invalid": "La date de fin doit être égale ou postérieure à la date de début.",
+    "source.label": "Source",
+    "source.all": "Toutes les sources",
+    "source.unknown": "Source non indiquée",
+    "quick.eyebrow": "Accès utiles",
+    "quick.more": "Tous les services, mobilité et météo",
+    "quick.bus": "Bus TIB",
+    "quick.title": "Mobilité et services officiels",
+    "quick.body": "Liens directs vers les services officiels, sans copier les horaires, tarifs ni contenus protégés.",
+    "quick.train.title": "Train et tramway",
+    "quick.train.body": "Horaires officiels",
+    "quick.tib.shortcuts": "TIB à Sóller :",
+    "quick.tib.stop": "Prochains départs · centre de Sóller",
+    "quick.pharmacy.title": "Pharmacie de garde",
+    "quick.pharmacy.body": "Consulter les pharmacies de garde officielles de Sóller",
+    "weather.frameTitle": "Prévisions et alertes AEMET pour Sóller",
+    "weather.title": "La météo à Sóller",
+    "weather.body": "Prévisions sur deux jours et alertes officielles AEMET.",
+    "weather.source": "Voir toutes les prévisions sur AEMET ↗",
+    "mobility.title": "Mobilité en ce moment",
+    "mobility.body": "Consultez les incidents et avis directement auprès des sources officielles.",
+    "mobility.visicar.title": "Routes · VISICAR",
+    "mobility.visicar.body": "Fermetures, restrictions et incidents en temps réel",
+    "mobility.tib.title": "Alertes et avis TIB",
+    "mobility.tib.body": "Retards, changements d’arrêt et modifications du service",
+    "mobility.zbe.title": "Navigateur ZBE · prototype",
+    "mobility.zbe.body": "Itinéraires indicatifs ; respectez toujours la signalisation",
+    "emergency.title": "Urgences et météo",
+    "emergency.body": "Alertes officielles automatiques et accès direct aux réseaux qui publient souvent des mises à jour immédiates.",
+    "emergency.aemet.title": "AEMET · Serra de Tramuntana",
+    "emergency.aemet.body": "Alertes météo officielles",
+    "emergency.112.title": "Urgences 112 · Îles Baléares",
+    "emergency.112.body": "Informations et prévention officielles",
+    "social.official": "Réseaux officiels d’alertes :",
+    "social.note": "Sóller Ara ne copie pas automatiquement ces publications : les réseaux sociaux restent un canal complémentaire, car de nombreuses alertes y sont diffusées en premier.",
+    "liveSocial.eyebrow": "Réseaux sociaux en direct",
+    "liveSocial.title": "Publications diffusées par les plateformes officielles",
+    "liveSocial.body": "Ce bloc affiche du contenu public directement depuis X et Facebook. Nous ne le transformons pas encore en résumés individuels dans Tout/Maintenant, car cela nécessite un accès officiel aux API.",
+    "liveSocial.policeTutor": "Policía Tutor de Sóller",
+    "liveSocial.instagramNote": "Instagram officiel local vérifié sur le site municipal :",
+    "socialSources.eyebrow": "Sources sociales",
+    "socialSources.title": "Comptes officiels et contenus intégrés",
+    "socialSources.body": "Les publications récupérées de manière fiable apparaissent sous forme de cartes. Les autres comptes officiels restent accessibles par des liens directs en attendant une intégration stable.",
+    "socialSources.youtube": "YouTube · publications intégrées",
+    "socialSources.instagram": "Instagram · accès officiel",
+    "socialSources.facebook": "Facebook · accès officiel",
+    "socialSources.x": "X · accès officiel",
+    "socialSources.policeTutor": "Policía Tutor de Sóller",
+    "socialSources.note": "Nous n’affichons pas de fenêtres intégrées susceptibles de tomber en panne ou d’être bloquées. Les publications sont intégrées uniquement si la source est fiable.",
+    "quick.ora.title": "ORA et stationnement",
+    "quick.ora.body": "Informations officielles",
+    "quick.police.title": "Police locale",
+    "quick.police.body": "Contact officiel",
+    "quick.taxi.title": "Radio Taxis Sóller",
+    "quick.taxi.body": "Contact officiel",
+    "footer.nonprofit": "Projet à but non lucratif",
+    "card.original": "Voir l’original",
+    "card.caption": "Lire le texte d’Instagram",
+    "card.closeCaption": "Fermer",
+    "card.share": "Partager",
+    "card.related": "Contenu associé",
+    "card.new": "Nouveau",
+    "empty": "Aucune publication ne correspond à la recherche.",
+    "quick.mobility": "Carte de mobilité",
+    "quick.zbe": "Navigateur ZBE",
+    "categories": {
+      "now": "Maintenant",
+      "news": "Actualités",
+      "agenda": "Agenda",
+      "alerts": "Avis",
+      "services": "Services",
+      "culture": "Culture",
+      "sports": "Sports",
+      "commerce": "Commerces",
+      "politics": "Politique",
+      "social": "Réseaux sociaux"
+    }
   }
 };
-
-const extraLocaleText = { de:["Alles, was in Sóller passiert, an einem Ort.","Aktualisieren","Alle","Jetzt","Nachrichten","Veranstaltungen","Hinweise","Aktuelle offizielle Hinweise","Von der Quelle angegebene Uhrzeit · Ortszeit Mallorca","Weitere aktuelle Hinweise","Dienstleistungen","Kultur","Sport","Lokales Gewerbe","Soziale Netzwerke","Politik","Wischen, um weitere Kategorien zu sehen →","Heute in Sóller","Aktuelles aus Sóller, ganz in deiner Nähe.","Nachrichten, Hinweise und lokales Leben.","Lokale Quellen verbunden","Lokale Quellen + AEMET + YouTube","{ok}/{total} Quellen aktualisiert","Alle Quellen haben korrekt geantwortet.","{ok}/{total} Quellen verfügbar","Mindestens eine Quelle hat bei der letzten Aktualisierung nicht geantwortet.","Aktuelles","Ausgewählte Beiträge","Mehr anzeigen","{shown} von {total} Beiträgen angezeigt","Aktualisierung wird geladen …","Zuletzt aktualisiert","Demodaten: Die automatische Quelle ist noch nicht verfügbar.","Suchen …","Nach Datum filtern","Von","Bis","Datumsangaben löschen","Veröffentlichungsdatum · Mallorca-Zeit · Die ausgewählten Tage sind eingeschlossen","Das Enddatum muss am oder nach dem Startdatum liegen.","Quelle","Alle Quellen","Quelle nicht angegeben","Nützliche Zugänge","Alle Dienste, Mobilität und Wetter","TIB-Busse","Mobilität und offizielle Dienste","Direkte Links zu offiziellen Diensten, ohne Fahrpläne, Tarife oder geschützte Inhalte zu kopieren.","Zug und Straßenbahn","Offizielle Fahrpläne","TIB in Sóller:","Nächste Abfahrten · Zentrum von Sóller","Apotheke im Bereitschaftsdienst","Offizielle Suche nach der diensthabenden Apotheke in Sóller","AEMET-Vorhersage und Warnungen für Sóller","Wetter in Sóller","Zwei-Tages-Vorhersage und offizielle AEMET-Warnungen.","Vollständige Vorhersage bei AEMET ansehen ↗","Mobilität jetzt","Prüfe Störungen und Hinweise direkt bei den offiziellen Quellen.","Straßen · VISICAR","Sperrungen, Einschränkungen und Störungen in Echtzeit","TIB-Warnungen und Hinweise","Verspätungen, Haltestellenänderungen und Änderungen des Dienstes","ZBE-Navigator · Prototyp","Unverbindliche Routenauskunft; beachte immer die Beschilderung","Notfälle und Wetter","Automatische offizielle Warnungen und direkter Zugang zu sozialen Kanälen, die oft sofortige Aktualisierungen veröffentlichen.","AEMET · Serra de Tramuntana","Offizielle Wetterwarnungen","Notruf 112 · Balearen","Offizielle Information und Prävention","Offizielle Kanäle für Hinweise:","Sóller Ara kopiert diese Beiträge nicht automatisch: Soziale Netzwerke bleiben ein ergänzender Kanal, da viele Warnungen zuerst dort verbreitet werden.","Soziale Netzwerke live","Beiträge direkt von den offiziellen Plattformen","Dieser Bereich zeigt öffentliche Inhalte direkt von X und Facebook. Wir erstellen noch keine einzelnen Zusammenfassungen unter Alle/Jetzt, da dafür ein offizieller API-Zugang erforderlich ist.","Policía Tutor de Sóller","Offizielles lokales Instagram, verifiziert über die Website der Gemeinde:","Soziale Quellen","Offizielle Konten und eingebundene Inhalte","Beiträge, die wir zuverlässig abrufen können, erscheinen als Karten. Andere offizielle Konten bleiben direkte Links, bis eine stabile Integration verfügbar ist.","YouTube · eingebundene Beiträge","Instagram · offizieller Zugang","Facebook · offizieller Zugang","X · offizieller Zugang","Policía Tutor de Sóller","Wir zeigen keine eingebetteten Fenster, die ausfallen oder blockiert werden könnten. Beiträge werden nur integriert, wenn die Quelle zuverlässig verfügbar ist.","ORA und Parken","Offizielle Informationen","Kommunalpolizei","Offizieller Kontakt","Radio Taxis Sóller","Offizieller Kontakt","Gemeinnütziges Projekt","Original ansehen","Instagram-Text lesen","Schließen","Teilen","Verwandte Inhalte","Neu","Keine Beiträge entsprechen der Suche."], fr:["Tout ce qui se passe à Sóller, au même endroit.","Actualiser","Tout","Maintenant","Actualités","Agenda","Avis","Avis officiels en cours","Horaire indiqué par la source · Heure de Majorque","Autres avis en cours","Services","Culture","Sports","Commerces","Réseaux sociaux","Politique","Faites défiler pour voir les autres catégories →","Aujourd’hui à Sóller","L’actualité de Sóller, près de vous.","Actualités, avis et vie locale.","Sources locales connectées","Sources locales + AEMET + YouTube","{ok}/{total} sources mises à jour","Toutes les sources ont répondu correctement.","{ok}/{total} sources disponibles","Certaines sources n’ont pas répondu lors de la dernière mise à jour.","Actualité","Publications à la une","Voir plus","{shown} sur {total} publications affichées","Chargement de la mise à jour…","Dernière mise à jour","Données de démonstration : la source automatique n’est pas encore disponible.","Rechercher…","Filtrer par date","Du","Au","Effacer les dates","Date de publication · Heure de Majorque · Jours sélectionnés inclus","La date de fin doit être égale ou postérieure à la date de début.","Source","Toutes les sources","Source non indiquée","Accès utiles","Tous les services, mobilité et météo","Bus TIB","Mobilité et services officiels","Liens directs vers les services officiels, sans copier les horaires, tarifs ni contenus protégés.","Train et tramway","Horaires officiels","TIB à Sóller :","Prochains départs · centre de Sóller","Pharmacie de garde","Consulter les pharmacies de garde officielles de Sóller","Prévisions et alertes AEMET pour Sóller","La météo à Sóller","Prévisions sur deux jours et alertes officielles AEMET.","Voir toutes les prévisions sur AEMET ↗","Mobilité en ce moment","Consultez les incidents et avis directement auprès des sources officielles.","Routes · VISICAR","Fermetures, restrictions et incidents en temps réel","Alertes et avis TIB","Retards, changements d’arrêt et modifications du service","Navigateur ZBE · prototype","Itinéraires indicatifs ; respectez toujours la signalisation","Urgences et météo","Alertes officielles automatiques et accès direct aux réseaux qui publient souvent des mises à jour immédiates.","AEMET · Serra de Tramuntana","Alertes météo officielles","Urgences 112 · Îles Baléares","Informations et prévention officielles","Réseaux officiels d’alertes :","Sóller Ara ne copie pas automatiquement ces publications : les réseaux sociaux restent un canal complémentaire, car de nombreuses alertes y sont diffusées en premier.","Réseaux sociaux en direct","Publications diffusées par les plateformes officielles","Ce bloc affiche du contenu public directement depuis X et Facebook. Nous ne le transformons pas encore en résumés individuels dans Tout/Maintenant, car cela nécessite un accès officiel aux API.","Policía Tutor de Sóller","Instagram officiel local vérifié sur le site municipal :","Sources sociales","Comptes officiels et contenus intégrés","Les publications récupérées de manière fiable apparaissent sous forme de cartes. Les autres comptes officiels restent accessibles par des liens directs en attendant une intégration stable.","YouTube · publications intégrées","Instagram · accès officiel","Facebook · accès officiel","X · accès officiel","Policía Tutor de Sóller","Nous n’affichons pas de fenêtres intégrées susceptibles de tomber en panne ou d’être bloquées. Les publications sont intégrées uniquement si la source est fiable.","ORA et stationnement","Informations officielles","Police locale","Contact officiel","Radio Taxis Sóller","Contact officiel","Projet à but non lucratif","Voir l’original","Lire le texte d’Instagram","Fermer","Partager","Contenu associé","Nouveau","Aucune publication ne correspond à la recherche."] };
-const extraLocaleCategories = {
-  de: { now:"Jetzt",news:"Nachrichten",agenda:"Veranstaltungen",alerts:"Hinweise",services:"Dienstleistungen",culture:"Kultur",sports:"Sport",commerce:"Lokales Gewerbe",politics:"Politik",social:"Soziale Netzwerke" },
-  fr: { now:"Maintenant",news:"Actualités",agenda:"Agenda",alerts:"Avis",services:"Services",culture:"Culture",sports:"Sports",commerce:"Commerces",politics:"Politique",social:"Réseaux sociaux" }
-};
-const localeKeys = Object.keys(translations.en).filter(key => key !== "categories");
-for (const locale of ["de", "fr"]) {
-  translations[locale] = Object.fromEntries([
-    ...localeKeys.map((key, index) => [key, extraLocaleText[locale][index]]),
-    ["categories", extraLocaleCategories[locale]],
-  ]);
-}
 
 const demoPosts = [
   {
@@ -403,16 +627,10 @@ function syncFeedUrl() {
     if (value) url.searchParams.set(key, value);
     else url.searchParams.delete(key);
   }
-  window.history.replaceState(null, "", url.toString());
+  if (url.href !== window.location.href) {
+    try { window.history.replaceState(window.history.state, "", url.href); } catch { /* History may be restricted. */ }
+  }
 }
-
-function updateCategoryScrollHint() {
-  const nav = document.querySelector(".category-nav");
-  const hint = document.getElementById("categoryScrollHint");
-  if (nav && hint) hint.hidden = nav.scrollWidth <= nav.clientWidth + 2;
-}
-
-window.addEventListener?.("resize", updateCategoryScrollHint);
 
 function updateCategoryScrollHint() {
   const nav = document.querySelector(".category-nav");
@@ -486,7 +704,7 @@ function renderCurrentAlerts(candidates) {
     if (currentAlerts.innerHTML) currentAlerts.innerHTML = "";
     return;
   }
-  const locale = currentLanguage === "ca" ? "ca-ES" : currentLanguage === "es" ? "es-ES" : "en-GB";
+  const locale = currentLanguage === "en" ? "en-GB" : currentLanguage;
   const formatter = new Intl.DateTimeFormat(locale, {timeZone:"Europe/Madrid", day:"2-digit", month:"short", hour:"2-digit", minute:"2-digit", hourCycle:"h23"});
   const item = post => `<li class="current-alert-item">
       <a href="${escapeAttribute(safeLinkUrl(post.url))}" target="_blank" rel="noopener noreferrer">${escapeHtml(post.title)}</a>
@@ -510,6 +728,8 @@ function renderAlertStatus(post) {
   const labels = {
     ca: {expired:"Avís finalitzat", archived:"Avís arxivat", unverified:"Vigència no confirmada", scheduled:"Avís previst"},
     es: {expired:"Aviso finalizado", archived:"Aviso archivado", unverified:"Vigencia sin confirmar", scheduled:"Aviso previsto"},
+    de: {expired:"Warnung abgelaufen", archived:"Archivierte Warnung", unverified:"Gültigkeit unbestätigt", scheduled:"Angekündigte Warnung"},
+    fr: {expired:"Alerte terminée", archived:"Alerte archivée", unverified:"Validité non confirmée", scheduled:"Alerte à venir"},
     en: {expired:"Expired alert", archived:"Archived alert", unverified:"Validity unconfirmed", scheduled:"Scheduled alert"},
   };
   const label = labels[currentLanguage]?.[state];
@@ -560,8 +780,7 @@ function iconFor(category) {
 
 function applyTranslations() {
   document.documentElement.lang = currentLanguage;
-  updateCategoryScrollHint();
-  updateCategoryScrollHint();
+
   languageSelect.value = currentLanguage;
 
   document.querySelectorAll("[data-i18n]").forEach((element) => {
@@ -572,6 +791,7 @@ function applyTranslations() {
     element.placeholder = t(element.dataset.i18nPlaceholder);
   });
 
+  updateCategoryScrollHint();
   const aemetWidget = document.getElementById("aemetWidget");
   if (aemetWidget) {
     const weatherLanguage = ["ca", "es", "en"].includes(currentLanguage) ? currentLanguage : "en";
@@ -623,7 +843,7 @@ function updateLastUpdated() {
     return;
   }
   const date = new Date(fetchedAt);
-  const locale = currentLanguage === "ca" ? "ca-ES" : currentLanguage === "es" ? "es-ES" : "en-GB";
+  const locale = currentLanguage === "en" ? "en-GB" : currentLanguage;
   const formatted = new Intl.DateTimeFormat(locale, {
     day: "2-digit",
     month: "short",
@@ -684,7 +904,8 @@ function populateSourceSelect() {
     + options.map(source => `<option value="${escapeAttribute(source.id)}">${escapeHtml(source.name)}</option>`).join("");
 
   sourceSelect.value = options.some(source => source.id === currentValue) ? currentValue : "all";
-  currentSource = sourceSelect.value;
+  // The initial translation pass runs before the source list arrives.
+  if (options.length) currentSource = sourceSelect.value;
   if (searchInput) searchInput.value = currentSearch;
   if (dateFromInput) dateFromInput.value = currentDateFrom;
   if (dateUntilInput) dateUntilInput.value = currentDateUntil;
@@ -721,7 +942,7 @@ function updateDateFilters() {
   }
   if (clearDatesButton) clearDatesButton.disabled = !currentDateFrom && !currentDateUntil;
   if (dateFilterSummary) {
-    const locale = currentLanguage === "ca" ? "ca-ES" : currentLanguage === "es" ? "es-ES" : "en-GB";
+    const locale = currentLanguage === "en" ? "en-GB" : currentLanguage;
     const formatter = new Intl.DateTimeFormat(locale, {
       timeZone: "UTC", day: "2-digit", month: "2-digit", year: "numeric",
     });
@@ -841,7 +1062,12 @@ function renderPostCard(post) {
     const socialEmbed = renderSocialEmbed(post);
     const captionSource = usesOriginalEmbed ? originalUrl : post.watch_instagram ? safeUrl : "";
     const captionUrl = captionSource && getEmbeddablePlatform(captionSource) === "instagram" ? captionSource : "";
-    const instagramExcerpt = captionUrl && post.summary ? `<p class="instagram-summary">${escapeHtml(post.summary)}</p>` : "";
+    const caption = post.instagram_caption || post.caption ||
+      (usesOriginalEmbed && post.content_policy === "manual_link_reference" ? post.summary : "");
+    const instagramExcerpt = captionUrl && typeof caption === "string" && caption.trim()
+      && post.content_policy !== "headline_date_link_only"
+      && !/^(?:La publicación (?:menciona|trata de)|Publicación sin descripción)/i.test(caption.trim())
+      ? `<p class="instagram-summary">${escapeHtml(caption.trim())}</p>` : "";
     const socialLabel = post.source_type === "social" && post.platform
       ? `<span class="social-platform">${escapeHtml(post.platform)}</span>`
       : "";
