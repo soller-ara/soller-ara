@@ -1,5 +1,5 @@
 {
-  "version": 59,
+  "version": 60,
   "sources": [
     {
       "id": "ajuntament-soller-noticies",
@@ -1748,6 +1748,65 @@
       "verification_url": "https://mallorca.utmb.world/es",
       "verification_method": "official_event_channel_feed_and_oembed",
       "verified_at": "2026-12-05"
+    },
+    {
+      "id": "ajuntament-soller-agenda",
+      "name": "Ajuntament de Sóller · Agenda",
+      "type": "rss",
+      "url": "https://ajsoller.net/ca/agenda/rss.xml",
+      "language": "ca",
+      "locality": "Sóller",
+      "source_type": "institution",
+      "max_items": 10,
+      "max_age_days": 60,
+      "enabled": true,
+      "force_category": "agenda",
+      "image_policy": "disabled_until_rights_verified",
+      "content_policy": "headline_date_link_only",
+      "rights_status": "link_only_no_media_license",
+      "verification_url": "https://ajsoller.net/ca/agenda",
+      "verification_method": "official_agenda_feed_original_publication_date",
+      "verified_at": "2026-12-18"
+    },
+    {
+      "language": "de",
+      "locality": "Sóller / Port de Sóller / Fornalutx / Biniaraix / Deià",
+      "max_age_days": 60,
+      "enabled": true,
+      "image_policy": "disabled_until_rights_verified",
+      "content_policy": "headline_date_link_only",
+      "rights_status": "link_only_no_media_license",
+      "verified_at": "2026-12-18",
+      "id": "mallorca-magazin-soller",
+      "name": "Mallorca Magazin · Sóller",
+      "type": "html_listing_regex",
+      "url": "https://www.mallorcamagazin.com/etiqueta/S%C3%B3ller/1.html",
+      "source_type": "media",
+      "max_items": 3,
+      "include_keywords": [
+        "Sóller",
+        "Soller",
+        "Port de Sóller",
+        "Port de Soller",
+        "Vall de Sóller",
+        "Vall de Soller",
+        "Fornalutx",
+        "Biniaraix",
+        "Deià",
+        "Deia"
+      ],
+      "filter_title_only": true,
+      "allowed_host": "mallorcamagazin.com",
+      "article_url_regex": "/\\d{4}/\\d{2}/\\d{2}/\\d+/[^/?#]+\\.html$",
+      "prefilter_url_keywords": [
+        "soller",
+        "fornalutx",
+        "biniaraix",
+        "deia"
+      ],
+      "strict_publication_date": true,
+      "verification_url": "https://www.mallorcamagazin.com/etiqueta/S%C3%B3ller/1.html",
+      "verification_method": "original_article_published_time_metadata"
     }
   ],
   "manual_sources": [
@@ -1846,6 +1905,22 @@
       "category": "agenda",
       "review_note": "Consulta la programació i verifica cada anunci a la pàgina original. La data de l'activitat no acredita la data de publicació.",
       "verification_method": "official_association_programme_manual_review"
+    },
+    {
+      "collection_mode": "manual",
+      "language": "ca",
+      "source_type": "official",
+      "content_policy": "headline_date_link_only",
+      "image_policy": "disabled_until_rights_verified",
+      "rights_status": "link_only_no_media_license",
+      "verified_at": "2026-12-18",
+      "id": "boib-soller-manual",
+      "name": "BOIB · Sóller i entorn",
+      "url": "https://www.caib.es/eboibfront/ES",
+      "locality": "Sóller / Port de Sóller / Fornalutx / Deià",
+      "category": "news",
+      "review_note": "El canal RSS recoge boletines completos. Comprueba el municipio, la fecha y el enlace individual del anuncio antes de compartirlo. Evita duplicados y datos personales.",
+      "verification_method": "official_bulletin_rss_issue_manual_review"
     }
   ]
 }
