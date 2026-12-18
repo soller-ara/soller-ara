@@ -1658,8 +1658,25 @@ def main() -> int:
     for source in config.get("sources", []):
         if not source.get("enabled", True):
             continue
+        checked = []
         try:
-            source_posts = fetch_source(source)
+            if source.get("type") == "boib":
+                try:
+                    from boib import collect
+                except ModuleNotFoundError:
+                    from scripts.boib import collect
+                old = json.loads(OUTPUT_FILE.read_text(encoding="utf-8")) if OUTPUT_FILE.exists() else {}
+                checked = next((row.get("checked_issues", []) for row in old.get("source_status", [])
+                                if row.get("source_id") == source["id"]), [])
+                entries, checked = collect(checked, USER_AGENT)
+                by_url = {p["url"]: p for p in previous if p.get("source_id") == source["id"]}
+                for title, url, stamp in entries:
+                    post = build_post(source, title, "", url, stamp)
+                    post["id"] = stable_id(source["id"], url, "")
+                    by_url[url] = post
+                source_posts = list(by_url.values())
+            else:
+                source_posts = fetch_source(source)
             source_posts = filter_by_keywords(source, source_posts)
             source_posts = filter_by_max_age(source, source_posts)
             archived_count = 0
@@ -1703,6 +1720,8 @@ def main() -> int:
                 "error": message,
             })
             print(f"ERROR {source.get('name', source.get('id'))}: {message}", file=sys.stderr)
+        if source.get("type") == "boib":
+            source_status[-1]["checked_issues"] = checked
 
     posts.extend(manual_posts)
     if manual_posts:
