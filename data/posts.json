@@ -12,7 +12,7 @@
       "count": 10,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2026-12-18T16:44:00.527842+00:00"
+      "checked_at": "2026-12-18T17:09:22.081718+00:00"
     },
     {
       "source_id": "soller-2010",
@@ -23,7 +23,7 @@
       "count": 3,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2026-12-18T16:44:00.527842+00:00"
+      "checked_at": "2026-12-18T17:09:22.081718+00:00"
     },
     {
       "source_id": "aemet-avisos-mallorca",
@@ -34,7 +34,7 @@
       "count": 84,
       "archived_count": 77,
       "error": null,
-      "checked_at": "2026-12-18T16:44:00.527842+00:00"
+      "checked_at": "2026-12-18T17:09:22.081718+00:00"
     },
     {
       "source_id": "youtube-ajuntament-soller",
@@ -45,7 +45,7 @@
       "count": 4,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2026-12-18T16:44:00.527842+00:00"
+      "checked_at": "2026-12-18T17:09:22.081718+00:00"
     },
     {
       "source_id": "youtube-ib3-noticies-soller",
@@ -56,7 +56,7 @@
       "count": 0,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2026-12-18T16:44:00.527842+00:00"
+      "checked_at": "2026-12-18T17:09:22.081718+00:00"
     },
     {
       "source_id": "goib-noticies-soller",
@@ -67,7 +67,7 @@
       "count": 3,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2026-12-18T16:44:00.527842+00:00"
+      "checked_at": "2026-12-18T17:09:22.081718+00:00"
     },
     {
       "source_id": "ib3-noticies-soller",
@@ -78,7 +78,7 @@
       "count": 6,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2026-12-18T16:44:00.527842+00:00"
+      "checked_at": "2026-12-18T17:09:22.081718+00:00"
     },
     {
       "source_id": "dbalears-soller",
@@ -89,7 +89,7 @@
       "count": 0,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2026-12-18T16:44:00.527842+00:00"
+      "checked_at": "2026-12-18T17:09:22.081718+00:00"
     },
     {
       "source_id": "diario-mallorca-soller",
@@ -100,11 +100,11 @@
       "count": 8,
       "archived_count": 0,
       "error": null,
-      "api_oldest_query_checked_at": "2026-12-18T15:00:42.760059+00:00",
-      "api_latest_query_checked_at": "2026-12-18T16:38:28.284314+00:00",
-      "api_requests_this_month": 1250,
+      "api_oldest_query_checked_at": "2026-12-18T16:00:43.043607+00:00",
+      "api_latest_query_checked_at": "2026-12-18T17:00:52.335298+00:00",
+      "api_requests_this_month": 1251,
       "api_monthly_limit": 2700,
-      "checked_at": "2026-12-18T16:44:00.527842+00:00"
+      "checked_at": "2026-12-18T17:09:22.081718+00:00"
     },
     {
       "source_id": "ultima-hora-soller",
@@ -115,7 +115,7 @@
       "count": 21,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2026-12-18T16:44:00.527842+00:00"
+      "checked_at": "2026-12-18T17:09:22.081718+00:00"
     },
     {
       "source_id": "mallorca-directo-soller",
@@ -126,7 +126,7 @@
       "count": 0,
       "retained_count": 0,
       "error": "HTTP 410 Gone: la font ha retirat aquesta pàgina; pendent d'un canal alternatiu verificat.",
-      "checked_at": "2026-12-18T16:44:00.527842+00:00"
+      "checked_at": "2026-12-18T17:09:22.081718+00:00"
     },
     {
       "source_id": "tib-avisos-soller",
@@ -137,7 +137,7 @@
       "count": 1,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2026-12-18T16:44:00.527842+00:00"
+      "checked_at": "2026-12-18T17:09:22.081718+00:00"
     },
     {
       "source_id": "consell-mallorca-soller",
@@ -148,7 +148,7 @@
       "count": 1,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2026-12-18T16:44:00.527842+00:00"
+      "checked_at": "2026-12-18T17:09:22.081718+00:00"
     },
     {
       "source_id": "youtube-can-prunera",
@@ -159,7 +159,7 @@
       "count": 4,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2026-12-18T16:44:00.527842+00:00"
+      "checked_at": "2026-12-18T17:09:22.081718+00:00"
     },
     {
       "source_id": "youtube-aires-sollerics",
@@ -170,7 +170,7 @@
       "count": 0,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2026-12-18T16:44:00.527842+00:00"
+      "checked_at": "2026-12-18T17:09:22.081718+00:00"
     },
     {
       "source_id": "youtube-xeremiers-soller",
@@ -181,7 +181,7 @@
       "count": 1,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2026-12-18T16:44:00.527842+00:00"
+      "checked_at": "2026-12-18T17:09:22.081718+00:00"
     },
     {
       "source_id": "youtube-club-volei-soller",
@@ -192,7 +192,7 @@
       "count": 3,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2026-12-18T16:44:00.527842+00:00"
+      "checked_at": "2026-12-18T17:09:22.081718+00:00"
     },
     {
       "source_id": "youtube-ballades-mallorca-soller",
@@ -203,7 +203,7 @@
       "count": 0,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2026-12-18T16:44:00.527842+00:00"
+      "checked_at": "2026-12-18T17:09:22.081718+00:00"
     },
     {
       "source_id": "youtube-tramuntana-xxi",
@@ -214,7 +214,7 @@
       "count": 0,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2026-12-18T16:44:00.527842+00:00"
+      "checked_at": "2026-12-18T17:09:22.081718+00:00"
     },
     {
       "source_id": "youtube-gob-mallorca-soller",
@@ -225,7 +225,7 @@
       "count": 0,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2026-12-18T16:44:00.527842+00:00"
+      "checked_at": "2026-12-18T17:09:22.081718+00:00"
     },
     {
       "source_id": "youtube-museu-maritim-soller",
@@ -236,7 +236,7 @@
       "count": 0,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2026-12-18T16:44:00.527842+00:00"
+      "checked_at": "2026-12-18T17:09:22.081718+00:00"
     },
     {
       "source_id": "youtube-serra-tramuntana",
@@ -247,7 +247,7 @@
       "count": 1,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2026-12-18T16:44:00.527842+00:00"
+      "checked_at": "2026-12-18T17:09:22.081718+00:00"
     },
     {
       "source_id": "youtube-consell-mallorca-soller",
@@ -258,7 +258,7 @@
       "count": 0,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2026-12-18T16:44:00.527842+00:00"
+      "checked_at": "2026-12-18T17:09:22.081718+00:00"
     },
     {
       "source_id": "mucbo-noticies",
@@ -269,7 +269,7 @@
       "count": 10,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2026-12-18T16:44:00.527842+00:00"
+      "checked_at": "2026-12-18T17:09:22.081718+00:00"
     },
     {
       "source_id": "can-prunera-noticies",
@@ -280,7 +280,7 @@
       "count": 5,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2026-12-18T16:44:00.527842+00:00"
+      "checked_at": "2026-12-18T17:09:22.081718+00:00"
     },
     {
       "source_id": "cronica-balear-soller",
@@ -291,11 +291,11 @@
       "count": 0,
       "archived_count": 0,
       "error": null,
-      "api_oldest_query_checked_at": "2026-12-18T15:00:42.760059+00:00",
-      "api_latest_query_checked_at": "2026-12-18T16:38:28.284314+00:00",
-      "api_requests_this_month": 1250,
+      "api_oldest_query_checked_at": "2026-12-18T16:00:43.043607+00:00",
+      "api_latest_query_checked_at": "2026-12-18T17:00:52.335298+00:00",
+      "api_requests_this_month": 1251,
       "api_monthly_limit": 2700,
-      "checked_at": "2026-12-18T16:44:00.527842+00:00"
+      "checked_at": "2026-12-18T17:09:22.081718+00:00"
     },
     {
       "source_id": "ara-balears-soller",
@@ -306,7 +306,7 @@
       "count": 0,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2026-12-18T16:44:00.527842+00:00"
+      "checked_at": "2026-12-18T17:09:22.081718+00:00"
     },
     {
       "source_id": "fora-vila-soller",
@@ -317,7 +317,7 @@
       "count": 0,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2026-12-18T16:44:00.527842+00:00"
+      "checked_at": "2026-12-18T17:09:22.081718+00:00"
     },
     {
       "source_id": "tren-soller-noticies",
@@ -328,7 +328,7 @@
       "count": 0,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2026-12-18T16:44:00.527842+00:00"
+      "checked_at": "2026-12-18T17:09:22.081718+00:00"
     },
     {
       "source_id": "ajuntament-fornalutx-noticies",
@@ -339,7 +339,7 @@
       "count": 6,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2026-12-18T16:44:00.527842+00:00"
+      "checked_at": "2026-12-18T17:09:22.081718+00:00"
     },
     {
       "source_id": "futbol-balear-cf-soller",
@@ -350,7 +350,7 @@
       "count": 1,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2026-12-18T16:44:00.527842+00:00"
+      "checked_at": "2026-12-18T17:09:22.081718+00:00"
     },
     {
       "source_id": "mancomunitat-tramuntana-soller",
@@ -361,7 +361,7 @@
       "count": 0,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2026-12-18T16:44:00.527842+00:00"
+      "checked_at": "2026-12-18T17:09:22.081718+00:00"
     },
     {
       "source_id": "youtube-sus-mallorca-soller",
@@ -372,7 +372,7 @@
       "count": 0,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2026-12-18T16:44:00.527842+00:00"
+      "checked_at": "2026-12-18T17:09:22.081718+00:00"
     },
     {
       "source_id": "partido-popular-soller",
@@ -383,7 +383,7 @@
       "count": 0,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2026-12-18T16:44:00.527842+00:00"
+      "checked_at": "2026-12-18T17:09:22.081718+00:00"
     },
     {
       "source_id": "ports-ib-port-soller",
@@ -394,7 +394,7 @@
       "count": 0,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2026-12-18T16:44:00.527842+00:00"
+      "checked_at": "2026-12-18T17:09:22.081718+00:00"
     },
     {
       "source_id": "mes-per-soller",
@@ -405,7 +405,7 @@
       "count": 8,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2026-12-18T16:44:00.527842+00:00"
+      "checked_at": "2026-12-18T17:09:22.081718+00:00"
     },
     {
       "source_id": "psib-psoe-soller",
@@ -416,18 +416,18 @@
       "count": 0,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2026-12-18T16:44:00.527842+00:00"
+      "checked_at": "2026-12-18T17:09:22.081718+00:00"
     },
     {
       "source_id": "uep-mallorca-soller",
       "name": "UEP! Mallorca · Sóller i Fornalutx",
       "source_type": "media",
       "method": "rss",
-      "ok": true,
+      "ok": false,
       "count": 2,
-      "archived_count": 0,
-      "error": null,
-      "checked_at": "2026-12-18T16:44:00.527842+00:00"
+      "retained_count": 2,
+      "error": "<urlopen error timed out>",
+      "checked_at": "2026-12-18T17:09:22.081718+00:00"
     },
     {
       "source_id": "ies-guillem-colom-casasnoves",
@@ -438,7 +438,7 @@
       "count": 0,
       "retained_count": 0,
       "error": "<urlopen error timed out>",
-      "checked_at": "2026-12-18T16:44:00.527842+00:00"
+      "checked_at": "2026-12-18T17:09:22.081718+00:00"
     },
     {
       "source_id": "ajuntament-deia-noticies",
@@ -449,7 +449,7 @@
       "count": 9,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2026-12-18T16:44:00.527842+00:00"
+      "checked_at": "2026-12-18T17:09:22.081718+00:00"
     },
     {
       "source_id": "mallorcadiario-soller",
@@ -460,7 +460,7 @@
       "count": 0,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2026-12-18T16:44:00.527842+00:00"
+      "checked_at": "2026-12-18T17:09:22.081718+00:00"
     },
     {
       "source_id": "fibwi-diario-soller",
@@ -471,7 +471,7 @@
       "count": 0,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2026-12-18T16:44:00.527842+00:00"
+      "checked_at": "2026-12-18T17:09:22.081718+00:00"
     },
     {
       "source_id": "youtube-fibwi-diario-soller",
@@ -482,7 +482,7 @@
       "count": 0,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2026-12-18T16:44:00.527842+00:00"
+      "checked_at": "2026-12-18T17:09:22.081718+00:00"
     },
     {
       "source_id": "gob-mallorca-noticies",
@@ -493,7 +493,7 @@
       "count": 0,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2026-12-18T16:44:00.527842+00:00"
+      "checked_at": "2026-12-18T17:09:22.081718+00:00"
     },
     {
       "source_id": "eldiario-balears-soller",
@@ -504,7 +504,7 @@
       "count": 0,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2026-12-18T16:44:00.527842+00:00"
+      "checked_at": "2026-12-18T17:09:22.081718+00:00"
     },
     {
       "source_id": "majorca-daily-bulletin-soller",
@@ -515,7 +515,7 @@
       "count": 7,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2026-12-18T16:44:00.527842+00:00"
+      "checked_at": "2026-12-18T17:09:22.081718+00:00"
     },
     {
       "source_id": "ceip-es-puig-soller",
@@ -526,7 +526,7 @@
       "count": 0,
       "retained_count": 0,
       "error": "<urlopen error timed out>",
-      "checked_at": "2026-12-18T16:44:00.527842+00:00"
+      "checked_at": "2026-12-18T17:09:22.081718+00:00"
     },
     {
       "source_id": "sagrats-cors-soller",
@@ -537,7 +537,7 @@
       "count": 4,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2026-12-18T16:44:00.527842+00:00"
+      "checked_at": "2026-12-18T17:09:22.081718+00:00"
     },
     {
       "source_id": "europa-press-balears-soller",
@@ -548,7 +548,7 @@
       "count": 0,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2026-12-18T16:44:00.527842+00:00"
+      "checked_at": "2026-12-18T17:09:22.081718+00:00"
     },
     {
       "source_id": "mallorca-confidencial-soller",
@@ -559,7 +559,7 @@
       "count": 0,
       "retained_count": 0,
       "error": "HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-18T16:44:00.527842+00:00"
+      "checked_at": "2026-12-18T17:09:22.081718+00:00"
     },
     {
       "source_id": "mallorca-global-mag-soller",
@@ -570,7 +570,7 @@
       "count": 2,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2026-12-18T16:44:00.527842+00:00"
+      "checked_at": "2026-12-18T17:09:22.081718+00:00"
     },
     {
       "source_id": "esport-balear-soller",
@@ -581,7 +581,7 @@
       "count": 2,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2026-12-18T16:44:00.527842+00:00"
+      "checked_at": "2026-12-18T17:09:22.081718+00:00"
     },
     {
       "source_id": "ajuntament-deia-agenda",
@@ -592,7 +592,7 @@
       "count": 8,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2026-12-18T16:44:00.527842+00:00"
+      "checked_at": "2026-12-18T17:09:22.081718+00:00"
     },
     {
       "source_id": "mallorca-caprice-soller",
@@ -603,7 +603,7 @@
       "count": 1,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2026-12-18T16:44:00.527842+00:00"
+      "checked_at": "2026-12-18T17:09:22.081718+00:00"
     },
     {
       "source_id": "soller-en-mallorca-noticies",
@@ -614,18 +614,18 @@
       "count": 29,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2026-12-18T16:44:00.527842+00:00"
+      "checked_at": "2026-12-18T17:09:22.081718+00:00"
     },
     {
       "source_id": "ocio-mallorca-soller",
       "name": "Ocio Mallorca · Sóller",
       "source_type": "media",
       "method": "rss",
-      "ok": true,
+      "ok": false,
       "count": 1,
-      "archived_count": 0,
-      "error": null,
-      "checked_at": "2026-12-18T16:44:00.527842+00:00"
+      "retained_count": 1,
+      "error": "<urlopen error timed out>",
+      "checked_at": "2026-12-18T17:09:22.081718+00:00"
     },
     {
       "source_id": "cooperativa-agricola-soller",
@@ -636,7 +636,7 @@
       "count": 1,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2026-12-18T16:44:00.527842+00:00"
+      "checked_at": "2026-12-18T17:09:22.081718+00:00"
     },
     {
       "source_id": "esport-solleric",
@@ -647,18 +647,18 @@
       "count": 1,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2026-12-18T16:44:00.527842+00:00"
+      "checked_at": "2026-12-18T17:09:22.081718+00:00"
     },
     {
       "source_id": "canal4-diario-zona-soller",
       "name": "Canal 4 Diario · Sóller y alrededores",
       "source_type": "media",
       "method": "rss",
-      "ok": true,
+      "ok": false,
       "count": 10,
-      "archived_count": 0,
-      "error": null,
-      "checked_at": "2026-12-18T16:44:00.527842+00:00"
+      "retained_count": 10,
+      "error": "not well-formed (invalid token): line 1, column 144",
+      "checked_at": "2026-12-18T17:09:22.081718+00:00"
     },
     {
       "source_id": "youtube-mallorca-by-utmb",
@@ -669,7 +669,7 @@
       "count": 7,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2026-12-18T16:44:00.527842+00:00"
+      "checked_at": "2026-12-18T17:09:22.081718+00:00"
     },
     {
       "source_id": "ajuntament-soller-agenda",
@@ -680,7 +680,7 @@
       "count": 10,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2026-12-18T16:44:00.527842+00:00"
+      "checked_at": "2026-12-18T17:09:22.081718+00:00"
     },
     {
       "source_id": "mallorca-magazin-soller",
@@ -691,7 +691,7 @@
       "count": 2,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2026-12-18T16:44:00.527842+00:00"
+      "checked_at": "2026-12-18T17:09:22.081718+00:00"
     },
     {
       "source_id": "boib-soller",
@@ -707,7 +707,7 @@
         "https://www.caib.es/eboibfront/ca/2026/12374",
         "https://www.caib.es/eboibfront/ca/2026/12375"
       ],
-      "checked_at": "2026-12-18T16:44:00.527842+00:00"
+      "checked_at": "2026-12-18T17:09:22.081718+00:00"
     },
     {
       "source_id": "soller-ara",
@@ -717,16 +717,20 @@
       "ok": true,
       "count": 189,
       "error": null,
-      "checked_at": "2026-12-18T16:44:00.527842+00:00"
+      "checked_at": "2026-12-18T17:09:22.081718+00:00"
     }
   ],
   "social_integration_status": [],
-  "post_count": 786,
-  "related_pair_count": 366,
+  "post_count": 788,
+  "related_pair_count": 367,
   "errors": [
     {
       "source_id": "mallorca-directo-soller",
       "error": "HTTP 410 Gone: la font ha retirat aquesta pàgina; pendent d'un canal alternatiu verificat."
+    },
+    {
+      "source_id": "uep-mallorca-soller",
+      "error": "<urlopen error timed out>"
     },
     {
       "source_id": "ies-guillem-colom-casasnoves",
@@ -739,9 +743,71 @@
     {
       "source_id": "mallorca-confidencial-soller",
       "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source_id": "ocio-mallorca-soller",
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "source_id": "canal4-diario-zona-soller",
+      "error": "not well-formed (invalid token): line 1, column 144"
     }
   ],
   "posts": [
+    {
+      "id": "watch-ig-2e14f58e495e966c0de5",
+      "source_id": "watched-instagram-setmanarisoller",
+      "source": "Setmanari Sóller Instagram",
+      "source_type": "social",
+      "platform": "Instagram",
+      "account": "@setmanarisoller",
+      "language": "es",
+      "category": "culture",
+      "locality": "Sóller",
+      "published_at": "2026-12-18T16:05:07+00:00",
+      "collected_at": "2026-12-18T17:09:18.049504+00:00",
+      "title": "Publicación de Setmanari Sóller Instagram",
+      "summary": "La publicación menciona: Rebost, reparteix, paneres, festes, L’entitat.",
+      "url": "https://www.instagram.com/p/DhGJAImFIr9/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "image_allowed": false,
+      "watch_instagram": true,
+      "instagram_caption": "Es Rebost reparteix 60 paneres per les festes L’entitat de Càritas atén actualment entre 40 i 45 famílies i detecta…",
+      "watch_active": true,
+      "related_sources": [
+        {
+          "source_id": "watched-instagram-veudesoller",
+          "source": "Veu de Sóller Instagram",
+          "source_type": "social",
+          "url": "https://www.instagram.com/p/DhFUjDGFhGs/",
+          "published_at": "2026-12-18T08:26:31+00:00",
+          "title": "Publicación de Veu de Sóller Instagram"
+        }
+      ]
+    },
+    {
+      "id": "watch-ig-5e37f8e38db9829f7fae",
+      "source_id": "watched-instagram-sonangelats_soller",
+      "source": "Poliesportiu Son Angelats",
+      "source_type": "social",
+      "platform": "Instagram",
+      "account": "@sonangelats_soller",
+      "language": "es",
+      "category": "news",
+      "locality": "Sóller",
+      "published_at": "2026-12-18T16:04:17+00:00",
+      "collected_at": "2026-12-18T17:09:18.049504+00:00",
+      "title": "Publicación de Poliesportiu Son Angelats",
+      "summary": "La publicación menciona: classes, Son, Angelats, s’han, sentit.",
+      "url": "https://www.instagram.com/p/DhGI8XYiIxr/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "image_allowed": false,
+      "watch_instagram": true,
+      "watch_active": true,
+      "related_sources": []
+    },
     {
       "id": "watch-ig-b63a74f40ed81d6d80c7",
       "source_id": "watched-instagram-ajuntament_de_soller",
@@ -761,7 +827,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": []
     },
     {
@@ -783,7 +849,8 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "instagram_caption": "🎄 Ens anam de vacances de Nadal! L'Espai Jove i el Centre d'Informació Jove tancam uns dies per descansar i…",
+      "watch_active": true,
       "related_sources": []
     },
     {
@@ -805,7 +872,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": []
     },
     {
@@ -827,7 +894,8 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "instagram_caption": "«Volem fer feina amb tots els grups socials» Entrevistam a Miquel Quetglas, nou president de l'Associació Local Contra el Càncer…",
+      "watch_active": true,
       "related_sources": [
         {
           "source_id": "watched-instagram-veudesoller",
@@ -946,7 +1014,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": [
         {
           "source_id": "watched-instagram-setmanarisoller",
@@ -1061,7 +1129,8 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "instagram_caption": "El TramNit torna per a les nits de Nadal i Cap d’Any El servei gratuït connectarà Sóller i el Port…",
+      "watch_active": true,
       "related_sources": []
     },
     {
@@ -1083,7 +1152,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": []
     },
     {
@@ -1201,7 +1270,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": []
     },
     {
@@ -1271,7 +1340,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": []
     },
     {
@@ -1293,7 +1362,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": [
         {
           "source_id": "watched-instagram-setmanarisoller",
@@ -1388,7 +1457,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": []
     },
     {
@@ -1410,7 +1479,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": [
         {
           "source_id": "watched-instagram-setmanarisoller",
@@ -1505,7 +1574,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": []
     },
     {
@@ -1527,7 +1596,8 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "instagram_caption": "Mor Maties Oliver, misser, activista cultural i gran impulsor de la televisió en català 🔗Podeu llegir l'obituari a l'enllaç de…",
+      "watch_active": true,
       "related_sources": [
         {
           "source_id": "watched-instagram-veudesoller",
@@ -1638,8 +1708,16 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": [
+        {
+          "source_id": "watched-instagram-setmanarisoller",
+          "source": "Setmanari Sóller Instagram",
+          "source_type": "social",
+          "url": "https://www.instagram.com/p/DhGJAImFIr9/",
+          "published_at": "2026-12-18T16:05:07+00:00",
+          "title": "Publicación de Setmanari Sóller Instagram"
+        },
         {
           "source_id": "watched-instagram-setmanarisoller",
           "source": "Setmanari Sóller Instagram",
@@ -1717,7 +1795,8 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "instagram_caption": "#bondia Aquesta és la nostra portada d'avui. #bondivendres #elsoller #soller #portada",
+      "watch_active": true,
       "related_sources": [
         {
           "source_id": "watched-instagram-veudesoller",
@@ -1836,7 +1915,8 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "instagram_caption": "🎄✨ Nadal i Natura al MUCBO: una jornada plena de màgia i participació! El passat 13 de desembre vàrem celebrar…",
+      "watch_active": true,
       "related_sources": []
     },
     {
@@ -1926,7 +2006,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": []
     },
     {
@@ -1948,7 +2028,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": []
     },
     {
@@ -1970,7 +2050,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": []
     },
     {
@@ -1992,7 +2072,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": []
     },
     {
@@ -2038,7 +2118,8 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "instagram_caption": "Aquest dissabte passat vàrem gaudir d’una jornada ben especial🐴 Vam poder aprendre sobre els cavalls i a cuidar-los 🫂. Els…",
+      "watch_active": true,
       "related_sources": []
     },
     {
@@ -2060,7 +2141,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": []
     },
     {
@@ -2082,7 +2163,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": []
     },
     {
@@ -2104,7 +2185,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": []
     },
     {
@@ -2126,7 +2207,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": [
         {
           "source_id": "watched-instagram-setmanarisoller",
@@ -2229,7 +2310,8 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "instagram_caption": "👎🏾Menys comissions informatives. 👎🏾Manca d'accés als expedients. 👎🏼Silenci davant les nostres peticions per registre. 👎Desestimació de…",
+      "watch_active": true,
       "related_sources": [
         {
           "source_id": "watched-instagram-ajuntament_de_soller",
@@ -2260,7 +2342,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": []
     },
     {
@@ -2282,7 +2364,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": []
     },
     {
@@ -2304,7 +2386,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": []
     },
     {
@@ -2326,7 +2408,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": []
     },
     {
@@ -2348,7 +2430,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": []
     },
     {
@@ -2370,7 +2452,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": []
     },
     {
@@ -2392,7 +2474,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": [
         {
           "source_id": "watched-instagram-setmanarisoller",
@@ -2519,7 +2601,8 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "instagram_caption": "Joana Marcús rep la creu d'Isabel la Catòlica Ha rebut el reconeixement a Madrid per la seva feina de foment…",
+      "watch_active": true,
       "related_sources": [
         {
           "source_id": "watched-instagram-veudesoller",
@@ -2710,7 +2793,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": []
     },
     {
@@ -2732,7 +2815,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": []
     },
     {
@@ -2754,7 +2837,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": []
     },
     {
@@ -2776,7 +2859,8 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "instagram_caption": "🦋 Peça del mes de desembre: la siurelleta (Utetheisa pulchella) 🦋 Una papallona que sembla un siurell mallorquí! La siurelleta…",
+      "watch_active": true,
       "related_sources": [
         {
           "source_id": "watched-instagram-cfsoller",
@@ -2815,7 +2899,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": [
         {
           "source_id": "watched-instagram-veudesoller",
@@ -2958,7 +3042,8 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "instagram_caption": "🌺 PLANTA DEL MES DE DESEMBRE: Una joia de la laurisilva canària al Jardí Botànic de Sóller! El bicácaro és…",
+      "watch_active": true,
       "related_sources": [
         {
           "source_id": "watched-instagram-cfsoller",
@@ -3011,7 +3096,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": [
         {
           "source_id": "watched-instagram-setmanarisoller",
@@ -3114,7 +3199,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": [
         {
           "source_id": "watched-instagram-mucbosoller",
@@ -3153,7 +3238,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": []
     },
     {
@@ -3199,7 +3284,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": []
     },
     {
@@ -3221,7 +3306,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": []
     },
     {
@@ -3243,7 +3328,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": []
     },
     {
@@ -3265,7 +3350,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": []
     },
     {
@@ -3287,7 +3372,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": [
         {
           "source_id": "watched-instagram-veudesoller",
@@ -3438,7 +3523,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": []
     },
     {
@@ -3460,7 +3545,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": []
     },
     {
@@ -3482,7 +3567,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": [
         {
           "source_id": "watched-instagram-setmanarisoller",
@@ -3585,7 +3670,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": [
         {
           "source_id": "watched-instagram-setmanarisoller",
@@ -3688,7 +3773,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": [
         {
           "source_id": "watched-instagram-veudesoller",
@@ -3719,7 +3804,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": [
         {
           "source_id": "watched-instagram-veudesoller",
@@ -3862,7 +3947,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": []
     },
     {
@@ -3884,7 +3969,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": []
     },
     {
@@ -3930,7 +4015,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": []
     },
     {
@@ -3952,7 +4037,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": []
     },
     {
@@ -3974,7 +4059,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": []
     },
     {
@@ -4016,7 +4101,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": []
     },
     {
@@ -4038,7 +4123,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": []
     },
     {
@@ -4060,7 +4145,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": []
     },
     {
@@ -4126,7 +4211,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": []
     },
     {
@@ -4168,7 +4253,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": []
     },
     {
@@ -4230,7 +4315,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": [
         {
           "source_id": "watched-instagram-setmanarisoller",
@@ -4341,7 +4426,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": [
         {
           "source_id": "watched-instagram-setmanarisoller",
@@ -4452,7 +4537,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": [
         {
           "source_id": "watched-instagram-setmanarisoller",
@@ -4563,7 +4648,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": [
         {
           "source_id": "watched-instagram-mespersoller",
@@ -4602,7 +4687,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": [
         {
           "source_id": "watched-instagram-veudesoller",
@@ -4753,7 +4838,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": [
         {
           "source_id": "watched-instagram-veudesoller",
@@ -4904,7 +4989,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": [
         {
           "source_id": "watched-instagram-cfsoller",
@@ -5133,7 +5218,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": []
     },
     {
@@ -5195,7 +5280,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": []
     },
     {
@@ -5217,7 +5302,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": []
     },
     {
@@ -5239,7 +5324,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": []
     },
     {
@@ -5261,7 +5346,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": []
     },
     {
@@ -5283,7 +5368,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": [
         {
           "source_id": "watched-instagram-mucbosoller",
@@ -5330,7 +5415,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": []
     },
     {
@@ -5352,7 +5437,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": [
         {
           "source_id": "watched-instagram-mespersoller",
@@ -5383,7 +5468,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": []
     },
     {
@@ -5405,7 +5490,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": []
     },
     {
@@ -5447,7 +5532,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": []
     },
     {
@@ -5469,7 +5554,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": []
     },
     {
@@ -5491,7 +5576,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": [
         {
           "source_id": "watched-instagram-mespersoller",
@@ -5522,7 +5607,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": [
         {
           "source_id": "watched-instagram-veudesoller",
@@ -5649,7 +5734,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": []
     },
     {
@@ -5691,7 +5776,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": []
     },
     {
@@ -5713,7 +5798,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": []
     },
     {
@@ -5735,7 +5820,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": []
     },
     {
@@ -5757,7 +5842,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": []
     },
     {
@@ -5779,7 +5864,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": []
     },
     {
@@ -5801,7 +5886,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": [
         {
           "source_id": "watched-instagram-setmanarisoller",
@@ -5912,7 +5997,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": [
         {
           "source_id": "watched-instagram-setmanarisoller",
@@ -6023,7 +6108,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": [
         {
           "source_id": "watched-instagram-setmanarisoller",
@@ -6134,7 +6219,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": [
         {
           "source_id": "watched-instagram-mespersoller",
@@ -6165,7 +6250,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": []
     },
     {
@@ -6187,7 +6272,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": []
     },
     {
@@ -6229,7 +6314,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": []
     },
     {
@@ -6251,7 +6336,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": []
     },
     {
@@ -6273,7 +6358,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": [
         {
           "source_id": "watched-instagram-mespersoller",
@@ -6304,7 +6389,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": [
         {
           "source_id": "watched-instagram-mucbosoller",
@@ -6343,7 +6428,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": []
     },
     {
@@ -6365,7 +6450,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": []
     },
     {
@@ -6387,7 +6472,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": []
     },
     {
@@ -6409,7 +6494,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": []
     },
     {
@@ -6431,7 +6516,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": []
     },
     {
@@ -6493,7 +6578,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": []
     },
     {
@@ -6515,7 +6600,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": []
     },
     {
@@ -6537,7 +6622,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": [
         {
           "source_id": "watched-instagram-mespersoller",
@@ -6568,7 +6653,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": [
         {
           "source_id": "watched-instagram-mespersoller",
@@ -6599,7 +6684,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": []
     },
     {
@@ -6643,7 +6728,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": [
         {
           "source_id": "watched-instagram-ajuntament_de_soller",
@@ -6754,7 +6839,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": []
     },
     {
@@ -6776,7 +6861,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": []
     },
     {
@@ -6798,7 +6883,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": []
     },
     {
@@ -6820,7 +6905,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": []
     },
     {
@@ -6842,7 +6927,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": []
     },
     {
@@ -6864,7 +6949,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": []
     },
     {
@@ -6906,7 +6991,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": [
         {
           "source_id": "watched-instagram-veudesoller",
@@ -7057,7 +7142,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": []
     },
     {
@@ -7079,7 +7164,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": [
         {
           "source_id": "watched-instagram-mespersoller",
@@ -7110,7 +7195,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": []
     },
     {
@@ -7132,7 +7217,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": []
     },
     {
@@ -7154,7 +7239,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": [
         {
           "source_id": "watched-instagram-veudesoller",
@@ -7185,7 +7270,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": []
     },
     {
@@ -7207,7 +7292,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": []
     },
     {
@@ -7229,7 +7314,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": []
     },
     {
@@ -7251,7 +7336,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": []
     },
     {
@@ -7273,7 +7358,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": []
     },
     {
@@ -7295,7 +7380,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": [
         {
           "source_id": "watched-instagram-setmanarisoller",
@@ -7406,7 +7491,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": []
     },
     {
@@ -7428,7 +7513,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": []
     },
     {
@@ -7450,7 +7535,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": []
     },
     {
@@ -7472,7 +7557,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": []
     },
     {
@@ -7494,7 +7579,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": []
     },
     {
@@ -7516,7 +7601,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": []
     },
     {
@@ -7538,7 +7623,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": []
     },
     {
@@ -7560,7 +7645,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": []
     },
     {
@@ -7582,7 +7667,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": []
     },
     {
@@ -7604,7 +7689,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": [
         {
           "source_id": "watched-instagram-veudesoller",
@@ -7643,7 +7728,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": [
         {
           "source_id": "watched-instagram-mespersoller",
@@ -7682,7 +7767,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": [
         {
           "source_id": "watched-instagram-mespersoller",
@@ -7713,7 +7798,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": [
         {
           "source_id": "watched-instagram-cfsoller",
@@ -7752,7 +7837,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": [
         {
           "source_id": "watched-instagram-veudesoller",
@@ -7903,7 +7988,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": [
         {
           "source_id": "watched-instagram-veudesoller",
@@ -8054,7 +8139,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": []
     },
     {
@@ -8076,7 +8161,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": []
     },
     {
@@ -8098,7 +8183,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": [
         {
           "source_id": "watched-instagram-setmanarisoller",
@@ -8221,7 +8306,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": []
     },
     {
@@ -8243,7 +8328,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": [
         {
           "source_id": "watched-instagram-mespersoller",
@@ -8316,7 +8401,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": [
         {
           "source_id": "watched-instagram-cfportdesoller",
@@ -8363,7 +8448,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": [
         {
           "source_id": "watched-instagram-mespersoller",
@@ -8394,7 +8479,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": [
         {
           "source_id": "watched-instagram-veudesoller",
@@ -8537,7 +8622,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": [
         {
           "source_id": "watched-instagram-cfsoller",
@@ -8568,7 +8653,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": [
         {
           "source_id": "watched-instagram-veudesoller",
@@ -8627,7 +8712,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": []
     },
     {
@@ -8649,7 +8734,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": []
     },
     {
@@ -8671,7 +8756,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": [
         {
           "source_id": "watched-instagram-mespersoller",
@@ -8702,7 +8787,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": []
     },
     {
@@ -8724,7 +8809,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": []
     },
     {
@@ -8746,7 +8831,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": [
         {
           "source_id": "watched-instagram-veudesoller",
@@ -8809,7 +8894,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": [
         {
           "source_id": "watched-instagram-ppdesoller",
@@ -8896,7 +8981,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": []
     },
     {
@@ -8918,7 +9003,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": []
     },
     {
@@ -8940,7 +9025,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": [
         {
           "source_id": "watched-instagram-ppdesoller",
@@ -9027,7 +9112,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": [
         {
           "source_id": "watched-instagram-mespersoller",
@@ -9058,7 +9143,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": []
     },
     {
@@ -9080,7 +9165,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": [
         {
           "source_id": "watched-instagram-ppdesoller",
@@ -9167,7 +9252,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": [
         {
           "source_id": "watched-instagram-setmanarisoller",
@@ -9270,7 +9355,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": [
         {
           "source_id": "watched-instagram-veudesoller",
@@ -9405,7 +9490,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": [
         {
           "source_id": "watched-instagram-ppdesoller",
@@ -9642,7 +9727,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": [
         {
           "source_id": "watched-instagram-mespersoller",
@@ -9673,7 +9758,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": [
         {
           "source_id": "watched-instagram-ppdesoller",
@@ -9872,7 +9957,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": [
         {
           "source_id": "watched-instagram-mespersoller",
@@ -9903,7 +9988,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": []
     },
     {
@@ -9925,7 +10010,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": [
         {
           "source_id": "watched-instagram-ppdesoller",
@@ -10020,7 +10105,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": [
         {
           "source_id": "watched-instagram-ppdesoller",
@@ -10115,7 +10200,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": [
         {
           "source_id": "watched-instagram-ppdesoller",
@@ -10210,7 +10295,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": []
     },
     {
@@ -10232,7 +10317,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": []
     },
     {
@@ -10254,7 +10339,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": []
     },
     {
@@ -10276,7 +10361,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": []
     },
     {
@@ -10298,7 +10383,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": []
     },
     {
@@ -10320,7 +10405,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": []
     },
     {
@@ -10342,7 +10427,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": [
         {
           "source_id": "watched-instagram-cfsoller",
@@ -10403,7 +10488,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": []
     },
     {
@@ -10425,7 +10510,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": []
     },
     {
@@ -10447,7 +10532,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": []
     },
     {
@@ -10469,7 +10554,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": []
     },
     {
@@ -10491,7 +10576,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": []
     },
     {
@@ -10513,7 +10598,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": [
         {
           "source_id": "watched-instagram-setmanarisoller",
@@ -10608,7 +10693,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": [
         {
           "source_id": "watched-instagram-setmanarisoller",
@@ -10703,7 +10788,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": [
         {
           "source_id": "watched-instagram-setmanarisoller",
@@ -10798,7 +10883,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": []
     },
     {
@@ -10820,7 +10905,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": []
     },
     {
@@ -10842,7 +10927,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": []
     },
     {
@@ -10864,7 +10949,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": []
     },
     {
@@ -10886,7 +10971,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": []
     },
     {
@@ -10908,7 +10993,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": []
     },
     {
@@ -10930,7 +11015,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": []
     },
     {
@@ -10952,7 +11037,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": []
     },
     {
@@ -10974,7 +11059,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": []
     },
     {
@@ -10996,7 +11081,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": [
         {
           "source_id": "watched-instagram-veudesoller",
@@ -11139,7 +11224,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": []
     },
     {
@@ -11183,7 +11268,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": []
     },
     {
@@ -11205,7 +11290,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": [
         {
           "source_id": "watched-instagram-mespersoller",
@@ -11236,7 +11321,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": [
         {
           "source_id": "watched-instagram-mespersoller",
@@ -11275,7 +11360,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": []
     },
     {
@@ -11296,7 +11381,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": [
         {
           "source_id": "watched-instagram-setmanarisoller",
@@ -11388,7 +11473,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": []
     },
     {
@@ -11410,7 +11495,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": []
     },
     {
@@ -11451,7 +11536,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": []
     },
     {
@@ -11472,7 +11557,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": []
     },
     {
@@ -11493,7 +11578,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": [
         {
           "source_id": "watched-instagram-mespersoller",
@@ -11523,7 +11608,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": []
     },
     {
@@ -11544,7 +11629,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": []
     },
     {
@@ -11585,7 +11670,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": [
         {
           "source_id": "watched-instagram-veudesoller",
@@ -11787,7 +11872,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": []
     },
     {
@@ -11808,7 +11893,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": [
         {
           "source_id": "watched-instagram-setmanarisoller",
@@ -11884,7 +11969,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": [
         {
           "source_id": "watched-instagram-setmanarisoller",
@@ -11938,7 +12023,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": [
         {
           "source_id": "watched-instagram-setmanarisoller",
@@ -12036,7 +12121,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": [
         {
           "source_id": "watched-instagram-mucbosoller",
@@ -12086,7 +12171,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": [
         {
           "source_id": "watched-instagram-veudesoller",
@@ -12208,7 +12293,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": []
     },
     {
@@ -12249,7 +12334,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": []
     },
     {
@@ -12270,7 +12355,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": []
     },
     {
@@ -12291,7 +12376,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": []
     },
     {
@@ -12312,7 +12397,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": [
         {
           "source_id": "watched-instagram-mespersoller",
@@ -12342,7 +12427,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": []
     },
     {
@@ -12383,7 +12468,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": []
     },
     {
@@ -12404,7 +12489,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": []
     },
     {
@@ -12425,7 +12510,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": []
     },
     {
@@ -12446,7 +12531,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": [
         {
           "source_id": "watched-instagram-mespersoller",
@@ -12476,7 +12561,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": [
         {
           "source_id": "watched-instagram-mespersoller",
@@ -12506,7 +12591,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": []
     },
     {
@@ -12527,7 +12612,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": []
     },
     {
@@ -12548,7 +12633,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": []
     },
     {
@@ -12569,7 +12654,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": []
     },
     {
@@ -12590,7 +12675,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": [
         {
           "source_id": "watched-instagram-mespersoller",
@@ -12620,7 +12705,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": []
     },
     {
@@ -12641,7 +12726,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": []
     },
     {
@@ -12662,7 +12747,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": [
         {
           "source_id": "watched-instagram-mespersoller",
@@ -12754,7 +12839,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": []
     },
     {
@@ -12815,7 +12900,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": []
     },
     {
@@ -12836,7 +12921,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": [
         {
           "source_id": "watched-instagram-mespersoller",
@@ -12866,7 +12951,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": [
         {
           "source_id": "watched-instagram-mespersoller",
@@ -12896,7 +12981,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": [
         {
           "source_id": "watched-instagram-mespersoller",
@@ -12926,7 +13011,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": [
         {
           "source_id": "watched-instagram-mespersoller",
@@ -12964,7 +13049,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": [
         {
           "source_id": "watched-instagram-mespersoller",
@@ -13022,7 +13107,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": []
     },
     {
@@ -13063,7 +13148,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": [
         {
           "source_id": "watched-instagram-mespersoller",
@@ -13093,7 +13178,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": [
         {
           "source_id": "watched-instagram-mespersoller",
@@ -13123,7 +13208,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": []
     },
     {
@@ -13164,7 +13249,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": [
         {
           "source_id": "watched-instagram-mespersoller",
@@ -13194,7 +13279,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": [
         {
           "source_id": "watched-instagram-mespersoller",
@@ -13224,7 +13309,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": [
         {
           "source_id": "watched-instagram-mespersoller",
@@ -13316,7 +13401,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": []
     },
     {
@@ -13377,7 +13462,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": []
     },
     {
@@ -13398,7 +13483,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": []
     },
     {
@@ -13419,7 +13504,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": [
         {
           "source_id": "watched-instagram-mespersoller",
@@ -13449,7 +13534,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": []
     },
     {
@@ -13470,7 +13555,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": [
         {
           "source_id": "watched-instagram-veudesoller",
@@ -13584,7 +13669,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": []
     },
     {
@@ -13825,7 +13910,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": []
     },
     {
@@ -13846,7 +13931,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": [
         {
           "source_id": "watched-instagram-ajuntament_de_soller",
@@ -13956,7 +14041,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": []
     },
     {
@@ -13977,7 +14062,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": [
         {
           "source_id": "watched-instagram-setmanarisoller",
@@ -14073,7 +14158,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": [
         {
           "source_id": "watched-instagram-veudesoller",
@@ -14135,7 +14220,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": []
     },
     {
@@ -14156,7 +14241,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": [
         {
           "source_id": "watched-instagram-veudesoller",
@@ -14226,7 +14311,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": [
         {
           "source_id": "watched-instagram-setmanarisoller",
@@ -14314,7 +14399,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": []
     },
     {
@@ -14335,7 +14420,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": []
     },
     {
@@ -14376,7 +14461,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": [
         {
           "source_id": "watched-instagram-mespersoller",
@@ -14406,7 +14491,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": [
         {
           "source_id": "watched-instagram-setmanarisoller",
@@ -14474,7 +14559,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": [
         {
           "source_id": "watched-instagram-veudesoller",
@@ -14544,7 +14629,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": [
         {
           "source_id": "watched-instagram-setmanarisoller",
@@ -14598,7 +14683,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": []
     },
     {
@@ -14619,7 +14704,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": []
     },
     {
@@ -14640,7 +14725,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": [
         {
           "source_id": "watched-instagram-ajuntament_de_soller",
@@ -14748,7 +14833,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": []
     },
     {
@@ -14769,7 +14854,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": []
     },
     {
@@ -14812,7 +14897,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": [
         {
           "source_id": "watched-instagram-mespersoller",
@@ -14842,7 +14927,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": []
     },
     {
@@ -14863,7 +14948,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": []
     },
     {
@@ -14884,7 +14969,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": []
     },
     {
@@ -14905,7 +14990,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": []
     },
     {
@@ -14926,7 +15011,7 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": false,
+      "watch_active": true,
       "related_sources": []
     },
     {
@@ -23376,7 +23461,7 @@
       "related_sources": []
     }
   ],
-  "sources_checked_at": "2026-12-18T16:44:00.527842+00:00",
-  "fetched_at": "2026-12-18T16:44:00.527842+00:00",
-  "watch_scheduled_at": "2026-12-18T16:07:08.045359+00:00"
+  "sources_checked_at": "2026-12-18T17:09:22.081718+00:00",
+  "fetched_at": "2026-12-18T17:09:22.081718+00:00",
+  "watch_scheduled_at": "2026-12-18T17:09:18.063240+00:00"
 }

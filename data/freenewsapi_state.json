@@ -1,9 +1,9 @@
 {
   "version": 1,
   "month": "2026-12",
-  "requests_this_month": 1250,
-  "credits": 0.8720967400000026,
-  "refilled_at": "2026-12-18T16:38:28.284314+00:00",
+  "requests_this_month": 1251,
+  "credits": 0.9921392266666693,
+  "refilled_at": "2026-12-18T17:00:52.335298+00:00",
   "queries": {
     "Sóller": {
       "checked_at": "2026-12-18T16:00:43.043607+00:00",
@@ -378,7 +378,7 @@
       ]
     },
     "Deia": {
-      "checked_at": "2026-12-18T15:00:42.760059+00:00",
+      "checked_at": "2026-12-18T17:00:52.335298+00:00",
       "results": [
         {
           "title": "Una personalitat i una gran persona felanitxera",
