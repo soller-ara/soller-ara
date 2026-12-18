@@ -34,7 +34,7 @@ export default {
 
     try {
       if (url.pathname === "/health") {
-        return json({ ok: true, service: "soller-ara-admin", version: "0.88", watchdog_stale_after_minutes: 60, capabilities: ["social_settings", "web_analytics", "manual_social_links", "manual_collection", "collection_watchdog", "social_watch", "social_watch_publication", "social_watch_push", "social_watch_pending", "social_watch_history", "social_watch_pending_since", "social_watch_cadence", "mobility_editor", "mobility_batch", "mobility_refresh", "mobility_force"] }, 200, cors);
+        return json({ ok: true, service: "soller-ara-admin", version: "0.89", watchdog_stale_after_minutes: 60, capabilities: ["social_settings", "web_analytics", "manual_social_links", "manual_collection", "collection_watchdog", "social_watch", "social_watch_publication", "social_watch_push", "social_watch_pending", "social_watch_history", "social_watch_pending_since", "social_watch_cadence", "social_watch_excerpts", "mobility_editor", "mobility_batch", "mobility_refresh", "mobility_force"] }, 200, cors);
       }
 
       if (url.pathname === "/api/login" && request.method === "POST") {
@@ -926,6 +926,69 @@ function watchBrief(text, kind) {
   else if(topics.length&&terms.length>2)brief+=" Referencias: "+terms.slice(0,4).join(", ")+".";
   return brief;
 }
+// A short excerpt from the official caption, separate from the private editorial brief.
+function watchExcerpt(caption) {
+  if (typeof caption !== "string") return "";
+  const text = caption.replace(/\s+/gu, " ").trim();
+  if (!text || !/[\p{L}\p{N}]/u.test(text)) return "";
+  const words = text.split(" ");
+  let excerpt = "";
+  for (const word of words.slice(0, 20)) {
+    const next = excerpt ? excerpt + " " + word : word;
+    if (Array.from(next).length > 135) break;
+    excerpt = next;
+  }
+  if (!/[\p{L}\p{N}]/u.test(excerpt)) return "";
+  return excerpt === text ? text : excerpt.replace(/[.,;:…]+$/u, "") + "…";
+}
+
+const watchExcerptInit = new WeakSet();
+async function ensureWatchExcerpts(db) {
+  if (watchExcerptInit.has(db)) return;
+  await db.prepare("CREATE TABLE IF NOT EXISTS watch_excerpts (k TEXT PRIMARY KEY REFERENCES watch_posts(k) ON DELETE CASCADE, excerpt TEXT NOT NULL)").run();
+  watchExcerptInit.add(db);
+}
+
+async function saveWatchExcerpts(db, excerpts) {
+  if (!excerpts.length) return;
+  try {
+    await ensureWatchExcerpts(db);
+    await db.prepare('INSERT INTO watch_excerpts(k,excerpt) SELECT p.k,j.value->>1 FROM json_each(?) j JOIN watch_posts p ON p.k=(j.value->>0) WHERE true ON CONFLICT(k) DO UPDATE SET excerpt=excluded.excerpt WHERE excerpt<>excluded.excerpt')
+      .bind(JSON.stringify(excerpts)).run();
+  } catch {
+    console.warn("SOCIAL_WATCH: no s'han pogut desar els fragments opcionals.");
+  }
+}
+
+async function addWatchExcerpts(db, snapshot, archive, now) {
+  try {
+    await ensureWatchExcerpts(db);
+    const since = now - 36 * 3600000;
+    const [, rows] = await db.batch([
+      db.prepare("DELETE FROM watch_excerpts WHERE k IN (SELECT e.k FROM watch_excerpts e JOIN watch_posts p ON p.k=e.k WHERE p.stamp<?)").bind(since),
+      db.prepare("SELECT p.url,a.handle,e.excerpt FROM watch_excerpts e JOIN watch_posts p ON p.k=e.k JOIN watch_accounts a ON p.account=a.id WHERE a.network='instagram' AND p.stamp>=? AND p.stamp<=? AND p.stamp>=a.added ORDER BY p.stamp DESC,p.k").bind(since, now),
+    ]);
+    // Fill the remaining space only after every new reference has had priority.
+    const wanted = new Set(snapshot.posts.map(p => p.url));
+    for (const p of archive?.posts || []) {
+      if (p.watch_instagram && !p.instagram_caption) wanted.add(p.url);
+    }
+    const encoder = new TextEncoder();
+    let remaining = 45000 - encoder.encode(JSON.stringify(snapshot)).length - 16;
+    const excerpts = [];
+    for (const row of rows.results) {
+      if (!wanted.has(row.url)) continue;
+      const cost = encoder.encode(JSON.stringify(row)).length + 1;
+      if (cost > remaining) continue;
+      excerpts.push(row);
+      remaining -= cost;
+    }
+    if (excerpts.length) snapshot.excerpts = excerpts;
+  } catch {
+    console.warn("SOCIAL_WATCH: els enllaços s'enviaran sense fragments.");
+  }
+}
+
 function watchValidDay(day) {
   return typeof day==="string"&&/^\d{4}-\d{2}-\d{2}$/.test(day)&&Number.isFinite(Date.parse(day+"T12:00:00Z"))&&new Date(day+"T12:00:00Z").toISOString().slice(0,10)===day;
 }
@@ -1128,7 +1191,7 @@ async function watchReadAccount(db,env,a,manual=false){
   try{
     for(let n=0;n<2;n++){
       stage="meta";
-      const page=await watchPage(env,a,cursor,from,start), statements=[], records=[];let valid=0, older=0,skipped=false;
+      const page=await watchPage(env,a,cursor,from,start), statements=[], records=[], excerpts=[];let valid=0, older=0,skipped=false;
       stage="process";
       for(const v of page.data){
         const stamp=Date.parse(v.timestamp||v.created_time||"");
@@ -1137,6 +1200,10 @@ async function watchReadAccount(db,env,a,manual=false){
         const url=watchOriginal(v.permalink||v.permalink_url,a.network);
         if(!url||!v.id||!/^[\w-]{1,120}$/.test(v.id)){skipped=true;continue;}
         records.push([a.id+":"+v.id,stamp,watchCalendar.format(new Date(stamp)),url,watchBrief(v.caption||v.message||v.story,v.media_type)]);
+        if (a.network === "instagram" && stamp >= now - 36 * 3600000 && stamp >= a.added) {
+          const excerpt = watchExcerpt(v.caption);
+          if (excerpt) excerpts.push([a.id+":"+v.id, excerpt]);
+        }
       }
       if(records.length) statements.push(db.prepare(`INSERT INTO watch_posts(account,k,stamp,day,url,brief)
         SELECT a.id,j.value->>0,j.value->>1,j.value->>2,j.value->>3,j.value->>4
@@ -1155,6 +1222,7 @@ async function watchReadAccount(db,env,a,manual=false){
         .bind(partial?"partial_rows":"catching_up",n===1?now+60000:now+180000,next,from,start,partial?1:0,n===1?"":lease,a.id,lease));
       stage="archive";
       await db.batch(statements);
+      await saveWatchExcerpts(db, excerpts);
       if(done)return partial?"incomplete":"ready";
       a.scan_partial=partial?1:0; cursor=next;
     }
@@ -1211,6 +1279,7 @@ async function watchPublicationInputs(env, scheduled=false) {
       snapshot.posts.push(post);
       size += cost;
     }
+    await addWatchExcerpts(db, snapshot, archive, now);
     return {watch_snapshot:JSON.stringify(snapshot), ...(scheduled ? {watch_scheduled:true} : {})};
   } catch {
     // A watch archive failure must not stop a manually requested review of the normal sources.
