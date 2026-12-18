@@ -56,12 +56,17 @@ class SocialSettingsTests(unittest.TestCase):
         })
         self.assertEqual(result, self.config)
 
-    def test_repository_has_explicit_social_rule_for_every_source(self):
+    def test_repository_has_social_defaults_and_valid_overrides(self):
         config = json.loads((ROOT / "social_distribution.json").read_text(encoding="utf-8"))
         sources = json.loads((ROOT / "sources.json").read_text(encoding="utf-8"))
         known = {source["id"] for source in sources["sources"]}
         configured = set(config["sources"])
-        self.assertEqual(known - configured, set(), "Hay fuentes sin decisión explícita para redes")
+        defaults = config.get("new_source_defaults")
+        self.assertEqual(defaults, {"facebook": True, "instagram": True})
+        self.assertTrue(all(type(value) is bool for value in defaults.values()))
+        for source_id in ("ajuntament-soller-agenda", "mallorca-magazin-soller"):
+            self.assertIn(source_id, known)
+            self.assertIn(source_id, configured)
         self.assertEqual(configured - known, set(), "Hay reglas sociales para fuentes inexistentes")
         for source_id, rule in config["sources"].items():
             with self.subTest(source_id=source_id):
