@@ -1,38 +1,19 @@
 {
   "version": 1,
   "enabled": true,
-  "generated_at": "2026-12-18T17:09:22.191583+00:00",
+  "generated_at": "2026-12-18T18:07:18.670967+00:00",
   "entries": [
     {
-      "post_id": "watch-ig-2e14f58e495e966c0de5",
-      "title": "Publicación de Setmanari Sóller Instagram",
-      "summary": "La publicación menciona: Rebost, reparteix, paneres, festes, L’entitat.",
-      "source": "Setmanari Sóller Instagram",
-      "source_id": "watched-instagram-setmanarisoller",
-      "source_type": "social",
-      "category": "culture",
-      "language": "es",
-      "published_at": "2026-12-18T16:05:07+00:00",
-      "original_url": "https://www.instagram.com/p/DhGJAImFIr9/",
-      "content_policy": "generated_social_summary",
-      "rights_status": "platform_embed",
-      "platforms": [
-        "facebook"
-      ],
-      "image_url": "",
-      "watch_instagram": true
-    },
-    {
-      "post_id": "watch-ig-5e37f8e38db9829f7fae",
-      "title": "Publicación de Poliesportiu Son Angelats",
-      "summary": "La publicación menciona: classes, Son, Angelats, s’han, sentit.",
-      "source": "Poliesportiu Son Angelats",
-      "source_id": "watched-instagram-sonangelats_soller",
+      "post_id": "watch-ig-f6ff9e55ec8713426f05",
+      "title": "Publicación de Ajuntament de Sóller Instagram",
+      "summary": "La publicación menciona: Demà, matí, tenim, cita, plaça. Hora mencionada: 11.30 h.",
+      "source": "Ajuntament de Sóller Instagram",
+      "source_id": "watched-instagram-ajuntament_de_soller",
       "source_type": "social",
       "category": "news",
       "language": "es",
-      "published_at": "2026-12-18T16:04:17+00:00",
-      "original_url": "https://www.instagram.com/p/DhGI8XYiIxr/",
+      "published_at": "2026-12-18T16:30:44+00:00",
+      "original_url": "https://www.instagram.com/p/DhGL1MlANUy/",
       "content_policy": "generated_social_summary",
       "rights_status": "platform_embed",
       "platforms": [
