@@ -18,7 +18,10 @@ def save_snapshot(raw, output):
     except (ValueError, KeyError, TypeError):
         print("::warning::El archivo de Cuentas que sigo no es válido. Se conserva el anterior.")
         return
-    output.write_text(json.dumps({"posts": posts, "handles": handles}, ensure_ascii=False), encoding="utf-8")
+    payload = {"posts": posts, "handles": handles}
+    if isinstance(snapshot.get("excerpts"), list):
+        payload["excerpts"] = snapshot["excerpts"]
+    output.write_text(json.dumps(payload, ensure_ascii=False), encoding="utf-8")
     print(f"SEGUIMENT: {len(posts)} entrades recents a l'arxiu; {len(handles)} comptes d'Instagram.")
 
 
