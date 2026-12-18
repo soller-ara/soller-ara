@@ -1,31 +1,31 @@
 {
   "version": 1,
   "enabled": true,
-  "generated_at": "2026-12-18T11:20:39.613540+00:00",
+  "generated_at": "2026-12-18T11:56:00.040155+00:00",
   "entries": [
     {
-      "post_id": "watch-ig-666ceb880fe0c3d36339",
-      "title": "Publicación de Col.legi Sagrats Cors Sóller",
-      "summary": "La publicación menciona: celebrat, l’Advent, nostre, col·legi, preparant.",
-      "source": "Col.legi Sagrats Cors Sóller",
-      "source_id": "watched-instagram-col.legisagratscorssoller",
-      "source_type": "social",
+      "post_id": "bb643e5aa04ce46995f1",
+      "title": "El tranvía de Sóller ofrecerá un servicio nocturno gratuito en Nochebuena y Nochevieja",
+      "summary": "",
+      "source": "Última Hora",
+      "source_id": "ultima-hora-soller",
+      "source_type": "media",
       "category": "news",
       "language": "es",
-      "published_at": "2026-12-18T10:45:58+00:00",
-      "original_url": "https://www.instagram.com/p/DhFkg8XCDf1/",
-      "content_policy": "generated_social_summary",
-      "rights_status": "platform_embed",
+      "published_at": "2026-12-18T12:30:00+01:00",
+      "original_url": "https://www.ultimahora.es/noticias/part-forana/2026/12/18/2772623/tranvia-soller-ofrecera-servicio-nocturno-gratuito-nochebuena-nochevieja.html",
+      "content_policy": "headline_date_link_only",
+      "rights_status": "permission_pending",
       "platforms": [
-        "facebook"
+        "facebook",
+        "instagram"
       ],
-      "image_url": "",
-      "watch_instagram": true
+      "image_url": "https://soller-ara.github.io/soller-ara/assets/generated/social/bb643e5aa04ce46995f1.jpg"
     },
     {
-      "post_id": "91708fc1f66a7ad5eee9",
-      "title": "Aviso. Nivel amarillo. Costeros. Sierra Tramontana",
-      "summary": "Aviso de costeros de nivel amarillo de 14:00 20-12-2026 CET (UTC+1) a 17:59 20-12-2026 CET (UTC+1).",
+      "post_id": "b5aac6521438d7e0a018",
+      "title": "Aviso. Nivel amarillo. Vientos. Sierra Tramontana",
+      "summary": "Aviso de rachas máximas de nivel amarillo de 18:00 20-12-2026 CET (UTC+1) a 23:59 20-12-2026 CET (UTC+1).",
       "source": "AEMET · Serra de Tramuntana",
       "source_id": "aemet-avisos-mallorca",
       "source_type": "official",
@@ -33,73 +33,16 @@
       "language": "es",
       "published_at": "2026-12-18T10:44:23+00:00",
       "alert_status": "scheduled",
-      "alert_valid_from": "2026-12-20T13:00:00+00:00",
-      "alert_valid_until": "2026-12-20T16:59:00+00:00",
-      "original_url": "https://www.aemet.es/documentos_d/eltiempo/prediccion/avisos/cap/Z_CAP_C_LEMM_20261218104423_AFAZ645401COCO2017.xml",
+      "alert_valid_from": "2026-12-20T17:00:00+00:00",
+      "alert_valid_until": "2026-12-20T22:59:00+00:00",
+      "original_url": "https://www.aemet.es/documentos_d/eltiempo/prediccion/avisos/cap/Z_CAP_C_LEMM_20261218104423_AFAZ645401VIRM2023.xml",
       "content_policy": "short_factual_excerpt",
       "rights_status": "reuse_authorized_with_attribution",
       "platforms": [
         "facebook",
         "instagram"
       ],
-      "image_url": "https://soller-ara.github.io/soller-ara/assets/generated/social/91708fc1f66a7ad5eee9.jpg"
-    },
-    {
-      "post_id": "watch-ig-6dd8e19843247bc56f34",
-      "title": "Publicación de Veu de Sóller Instagram",
-      "summary": "La publicación menciona: Soller, SaVeu, VeuDeSoller.",
-      "source": "Veu de Sóller Instagram",
-      "source_id": "watched-instagram-veudesoller",
-      "source_type": "social",
-      "category": "news",
-      "language": "es",
-      "published_at": "2026-12-18T09:18:21+00:00",
-      "original_url": "https://www.instagram.com/p/DhFae3hDIHd/",
-      "content_policy": "generated_social_summary",
-      "rights_status": "platform_embed",
-      "platforms": [
-        "facebook"
-      ],
-      "image_url": "",
-      "watch_instagram": true
-    },
-    {
-      "post_id": "watch-ig-f9446092f4eae3f0ad43",
-      "title": "Publicación de Ajuntament de Sóller Instagram",
-      "summary": "La publicación menciona: Nadal, Sóller, desembre, encetam, cap. Hora mencionada: 18.00 h.",
-      "source": "Ajuntament de Sóller Instagram",
-      "source_id": "watched-instagram-ajuntament_de_soller",
-      "source_type": "social",
-      "category": "news",
-      "language": "es",
-      "published_at": "2026-12-18T09:09:42+00:00",
-      "original_url": "https://www.instagram.com/p/DhFZafVA7p2/",
-      "content_policy": "generated_social_summary",
-      "rights_status": "platform_embed",
-      "platforms": [
-        "facebook"
-      ],
-      "image_url": "",
-      "watch_instagram": true
-    },
-    {
-      "post_id": "watch-ig-e778b1d971abab60ac76",
-      "title": "Publicación de Tren de Sóller",
-      "summary": "La publicación menciona: Sóller, olor, Nadal, llums, als.",
-      "source": "Tren de Sóller",
-      "source_id": "watched-instagram-trendesoller",
-      "source_type": "social",
-      "category": "news",
-      "language": "es",
-      "published_at": "2026-12-18T09:00:39+00:00",
-      "original_url": "https://www.instagram.com/p/DhFYdarhKeu/",
-      "content_policy": "generated_social_summary",
-      "rights_status": "platform_embed",
-      "platforms": [
-        "facebook"
-      ],
-      "image_url": "",
-      "watch_instagram": true
+      "image_url": "https://soller-ara.github.io/soller-ara/assets/generated/social/b5aac6521438d7e0a018.jpg"
     }
   ]
 }
