@@ -1661,10 +1661,10 @@ def main() -> int:
         checked = []
         try:
             if source.get("type") == "boib":
-                try:
+                if __package__:
+                    from .boib import collect
+                else:
                     from boib import collect
-                except ModuleNotFoundError:
-                    from scripts.boib import collect
                 old = json.loads(OUTPUT_FILE.read_text(encoding="utf-8")) if OUTPUT_FILE.exists() else {}
                 checked = next((row.get("checked_issues", []) for row in old.get("source_status", [])
                                 if row.get("source_id") == source["id"]), [])
