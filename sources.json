@@ -1,5 +1,5 @@
 {
-  "version": 61,
+  "version": 62,
   "sources": [
     {
       "id": "ajuntament-soller-noticies",
@@ -1824,7 +1824,8 @@
       "rights_status": "link_only_no_media_license",
       "verification_url": "https://www.caib.es/eboibfront/ES",
       "verification_method": "official_issue_rss_and_individual_pdf",
-      "verified_at": "2026-12-18"
+      "verified_at": "2026-12-18",
+      "badge_label": "BOIB"
     }
   ],
   "manual_sources": [
