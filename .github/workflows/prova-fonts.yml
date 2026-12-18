@@ -46,6 +46,7 @@ jobs:
               r"|interessat\w*|particulars?|titulars?|propietari\w*|expropiaci\w*|matricul\w*|cadastre|cadastral\w*"
               r"|dni|nie|nif|passaport|domicili\w*|telefon\w*|senyor\w*|sr[as]?|sres|don|dona|denunci\w*"
               r"|promog\w*|sol[·.]?licitad\w*|a favor de|instancia de|expedient individual|menor[s]? d'edat)\b"
+              r"|\b(?:persona fisica|contra el|contra la|concessio directa|dades personals|identitat|expedient de disciplina|hereters|denominat|representat|a peticio|resolucio individual|padr[oó] fiscal|sancionador)\b"
               r"|[@*]|\d{6,}|(?:\d[\s.-]*){9}"
           )
           
@@ -62,6 +63,8 @@ jobs:
                   return None
               if not 12 <= len(title) <= 500 or PRIVATE.search(key) or not TOPIC.search(key):
                   return None
+              if re.search(r"\b(?:en|na|el senyor|la senyora|a|de|per) [A-ZÀ-Ü][a-zà-ÿ]+ [A-ZÀ-Ü][a-zà-ÿ]+\b", title):
+                  return None
               if re.search(r"\b(?:[A-ZÀ-Ü][a-zà-ÿ]+ ){2,}[A-ZÀ-Ü][a-zà-ÿ]+\b", title):
                   return None
               if council and not re.search(r"\b" + council[1] + r"\b", key):
@@ -73,6 +76,7 @@ jobs:
               def __init__(self, year, number):
                   super().__init__()
                   self.prefix = f"/eboibfront/pdf/ca/{year}/{number}/"
+                  self.eli = re.compile(re.escape(HOST) + rf"/eboibfront/eli/[\w.-]+/[\w.-]+/{year}/[\w/().-]+/dof/cat/pdf")
                   self.agency = self.title = ""
                   self.field = None
                   self.found = {}
@@ -87,9 +91,10 @@ jobs:
                   elif tag == "p" and "registre" not in classes:
                       self.title = ""
                       self.field = "title"
-                  elif tag == "a" and "pdf" in classes:
+                  elif tag == "a" and ("pdf" in classes or attrs.get("aria-label") == "Exportar a PDF"):
                       url = urljoin(HOST, attrs.get("href") or "")
-                      if re.fullmatch(re.escape(HOST + self.prefix) + r"\d+", url) and self.agency and self.title:
+                      official = re.fullmatch(re.escape(HOST + self.prefix) + r"\d+", url) or self.eli.fullmatch(url)
+                      if official and self.agency and self.title and "/../" not in url:
                           self.documents += 1
                           title = headline(self.agency, self.title)
                           if title:
@@ -131,7 +136,7 @@ jobs:
                   if not match or not issue or issue[2] != match[1]:
                       continue
                   stamp = parsedate_to_datetime(item.findtext("pubDate", ""))
-                  if stamp.tzinfo and stamp.year == int(match[1]) and timedelta(0) <= now - stamp <= timedelta(days=14):
+                  if stamp.tzinfo and stamp.year == int(match[1]) and timedelta(0) <= now - stamp <= timedelta(days=7):
                       issues[link] = (stamp, issue[1])
               if not issues:
                   raise ValueError("BOIB: cap butlletí recent amb data vàlida")
@@ -150,19 +155,16 @@ jobs:
               results = {}
               for section in sections:
                   parser = Section(stamp.year, number)
-                  h=read(HOST+section).decode("utf-8")
-                  parser.feed(h)
-                  m=h.find('class="organisme"')
-                  print('DEBUG',section,number,parser.documents,parser.agency[:65],h.count('class="organisme"'),re.sub(r'\s+',' ',h[m-20:m+1200] if not parser.documents else ""))
+                  parser.feed(read(HOST + section).decode("utf-8"))
                   parser.close()
                   if not parser.documents:
-                      continue
+                      raise ValueError("BOIB: secció sense documents verificables")
                   results.update(parser.found)
               checked.add(link)
               return [(title, url, stamp.isoformat()) for url, title in results.items()], sorted(checked)
           
           for date in (4,18):
               data, checked = collect([],u.USER_AGENT,now=datetime(2026,12,date,tzinfo=timezone.utc))
-              print("verified",checked,len(data),[x[0][:130] for x in data])
-          
+              print("verified",checked,len(data),[x[0][:110] for x in data])
+              if date==4:assert any(x[1].endswith('/1234531') for x in data)
           PY
