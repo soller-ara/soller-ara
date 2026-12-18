@@ -1,57 +1,19 @@
 {
   "version": 1,
   "enabled": true,
-  "generated_at": "2026-12-18T09:07:14.298532+00:00",
+  "generated_at": "2026-12-18T10:07:05.934650+00:00",
   "entries": [
     {
-      "post_id": "watch-ig-c0944ad31676cbfa1b09",
-      "title": "Publicación de Veu de Sóller Instagram",
-      "summary": "La publicación menciona: Bon, dia, Aquí, teniu, portada.",
-      "source": "Veu de Sóller Instagram",
-      "source_id": "watched-instagram-veudesoller",
-      "source_type": "social",
-      "category": "news",
-      "language": "es",
-      "published_at": "2026-12-18T08:26:31+00:00",
-      "original_url": "https://www.instagram.com/p/DhFUjDGFhGs/",
-      "content_policy": "generated_social_summary",
-      "rights_status": "platform_embed",
-      "platforms": [
-        "facebook"
-      ],
-      "image_url": "",
-      "watch_instagram": true
-    },
-    {
-      "post_id": "watch-ig-ddc09749bc329cad6d9c",
+      "post_id": "watch-ig-bd19f323be8a10ecda05",
       "title": "Publicación de Setmanari Sóller Instagram",
-      "summary": "La publicación menciona: bondia, nostra, portada, d'avui, bondivendres.",
+      "summary": "La publicación menciona: Mor, Maties, Oliver, misser, activista.",
       "source": "Setmanari Sóller Instagram",
       "source_id": "watched-instagram-setmanarisoller",
       "source_type": "social",
       "category": "news",
       "language": "es",
-      "published_at": "2026-12-18T08:10:00+00:00",
-      "original_url": "https://www.instagram.com/p/DhFSqAloFZC/",
-      "content_policy": "generated_social_summary",
-      "rights_status": "platform_embed",
-      "platforms": [
-        "facebook"
-      ],
-      "image_url": "",
-      "watch_instagram": true
-    },
-    {
-      "post_id": "watch-ig-43624ca5672d401e04c2",
-      "title": "Publicación de MUCBO Sóller",
-      "summary": "La publicación trata de una sesión de cuentacuentos y un taller. Referencias: Nadal, Natura, MUCBO, jornada.",
-      "source": "MUCBO Sóller",
-      "source_id": "watched-instagram-mucbosoller",
-      "source_type": "social",
-      "category": "agenda",
-      "language": "es",
-      "published_at": "2026-12-18T07:48:22+00:00",
-      "original_url": "https://www.instagram.com/reel/DhFP9iRI3Ng/",
+      "published_at": "2026-12-18T08:55:18+00:00",
+      "original_url": "https://www.instagram.com/p/DhFX1t3I_iS/",
       "content_policy": "generated_social_summary",
       "rights_status": "platform_embed",
       "platforms": [
