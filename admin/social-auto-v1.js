@@ -267,6 +267,13 @@
                  !String(entry.post_id || "").startsWith("watch-ig-")
       );
       const sources = sourcesResult.value.sources || [];
+      const defaults = config.new_source_defaults;
+      if (typeof defaults?.facebook === "boolean" && typeof defaults?.instagram === "boolean") {
+        config.sources = {
+          ...Object.fromEntries(sources.map(source => [source.id, {...defaults}])),
+          ...config.sources
+        };
+      }
       const posts = postsResult.value.posts || [];
       const settingsReady = healthResult.status === "fulfilled" && healthResult.value.capabilities?.includes("social_settings");
       state = {config, entries, sources, posts, settingsReady,
