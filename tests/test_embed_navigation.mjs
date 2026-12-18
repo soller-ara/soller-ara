@@ -48,6 +48,15 @@ assert.doesNotMatch(officialPreview, /data-embed-toggle|embed-scroll-guard/);
 context.post = { ...base, platform: 'instagram', url: 'https://www.instagram.com/reel/ABC123/',
   watch_instagram: true, summary: 'La publicación menciona: Agenda & <Fira>.' };
 const watchedEmbed = run('renderPostCard(post)');
+context.post.source = "Ajuntament de Sóller Instagram";
+context.post.title = "Publicación de " + context.post.source;
+for (const [lang, prefix] of Object.entries({ ca: "Publicació de l’", es: "Publicación de ", en: "Post by ",
+  de: "Beitrag von ", fr: "Publication d’" })) {
+  context.lang = lang;
+  assert.ok(run('currentLanguage=lang;renderPostCard(post)').includes('<h3>' + prefix + context.post.source + '</h3>'));
+}
+context.post.title = "Titular original";
+assert.equal(run('currentLanguage="ca";displayPostTitle(post)'), 'Titular original');
 assert.match(watchedEmbed, /data-instagram-caption/);
 assert.doesNotMatch(watchedEmbed, /data-instgrm-captioned/);
 assert.match(run('renderPlatformEmbed(post, {captioned: true})'), /data-instgrm-captioned/);

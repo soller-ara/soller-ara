@@ -38,6 +38,29 @@ class WatchedInstagramTests(unittest.TestCase):
             self.assertFalse(apply([], then, handles=())[0]["watch_active"])
             self.assertFalse(update_watch_archive(archive, None, [], [], [], then, None)[0]["watch_active"])
 
+    def test_excerpts_preserve_identity_status_and_private_brief(self):
+        from scripts.collect_watched_instagram import save_snapshot
+        with TemporaryDirectory() as directory:
+            archive = Path(directory) / "archive.json"
+            snapshot = Path(directory) / "snapshot.json"
+            now = datetime.now(timezone.utc)
+            url = "https://www.instagram.com/p/First/"
+            item = {"url": url, "handle": "local", "stamp": int(now.timestamp()*1000),
+                    "label": "Museu", "brief": "Resum intern"}
+            def apply(rows, captions):
+                save_snapshot(json.dumps({"posts": rows, "handles": ["local", "other"],
+                                          "excerpts": captions}), snapshot)
+                return update_watch_archive(archive, snapshot, [], [], [], now, lambda label, brief: (label, "culture"))
+            archive.write_text(json.dumps({"started_at": (now-timedelta(hours=2)).isoformat(),
+                                           "posts": [], "seen": []}))
+            caption = {"url": url, "handle": "local", "excerpt": "Taller de fang"}
+            first = apply([item], [{**caption, "handle": "other"}, {**caption, "excerpt": "x"*500}])
+            self.assertNotIn("instagram_caption", first[0])
+            updated = apply([], [caption])
+            self.assertEqual(updated, [{**first[0], "instagram_caption": "Taller de fang"}])
+            self.assertEqual(apply([item], []), updated)
+            self.assertEqual(json.loads(archive.read_text())["seen"], ["First"])
+
     def test_cross_source_social_duplicate(self):
         log = {"entries": [{"post_id": "old", "source_id": "automatic", "platform": "facebook",
                             "post_url": "https://www.instagram.com/p/ABC/?igsh=old", "status": "success"}]}
