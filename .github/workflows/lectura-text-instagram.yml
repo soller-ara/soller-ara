@@ -23,11 +23,9 @@ jobs:
           from urllib.parse import urlencode
           from scripts.update_sources import discover_meta_instagram_account, fetch_json_bearer
           from scripts.publication_state import instagram_post_key
-          token = os.environ.get('META_ACCESS_TOKEN')
-          ig = os.environ.get('META_IG_USER_ID')
-          if not ig:
-              ig = (discover_meta_instagram_account(token,'v26.0') or {}).get('ig_user_id')
-          if not ig or not ig.isdigit(): raise SystemExit('Instagram unavailable')
+          from scripts.meta_collection_probe import discover
+          ig, username, token = discover()
+          if username.casefold()!='soller.ara' or not ig.isdigit(): raise SystemExit('Instagram unavailable')
           posts=json.load(open('data/posts.json'))['posts']
           for handle in ('ajuntament_de_soller','espaijovesoller'):
               fields='business_discovery.username('+handle+'){username,media.limit(15){caption,permalink}}'
