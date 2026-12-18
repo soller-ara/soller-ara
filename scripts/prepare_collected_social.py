@@ -221,6 +221,10 @@ def generate_card(post: dict) -> str:
     category = str(post.get("category") or "news")
     category_label, accent = CATEGORY_CARD_STYLES.get(category, CATEGORY_CARD_STYLES["news"])
 
+    boib = post.get("source_id") == "boib-soller"
+    if boib:
+        category_label, accent = "BUTLLETÍ OFICIAL", "#16466b"
+
     draw.rounded_rectangle((70, 70, width - 70, height - 70), radius=52, fill=surface)
 
     if LOGO_FILE.exists():
@@ -239,11 +243,19 @@ def generate_card(post: dict) -> str:
     draw.text((310, 140), "SÓLLER ARA", font=brand_font, fill=primary)
     draw.text((310, 200), category_label, font=footer_font, fill=accent)
     draw.rounded_rectangle((790, 105, 970, 285), radius=42, fill=accent)
-    draw_category_icon(draw, category, (790, 105, 970, 285), "#ffffff")
+    if boib:
+        draw.text((880, 195), "BOIB", font=load_font(49, bold=True), fill="#ffffff", anchor="mm")
+        stamp = parse_date(post.get("published_at"))
+        if stamp:
+            draw.text((110, 309), stamp.strftime("%d/%m/%Y"), font=source_font, fill=accent)
+        title_font = load_font(52, bold=True)
+    else:
+        draw_category_icon(draw, category, (790, 105, 970, 285), "#ffffff")
 
     lines = wrap(draw, str(post.get("title") or ""), title_font, width - 220)
-    if len(lines) > 7:
-        lines = lines[:7]
+    limit = 9 if boib else 7
+    if len(lines) > limit:
+        lines = lines[:limit]
         lines[-1] = lines[-1].rstrip(" .,:;") + "…"
 
     y = 390
