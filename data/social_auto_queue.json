@@ -1,26 +1,29 @@
 {
   "version": 1,
   "enabled": true,
-  "generated_at": "2026-12-18T22:10:21.005236+00:00",
+  "generated_at": "2026-12-18T23:06:44.175919+00:00",
   "entries": [
     {
-      "post_id": "watch-ig-3f6ad2bc071436de5291",
-      "title": "Publicación de Ajuntament de Sóller Instagram",
-      "summary": "La publicación menciona: Nadal, Sóller, desembre, dissabtes, comencen. Hora mencionada: 11.30 h.",
-      "source": "Ajuntament de Sóller Instagram",
-      "source_id": "watched-instagram-ajuntament_de_soller",
-      "source_type": "social",
-      "category": "news",
+      "post_id": "35c232fc60beb3badef5",
+      "title": "Aviso. Nivel amarillo. Costeros. Sierra Tramontana",
+      "summary": "Aviso de costeros de nivel amarillo de 00:00 21-12-2026 CET (UTC+1) a 10:59 21-12-2026 CET (UTC+1).",
+      "source": "AEMET · Serra de Tramuntana",
+      "source_id": "aemet-avisos-mallorca",
+      "source_type": "official",
+      "category": "alerts",
       "language": "es",
-      "published_at": "2026-12-18T19:52:38+00:00",
-      "original_url": "https://www.instagram.com/p/DhGjExwka2B/",
-      "content_policy": "generated_social_summary",
-      "rights_status": "platform_embed",
+      "published_at": "2026-12-18T22:50:01+00:00",
+      "alert_status": "scheduled",
+      "alert_valid_from": "2026-12-20T23:00:00+00:00",
+      "alert_valid_until": "2026-12-21T09:59:00+00:00",
+      "original_url": "https://www.aemet.es/documentos_d/eltiempo/prediccion/avisos/cap/Z_CAP_C_LEMM_20261218225001_AFAZ645401COCO2110.xml",
+      "content_policy": "short_factual_excerpt",
+      "rights_status": "reuse_authorized_with_attribution",
       "platforms": [
-        "facebook"
+        "facebook",
+        "instagram"
       ],
-      "image_url": "",
-      "watch_instagram": true
+      "image_url": "https://soller-ara.github.io/soller-ara/assets/generated/social/35c232fc60beb3badef5.jpg"
     }
   ]
 }
