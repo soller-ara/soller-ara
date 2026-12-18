@@ -1,5 +1,5 @@
 {
-  "version": 22,
+  "version": 23,
   "enabled": true,
   "platforms": {
     "facebook": true,
@@ -259,12 +259,12 @@
       "instagram": true
     },
     "canal4-diario-zona-soller": {
-      "facebook": false,
-      "instagram": false
+      "facebook": true,
+      "instagram": true
     },
     "youtube-mallorca-by-utmb": {
-      "facebook": false,
-      "instagram": false
+      "facebook": true,
+      "instagram": true
     },
     "ajuntament-soller-agenda": {
       "facebook": true,
