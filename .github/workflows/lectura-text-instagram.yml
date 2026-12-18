@@ -1,0 +1,44 @@
+name: Comprovar disponibilitat de text a Instagram
+on:
+  push:
+    branches: [lectura-text-instagram-181226]
+    paths: ['.github/workflows/lectura-text-instagram.yml']
+permissions:
+  contents: read
+jobs:
+  lectura:
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - name: Comptar coincidències sense mostrar textos ni publicar
+        env:
+          META_ACCESS_TOKEN: ${{ secrets.META_ACCESS_TOKEN }}
+          META_IG_USER_ID: ${{ secrets.META_IG_USER_ID }}
+        run: |
+          python3 - <<'PY'
+          import json, os, re
+          from urllib.parse import urlencode
+          from scripts.update_sources import discover_meta_instagram_account, fetch_json_bearer
+          from scripts.publication_state import instagram_post_key
+          token = os.environ.get('META_ACCESS_TOKEN')
+          ig = os.environ.get('META_IG_USER_ID')
+          if not ig:
+              ig = (discover_meta_instagram_account(token,'v26.0') or {}).get('ig_user_id')
+          if not ig or not ig.isdigit(): raise SystemExit('Instagram unavailable')
+          posts=json.load(open('data/posts.json'))['posts']
+          for handle in ('ajuntament_de_soller','espaijovesoller'):
+              fields='business_discovery.username('+handle+'){username,media.limit(15){caption,permalink}}'
+              keys={instagram_post_key(p['url']) for p in posts if p.get('account')=='@'+handle and p.get('watch_instagram')}
+              try:
+                  account=fetch_json_bearer('https://graph.facebook.com/v26.0/'+ig+'?'+urlencode({'fields':fields}), token)['business_discovery']
+                  if account.get('username','').lower()!=handle: continue
+                  media=account['media']['data']
+                  matches=[m for m in media if instagram_post_key(m.get('permalink')) in keys and (m.get('caption') or '').strip()]
+                  print('Compte',handle,'coincidències amb text',len(matches),'de',len(media))
+              except Exception as e:
+                  print('Sense accés',type(e).__name__,re.findall(r'code=([0-9]+)',str(e))[:1])
+                  break
+          PY
