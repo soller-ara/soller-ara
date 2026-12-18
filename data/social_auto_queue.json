@@ -1,12 +1,12 @@
 {
   "version": 1,
   "enabled": true,
-  "generated_at": "2026-12-17T23:05:47.589063+00:00",
+  "generated_at": "2026-12-18T00:06:32.012945+00:00",
   "entries": [
     {
-      "post_id": "22d89e682a9283e7ff5e",
+      "post_id": "f9d7a9450f7b05d97a54",
       "title": "Aviso. Nivel amarillo. Costeros. Sierra Tramontana",
-      "summary": "Aviso de costeros de nivel amarillo de 00:00 20-12-2026 CET (UTC+1) a 03:59 20-12-2026 CET (UTC+1).",
+      "summary": "Aviso de costeros de nivel amarillo de 14:00 20-12-2026 CET (UTC+1) a 23:59 20-12-2026 CET (UTC+1).",
       "source": "AEMET · Serra de Tramuntana",
       "source_id": "aemet-avisos-mallorca",
       "source_type": "official",
@@ -14,54 +14,16 @@
       "language": "es",
       "published_at": "2026-12-17T22:50:01+00:00",
       "alert_status": "scheduled",
-      "alert_valid_from": "2026-12-19T23:00:00+00:00",
-      "alert_valid_until": "2026-12-20T02:59:00+00:00",
-      "original_url": "https://www.aemet.es/documentos_d/eltiempo/prediccion/avisos/cap/Z_CAP_C_LEMM_20261217225001_AFAZ645401COCO2003.xml",
+      "alert_valid_from": "2026-12-20T13:00:00+00:00",
+      "alert_valid_until": "2026-12-20T22:59:00+00:00",
+      "original_url": "https://www.aemet.es/documentos_d/eltiempo/prediccion/avisos/cap/Z_CAP_C_LEMM_20261217225001_AFAZ645401COCO2023.xml",
       "content_policy": "short_factual_excerpt",
       "rights_status": "reuse_authorized_with_attribution",
       "platforms": [
         "facebook",
         "instagram"
       ],
-      "image_url": "https://soller-ara.github.io/soller-ara/assets/generated/social/22d89e682a9283e7ff5e.jpg"
-    },
-    {
-      "post_id": "watch-ig-269ee7c43af81c090727",
-      "title": "Publicación de Club Volei Sóller",
-      "summary": "La publicación menciona: CANTADA, NADALES, any, vos, convidam. Hora mencionada: 17:00 h.",
-      "source": "Club Volei Sóller",
-      "source_id": "watched-instagram-clubvoleisoller",
-      "source_type": "social",
-      "category": "news",
-      "language": "es",
-      "published_at": "2026-12-17T21:44:25+00:00",
-      "original_url": "https://www.instagram.com/p/DhELENTtrOa/",
-      "content_policy": "generated_social_summary",
-      "rights_status": "platform_embed",
-      "platforms": [
-        "facebook"
-      ],
-      "image_url": "",
-      "watch_instagram": true
-    },
-    {
-      "post_id": "watch-ig-adee262d62e567c9c470",
-      "title": "Publicación de Ajuntament de Sóller Instagram",
-      "summary": "La publicación menciona: fotografies, ens, ajuden, recordar, d’altres.",
-      "source": "Ajuntament de Sóller Instagram",
-      "source_id": "watched-instagram-ajuntament_de_soller",
-      "source_type": "social",
-      "category": "news",
-      "language": "es",
-      "published_at": "2026-12-17T20:20:52+00:00",
-      "original_url": "https://www.instagram.com/p/DhEBgs6kTVD/",
-      "content_policy": "generated_social_summary",
-      "rights_status": "platform_embed",
-      "platforms": [
-        "facebook"
-      ],
-      "image_url": "",
-      "watch_instagram": true
+      "image_url": "https://soller-ara.github.io/soller-ara/assets/generated/social/f9d7a9450f7b05d97a54.jpg"
     }
   ]
 }

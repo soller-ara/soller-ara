@@ -1,12 +1,12 @@
 {
   "version": 1,
   "month": "2026-12",
-  "requests_this_month": 1197,
-  "credits": 0.9785938566666688,
-  "refilled_at": "2026-12-17T23:00:36.080854+00:00",
+  "requests_this_month": 1200,
+  "credits": 0.9847604841666691,
+  "refilled_at": "2026-12-18T00:00:43.480807+00:00",
   "queries": {
     "Sóller": {
-      "checked_at": "2026-12-17T22:00:40.852609+00:00",
+      "checked_at": "2026-12-18T00:00:43.480807+00:00",
       "results": [
         {
           "title": "¿Dónde has comprado tu décimo? Estos son los municipios de Mallorca donde nunca ha tocado el Gordo de Navidad",
@@ -275,7 +275,7 @@
       ]
     },
     "Port de Sóller": {
-      "checked_at": "2026-12-17T22:00:40.852609+00:00",
+      "checked_at": "2026-12-18T00:00:43.480807+00:00",
       "results": [
         {
           "title": "La espada talayótica de Puigpunyent se expone por primera vez entre los 120 tesoros arqueológicos del Museu de Mallorca",
@@ -304,7 +304,7 @@
       ]
     },
     "Fornalutx": {
-      "checked_at": "2026-12-17T22:00:40.852609+00:00",
+      "checked_at": "2026-12-18T00:00:43.480807+00:00",
       "results": [
         {
           "title": "¿Dónde has comprado tu décimo? Estos son los municipios de Mallorca donde nunca ha tocado el Gordo de Navidad",
