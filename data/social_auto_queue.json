@@ -1,6 +1,45 @@
 {
   "version": 1,
   "enabled": true,
-  "generated_at": null,
-  "entries": []
+  "generated_at": "2026-12-18T21:06:04.858519+00:00",
+  "entries": [
+    {
+      "post_id": "6e49987480e9f5bf2297",
+      "title": "El tranvía de Sóller ofrecerá un servicio nocturno gratuito en Nochebuena y Nochevieja",
+      "summary": "",
+      "source": "Fibwi Diario · Sóller",
+      "source_id": "fibwi-diario-soller",
+      "source_type": "media",
+      "category": "news",
+      "language": "es",
+      "published_at": "2026-12-18T21:30:41+01:00",
+      "original_url": "https://www.fibwidiario.com/baleares/mallorca/part-forana/tranvia-soller-ofrecera-servicio-nocturno-gratuito-nochebuena-nochevieja/20261218213041329085.html",
+      "content_policy": "headline_date_link_only",
+      "rights_status": "link_only_no_media_license",
+      "platforms": [
+        "facebook",
+        "instagram"
+      ],
+      "image_url": "https://soller-ara.github.io/soller-ara/assets/generated/social/6e49987480e9f5bf2297.jpg"
+    },
+    {
+      "post_id": "watch-ig-c120f8cf07d1ad1fdc84",
+      "title": "Publicación de Ajuntament de Sóller Instagram",
+      "summary": "La publicación menciona: bingo, ens, reunit, plaça, compartir.",
+      "source": "Ajuntament de Sóller Instagram",
+      "source_id": "watched-instagram-ajuntament_de_soller",
+      "source_type": "social",
+      "category": "news",
+      "language": "es",
+      "published_at": "2026-12-18T20:02:44+00:00",
+      "original_url": "https://www.instagram.com/p/DhGkO0QkYPn/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "platforms": [
+        "facebook"
+      ],
+      "image_url": "",
+      "watch_instagram": true
+    }
+  ]
 }

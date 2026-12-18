@@ -5806,6 +5806,48 @@
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "👦🏻✨ Demà matí, tenim una cita a plaça, petits i grans! A les 11.30 h, vos esperam a la plaça…"
+    },
+    {
+      "id": "watch-ig-3f6ad2bc071436de5291",
+      "source_id": "watched-instagram-ajuntament_de_soller",
+      "source": "Ajuntament de Sóller Instagram",
+      "source_type": "social",
+      "platform": "Instagram",
+      "account": "@ajuntament_de_soller",
+      "language": "es",
+      "category": "news",
+      "locality": "Sóller",
+      "published_at": "2026-12-18T19:52:38+00:00",
+      "collected_at": "2026-12-18T21:05:59.457428+00:00",
+      "title": "Publicación de Ajuntament de Sóller Instagram",
+      "summary": "La publicación menciona: Nadal, Sóller, desembre, dissabtes, comencen. Hora mencionada: 11.30 h.",
+      "url": "https://www.instagram.com/p/DhGjExwka2B/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "image_allowed": false,
+      "watch_instagram": true,
+      "instagram_caption": "Nadal a Sóller · 19 de desembre Hi ha dissabtes que comencen acompanyant els més petits i acaben cantant amb…"
+    },
+    {
+      "id": "watch-ig-c120f8cf07d1ad1fdc84",
+      "source_id": "watched-instagram-ajuntament_de_soller",
+      "source": "Ajuntament de Sóller Instagram",
+      "source_type": "social",
+      "platform": "Instagram",
+      "account": "@ajuntament_de_soller",
+      "language": "es",
+      "category": "news",
+      "locality": "Sóller",
+      "published_at": "2026-12-18T20:02:44+00:00",
+      "collected_at": "2026-12-18T21:05:59.457428+00:00",
+      "title": "Publicación de Ajuntament de Sóller Instagram",
+      "summary": "La publicación menciona: bingo, ens, reunit, plaça, compartir.",
+      "url": "https://www.instagram.com/p/DhGkO0QkYPn/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "image_allowed": false,
+      "watch_instagram": true,
+      "instagram_caption": "🍀🎱 Avui, el bingo ens ha reunit a la plaça per compartir una tarda diferent, amb gent de totes les…"
     }
   ],
   "seen": [
@@ -6100,7 +6142,9 @@
     "DhGFB52gAkn",
     "DhGI8XYiIxr",
     "DhGJAImFIr9",
-    "DhGL1MlANUy"
+    "DhGL1MlANUy",
+    "DhGjExwka2B",
+    "DhGkO0QkYPn"
   ],
   "started_at": "2026-12-03T16:56:48.333107+00:00"
 }
