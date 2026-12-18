@@ -107,3 +107,9 @@ El contingut visual es presenta amb l'embed oficial d'Instagram a partir del per
 Si les credencials no estan configurades, el connector s'omet sense provocar errors en les fonts existents.
 
 Les publicacions automàtiques a Instagram inclouen sempre el camp `Informació original:` amb l'URL completa de la notícia. Instagram pot mostrar-la com a text no clicable, però l'adreça queda visible i es pot copiar.
+
+## Fragments de les publicacions d’Instagram de «Cuentas que sigo»
+
+El Worker 0.89 aprofita el camp `caption` de la lectura habitual. Per a la web envia com a màxim 20 paraules i 135 caràcters, amb punts suspensius si cal. El text conserva l’idioma de la font. El títol generat es tradueix a la interfície i els resums de classificació queden fora de la targeta.
+
+Els fragments són opcionals. El Worker els afegeix si queda espai després de les referències noves. Durant les darreres 36 hores també pot completar una targeta existent mitjançant el compte i l’identificador de la publicació. La cua de distribució continua llegint els camps habituals. El botó per llegir el text complet obre la incrustació oficial.
