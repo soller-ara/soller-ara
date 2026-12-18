@@ -441,6 +441,8 @@ def build_post(source: dict, title: str, summary: str, url: str, published_at: s
         "rights_status": source.get("rights_status", "unknown"),
         "image_allowed": source.get("image_policy") == "allowed",
     }
+    if source.get("badge_label"):
+        post["badge_label"] = clean_text(source["badge_label"])
     if source.get("image_policy") == "official_oembed":
         original = urlparse(url)
         source_host = urlparse(str(source.get("url") or "")).netloc.casefold().removeprefix("www.")
