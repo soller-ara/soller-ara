@@ -1,4 +1,4 @@
-name: Comprovar disponibilitat de text a Instagram
+name: Comprovar amplades de targeta
 on:
   push:
     branches: [lectura-text-instagram-181226]
@@ -6,37 +6,57 @@ on:
 permissions:
   contents: read
 jobs:
-  lectura:
+  targeta:
     runs-on: ubuntu-latest
-    timeout-minutes: 2
+    timeout-minutes: 3
     steps:
       - uses: actions/checkout@v6
         with:
+          ref: 61fa3971346965544216d3823139f4260484110c
           persist-credentials: false
-      - name: Comptar coincidències sense mostrar textos ni publicar
-        env:
-          META_ACCESS_TOKEN: ${{ secrets.META_ACCESS_TOKEN }}
-          META_IG_USER_ID: ${{ secrets.META_IG_USER_ID }}
+      - run: python3 -m pip install playwright -q
+      - name: Simular el marc sense consultar Instagram
         run: |
-          python3 - <<'PY'
-          import json, os, re
-          from urllib.parse import urlencode
-          from scripts.update_sources import discover_meta_instagram_account, fetch_json_bearer
-          from scripts.publication_state import instagram_post_key
-          from scripts.meta_collection_probe import discover
-          ig, username, token = discover()
-          if username.casefold()!='soller.ara' or not ig.isdigit(): raise SystemExit('Instagram unavailable')
-          posts=json.load(open('data/posts.json'))['posts']
-          for handle in ('ajuntament_de_soller','espaijovesoller'):
-              fields='business_discovery.username('+handle+'){username,media.limit(15){caption,permalink}}'
-              keys={instagram_post_key(p['url']) for p in posts if p.get('account')=='@'+handle and p.get('watch_instagram')}
-              try:
-                  account=fetch_json_bearer('https://graph.facebook.com/v26.0/'+ig+'?'+urlencode({'fields':fields}), token)['business_discovery']
-                  if account.get('username','').lower()!=handle: continue
-                  media=account['media']['data']
-                  matches=[m for m in media if instagram_post_key(m.get('permalink')) in keys and (m.get('caption') or '').strip()]
-                  print('Compte',handle,'coincidències amb text',len(matches),'de',len(media))
-              except Exception as e:
-                  print('Sense accés',type(e).__name__,re.findall(r'code=([0-9]+)',str(e))[:1])
-                  break
+          python3 -u - <<'PY'
+          from playwright.sync_api import sync_playwright
+          from pathlib import Path
+          import json
+          with sync_playwright() as pw:
+              browser=pw.chromium.launch(executable_path='/usr/bin/google-chrome', args=['--no-sandbox'])
+              page=browser.new_page(viewport={"width":1216, "height":920})
+              page.on("pageerror",lambda e: print("ERROR", str(e)[:90]))
+              page.route('**/*',lambda route: route.abort())
+              page.set_content(Path("index.html").read_text())
+              page.add_style_tag(content=Path("styles.css").read_text())
+              page.add_script_tag(content=Path("app.js").read_text().split('sourceSelect.addEventListener("change"')[0])
+              page.evaluate("""p=>{
+                document.querySelectorAll("body>*, .layout>*").forEach(e=>{if(!e.contains(feed))e.style.display='none'})
+                window.screenPost = p
+                window.sampleRender=(w,caption)=>{
+                  const card=renderPostCard({...p,instagram_caption:caption});
+                  feed.innerHTML=card;
+                  const frame=document.createElement("iframe");
+                  frame.style.cssText="width:"+w+"px;max-width:100%;height:567px;border:none;display:block;margin:0 0 12px;";
+                  frame.srcdoc='<body style="margin:0;background:#e4efea;color:#07534c;font:16px sans-serif"><div style="background:#fff;text-align:center;padding:20px">ajuntament_de_soller</div></body>';
+                  feed.querySelector("blockquote").replaceWith(frame);
+                }
+              }""",json.loads("{\"id\":\"watch-ig-b63a74f40ed81d6d80c7\",\"source_id\":\"watched-instagram-ajuntament_de_soller\",\"source\":\"Ajuntament de Sóller Instagram\",\"source_type\":\"social\",\"platform\":\"Instagram\",\"account\":\"@ajuntament_de_soller\",\"language\":\"es\",\"category\":\"news\",\"locality\":\"Sóller\",\"published_at\":\"2026-12-18T15:34:27+00:00\",\"collected_at\":\"2026-12-18T16:07:08.030678+00:00\",\"title\":\"Publicación de Ajuntament de Sóller Instagram\",\"summary\":\"La publicación menciona: tenim, guanyadora, campanya, Nadal, Coratge.\",\"url\":\"https://www.instagram.com/reel/DhGFB52gAkn/\",\"content_policy\":\"generated_social_summary\",\"rights_status\":\"platform_embed\",\"image_allowed\":false,\"watch_instagram\":true,\"watch_active\":true,\"related_sources\":[]}"))
+              for vw,w in [(1216,326),(390,326),(320,326),(820,326),(760,326),(1440,506)]:
+                  page.set_viewport_size({"width":vw,"height":920})
+                  metrics=[]
+                  for copy in ['','Avui hem celebrat la jornada de portes obertes. Gràcies a totes les persones que hi heu participat i fins aviat!']:
+                      page.evaluate("([w,s])=>sampleRender(w,s)", [w,copy])
+                      page.wait_for_timeout(175)
+                      r=page.evaluate("""() => {
+                        const box=k=>{const el=feed.querySelector(k);if(!el)return [];const r=el.getBoundingClientRect();return [r.x,r.y,r.width,r.height].map(Math.round)}
+                        return [box('.card'),box('iframe'),box('.instagram-summary'),box('.caption-button'),feed.querySelector('.instagram-preview')?.className]
+                      }""")
+                      metrics.append(r)
+                  a,b=metrics
+                  print(vw,w,'height',a[0][-1],b[0][-1], 'iframe',a[1],b[1], 'caption',b[2],b[-1])
+                  if vw in [1216,390]:
+                      page.locator('.card').first.screenshot(path="view-"+str(vw)+".png")
+                  assert a[0]==b[0] and a[1][1:]==b[1][1:] and a[3]==b[3], 'dimensions'
+                  assert (b[2][0]>=b[1][0]+b[1][2] or b[2][1]+b[2][3]<=b[1][1]), 'overlap'
+              browser.close()
           PY
