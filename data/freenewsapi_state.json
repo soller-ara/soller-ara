@@ -1,12 +1,12 @@
 {
   "version": 1,
   "month": "2026-12",
-  "requests_this_month": 1233,
-  "credits": 0.10840991083333584,
-  "refilled_at": "2026-12-18T10:43:11.860119+00:00",
+  "requests_this_month": 1234,
+  "credits": 0.2135499558333358,
+  "refilled_at": "2026-12-18T11:05:18.028173+00:00",
   "queries": {
     "Sóller": {
-      "checked_at": "2026-12-18T10:00:40.422420+00:00",
+      "checked_at": "2026-12-18T11:05:18.028173+00:00",
       "results": [
         {
           "title": "Arranca la campaña de la naranja marcada por la incidencia de la mosca de la fruta",

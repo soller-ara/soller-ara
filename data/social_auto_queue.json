@@ -1,12 +1,12 @@
 {
   "version": 1,
   "enabled": true,
-  "generated_at": "2026-12-18T11:03:31.653342+00:00",
+  "generated_at": "2026-12-18T11:14:00.048888+00:00",
   "entries": [
     {
-      "post_id": "5b34ef9ad7406fa28d50",
-      "title": "Aviso. Nivel naranja. Costeros. Sierra Tramontana",
-      "summary": "Aviso de costeros de nivel naranja de 18:00 20-12-2026 CET (UTC+1) a 23:59 20-12-2026 CET (UTC+1).",
+      "post_id": "d1116956a432252893ab",
+      "title": "Aviso. Nivel amarillo. Costeros. Sierra Tramontana",
+      "summary": "Aviso de costeros de nivel amarillo de 00:00 20-12-2026 CET (UTC+1) a 03:59 20-12-2026 CET (UTC+1).",
       "source": "AEMET · Serra de Tramuntana",
       "source_id": "aemet-avisos-mallorca",
       "source_type": "official",
@@ -14,16 +14,16 @@
       "language": "es",
       "published_at": "2026-12-18T10:44:23+00:00",
       "alert_status": "scheduled",
-      "alert_valid_from": "2026-12-20T17:00:00+00:00",
-      "alert_valid_until": "2026-12-20T22:59:00+00:00",
-      "original_url": "https://www.aemet.es/documentos_d/eltiempo/prediccion/avisos/cap/Z_CAP_C_LEMM_20261218104423_AFAZ645401COCO2023.xml",
+      "alert_valid_from": "2026-12-19T23:00:00+00:00",
+      "alert_valid_until": "2026-12-20T02:59:00+00:00",
+      "original_url": "https://www.aemet.es/documentos_d/eltiempo/prediccion/avisos/cap/Z_CAP_C_LEMM_20261218104423_AFAZ645401COCO2003.xml",
       "content_policy": "short_factual_excerpt",
       "rights_status": "reuse_authorized_with_attribution",
       "platforms": [
         "facebook",
         "instagram"
       ],
-      "image_url": "https://soller-ara.github.io/soller-ara/assets/generated/social/5b34ef9ad7406fa28d50.jpg"
+      "image_url": "https://soller-ara.github.io/soller-ara/assets/generated/social/d1116956a432252893ab.jpg"
     }
   ]
 }
