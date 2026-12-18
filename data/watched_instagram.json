@@ -5680,6 +5680,26 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true
+    },
+    {
+      "id": "watch-ig-b63a74f40ed81d6d80c7",
+      "source_id": "watched-instagram-ajuntament_de_soller",
+      "source": "Ajuntament de Sóller Instagram",
+      "source_type": "social",
+      "platform": "Instagram",
+      "account": "@ajuntament_de_soller",
+      "language": "es",
+      "category": "news",
+      "locality": "Sóller",
+      "published_at": "2026-12-18T15:34:27+00:00",
+      "collected_at": "2026-12-18T16:07:08.030678+00:00",
+      "title": "Publicación de Ajuntament de Sóller Instagram",
+      "summary": "La publicación menciona: tenim, guanyadora, campanya, Nadal, Coratge.",
+      "url": "https://www.instagram.com/reel/DhGFB52gAkn/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "image_allowed": false,
+      "watch_instagram": true
     }
   ],
   "seen": [
@@ -5970,7 +5990,8 @@
     "DhFpkqKCW2Z",
     "DhFpofkFDZv",
     "DhFqQOZAUSv",
-    "DhFs7nEt2Oh"
+    "DhFs7nEt2Oh",
+    "DhGFB52gAkn"
   ],
   "started_at": "2026-12-03T16:56:48.333107+00:00"
 }
