@@ -13699,23 +13699,6 @@
     {
       "post_id": "2280d817f95afcbd7964",
       "platform": "instagram",
-      "status": "publishing",
-      "remote_id": "",
-      "remote_url": "",
-      "title": "En record de Catalina Morell González",
-      "post_url": "https://ajsoller.net/ca/noticies/en-record-de-catalina-morell-gonzalez",
-      "source": "Ajuntament de Sóller",
-      "source_id": "ajuntament-soller-noticies",
-      "mode": "automatic_collected",
-      "recorded_at": "2026-11-16T14:09:26.649890+00:00",
-      "error": "",
-      "retry_requested": true,
-      "container_id": "18126591283905740",
-      "stage": "media_publish"
-    },
-    {
-      "post_id": "2280d817f95afcbd7964",
-      "platform": "instagram",
       "status": "success",
       "remote_id": "18134777083793969",
       "remote_url": "https://www.instagram.com/p/DfziWhEIB3q/",
@@ -28338,6 +28321,20 @@
       "source_id": "watched-instagram-sonangelats_soller",
       "mode": "automatic_collected",
       "recorded_at": "2026-12-18T17:09:52.862796+00:00",
+      "error": "No se pudo consultar la vista previa en Meta (RuntimeError) [code=10, subcode=None]."
+    },
+    {
+      "post_id": "watch-ig-f6ff9e55ec8713426f05",
+      "platform": "facebook",
+      "status": "review_required",
+      "remote_id": "",
+      "remote_url": "",
+      "title": "Publicación de Ajuntament de Sóller Instagram",
+      "post_url": "https://www.instagram.com/p/DhGL1MlANUy/",
+      "source": "Ajuntament de Sóller Instagram",
+      "source_id": "watched-instagram-ajuntament_de_soller",
+      "mode": "automatic_collected",
+      "recorded_at": "2026-12-18T18:07:42.141961+00:00",
       "error": "No se pudo consultar la vista previa en Meta (RuntimeError) [code=10, subcode=None]."
     }
   ],
