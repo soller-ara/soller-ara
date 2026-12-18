@@ -319,7 +319,7 @@ def main() -> int:
         if published_at is None or not (watch_threshold if watched else threshold) <= published_at <= now:
             continue
 
-        rules = {"facebook": True} if watched else source_rules.get(source_id)
+        rules = {"facebook": True} if watched else source_rules.get(source_id, config.get("new_source_defaults"))
         if not isinstance(rules, dict):
             continue
 

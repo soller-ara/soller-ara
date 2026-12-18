@@ -1,5 +1,5 @@
 {
-  "version": 21,
+  "version": 22,
   "enabled": true,
   "platforms": {
     "facebook": true,
@@ -267,12 +267,16 @@
       "instagram": false
     },
     "ajuntament-soller-agenda": {
-      "facebook": false,
-      "instagram": false
+      "facebook": true,
+      "instagram": true
     },
     "mallorca-magazin-soller": {
-      "facebook": false,
-      "instagram": false
+      "facebook": true,
+      "instagram": true
     }
+  },
+  "new_source_defaults": {
+    "facebook": true,
+    "instagram": true
   }
 }
