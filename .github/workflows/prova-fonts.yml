@@ -152,8 +152,8 @@ jobs:
                   parser = Section(stamp.year, number)
                   h=read(HOST+section).decode("utf-8")
                   parser.feed(h)
-                  m=h.find('/pdf/ca/')
-                  print('DEBUG',section,number,parser.documents,parser.agency[:65],h.count('class="organisme"'),re.sub(r'\s+',' ',h[m-150:m+140]))
+                  m=h.find('class="organisme"')
+                  print('DEBUG',section,number,parser.documents,parser.agency[:65],h.count('class="organisme"'),re.sub(r'\s+',' ',h[m-20:m+1200] if not parser.documents else ""))
                   parser.close()
                   if not parser.documents:
                       continue
@@ -163,6 +163,6 @@ jobs:
           
           for date in (4,18):
               data, checked = collect([],u.USER_AGENT,now=datetime(2026,12,date,tzinfo=timezone.utc))
-              print("verified",checked,len(data),[x[1] for x in data])
+              print("verified",checked,len(data),[x[0][:130] for x in data])
           
           PY
