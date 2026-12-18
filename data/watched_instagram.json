@@ -5640,6 +5640,46 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true
+    },
+    {
+      "id": "watch-ig-5db710e6f846f230e5b6",
+      "source_id": "watched-instagram-setmanarisoller",
+      "source": "Setmanari Sóller Instagram",
+      "source_type": "social",
+      "platform": "Instagram",
+      "account": "@setmanarisoller",
+      "language": "es",
+      "category": "news",
+      "locality": "Sóller",
+      "published_at": "2026-12-18T11:31:01+00:00",
+      "collected_at": "2026-12-18T13:06:52.277855+00:00",
+      "title": "Publicación de Setmanari Sóller Instagram",
+      "summary": "La publicación menciona: Volem, fer, feina, tots, grups.",
+      "url": "https://www.instagram.com/p/DhFpofkFDZv/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "image_allowed": false,
+      "watch_instagram": true
+    },
+    {
+      "id": "watch-ig-2be2f84ae3fe67952943",
+      "source_id": "watched-instagram-espaijovesoller",
+      "source": "Joves de Sóller",
+      "source_type": "social",
+      "platform": "Instagram",
+      "account": "@espaijovesoller",
+      "language": "es",
+      "category": "news",
+      "locality": "Sóller",
+      "published_at": "2026-12-18T11:59:34+00:00",
+      "collected_at": "2026-12-18T13:06:52.277855+00:00",
+      "title": "Publicación de Joves de Sóller",
+      "summary": "La publicación menciona: Ens, anam, vacances, Nadal, L'Espai.",
+      "url": "https://www.instagram.com/p/DhFs7nEt2Oh/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "image_allowed": false,
+      "watch_instagram": true
     }
   ],
   "seen": [
@@ -5928,7 +5968,9 @@
     "DhFkg8XCDf1",
     "DhFkz-eFGC3",
     "DhFpkqKCW2Z",
-    "DhFqQOZAUSv"
+    "DhFpofkFDZv",
+    "DhFqQOZAUSv",
+    "DhFs7nEt2Oh"
   ],
   "started_at": "2026-12-03T16:56:48.333107+00:00"
 }
