@@ -13335,23 +13335,6 @@
     {
       "post_id": "ae01ec8d2be0a6cfe3c1",
       "platform": "instagram",
-      "status": "publishing",
-      "remote_id": "",
-      "remote_url": "",
-      "title": "Comencen els treballs de restauració del Monument a l’Emigrant",
-      "post_url": "https://saveu.cat/noticies/comencen-els-treballs-de-restauracio-del-monument-a-lemigrant/",
-      "source": "Sa Veu de Sóller",
-      "source_id": "sa-veu-soller",
-      "mode": "automatic_collected",
-      "recorded_at": "2026-11-15T08:37:18.854915+00:00",
-      "error": "",
-      "retry_requested": true,
-      "container_id": "18126198064905740",
-      "stage": "media_publish"
-    },
-    {
-      "post_id": "ae01ec8d2be0a6cfe3c1",
-      "platform": "instagram",
       "status": "success",
       "remote_id": "18104520965552064",
       "remote_url": "https://www.instagram.com/p/DfwXimnl-rn/",
@@ -27979,6 +27962,48 @@
       "mode": "automatic_collected",
       "recorded_at": "2026-12-18T04:06:58.638696+00:00",
       "error": ""
+    },
+    {
+      "post_id": "watch-ig-c0944ad31676cbfa1b09",
+      "platform": "facebook",
+      "status": "review_required",
+      "remote_id": "",
+      "remote_url": "",
+      "title": "Publicación de Veu de Sóller Instagram",
+      "post_url": "https://www.instagram.com/p/DhFUjDGFhGs/",
+      "source": "Veu de Sóller Instagram",
+      "source_id": "watched-instagram-veudesoller",
+      "mode": "automatic_collected",
+      "recorded_at": "2026-12-18T09:07:36.412780+00:00",
+      "error": "No se pudo consultar la vista previa en Meta (RuntimeError) [code=10, subcode=None]."
+    },
+    {
+      "post_id": "watch-ig-ddc09749bc329cad6d9c",
+      "platform": "facebook",
+      "status": "review_required",
+      "remote_id": "",
+      "remote_url": "",
+      "title": "Publicación de Setmanari Sóller Instagram",
+      "post_url": "https://www.instagram.com/p/DhFSqAloFZC/",
+      "source": "Setmanari Sóller Instagram",
+      "source_id": "watched-instagram-setmanarisoller",
+      "mode": "automatic_collected",
+      "recorded_at": "2026-12-18T09:07:36.934970+00:00",
+      "error": "No se pudo consultar la vista previa en Meta (RuntimeError) [code=10, subcode=None]."
+    },
+    {
+      "post_id": "watch-ig-43624ca5672d401e04c2",
+      "platform": "facebook",
+      "status": "review_required",
+      "remote_id": "",
+      "remote_url": "",
+      "title": "Publicación de MUCBO Sóller",
+      "post_url": "https://www.instagram.com/reel/DhFP9iRI3Ng/",
+      "source": "MUCBO Sóller",
+      "source_id": "watched-instagram-mucbosoller",
+      "mode": "automatic_collected",
+      "recorded_at": "2026-12-18T09:07:37.254545+00:00",
+      "error": "No se pudo consultar la vista previa en Meta (RuntimeError) [code=10, subcode=None]."
     }
   ],
   "cooldowns": {
