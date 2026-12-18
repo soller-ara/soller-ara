@@ -60,6 +60,23 @@ def update_watch_archive(archive, snapshot, posts, previous, log, now, describe)
                 "image_allowed": False, "watch_instagram": True,
             })
         state["seen"] = sorted(seen)
+    # Backfill the display text only. An excerpt can never create or requeue a post.
+    excerpts = {}
+    for item in feed.get("excerpts") or []:
+        if not isinstance(item, dict):
+            continue
+        handle = item.get("handle")
+        key = instagram_post_key(item.get("url"))
+        text = item.get("excerpt")
+        if not key or not isinstance(handle, str) or handle not in handles or handle == "soller.ara":
+            continue
+        if isinstance(text, str) and 0 < len(text.strip()) <= 136:
+            excerpts[("@" + handle, key)] = " ".join(text.split())
+    for post in kept:
+        if post.get("watch_instagram") and not post.get("instagram_caption"):
+            caption = excerpts.get((post.get("account"), instagram_post_key(post.get("url"))))
+            if caption:
+                post["instagram_caption"] = caption
     data = json.dumps(state, ensure_ascii=False, indent=2) + "\n"
     if not archive.exists() or archive.read_text(encoding="utf-8") != data:
         archive.write_text(data, encoding="utf-8")
