@@ -1,9 +1,9 @@
 {
   "version": 1,
   "month": "2026-12",
-  "requests_this_month": 1248,
-  "credits": 0.9843961508333363,
-  "refilled_at": "2026-12-18T16:00:43.043607+00:00",
+  "requests_this_month": 1250,
+  "credits": 0.8720967400000026,
+  "refilled_at": "2026-12-18T16:38:28.284314+00:00",
   "queries": {
     "Sóller": {
       "checked_at": "2026-12-18T16:00:43.043607+00:00",
@@ -339,11 +339,11 @@
       ]
     },
     "Biniaraix": {
-      "checked_at": "2026-12-18T15:00:42.760059+00:00",
+      "checked_at": "2026-12-18T16:38:28.284314+00:00",
       "results": []
     },
     "Deià": {
-      "checked_at": "2026-12-18T15:00:42.760059+00:00",
+      "checked_at": "2026-12-18T16:38:28.284314+00:00",
       "results": [
         {
           "title": "¿Dónde has comprado tu décimo? Estos son los municipios de Mallorca donde nunca ha tocado el Gordo de Navidad",
