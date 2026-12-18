@@ -1,5 +1,5 @@
 {
-  "version": 23,
+  "version": 24,
   "enabled": true,
   "platforms": {
     "facebook": true,
@@ -271,6 +271,10 @@
       "instagram": true
     },
     "mallorca-magazin-soller": {
+      "facebook": true,
+      "instagram": true
+    },
+    "boib-soller": {
       "facebook": true,
       "instagram": true
     }
