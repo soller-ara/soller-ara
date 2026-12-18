@@ -13671,23 +13671,6 @@
     {
       "post_id": "ceeacb78ac267739ed8d",
       "platform": "instagram",
-      "status": "publishing",
-      "remote_id": "",
-      "remote_url": "",
-      "title": "El Consell haurà de pagar 33 milions d’euros pel rescat del túnel de l’any 2017",
-      "post_url": "https://saveu.cat/noticies/el-consell-haura-de-pagar-31-milions-deuros-pel-rescat-del-tunel-de-lany-2017/",
-      "source": "Sa Veu de Sóller",
-      "source_id": "sa-veu-soller",
-      "mode": "automatic_collected",
-      "recorded_at": "2026-11-16T11:53:27.497325+00:00",
-      "error": "",
-      "retry_requested": true,
-      "container_id": "18126544909905740",
-      "stage": "media_publish"
-    },
-    {
-      "post_id": "ceeacb78ac267739ed8d",
-      "platform": "instagram",
       "status": "success",
       "remote_id": "18259616764308330",
       "remote_url": "https://www.instagram.com/p/DfzSyMBF-0d/",
@@ -28313,6 +28296,20 @@
       "source_id": "watched-instagram-veudesoller",
       "mode": "automatic_collected",
       "recorded_at": "2026-12-18T13:07:20.329580+00:00",
+      "error": "No se pudo consultar la vista previa en Meta (RuntimeError) [code=10, subcode=None]."
+    },
+    {
+      "post_id": "watch-ig-b63a74f40ed81d6d80c7",
+      "platform": "facebook",
+      "status": "review_required",
+      "remote_id": "",
+      "remote_url": "",
+      "title": "Publicación de Ajuntament de Sóller Instagram",
+      "post_url": "https://www.instagram.com/reel/DhGFB52gAkn/",
+      "source": "Ajuntament de Sóller Instagram",
+      "source_id": "watched-instagram-ajuntament_de_soller",
+      "mode": "automatic_collected",
+      "recorded_at": "2026-12-18T16:07:35.973040+00:00",
       "error": "No se pudo consultar la vista previa en Meta (RuntimeError) [code=10, subcode=None]."
     }
   ],
