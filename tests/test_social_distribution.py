@@ -53,6 +53,20 @@ class SocialDistributionTests(unittest.TestCase):
             self.assertEqual(self.prepare.main(), 0)
         return json.loads(self.prepare.QUEUE_FILE.read_text())["entries"]
 
+    def test_new_source_defaults_respect_explicit_rules_and_active_list(self):
+        del self.config["sources"]["a"]
+        self.config["sources"]["b"] = {"facebook": False, "instagram": False}
+        self.config["new_source_defaults"] = {"facebook": True, "instagram": True}
+        self.write(self.prepare.CONFIG_FILE, self.config)
+        selected = self.prepare_posts([self.post("a1"), self.post("b1", "b"),
+                                       self.post("x1", "unknown"), self.post("off1", "off")])
+        self.assertEqual([p["post_id"] for p in selected], ["a1"])
+        self.assertEqual(selected[0]["platforms"], ["facebook", "instagram"])
+        check = self.publish.eligible_entries
+        self.assertEqual(len(check(self.config, selected, {"entries": []})), 1)
+        self.config["sources"]["a"] = {"facebook": False, "instagram": False}
+        self.assertEqual(check(self.config, selected, {"entries": []}), [])
+
     def test_selection_obeys_age_moderation_sources_and_limits(self):
         items = [self.post("future", age=-1), self.post("hidden"), self.post("inactive", "off"),
                  self.post("old", age=7), self.post("own", source_type="own"),
