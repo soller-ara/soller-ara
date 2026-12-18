@@ -5360,6 +5360,66 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true
+    },
+    {
+      "id": "watch-ig-43624ca5672d401e04c2",
+      "source_id": "watched-instagram-mucbosoller",
+      "source": "MUCBO Sóller",
+      "source_type": "social",
+      "platform": "Instagram",
+      "account": "@mucbosoller",
+      "language": "es",
+      "category": "agenda",
+      "locality": "Sóller",
+      "published_at": "2026-12-18T07:48:22+00:00",
+      "collected_at": "2026-12-18T09:07:09.301707+00:00",
+      "title": "Publicación de MUCBO Sóller",
+      "summary": "La publicación trata de una sesión de cuentacuentos y un taller. Referencias: Nadal, Natura, MUCBO, jornada.",
+      "url": "https://www.instagram.com/reel/DhFP9iRI3Ng/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "image_allowed": false,
+      "watch_instagram": true
+    },
+    {
+      "id": "watch-ig-ddc09749bc329cad6d9c",
+      "source_id": "watched-instagram-setmanarisoller",
+      "source": "Setmanari Sóller Instagram",
+      "source_type": "social",
+      "platform": "Instagram",
+      "account": "@setmanarisoller",
+      "language": "es",
+      "category": "news",
+      "locality": "Sóller",
+      "published_at": "2026-12-18T08:10:00+00:00",
+      "collected_at": "2026-12-18T09:07:09.301707+00:00",
+      "title": "Publicación de Setmanari Sóller Instagram",
+      "summary": "La publicación menciona: bondia, nostra, portada, d'avui, bondivendres.",
+      "url": "https://www.instagram.com/p/DhFSqAloFZC/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "image_allowed": false,
+      "watch_instagram": true
+    },
+    {
+      "id": "watch-ig-c0944ad31676cbfa1b09",
+      "source_id": "watched-instagram-veudesoller",
+      "source": "Veu de Sóller Instagram",
+      "source_type": "social",
+      "platform": "Instagram",
+      "account": "@veudesoller",
+      "language": "es",
+      "category": "news",
+      "locality": "Sóller",
+      "published_at": "2026-12-18T08:26:31+00:00",
+      "collected_at": "2026-12-18T09:07:09.301707+00:00",
+      "title": "Publicación de Veu de Sóller Instagram",
+      "summary": "La publicación menciona: Bon, dia, Aquí, teniu, portada.",
+      "url": "https://www.instagram.com/p/DhFUjDGFhGs/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "image_allowed": false,
+      "watch_instagram": true
     }
   ],
   "seen": [
@@ -5634,7 +5694,10 @@
     "DhDz8WexEqa",
     "DhEB8y4ke9H",
     "DhEBgs6kTVD",
-    "DhELENTtrOa"
+    "DhELENTtrOa",
+    "DhFP9iRI3Ng",
+    "DhFSqAloFZC",
+    "DhFUjDGFhGs"
   ],
   "started_at": "2026-12-03T16:56:48.333107+00:00"
 }
