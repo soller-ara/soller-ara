@@ -1,26 +1,6 @@
 {
   "version": 1,
   "enabled": true,
-  "generated_at": "2026-12-18T10:07:05.934650+00:00",
-  "entries": [
-    {
-      "post_id": "watch-ig-bd19f323be8a10ecda05",
-      "title": "Publicación de Setmanari Sóller Instagram",
-      "summary": "La publicación menciona: Mor, Maties, Oliver, misser, activista.",
-      "source": "Setmanari Sóller Instagram",
-      "source_id": "watched-instagram-setmanarisoller",
-      "source_type": "social",
-      "category": "news",
-      "language": "es",
-      "published_at": "2026-12-18T08:55:18+00:00",
-      "original_url": "https://www.instagram.com/p/DhFX1t3I_iS/",
-      "content_policy": "generated_social_summary",
-      "rights_status": "platform_embed",
-      "platforms": [
-        "facebook"
-      ],
-      "image_url": "",
-      "watch_instagram": true
-    }
-  ]
+  "generated_at": null,
+  "entries": []
 }
