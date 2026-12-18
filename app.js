@@ -102,6 +102,7 @@ const translations = {
     "card.closeCaption": "Tancar",
     "card.share": "Compartir",
     "card.related": "Contingut relacionat",
+    "card.postBy": "Publicació de",
     "card.new": "Nou",
     "empty": "No hi ha publicacions que coincideixin amb la cerca.",
     categories: { now: "Ara", news: "Notícies", agenda: "Agenda", alerts: "Avisos", services: "Serveis", culture: "Cultura", sports: "Esports", commerce: "Comerç", politics: "Política", social: "Xarxes" }
@@ -209,6 +210,7 @@ const translations = {
     "card.closeCaption": "Cerrar",
     "card.share": "Compartir",
     "card.related": "Contenido relacionado",
+    "card.postBy": "Publicación de",
     "card.new": "Nuevo",
     "empty": "No hay publicaciones que coincidan con la búsqueda.",
     categories: { now: "Ahora", news: "Noticias", agenda: "Agenda", alerts: "Avisos", services: "Servicios", culture: "Cultura", sports: "Deportes", commerce: "Comercio", politics: "Política", social: "Redes" }
@@ -316,6 +318,7 @@ const translations = {
     "card.closeCaption": "Close",
     "card.share": "Share",
     "card.related": "Related content",
+    "card.postBy": "Post by",
     "card.new": "New",
     "empty": "No posts match your search.",
     categories: { now: "Now", news: "News", agenda: "Events", alerts: "Alerts", services: "Services", culture: "Culture", sports: "Sports", commerce: "Local business", politics: "Politics", social: "Social" }
@@ -421,6 +424,7 @@ const translations = {
     "card.closeCaption": "Schließen",
     "card.share": "Teilen",
     "card.related": "Verwandte Inhalte",
+    "card.postBy": "Beitrag von",
     "card.new": "Neu",
     "empty": "Keine Beiträge entsprechen der Suche.",
     "quick.mobility": "Mobilitätskarte",
@@ -539,6 +543,7 @@ const translations = {
     "card.closeCaption": "Fermer",
     "card.share": "Partager",
     "card.related": "Contenu associé",
+    "card.postBy": "Publication de",
     "card.new": "Nouveau",
     "empty": "Aucune publication ne correspond à la recherche.",
     "quick.mobility": "Carte de mobilité",
@@ -970,6 +975,15 @@ function visibleRelatedSources(post) {
   return post.related_sources.filter(item => !item.source_id?.startsWith("watched-instagram-"));
 }
 
+function displayPostTitle(post) {
+  const title = post.title || "";
+  if (!post.watch_instagram || !post.source || title !== `Publicación de ${post.source}`) return title;
+  const source = post.source;
+  if (currentLanguage === "ca" && /^Ajuntament\b/i.test(source)) return `Publicació de l’${source}`;
+  if (currentLanguage === "fr" && /^[aeiouàáèéíòóú]/i.test(source)) return `Publication d’${source}`;
+  return `${t("card.postBy")} ${source}`;
+}
+
 function filteredPosts() {
   if (!dateRangeIsValid()) return [];
   const normalizedSearch = normalizedSearchText(currentSearch);
@@ -982,7 +996,7 @@ function filteredPosts() {
           : post.category === currentCategory);
     const sourceMatches = currentSource === "all" || sourceFilterKey(sourceNameForFilter(post)) === currentSource;
     const relatedText = visibleRelatedSources(post).map((item) => `${item.source || ""} ${item.title || ""}`).join(" ");
-    const haystack = normalizedSearchText(`${post.title || ""} ${post.summary || ""} ${post.source || ""} ${relatedText}`);
+    const haystack = normalizedSearchText(`${post.title || ""} ${post.summary || ""} ${post.source || ""} ${relatedText} ${post.watch_instagram ? displayPostTitle(post) : ""} ${post.instagram_caption || ""}`);
     const searchMatches = !normalizedSearch || haystack.includes(normalizedSearch);
     const day = currentDateFrom || currentDateUntil ? publicationDay(post.published_at) : "";
     const dateMatches = (!currentDateFrom && !currentDateUntil) || Boolean(day
@@ -990,6 +1004,30 @@ function filteredPosts() {
     return categoryMatches && sourceMatches && searchMatches && dateMatches;
   });
 }
+
+// Use only the space left by the Instagram frame after it loads. Never resize it.
+const instagramLayout = typeof ResizeObserver === "function" ? new ResizeObserver(entries => {
+  const previews = new Set(entries.map(entry => entry.target.closest(".instagram-preview")));
+  for (const preview of previews) {
+    const frame = preview?.querySelector("iframe");
+    if (!frame || !preview.isConnected) continue;
+    const width = frame.offsetWidth;
+    const room = preview.clientWidth - width;
+    const beside = width > 0 && room >= 160;
+    preview.classList.toggle("has-side-space", beside);
+    if (beside) preview.style.setProperty("--instagram-width", width + "px");
+  }
+}) : null;
+
+feed.addEventListener("load", event => {
+  const frame = event.target;
+  if (!instagramLayout || frame.tagName !== "IFRAME") return;
+  const preview = frame.closest(".instagram-preview");
+  if (preview) {
+    instagramLayout.observe(preview);
+    instagramLayout.observe(frame);
+  }
+}, true);
 
 function renderFeed({ append = false, preserveCount = false } = {}) {
   if (socialSources) {
@@ -1007,6 +1045,7 @@ function renderFeed({ append = false, preserveCount = false } = {}) {
   }
 
   if (!visiblePosts.length) {
+    instagramLayout?.disconnect();
     feed.innerHTML = `<div class="empty">${t("empty")}</div>`;
     renderedFeedPosts = [];
     renderedFeedKey = "";
@@ -1024,6 +1063,7 @@ function renderFeed({ append = false, preserveCount = false } = {}) {
   if (append) {
     if (markup) feed.insertAdjacentHTML("beforeend", markup);
   } else {
+    instagramLayout?.disconnect();
     feed.innerHTML = markup;
   }
   renderedFeedPosts = visiblePosts.slice(0, count);
@@ -1070,6 +1110,10 @@ function renderPostCard(post) {
       && post.content_policy !== "headline_date_link_only"
       && !/^(?:La publicación (?:menciona|trata de)|Publicación sin descripción)/i.test(caption.trim())
       ? `<p class="instagram-summary">${escapeHtml(caption.trim())}</p>` : "";
+    const watchedPreview = post.watch_instagram && socialEmbed && instagramExcerpt;
+    const mediaHtml = watchedPreview
+      ? `<div class="instagram-preview">${socialEmbed}${instagramExcerpt}</div>`
+      : socialEmbed + instagramExcerpt;
     const socialLabel = post.source_type === "social" && post.platform
       ? `<span class="social-platform">${escapeHtml(post.platform)}</span>`
       : "";
@@ -1087,13 +1131,12 @@ function renderPostCard(post) {
           </div>
           <span class="badge">${escapeHtml(badgeLabel)}</span>
           ${renderAlertStatus(post)}
-          ${usesOriginalEmbed ? "" : `<h3>${escapeHtml(post.title || "")}</h3>`}
+          ${usesOriginalEmbed ? "" : `<h3>${escapeHtml(displayPostTitle(post))}</h3>`}
           ${!usesOriginalEmbed && !post.watch_instagram && post.summary ? `<p${post.source_type === "own" && post.original_url ? ' class="manual-link-summary"' : ""}>${escapeHtml(post.summary)}</p>` : ""}
           ${officialPreview}
           ${authorizedPoster}
           ${originalEmbed}
-          ${socialEmbed}
-          ${instagramExcerpt}
+          ${mediaHtml}
           ${captionUrl ? `<button class="muted-button caption-button" type="button" aria-haspopup="dialog" data-instagram-caption="${escapeAttribute(captionUrl)}">${t("card.caption")}</button>` : ""}
           ${relatedHtml}
           <div class="card-actions">
@@ -1374,12 +1417,12 @@ function ensureXWidgets(root = document) {
 async function sharePost(postId) {
   const post = posts.find((item) => item.id === postId);
   if (!post) return;
-  const shareData = { title: post.title, text: post.summary, url: post.url || window.location.href };
+  const shareData = { title: displayPostTitle(post), text: post.summary, url: post.url || window.location.href };
 
   if (navigator.share) {
     try { await navigator.share(shareData); } catch (_) {}
   } else if (navigator.clipboard) {
-    await navigator.clipboard.writeText(`${post.title}\n${post.url || window.location.href}`);
+    await navigator.clipboard.writeText(`${displayPostTitle(post)}\n${post.url || window.location.href}`);
   }
 }
 
