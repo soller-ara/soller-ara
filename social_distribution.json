@@ -1,5 +1,5 @@
 {
-  "version": 20,
+  "version": 21,
   "enabled": true,
   "platforms": {
     "facebook": true,
@@ -263,6 +263,14 @@
       "instagram": false
     },
     "youtube-mallorca-by-utmb": {
+      "facebook": false,
+      "instagram": false
+    },
+    "ajuntament-soller-agenda": {
+      "facebook": false,
+      "instagram": false
+    },
+    "mallorca-magazin-soller": {
       "facebook": false,
       "instagram": false
     }
