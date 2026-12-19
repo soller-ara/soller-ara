@@ -1,38 +1,19 @@
 {
   "version": 1,
   "enabled": true,
-  "generated_at": "2026-12-19T17:06:26.111835+00:00",
+  "generated_at": "2026-12-19T18:06:35.762672+00:00",
   "entries": [
     {
-      "post_id": "watch-ig-f29ed40adce32497fed9",
-      "title": "Publicación de CF Port de Sóller",
-      "summary": "La publicación menciona: AFICIÓ, esperam, demà, camp, Can.",
-      "source": "CF Port de Sóller",
-      "source_id": "watched-instagram-cfportdesoller",
-      "source_type": "social",
-      "category": "news",
-      "language": "es",
-      "published_at": "2026-12-19T16:17:25+00:00",
-      "original_url": "https://www.instagram.com/p/DhIvA5Hg0UP/",
-      "content_policy": "generated_social_summary",
-      "rights_status": "platform_embed",
-      "platforms": [
-        "facebook"
-      ],
-      "image_url": "",
-      "watch_instagram": true
-    },
-    {
-      "post_id": "watch-ig-a3a86cfa9ae517431a06",
+      "post_id": "watch-ig-16c77a9cd7d5d114a84a",
       "title": "Publicación de Ajuntament de Sóller Instagram",
-      "summary": "La publicación trata de una competición. Referencias: TORNEIG, PETANCA, NADAL, passat.",
+      "summary": "La publicación trata de un taller. Hora mencionada: 17.00.",
       "source": "Ajuntament de Sóller Instagram",
       "source_id": "watched-instagram-ajuntament_de_soller",
       "source_type": "social",
-      "category": "sports",
+      "category": "agenda",
       "language": "es",
-      "published_at": "2026-12-19T14:58:43+00:00",
-      "original_url": "https://www.instagram.com/p/DhImO57gJiH/",
+      "published_at": "2026-12-19T14:45:11+00:00",
+      "original_url": "https://www.instagram.com/p/DhIkhxtAjON/",
       "content_policy": "generated_social_summary",
       "rights_status": "platform_embed",
       "platforms": [
