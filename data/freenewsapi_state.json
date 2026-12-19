@@ -1,12 +1,12 @@
 {
   "version": 1,
   "month": "2026-12",
-  "requests_this_month": 1281,
-  "credits": 0.9966699191666697,
-  "refilled_at": "2026-12-19T03:00:57.772129+00:00",
+  "requests_this_month": 1284,
+  "credits": 0.9870474116666696,
+  "refilled_at": "2026-12-19T04:00:46.225120+00:00",
   "queries": {
     "Sóller": {
-      "checked_at": "2026-12-19T02:00:38.511777+00:00",
+      "checked_at": "2026-12-19T04:00:46.225120+00:00",
       "results": [
         {
           "title": "Muere Matías Oliver, el responsable de que TV3 llegara a Baleares",
@@ -287,7 +287,7 @@
       ]
     },
     "Port de Sóller": {
-      "checked_at": "2026-12-19T02:00:38.511777+00:00",
+      "checked_at": "2026-12-19T04:00:46.225120+00:00",
       "results": [
         {
           "title": "La espada talayótica de Puigpunyent se expone por primera vez entre los 120 tesoros arqueológicos del Museu de Mallorca",
@@ -316,7 +316,7 @@
       ]
     },
     "Fornalutx": {
-      "checked_at": "2026-12-19T02:00:38.511777+00:00",
+      "checked_at": "2026-12-19T04:00:46.225120+00:00",
       "results": [
         {
           "title": "¿Dónde has comprado tu décimo? Estos son los municipios de Mallorca donde nunca ha tocado el Gordo de Navidad",
