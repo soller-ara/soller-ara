@@ -1,9 +1,9 @@
 {
   "version": 1,
   "month": "2026-12",
-  "requests_this_month": 1308,
-  "credits": 0.9851024150000032,
-  "refilled_at": "2026-12-19T12:00:43.891124+00:00",
+  "requests_this_month": 1311,
+  "credits": 0.9845982441666696,
+  "refilled_at": "2026-12-19T13:00:43.286119+00:00",
   "queries": {
     "Sóller": {
       "checked_at": "2026-12-19T12:00:43.891124+00:00",
@@ -345,12 +345,18 @@
       ]
     },
     "Biniaraix": {
-      "checked_at": "2026-12-19T11:00:32.380177+00:00",
+      "checked_at": "2026-12-19T13:00:43.286119+00:00",
       "results": []
     },
     "Deià": {
-      "checked_at": "2026-12-19T11:00:32.380177+00:00",
+      "checked_at": "2026-12-19T13:00:43.286119+00:00",
       "results": [
+        {
+          "title": "Horarios de las Matines en Mallorca 2026: a qué hora se celebra la misa de Nochebuena en cada iglesia de Palma y los pueblos",
+          "url": "https://www.diariodemallorca.es/cultura/2026/12/18/horarios-matines-mallorca-2026-hora-misa-gallo-palma-pueblos-dvl-137638216.html",
+          "published_at": "2026-12-18T12:40:43Z",
+          "lang": "es"
+        },
         {
           "title": "¿Dónde has comprado tu décimo? Estos son los municipios de Mallorca donde nunca ha tocado el Gordo de Navidad",
           "url": "https://www.diariodemallorca.es/sociedad/2026/12/16/has-comprado-decimo-son-municipios-dvl-137521331.html",
@@ -384,7 +390,7 @@
       ]
     },
     "Deia": {
-      "checked_at": "2026-12-19T11:00:32.380177+00:00",
+      "checked_at": "2026-12-19T13:00:43.286119+00:00",
       "results": [
         {
           "title": "Una personalitat i una gran persona felanitxera",
