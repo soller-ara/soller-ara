@@ -1,19 +1,38 @@
 {
   "version": 1,
   "enabled": true,
-  "generated_at": "2026-12-19T20:06:01.686738+00:00",
+  "generated_at": "2026-12-19T21:06:06.439574+00:00",
   "entries": [
     {
-      "post_id": "watch-ig-4d461c444f70d02a1c99",
+      "post_id": "watch-ig-d9ebfee205fc2d0d8c76",
       "title": "Publicación de Ajuntament de Sóller Instagram",
-      "summary": "La publicación menciona: matí, plaça, s’ha, convertit, petit.",
+      "summary": "La publicación menciona: Nadal, Sóller, desembre, cartes, repassen. Hora mencionada: 16.30.",
       "source": "Ajuntament de Sóller Instagram",
       "source_id": "watched-instagram-ajuntament_de_soller",
       "source_type": "social",
       "category": "news",
       "language": "es",
-      "published_at": "2026-12-19T17:30:31+00:00",
-      "original_url": "https://www.instagram.com/p/DhI3mt9gOuS/",
+      "published_at": "2026-12-19T20:11:47+00:00",
+      "original_url": "https://www.instagram.com/p/DhJKD6uAPcw/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "platforms": [
+        "facebook"
+      ],
+      "image_url": "",
+      "watch_instagram": true
+    },
+    {
+      "post_id": "watch-ig-dc466c07823d0d347412",
+      "title": "Publicación de Club Volei Sóller",
+      "summary": "La publicación trata de una competición. Referencias: CADET, SEGONA, DIVISIÓ, VOLEY.",
+      "source": "Club Volei Sóller",
+      "source_id": "watched-instagram-clubvoleisoller",
+      "source_type": "social",
+      "category": "sports",
+      "language": "es",
+      "published_at": "2026-12-19T19:59:27+00:00",
+      "original_url": "https://www.instagram.com/p/DhJIpSNtC-L/",
       "content_policy": "generated_social_summary",
       "rights_status": "platform_embed",
       "platforms": [
