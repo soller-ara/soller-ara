@@ -6268,6 +6268,27 @@
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "Nadal a Sóller · 20 de desembre Hi ha cartes que es repassen fins al darrer moment i infants que…"
+    },
+    {
+      "id": "watch-ig-4ed5f4ad285a7181abb9",
+      "source_id": "watched-instagram-clubvoleisoller",
+      "source": "Club Volei Sóller",
+      "source_type": "social",
+      "platform": "Instagram",
+      "account": "@clubvoleisoller",
+      "language": "es",
+      "category": "sports",
+      "locality": "Sóller",
+      "published_at": "2026-12-19T21:39:48+00:00",
+      "collected_at": "2026-12-19T23:05:50.033085+00:00",
+      "title": "Publicación de Club Volei Sóller",
+      "summary": "La publicación trata de una competición. Referencias: INFANTIL, SEGONA, DIVISIÓ, SAGRAT.",
+      "url": "https://www.instagram.com/p/DhJUIQ6tP2A/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "image_allowed": false,
+      "watch_instagram": true,
+      "instagram_caption": "INFANTIL | SEGONA DIVISIÓ CE SAGRAT COR 3️⃣ CVS AQUALIA SÓLLER 0️⃣ Les infantils CVS Aqualia Sóller han perdut 3…"
     }
   ],
   "seen": [
@@ -6584,7 +6605,8 @@
     "DhJGupotKdE",
     "DhJHpzrtuzJ",
     "DhJIpSNtC-L",
-    "DhJKD6uAPcw"
+    "DhJKD6uAPcw",
+    "DhJUIQ6tP2A"
   ],
   "started_at": "2026-12-03T16:56:48.333107+00:00"
 }
