@@ -28716,6 +28716,34 @@
       "mode": "automatic_collected",
       "recorded_at": "2026-12-19T16:06:24.388149+00:00",
       "error": "No se pudo consultar la vista previa en Meta (RuntimeError) [code=10, subcode=None]."
+    },
+    {
+      "post_id": "watch-ig-f29ed40adce32497fed9",
+      "platform": "facebook",
+      "status": "review_required",
+      "remote_id": "",
+      "remote_url": "",
+      "title": "Publicación de CF Port de Sóller",
+      "post_url": "https://www.instagram.com/p/DhIvA5Hg0UP/",
+      "source": "CF Port de Sóller",
+      "source_id": "watched-instagram-cfportdesoller",
+      "mode": "automatic_collected",
+      "recorded_at": "2026-12-19T17:06:49.118343+00:00",
+      "error": "No se pudo consultar la vista previa en Meta (RuntimeError) [code=10, subcode=None]."
+    },
+    {
+      "post_id": "watch-ig-a3a86cfa9ae517431a06",
+      "platform": "facebook",
+      "status": "review_required",
+      "remote_id": "",
+      "remote_url": "",
+      "title": "Publicación de Ajuntament de Sóller Instagram",
+      "post_url": "https://www.instagram.com/p/DhImO57gJiH/",
+      "source": "Ajuntament de Sóller Instagram",
+      "source_id": "watched-instagram-ajuntament_de_soller",
+      "mode": "automatic_collected",
+      "recorded_at": "2026-12-19T17:06:49.317721+00:00",
+      "error": "No se pudo consultar la vista previa en Meta (RuntimeError) [code=10, subcode=None]."
     }
   ],
   "cooldowns": {
