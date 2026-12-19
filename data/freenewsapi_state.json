@@ -1,13 +1,19 @@
 {
   "version": 1,
   "month": "2026-12",
-  "requests_this_month": 1317,
-  "credits": 0.9812150241666697,
-  "refilled_at": "2026-12-19T15:00:39.226255+00:00",
+  "requests_this_month": 1320,
+  "credits": 0.9835483141666694,
+  "refilled_at": "2026-12-19T16:00:42.026203+00:00",
   "queries": {
     "Sóller": {
-      "checked_at": "2026-12-19T14:00:39.588477+00:00",
+      "checked_at": "2026-12-19T16:00:42.026203+00:00",
       "results": [
+        {
+          "title": "El tranvía de Sóller será gratuito durante las noches de Nochebuena y Nochevieja: estos son los horarios",
+          "url": "https://www.diariodemallorca.es/part-forana/2026/12/18/tranvia-soller-sera-gratuito-durante-137647156.html",
+          "published_at": "2026-12-18T15:35:14Z",
+          "lang": "es"
+        },
         {
           "title": "Horarios de las Matines en Mallorca 2026: a qué hora se celebra la misa de Nochebuena en cada iglesia de Palma y los pueblos",
           "url": "https://www.diariodemallorca.es/cultura/2026/12/18/horarios-matines-mallorca-2026-hora-misa-gallo-palma-pueblos-dvl-137638216.html",
@@ -299,8 +305,14 @@
       ]
     },
     "Port de Sóller": {
-      "checked_at": "2026-12-19T14:00:39.588477+00:00",
+      "checked_at": "2026-12-19T16:00:42.026203+00:00",
       "results": [
+        {
+          "title": "El tranvía de Sóller será gratuito durante las noches de Nochebuena y Nochevieja: estos son los horarios",
+          "url": "https://www.diariodemallorca.es/part-forana/2026/12/18/tranvia-soller-sera-gratuito-durante-137647156.html",
+          "published_at": "2026-12-18T15:35:14Z",
+          "lang": "es"
+        },
         {
           "title": "Horarios de las Matines en Mallorca 2026: a qué hora se celebra la misa de Nochebuena en cada iglesia de Palma y los pueblos",
           "url": "https://www.diariodemallorca.es/cultura/2026/12/18/horarios-matines-mallorca-2026-hora-misa-gallo-palma-pueblos-dvl-137638216.html",
@@ -334,7 +346,7 @@
       ]
     },
     "Fornalutx": {
-      "checked_at": "2026-12-19T14:00:39.588477+00:00",
+      "checked_at": "2026-12-19T16:00:42.026203+00:00",
       "results": [
         {
           "title": "Horarios de las Matines en Mallorca 2026: a qué hora se celebra la misa de Nochebuena en cada iglesia de Palma y los pueblos",

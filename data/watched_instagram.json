@@ -6037,6 +6037,27 @@
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "DEMÀ JUGAM! Ens desplaçam fins a Andratx per disputar la jornada 15, amb ganes de lluitar pels tres punts! 💪🏼…"
+    },
+    {
+      "id": "watch-ig-0495f3d33d23ce2aac15",
+      "source_id": "watched-instagram-setmanarisoller",
+      "source": "Setmanari Sóller Instagram",
+      "source_type": "social",
+      "platform": "Instagram",
+      "account": "@setmanarisoller",
+      "language": "es",
+      "category": "news",
+      "locality": "Sóller",
+      "published_at": "2026-12-19T15:03:44+00:00",
+      "collected_at": "2026-12-19T16:05:58.027525+00:00",
+      "title": "Publicación de Setmanari Sóller Instagram",
+      "summary": "La publicación menciona: Andratx, Sóller, diumenge, vol, tancar.",
+      "url": "https://www.instagram.com/p/DhImxXHlJzj/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "image_allowed": false,
+      "watch_instagram": true,
+      "instagram_caption": "Andratx B - Sóller, diumenge (16 h), el Sóller vol tancar l'any amb una victòria 🔗 Podeu llegir la prèvia…"
     }
   ],
   "seen": [
@@ -6342,7 +6363,8 @@
     "DhHw-42Nji6",
     "DhHy-MgFAR1",
     "DhIBLhONsY5",
-    "DhIeGDJIz4W"
+    "DhIeGDJIz4W",
+    "DhImxXHlJzj"
   ],
   "started_at": "2026-12-03T16:56:48.333107+00:00"
 }
