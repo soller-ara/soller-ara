@@ -13895,23 +13895,6 @@
     {
       "post_id": "97797d1a09682c9b0828",
       "platform": "instagram",
-      "status": "publishing",
-      "remote_id": "",
-      "remote_url": "",
-      "title": "El Consell de Mallorca deberá pagar casi 17 millones de euros más por el rescate del túnel de Sóller",
-      "post_url": "https://www.fibwidiario.com/baleares/mallorca/consell-mallorca-debera-pagar-casi-17-millones-euros-mas-rescate-tunel-soller/20261116190149327822.html",
-      "source": "Fibwi Diario · Sóller",
-      "source_id": "fibwi-diario-soller",
-      "mode": "automatic_collected",
-      "recorded_at": "2026-11-16T18:38:27.457579+00:00",
-      "error": "",
-      "retry_requested": true,
-      "container_id": "18126663793905740",
-      "stage": "media_publish"
-    },
-    {
-      "post_id": "97797d1a09682c9b0828",
-      "platform": "instagram",
       "status": "success",
       "remote_id": "18441725854199920",
       "remote_url": "https://www.instagram.com/p/Df0BIbejYma/",
@@ -28528,6 +28511,20 @@
       "source_id": "watched-instagram-setmanarisoller",
       "mode": "automatic_collected",
       "recorded_at": "2026-12-19T09:06:55.474151+00:00",
+      "error": "No se pudo consultar la vista previa en Meta (RuntimeError) [code=10, subcode=None]."
+    },
+    {
+      "post_id": "watch-ig-fb8fe242044990495a2e",
+      "platform": "facebook",
+      "status": "review_required",
+      "remote_id": "",
+      "remote_url": "",
+      "title": "Publicación de Club Volei Sóller",
+      "post_url": "https://www.instagram.com/p/DhH8W3MtyhA/",
+      "source": "Club Volei Sóller",
+      "source_id": "watched-instagram-clubvoleisoller",
+      "mode": "automatic_collected",
+      "recorded_at": "2026-12-19T10:06:24.704979+00:00",
       "error": "No se pudo consultar la vista previa en Meta (RuntimeError) [code=10, subcode=None]."
     }
   ],
