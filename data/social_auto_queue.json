@@ -1,6 +1,26 @@
 {
   "version": 1,
   "enabled": true,
-  "generated_at": null,
-  "entries": []
+  "generated_at": "2026-12-19T07:51:52.790823+00:00",
+  "entries": [
+    {
+      "post_id": "981977ee1c2a6d584830",
+      "title": "Informació pública sobre la concessió per a l’aprofitament de 208 m³/any d’aigua procedent del torrent de sa Domanega per a reg agrícola (TM Fornalutx)",
+      "summary": "",
+      "source": "BOIB · Sóller i entorn",
+      "source_id": "boib-soller",
+      "source_type": "official",
+      "category": "news",
+      "language": "ca",
+      "published_at": "2026-12-19T07:30:00+00:00",
+      "original_url": "https://www.caib.es/eboibfront/pdf/ca/2026/162/1232376",
+      "content_policy": "headline_date_link_only",
+      "rights_status": "link_only_no_media_license",
+      "platforms": [
+        "facebook",
+        "instagram"
+      ],
+      "image_url": "https://soller-ara.github.io/soller-ara/assets/generated/social/981977ee1c2a6d584830.jpg"
+    }
+  ]
 }
