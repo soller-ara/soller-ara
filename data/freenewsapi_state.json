@@ -1,13 +1,19 @@
 {
   "version": 1,
   "month": "2026-12",
-  "requests_this_month": 1311,
-  "credits": 0.9845982441666696,
-  "refilled_at": "2026-12-19T13:00:43.286119+00:00",
+  "requests_this_month": 1314,
+  "credits": 0.9815168758333361,
+  "refilled_at": "2026-12-19T14:00:39.588477+00:00",
   "queries": {
     "Sóller": {
-      "checked_at": "2026-12-19T12:00:43.891124+00:00",
+      "checked_at": "2026-12-19T14:00:39.588477+00:00",
       "results": [
+        {
+          "title": "Horarios de las Matines en Mallorca 2026: a qué hora se celebra la misa de Nochebuena en cada iglesia de Palma y los pueblos",
+          "url": "https://www.diariodemallorca.es/cultura/2026/12/18/horarios-matines-mallorca-2026-hora-misa-gallo-palma-pueblos-dvl-137638216.html",
+          "published_at": "2026-12-18T12:40:43Z",
+          "lang": "es"
+        },
         {
           "title": "12 regalos muy mallorquines para sorprender esta Navidad desde solo 3 euros",
           "url": "https://www.diariodemallorca.es/sociedad/2026/12/18/12-regalos-mallorquines-sorprender-navidad-dvl-137590932.html",
@@ -293,8 +299,14 @@
       ]
     },
     "Port de Sóller": {
-      "checked_at": "2026-12-19T12:00:43.891124+00:00",
+      "checked_at": "2026-12-19T14:00:39.588477+00:00",
       "results": [
+        {
+          "title": "Horarios de las Matines en Mallorca 2026: a qué hora se celebra la misa de Nochebuena en cada iglesia de Palma y los pueblos",
+          "url": "https://www.diariodemallorca.es/cultura/2026/12/18/horarios-matines-mallorca-2026-hora-misa-gallo-palma-pueblos-dvl-137638216.html",
+          "published_at": "2026-12-18T12:40:43Z",
+          "lang": "es"
+        },
         {
           "title": "La espada talayótica de Puigpunyent se expone por primera vez entre los 120 tesoros arqueológicos del Museu de Mallorca",
           "url": "https://www.diariodemallorca.es/cultura/2026/12/13/espada-talayotica-puigpunyent-expone-primera-museu-mallorca-dvl-137439843.html",
@@ -322,8 +334,14 @@
       ]
     },
     "Fornalutx": {
-      "checked_at": "2026-12-19T12:00:43.891124+00:00",
+      "checked_at": "2026-12-19T14:00:39.588477+00:00",
       "results": [
+        {
+          "title": "Horarios de las Matines en Mallorca 2026: a qué hora se celebra la misa de Nochebuena en cada iglesia de Palma y los pueblos",
+          "url": "https://www.diariodemallorca.es/cultura/2026/12/18/horarios-matines-mallorca-2026-hora-misa-gallo-palma-pueblos-dvl-137638216.html",
+          "published_at": "2026-12-18T12:40:43Z",
+          "lang": "es"
+        },
         {
           "title": "¿Dónde has comprado tu décimo? Estos son los municipios de Mallorca donde nunca ha tocado el Gordo de Navidad",
           "url": "https://www.diariodemallorca.es/sociedad/2026/12/16/has-comprado-decimo-son-municipios-dvl-137521331.html",
