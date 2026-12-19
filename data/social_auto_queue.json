@@ -1,19 +1,19 @@
 {
   "version": 1,
   "enabled": true,
-  "generated_at": "2026-12-19T18:06:35.762672+00:00",
+  "generated_at": "2026-12-19T19:07:00.185538+00:00",
   "entries": [
     {
-      "post_id": "watch-ig-16c77a9cd7d5d114a84a",
+      "post_id": "watch-ig-2d38258ea7b7c833443e",
       "title": "Publicación de Ajuntament de Sóller Instagram",
-      "summary": "La publicación trata de un taller. Hora mencionada: 17.00.",
+      "summary": "La publicación trata de las inscripciones. Hora mencionada: 17.00 h.",
       "source": "Ajuntament de Sóller Instagram",
       "source_id": "watched-instagram-ajuntament_de_soller",
       "source_type": "social",
-      "category": "agenda",
+      "category": "news",
       "language": "es",
-      "published_at": "2026-12-19T14:45:11+00:00",
-      "original_url": "https://www.instagram.com/p/DhIkhxtAjON/",
+      "published_at": "2026-12-19T18:06:10+00:00",
+      "original_url": "https://www.instagram.com/p/DhI7VJWAzEs/",
       "content_policy": "generated_social_summary",
       "rights_status": "platform_embed",
       "platforms": [
