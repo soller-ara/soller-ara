@@ -54,10 +54,12 @@ def headline(agency, title):
 
 
 class Section(HTMLParser):
-    def __init__(self, year, number):
+    def __init__(self, year, number, issue_url=None):
         super().__init__()
         self.prefix = f"/eboibfront/pdf/ca/{year}/{number}/"
         self.eli = re.compile(re.escape(HOST) + rf"/eboibfront/eli/[\w.-]+/[\w.-]+/{year}/[\w/().-]+/dof/cat/pdf")
+        self.html = re.compile(re.escape(issue_url) + r"/[0-9]+/[a-zA-Z0-9_-]+") if issue_url else None
+        self.pending_pdf = None
         self.agency = self.title = ""
         self.field = None
         self.found = {}
@@ -66,6 +68,8 @@ class Section(HTMLParser):
     def handle_starttag(self, tag, attrs):
         attrs = dict(attrs)
         classes = (attrs.get("class") or "").split()
+        if tag in ("p", "h3", "ul"):
+            self.pending_pdf = None
         if tag == "h3":
             self.agency = self.title = ""
             self.field = "agency" if "organisme" in classes else None
@@ -74,19 +78,32 @@ class Section(HTMLParser):
             self.field = "title"
         elif tag == "a" and ("pdf" in classes or attrs.get("aria-label") == "Exportar a PDF"):
             url = urljoin(HOST, attrs.get("href") or "")
+            self.pending_pdf = None
             official = re.fullmatch(re.escape(HOST + self.prefix) + r"\d+", url) or self.eli.fullmatch(url)
             if official and self.agency and self.title and "/../" not in url:
                 self.documents += 1
                 title = headline(self.agency, self.title)
                 if title:
                     self.found[url] = title
+                    self.pending_pdf = url
             self.title = ""
+        elif tag == "a" and self.pending_pdf and ("html" in classes or attrs.get("aria-label") == "Exportar a HTML"):
+            # Prefer the same notice's reading page. The PDF endpoint can return
+            # an HTML error with HTTP 200. Keep the PDF if no safe alternative exists.
+            url = urljoin(HOST, attrs.get("href") or "")
+            pdf, self.pending_pdf = self.pending_pdf, None
+            if (self.html and self.html.fullmatch(url)) or (
+                self.eli.fullmatch(pdf) and url == pdf.removesuffix("/pdf") + "/html"
+            ):
+                self.found[url] = self.found.pop(pdf)
 
     def handle_data(self, data):
         if self.field:
             setattr(self, self.field, getattr(self, self.field) + data)
 
     def handle_endtag(self, tag):
+        if tag == "ul":
+            self.pending_pdf = None
         if self.field and tag in ("p", "h3"):
             setattr(self, self.field, " ".join(getattr(self, self.field).split()))
             self.field = None
@@ -135,7 +152,7 @@ def collect(done, agent, read=None, now=None):
         raise ValueError("BOIB: índex de seccions inesperat")
     results = {}
     for section in sections:
-        parser = Section(stamp.year, number)
+        parser = Section(stamp.year, number, link)
         parser.feed(read(HOST + section).decode("utf-8"))
         parser.close()
         if not parser.documents:
