@@ -6016,6 +6016,27 @@
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "BARTOMEU BARCELÓ I MIQUEL (1896-1951) «Els versos en castellà se m’esboldreguen entre les mans. Fins que no hi hagi llibertat…"
+    },
+    {
+      "id": "watch-ig-3bd9ceb25c10789ab3cc",
+      "source_id": "watched-instagram-cfsoller",
+      "source": "CF Sóller",
+      "source_type": "social",
+      "platform": "Instagram",
+      "account": "@cfsoller",
+      "language": "es",
+      "category": "news",
+      "locality": "Sóller",
+      "published_at": "2026-12-19T13:47:57+00:00",
+      "collected_at": "2026-12-19T15:06:27.766230+00:00",
+      "title": "Publicación de CF Sóller",
+      "summary": "La publicación menciona: DEMÀ, JUGAM, Ens, desplaçam, fins. Hora mencionada: 16.00 h.",
+      "url": "https://www.instagram.com/p/DhIeGDJIz4W/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "image_allowed": false,
+      "watch_instagram": true,
+      "instagram_caption": "DEMÀ JUGAM! Ens desplaçam fins a Andratx per disputar la jornada 15, amb ganes de lluitar pels tres punts! 💪🏼…"
     }
   ],
   "seen": [
@@ -6320,7 +6341,8 @@
     "DhH9WIYAxpn",
     "DhHw-42Nji6",
     "DhHy-MgFAR1",
-    "DhIBLhONsY5"
+    "DhIBLhONsY5",
+    "DhIeGDJIz4W"
   ],
   "started_at": "2026-12-03T16:56:48.333107+00:00"
 }

@@ -1,9 +1,9 @@
 {
   "version": 1,
   "month": "2026-12",
-  "requests_this_month": 1315,
-  "credits": 0.34925505833333625,
-  "refilled_at": "2026-12-19T14:08:00.874296+00:00",
+  "requests_this_month": 1317,
+  "credits": 0.9812150241666697,
+  "refilled_at": "2026-12-19T15:00:39.226255+00:00",
   "queries": {
     "Sóller": {
       "checked_at": "2026-12-19T14:00:39.588477+00:00",
@@ -367,7 +367,7 @@
       "results": []
     },
     "Deià": {
-      "checked_at": "2026-12-19T13:00:43.286119+00:00",
+      "checked_at": "2026-12-19T15:00:39.226255+00:00",
       "results": [
         {
           "title": "Horarios de las Matines en Mallorca 2026: a qué hora se celebra la misa de Nochebuena en cada iglesia de Palma y los pueblos",
@@ -408,7 +408,7 @@
       ]
     },
     "Deia": {
-      "checked_at": "2026-12-19T13:00:43.286119+00:00",
+      "checked_at": "2026-12-19T15:00:39.226255+00:00",
       "results": [
         {
           "title": "Una personalitat i una gran persona felanitxera",

@@ -1,29 +1,26 @@
 {
   "version": 1,
   "enabled": true,
-  "generated_at": "2026-12-19T14:13:44.345607+00:00",
+  "generated_at": "2026-12-19T15:06:31.244645+00:00",
   "entries": [
     {
-      "post_id": "3291fd3ad7a089821578",
-      "title": "Aviso. Nivel amarillo. Vientos. Sierra Tramontana",
-      "summary": "Aviso de rachas máximas de nivel amarillo de 18:00 20-12-2026 CET (UTC+1) a 23:59 20-12-2026 CET (UTC+1).",
-      "source": "AEMET · Serra de Tramuntana",
-      "source_id": "aemet-avisos-mallorca",
-      "source_type": "official",
-      "category": "alerts",
+      "post_id": "watch-ig-3bd9ceb25c10789ab3cc",
+      "title": "Publicación de CF Sóller",
+      "summary": "La publicación menciona: DEMÀ, JUGAM, Ens, desplaçam, fins. Hora mencionada: 16.00 h.",
+      "source": "CF Sóller",
+      "source_id": "watched-instagram-cfsoller",
+      "source_type": "social",
+      "category": "news",
       "language": "es",
-      "published_at": "2026-12-19T10:08:07+00:00",
-      "alert_status": "scheduled",
-      "alert_valid_from": "2026-12-20T17:00:00+00:00",
-      "alert_valid_until": "2026-12-20T22:59:00+00:00",
-      "original_url": "https://www.aemet.es/documentos_d/eltiempo/prediccion/avisos/cap/Z_CAP_C_LEMM_20261219100807_AFAZ645401VIRM2023.xml",
-      "content_policy": "short_factual_excerpt",
-      "rights_status": "reuse_authorized_with_attribution",
+      "published_at": "2026-12-19T13:47:57+00:00",
+      "original_url": "https://www.instagram.com/p/DhIeGDJIz4W/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
       "platforms": [
-        "facebook",
-        "instagram"
+        "facebook"
       ],
-      "image_url": "https://soller-ara.github.io/soller-ara/assets/generated/social/3291fd3ad7a089821578.jpg"
+      "image_url": "",
+      "watch_instagram": true
     }
   ]
 }
