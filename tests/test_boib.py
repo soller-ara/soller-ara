@@ -46,6 +46,28 @@ class BoibTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             collect([], "", read, datetime(2026, 12, 1, tzinfo=timezone.utc))
 
+    def test_same_notice_html_preferred_without_crossing_issue_or_document(self):
+        from scripts.boib import Section
+        issue = HOST + "/eboibfront/ca/2026/12376"
+        pdf = HOST + "/eboibfront/pdf/ca/2026/162/1232376"
+        page = issue + "/721920/informacio-publica-sobre-la-concessio-per-a-l-apro"
+        heading = '<h3 class="organisme">Ajuntament de Fornalutx</h3><p>Informació pública sobre les obres</p>'
+        start = heading + f'<ul class="documents"><li><a class="pdf" href="{pdf}">PDF</a></li>'
+        for link, expected in [
+            (page, page), (page.replace(HOST, ""), page),
+            (page.replace(HOST, "https://example.org"), pdf),
+            (page.replace("/12376/", "/12375/"), pdf),
+            (page + "?redirect=1", pdf), ("javascript:void(0)", pdf),
+        ]:
+            with self.subTest(link=link):
+                parser = Section(2026, "162", issue)
+                parser.feed(start + f'<li><a rel="bookmark" aria-label="Exportar a HTML" href="{link}">HTML</a></li></ul>')
+                self.assertEqual(list(parser.found), [expected])
+                self.assertEqual(parser.documents, 1)
+        parser = Section(2026, "162", issue)
+        parser.feed(start + f'</ul><p>Un altre anunci</p><a class="html" href="{page}">HTML</a>')
+        self.assertEqual(list(parser.found), [pdf])
+
     def test_collection_retains_posts_after_failure_and_deduplicates(self):
         import json
         import tempfile
