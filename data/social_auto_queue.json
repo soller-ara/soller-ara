@@ -1,29 +1,29 @@
 {
   "version": 1,
   "enabled": true,
-  "generated_at": "2026-12-19T14:06:54.548834+00:00",
+  "generated_at": "2026-12-19T14:13:44.345607+00:00",
   "entries": [
     {
-      "post_id": "413a916284eee13bf2ae",
-      "title": "Aviso. Nivel amarillo. Costeros. Sierra Tramontana",
-      "summary": "Aviso de costeros de nivel amarillo de 11:00 19-12-2026 CET (UTC+1) a 17:59 20-12-2026 CET (UTC+1).",
+      "post_id": "3291fd3ad7a089821578",
+      "title": "Aviso. Nivel amarillo. Vientos. Sierra Tramontana",
+      "summary": "Aviso de rachas máximas de nivel amarillo de 18:00 20-12-2026 CET (UTC+1) a 23:59 20-12-2026 CET (UTC+1).",
       "source": "AEMET · Serra de Tramuntana",
       "source_id": "aemet-avisos-mallorca",
       "source_type": "official",
       "category": "alerts",
       "language": "es",
       "published_at": "2026-12-19T10:08:07+00:00",
-      "alert_status": "active",
-      "alert_valid_from": "2026-12-19T10:00:00+00:00",
-      "alert_valid_until": "2026-12-20T16:59:00+00:00",
-      "original_url": "https://www.aemet.es/documentos_d/eltiempo/prediccion/avisos/cap/Z_CAP_C_LEMM_20261219100807_AFAZ645401COCO2017.xml",
+      "alert_status": "scheduled",
+      "alert_valid_from": "2026-12-20T17:00:00+00:00",
+      "alert_valid_until": "2026-12-20T22:59:00+00:00",
+      "original_url": "https://www.aemet.es/documentos_d/eltiempo/prediccion/avisos/cap/Z_CAP_C_LEMM_20261219100807_AFAZ645401VIRM2023.xml",
       "content_policy": "short_factual_excerpt",
       "rights_status": "reuse_authorized_with_attribution",
       "platforms": [
         "facebook",
         "instagram"
       ],
-      "image_url": "https://soller-ara.github.io/soller-ara/assets/generated/social/413a916284eee13bf2ae.jpg"
+      "image_url": "https://soller-ara.github.io/soller-ara/assets/generated/social/3291fd3ad7a089821578.jpg"
     }
   ]
 }
