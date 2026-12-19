@@ -14147,23 +14147,6 @@
     {
       "post_id": "2219a959f04358240e3a",
       "platform": "instagram",
-      "status": "publishing",
-      "remote_id": "",
-      "remote_url": "",
-      "title": "El Tren de Sóller cerrará por mantenimiento entre el 23 de noviembre y el 31 de enero",
-      "post_url": "https://www.ultimahora.es/noticias/part-forana/2026/11/17/2751645/tren-soller-cerrara-por-mantenimiento-entre-noviembre-enero.html",
-      "source": "Última Hora",
-      "source_id": "ultima-hora-soller",
-      "mode": "automatic_collected",
-      "recorded_at": "2026-11-17T12:54:13.931567+00:00",
-      "error": "",
-      "retry_requested": true,
-      "container_id": "18126865558905740",
-      "stage": "media_publish"
-    },
-    {
-      "post_id": "2219a959f04358240e3a",
-      "platform": "instagram",
       "status": "success",
       "remote_id": "18117025091040542",
       "remote_url": "https://www.instagram.com/p/Df1-iCaGBFo/",
@@ -28768,6 +28751,34 @@
       "source_id": "watched-instagram-ajuntament_de_soller",
       "mode": "automatic_collected",
       "recorded_at": "2026-12-19T20:06:23.980272+00:00",
+      "error": "No se pudo consultar la vista previa en Meta (RuntimeError) [code=10, subcode=None]."
+    },
+    {
+      "post_id": "watch-ig-d9ebfee205fc2d0d8c76",
+      "platform": "facebook",
+      "status": "review_required",
+      "remote_id": "",
+      "remote_url": "",
+      "title": "Publicación de Ajuntament de Sóller Instagram",
+      "post_url": "https://www.instagram.com/p/DhJKD6uAPcw/",
+      "source": "Ajuntament de Sóller Instagram",
+      "source_id": "watched-instagram-ajuntament_de_soller",
+      "mode": "automatic_collected",
+      "recorded_at": "2026-12-19T21:06:29.226090+00:00",
+      "error": "No se pudo consultar la vista previa en Meta (RuntimeError) [code=10, subcode=None]."
+    },
+    {
+      "post_id": "watch-ig-dc466c07823d0d347412",
+      "platform": "facebook",
+      "status": "review_required",
+      "remote_id": "",
+      "remote_url": "",
+      "title": "Publicación de Club Volei Sóller",
+      "post_url": "https://www.instagram.com/p/DhJIpSNtC-L/",
+      "source": "Club Volei Sóller",
+      "source_id": "watched-instagram-clubvoleisoller",
+      "mode": "automatic_collected",
+      "recorded_at": "2026-12-19T21:06:29.473835+00:00",
       "error": "No se pudo consultar la vista previa en Meta (RuntimeError) [code=10, subcode=None]."
     }
   ],
