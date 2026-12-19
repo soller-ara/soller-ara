@@ -1,19 +1,98 @@
 {
   "version": 1,
   "enabled": true,
-  "generated_at": "2026-12-19T10:06:02.904473+00:00",
+  "generated_at": "2026-12-19T11:06:04.685670+00:00",
   "entries": [
     {
-      "post_id": "watch-ig-fb8fe242044990495a2e",
+      "post_id": "5fa1e7bcf626a76a2172",
+      "title": "Aviso. Nivel amarillo. Vientos. Sierra Tramontana",
+      "summary": "Aviso de rachas máximas de nivel amarillo de 00:00 21-12-2026 CET (UTC+1) a 04:59 21-12-2026 CET (UTC+1).",
+      "source": "AEMET · Serra de Tramuntana",
+      "source_id": "aemet-avisos-mallorca",
+      "source_type": "official",
+      "category": "alerts",
+      "language": "es",
+      "published_at": "2026-12-19T10:44:59+00:00",
+      "alert_status": "scheduled",
+      "alert_valid_from": "2026-12-20T23:00:00+00:00",
+      "alert_valid_until": "2026-12-21T03:59:00+00:00",
+      "original_url": "https://www.aemet.es/documentos_d/eltiempo/prediccion/avisos/cap/Z_CAP_C_LEMM_20261219104459_AFAZ645401VIRM2104.xml",
+      "content_policy": "short_factual_excerpt",
+      "rights_status": "reuse_authorized_with_attribution",
+      "platforms": [
+        "facebook",
+        "instagram"
+      ],
+      "image_url": "https://soller-ara.github.io/soller-ara/assets/generated/social/5fa1e7bcf626a76a2172.jpg"
+    },
+    {
+      "post_id": "watch-ig-12f446afe68d6bb69f53",
+      "title": "Publicación de Sollerics i Solleriques d’un temps",
+      "summary": "La publicación menciona: BARTOMEU, BARCELÓ, MIQUEL, 1896-1951, versos.",
+      "source": "Sollerics i Solleriques d’un temps",
+      "source_id": "watched-instagram-solleriques_d_un_temps",
+      "source_type": "social",
+      "category": "news",
+      "language": "es",
+      "published_at": "2026-12-19T09:36:41+00:00",
+      "original_url": "https://www.instagram.com/p/DhIBLhONsY5/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "platforms": [
+        "facebook"
+      ],
+      "image_url": "",
+      "watch_instagram": true
+    },
+    {
+      "post_id": "watch-ig-26c5810861c85f8426ab",
+      "title": "Publicación de Ajuntament de Sóller Instagram",
+      "summary": "La publicación menciona: Nadal, Sóller, desembre, dissabtes, comencen. Hora mencionada: 11.30 h.",
+      "source": "Ajuntament de Sóller Instagram",
+      "source_id": "watched-instagram-ajuntament_de_soller",
+      "source_type": "social",
+      "category": "news",
+      "language": "es",
+      "published_at": "2026-12-19T09:02:14+00:00",
+      "original_url": "https://www.instagram.com/p/DhH9WIYAxpn/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "platforms": [
+        "facebook"
+      ],
+      "image_url": "",
+      "watch_instagram": true
+    },
+    {
+      "post_id": "watch-ig-cff9bf4822d33f7b716d",
+      "title": "Publicación de Tren de Sóller",
+      "summary": "La publicación menciona: Sábado, compras, navideñas, Sóller, comercios.",
+      "source": "Tren de Sóller",
+      "source_id": "watched-instagram-trendesoller",
+      "source_type": "social",
+      "category": "commerce",
+      "language": "es",
+      "published_at": "2026-12-19T09:00:08+00:00",
+      "original_url": "https://www.instagram.com/p/DhH9McbTOZf/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "platforms": [
+        "facebook"
+      ],
+      "image_url": "",
+      "watch_instagram": true
+    },
+    {
+      "post_id": "watch-ig-c7459de4fc27ee2420c7",
       "title": "Publicación de Club Volei Sóller",
-      "summary": "La publicación trata de una competición. Referencias: CADET, PRIMERA, DIVISIÓ, ANKE.",
+      "summary": "La publicación menciona: INFANTIL, SEGONA, DIVISIÓ, VILAFRANCA, CVS.",
       "source": "Club Volei Sóller",
       "source_id": "watched-instagram-clubvoleisoller",
       "source_type": "social",
-      "category": "sports",
+      "category": "news",
       "language": "es",
-      "published_at": "2026-12-19T08:52:51+00:00",
-      "original_url": "https://www.instagram.com/p/DhH8W3MtyhA/",
+      "published_at": "2026-12-19T08:35:16+00:00",
+      "original_url": "https://www.instagram.com/p/DhH6WCqtEoU/",
       "content_policy": "generated_social_summary",
       "rights_status": "platform_embed",
       "platforms": [
