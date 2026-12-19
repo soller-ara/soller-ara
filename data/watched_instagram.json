@@ -5869,6 +5869,48 @@
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "ALEVÍ CVS T-LINK SÓLLER 0️⃣ CV SANT JOSEP 3️⃣ Molt bon partit dels nins de CVS T-Link Sóller contra CV…"
+    },
+    {
+      "id": "watch-ig-8727626b397c3b88e086",
+      "source_id": "watched-instagram-setmanarisoller",
+      "source": "Setmanari Sóller Instagram",
+      "source_type": "social",
+      "platform": "Instagram",
+      "account": "@setmanarisoller",
+      "language": "es",
+      "category": "news",
+      "locality": "Sóller",
+      "published_at": "2026-12-19T07:31:06+00:00",
+      "collected_at": "2026-12-19T09:06:30.328904+00:00",
+      "title": "Publicación de Setmanari Sóller Instagram",
+      "summary": "La publicación trata de la circulación o el aparcamiento. Referencias: canvi, circulatori, Sóller, encara.",
+      "url": "https://www.instagram.com/p/DhHy-MgFAR1/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "image_allowed": false,
+      "watch_instagram": true,
+      "instagram_caption": "El canvi circulatori de Sóller encara no arriba als navegadors Més alerta que Google Maps indica itineraris incorrectes mesos després…"
+    },
+    {
+      "id": "watch-ig-92750578d2e3831762f7",
+      "source_id": "watched-instagram-veudesoller",
+      "source": "Veu de Sóller Instagram",
+      "source_type": "social",
+      "platform": "Instagram",
+      "account": "@veudesoller",
+      "language": "es",
+      "category": "news",
+      "locality": "Sóller",
+      "published_at": "2026-12-19T08:00:27+00:00",
+      "collected_at": "2026-12-19T09:06:30.328904+00:00",
+      "title": "Publicación de Veu de Sóller Instagram",
+      "summary": "La publicación menciona: Soller, SaVeu, VeuDeSoller.",
+      "url": "https://www.instagram.com/p/DhH2VzfDSO5/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "image_allowed": false,
+      "watch_instagram": true,
+      "instagram_caption": "https://saveu.cat/noticies/la-incidencia-de-la-mosca-de-la-fruita-afectara-la-campanya-de-la-taronja/ #Soller #SaVeu #VeuDeSoller"
     }
   ],
   "seen": [
@@ -6166,7 +6208,9 @@
     "DhGL1MlANUy",
     "DhGjExwka2B",
     "DhGkO0QkYPn",
-    "DhHw-42Nji6"
+    "DhH2VzfDSO5",
+    "DhHw-42Nji6",
+    "DhHy-MgFAR1"
   ],
   "started_at": "2026-12-03T16:56:48.333107+00:00"
 }
