@@ -28705,6 +28705,20 @@
       "mode": "automatic_collected",
       "recorded_at": "2026-12-19T14:14:22.060662+00:00",
       "error": ""
+    },
+    {
+      "post_id": "watch-ig-3bd9ceb25c10789ab3cc",
+      "platform": "facebook",
+      "status": "review_required",
+      "remote_id": "",
+      "remote_url": "",
+      "title": "Publicación de CF Sóller",
+      "post_url": "https://www.instagram.com/p/DhIeGDJIz4W/",
+      "source": "CF Sóller",
+      "source_id": "watched-instagram-cfsoller",
+      "mode": "automatic_collected",
+      "recorded_at": "2026-12-19T15:06:55.145058+00:00",
+      "error": "No se pudo consultar la vista previa en Meta (RuntimeError) [code=10, subcode=None]."
     }
   ],
   "cooldowns": {
