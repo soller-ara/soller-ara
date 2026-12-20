@@ -6499,6 +6499,27 @@
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "🚀✨ Aquest Nadal, ens enlairam amb la imaginació! Abans de la Nit de Nadal, els més petits tenen una missió…"
+    },
+    {
+      "id": "watch-ig-c732a974dd1fcab41d53",
+      "source_id": "watched-instagram-clubvoleisoller",
+      "source": "Club Volei Sóller",
+      "source_type": "social",
+      "platform": "Instagram",
+      "account": "@clubvoleisoller",
+      "language": "es",
+      "category": "sports",
+      "locality": "Sóller",
+      "published_at": "2026-12-20T12:09:13+00:00",
+      "collected_at": "2026-12-20T13:06:50.749087+00:00",
+      "title": "Publicación de Club Volei Sóller",
+      "summary": "La publicación trata de el transporte y una competición. Referencias: PRIMERA, NACIONAL, JORNADA, SANT.",
+      "url": "https://www.instagram.com/p/DhK3oDQNpqS/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "image_allowed": false,
+      "watch_instagram": true,
+      "instagram_caption": "PRIMERA NACIONAL | JORNADA 12 CV SANT MARTÍ PALTRONETO 2️⃣ CVS TREN DE SÓLLER 3️⃣ [18-25/25-21/25-11/14-25/13-15] CVS Tren de Sóller…"
     }
   ],
   "seen": [
@@ -6817,6 +6838,7 @@
     "DhJIpSNtC-L",
     "DhJKD6uAPcw",
     "DhJUIQ6tP2A",
+    "DhK3oDQNpqS",
     "DhKbIoSDUJb",
     "DhKbgPyFPzR",
     "DhKh_ceBXca",

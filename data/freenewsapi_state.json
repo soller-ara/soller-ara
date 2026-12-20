@@ -1,9 +1,9 @@
 {
   "version": 1,
   "month": "2026-12",
-  "requests_this_month": 1381,
-  "credits": 0.2723043141666699,
-  "refilled_at": "2026-12-20T12:06:28.533403+00:00",
+  "requests_this_month": 1383,
+  "credits": 0.9813102966666696,
+  "refilled_at": "2026-12-20T13:00:39.340582+00:00",
   "queries": {
     "Sóller": {
       "checked_at": "2026-12-20T11:59:26.523500+00:00",
@@ -397,7 +397,7 @@
       "results": []
     },
     "Deià": {
-      "checked_at": "2026-12-20T11:00:38.286561+00:00",
+      "checked_at": "2026-12-20T13:00:39.340582+00:00",
       "results": [
         {
           "title": "Horarios de las Matines en Mallorca 2026: a qué hora se celebra la misa de Nochebuena en cada iglesia de Palma y los pueblos",
@@ -438,7 +438,7 @@
       ]
     },
     "Deia": {
-      "checked_at": "2026-12-20T11:00:38.286561+00:00",
+      "checked_at": "2026-12-20T13:00:39.340582+00:00",
       "results": [
         {
           "title": "Dues pizzes, 10.000 bitcoins i molts de reptes per al dret",
