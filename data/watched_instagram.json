@@ -6603,6 +6603,27 @@
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "Nou perfil de facebook de l’IES Guillem Colom Casasnovas. https://www.facebook.com/share/1ChenSEtQE/?mibextid=wwXIfr"
+    },
+    {
+      "id": "watch-ig-8881b41bd55613a41400",
+      "source_id": "watched-instagram-col.legisagratscorssoller",
+      "source": "Col.legi Sagrats Cors Sóller",
+      "source_type": "social",
+      "platform": "Instagram",
+      "account": "@col.legisagratscorssoller",
+      "language": "es",
+      "category": "news",
+      "locality": "Sóller",
+      "published_at": "2026-12-20T18:45:35+00:00",
+      "collected_at": "2026-12-20T20:07:40.930892+00:00",
+      "title": "Publicación de Col.legi Sagrats Cors Sóller",
+      "summary": "La publicación menciona: sessions, d’Educació, Física, primària, treballat.",
+      "url": "https://www.instagram.com/reel/DhLknrlIDI-/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "image_allowed": false,
+      "watch_instagram": true,
+      "instagram_caption": "A les sessions d’Educació Física de 5è de primària hem treballat la fona. 👌 Un element emblemàtic de la nostra…"
     }
   ],
   "seen": [
@@ -6935,7 +6956,8 @@
     "DhLEOeXNbhm",
     "DhLFZuzgdyx",
     "DhLf9TSCO8H",
-    "DhLgJMloBvl"
+    "DhLgJMloBvl",
+    "DhLknrlIDI-"
   ],
   "started_at": "2026-12-03T16:56:48.333107+00:00"
 }
