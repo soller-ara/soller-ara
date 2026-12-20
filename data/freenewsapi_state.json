@@ -1,9 +1,9 @@
 {
   "version": 1,
   "month": "2026-12",
-  "requests_this_month": 1356,
-  "credits": 0.9793940916666704,
-  "refilled_at": "2026-12-20T04:00:37.041136+00:00",
+  "requests_this_month": 1359,
+  "credits": 0.9825871550000036,
+  "refilled_at": "2026-12-20T05:00:40.872812+00:00",
   "queries": {
     "Sóller": {
       "checked_at": "2026-12-20T04:00:37.041136+00:00",
@@ -375,11 +375,11 @@
       ]
     },
     "Biniaraix": {
-      "checked_at": "2026-12-20T03:00:35.911361+00:00",
+      "checked_at": "2026-12-20T05:00:40.872812+00:00",
       "results": []
     },
     "Deià": {
-      "checked_at": "2026-12-20T03:00:35.911361+00:00",
+      "checked_at": "2026-12-20T05:00:40.872812+00:00",
       "results": [
         {
           "title": "Horarios de las Matines en Mallorca 2026: a qué hora se celebra la misa de Nochebuena en cada iglesia de Palma y los pueblos",
@@ -420,8 +420,14 @@
       ]
     },
     "Deia": {
-      "checked_at": "2026-12-20T03:00:35.911361+00:00",
+      "checked_at": "2026-12-20T05:00:40.872812+00:00",
       "results": [
+        {
+          "title": "Dues pizzes, 10.000 bitcoins i molts de reptes per al dret",
+          "url": "https://www.diariodemallorca.es/opinion/2026/12/19/dues-pizzes-10-000-bitcoins-137637714.html",
+          "published_at": "2026-12-19T05:01:08Z",
+          "lang": "es"
+        },
         {
           "title": "Una personalitat i una gran persona felanitxera",
           "url": "https://www.diariodemallorca.es/bellver/2026/12/17/personalitat-gran-persona-felanitxera-137568114.html",
