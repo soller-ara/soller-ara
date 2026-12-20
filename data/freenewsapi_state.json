@@ -1,13 +1,19 @@
 {
   "version": 1,
   "month": "2026-12",
-  "requests_this_month": 1395,
-  "credits": 0.9815702283333363,
-  "refilled_at": "2026-12-20T17:00:39.652500+00:00",
+  "requests_this_month": 1398,
+  "credits": 0.9903070833333363,
+  "refilled_at": "2026-12-20T18:00:50.136726+00:00",
   "queries": {
     "Sóller": {
-      "checked_at": "2026-12-20T16:00:42.857285+00:00",
+      "checked_at": "2026-12-20T18:00:50.136726+00:00",
       "results": [
+        {
+          "title": "Joan Moranta elegido presidente del GOB en su asamblea general",
+          "url": "https://www.diariodemallorca.es/mallorca/2026/12/19/joan-moranta-elegido-presidente-gob-137672357.html",
+          "published_at": "2026-12-19T17:30:07Z",
+          "lang": "es"
+        },
         {
           "title": "La presencia de okupas obliga al Ayuntamiento de Palma a renunciar, por ahora, al derribo de las viviendas de la antigua cárcel",
           "url": "https://www.diariodemallorca.es/fotos/diario-de-palma/2026/12/19/presencia-okupas-obliga-ayuntamiento-palma-renunciar-derribo-viviendas-antigua-carcel-137651075.html",
@@ -317,7 +323,7 @@
       ]
     },
     "Port de Sóller": {
-      "checked_at": "2026-12-20T16:00:42.857285+00:00",
+      "checked_at": "2026-12-20T18:00:50.136726+00:00",
       "results": [
         {
           "title": "Pilotades | Las competiciones dirimen la última jornada de 2026",
@@ -364,7 +370,7 @@
       ]
     },
     "Fornalutx": {
-      "checked_at": "2026-12-20T16:00:42.857285+00:00",
+      "checked_at": "2026-12-20T18:00:50.136726+00:00",
       "results": [
         {
           "title": "Horarios de las Matines en Mallorca 2026: a qué hora se celebra la misa de Nochebuena en cada iglesia de Palma y los pueblos",
