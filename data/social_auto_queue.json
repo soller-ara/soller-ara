@@ -1,41 +1,19 @@
 {
   "version": 1,
   "enabled": true,
-  "generated_at": "2026-12-19T23:05:54.990191+00:00",
+  "generated_at": "2026-12-20T00:06:10.086857+00:00",
   "entries": [
     {
-      "post_id": "e3760f099fe1656509fc",
-      "title": "Aviso. Nivel amarillo. Costeros. Sierra Tramontana",
-      "summary": "Aviso de costeros de nivel amarillo de 10:00 22-12-2026 CET (UTC+1) a 23:59 22-12-2026 CET (UTC+1).",
-      "source": "AEMET · Serra de Tramuntana",
-      "source_id": "aemet-avisos-mallorca",
-      "source_type": "official",
-      "category": "alerts",
-      "language": "es",
-      "published_at": "2026-12-19T22:50:01+00:00",
-      "alert_status": "scheduled",
-      "alert_valid_from": "2026-12-22T09:00:00+00:00",
-      "alert_valid_until": "2026-12-22T22:59:00+00:00",
-      "original_url": "https://www.aemet.es/documentos_d/eltiempo/prediccion/avisos/cap/Z_CAP_C_LEMM_20261219225001_AFAZ645401COCO2223.xml",
-      "content_policy": "short_factual_excerpt",
-      "rights_status": "reuse_authorized_with_attribution",
-      "platforms": [
-        "facebook",
-        "instagram"
-      ],
-      "image_url": "https://soller-ara.github.io/soller-ara/assets/generated/social/e3760f099fe1656509fc.jpg"
-    },
-    {
-      "post_id": "watch-ig-4ed5f4ad285a7181abb9",
+      "post_id": "watch-ig-70b517c50002d2b73aae",
       "title": "Publicación de Club Volei Sóller",
-      "summary": "La publicación trata de una competición. Referencias: INFANTIL, SEGONA, DIVISIÓ, SAGRAT.",
+      "summary": "La publicación menciona: CADET, CVS, BAR, BINI, SÓLLER.",
       "source": "Club Volei Sóller",
       "source_id": "watched-instagram-clubvoleisoller",
       "source_type": "social",
-      "category": "sports",
+      "category": "news",
       "language": "es",
-      "published_at": "2026-12-19T21:39:48+00:00",
-      "original_url": "https://www.instagram.com/p/DhJUIQ6tP2A/",
+      "published_at": "2026-12-19T19:42:42+00:00",
+      "original_url": "https://www.instagram.com/p/DhJGupotKdE/",
       "content_policy": "generated_social_summary",
       "rights_status": "platform_embed",
       "platforms": [

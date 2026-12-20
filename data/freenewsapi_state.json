@@ -1,12 +1,12 @@
 {
   "version": 1,
   "month": "2026-12",
-  "requests_this_month": 1341,
-  "credits": 0.9799025033333368,
-  "refilled_at": "2026-12-19T23:00:37.651230+00:00",
+  "requests_this_month": 1344,
+  "credits": 0.9829064583333365,
+  "refilled_at": "2026-12-20T00:00:41.255976+00:00",
   "queries": {
     "Sóller": {
-      "checked_at": "2026-12-19T21:59:40.424503+00:00",
+      "checked_at": "2026-12-20T00:00:41.255976+00:00",
       "results": [
         {
           "title": "El tranvía de Sóller será gratuito durante las noches de Nochebuena y Nochevieja: estos son los horarios",
@@ -305,7 +305,7 @@
       ]
     },
     "Port de Sóller": {
-      "checked_at": "2026-12-19T21:59:40.424503+00:00",
+      "checked_at": "2026-12-20T00:00:41.255976+00:00",
       "results": [
         {
           "title": "El tranvía de Sóller será gratuito durante las noches de Nochebuena y Nochevieja: estos son los horarios",
@@ -346,7 +346,7 @@
       ]
     },
     "Fornalutx": {
-      "checked_at": "2026-12-19T21:59:40.424503+00:00",
+      "checked_at": "2026-12-20T00:00:41.255976+00:00",
       "results": [
         {
           "title": "Horarios de las Matines en Mallorca 2026: a qué hora se celebra la misa de Nochebuena en cada iglesia de Palma y los pueblos",
