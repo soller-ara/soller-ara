@@ -1,26 +1,6 @@
 {
   "version": 1,
   "enabled": true,
-  "generated_at": "2026-12-20T16:08:02.201112+00:00",
-  "entries": [
-    {
-      "post_id": "watch-ig-62e49d7f898675556f5a",
-      "title": "Publicación de CF Port de Sóller",
-      "summary": "La publicación menciona: FINAL, PUNTS, QUEDEN, CASA, passiópesportisoller.",
-      "source": "CF Port de Sóller",
-      "source_id": "watched-instagram-cfportdesoller",
-      "source_type": "social",
-      "category": "sports",
-      "language": "es",
-      "published_at": "2026-12-20T14:10:12+00:00",
-      "original_url": "https://www.instagram.com/p/DhLFZuzgdyx/",
-      "content_policy": "generated_social_summary",
-      "rights_status": "platform_embed",
-      "platforms": [
-        "facebook"
-      ],
-      "image_url": "",
-      "watch_instagram": true
-    }
-  ]
+  "generated_at": null,
+  "entries": []
 }
