@@ -1,38 +1,19 @@
 {
   "version": 1,
   "enabled": true,
-  "generated_at": "2026-12-20T09:06:10.608276+00:00",
+  "generated_at": "2026-12-20T10:07:09.995670+00:00",
   "entries": [
     {
-      "post_id": "watch-ig-f2434c1887bb05626d7d",
-      "title": "Publicación de Setmanari Sóller Instagram",
-      "summary": "La publicación menciona: Pep, Lillo, nomenat, nou, gerent.",
-      "source": "Setmanari Sóller Instagram",
-      "source_id": "watched-instagram-setmanarisoller",
+      "post_id": "watch-ig-cf3d8e977c9aa88ea782",
+      "title": "Publicación de Club Volei Sóller",
+      "summary": "La publicación trata de una competición. Referencias: SUPERLLIGA, JORNADA, INDESCAR, ZARAGOZA.",
+      "source": "Club Volei Sóller",
+      "source_id": "watched-instagram-clubvoleisoller",
       "source_type": "social",
-      "category": "news",
+      "category": "sports",
       "language": "es",
-      "published_at": "2026-12-20T08:03:45+00:00",
-      "original_url": "https://www.instagram.com/p/DhKbgPyFPzR/",
-      "content_policy": "generated_social_summary",
-      "rights_status": "platform_embed",
-      "platforms": [
-        "facebook"
-      ],
-      "image_url": "",
-      "watch_instagram": true
-    },
-    {
-      "post_id": "watch-ig-4fc1d4863cd780b41cc8",
-      "title": "Publicación de Veu de Sóller Instagram",
-      "summary": "La publicación menciona: Soller, SaVeu, VeuDeSoller.",
-      "source": "Veu de Sóller Instagram",
-      "source_id": "watched-instagram-veudesoller",
-      "source_type": "social",
-      "category": "news",
-      "language": "es",
-      "published_at": "2026-12-20T08:00:28+00:00",
-      "original_url": "https://www.instagram.com/p/DhKbIoSDUJb/",
+      "published_at": "2026-12-20T09:03:24+00:00",
+      "original_url": "https://www.instagram.com/p/DhKiW_dNqo8/",
       "content_policy": "generated_social_summary",
       "rights_status": "platform_embed",
       "platforms": [

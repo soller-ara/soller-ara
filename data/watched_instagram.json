@@ -6331,6 +6331,27 @@
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "Pep Lillo és nomenat nou gerent de la Cooperativa Sant Bartomeu 🔗 Podeu llegir la notícia a l'enllaç de la…"
+    },
+    {
+      "id": "watch-ig-cf3d8e977c9aa88ea782",
+      "source_id": "watched-instagram-clubvoleisoller",
+      "source": "Club Volei Sóller",
+      "source_type": "social",
+      "platform": "Instagram",
+      "account": "@clubvoleisoller",
+      "language": "es",
+      "category": "sports",
+      "locality": "Sóller",
+      "published_at": "2026-12-20T09:03:24+00:00",
+      "collected_at": "2026-12-20T10:07:03.079902+00:00",
+      "title": "Publicación de Club Volei Sóller",
+      "summary": "La publicación trata de una competición. Referencias: SUPERLLIGA, JORNADA, INDESCAR, ZARAGOZA.",
+      "url": "https://www.instagram.com/p/DhKiW_dNqo8/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "image_allowed": false,
+      "watch_instagram": true,
+      "instagram_caption": "SUPERLLIGA 2 | JORNADA 12 INDESCAR ZARAGOZA 1️⃣ CVS U ENERGIA SÓLLER 3️⃣ [15-25/25-23/21-25/15-25] CVS U Energia Sóller suma els…"
     }
   ],
   "seen": [
@@ -6650,7 +6671,8 @@
     "DhJKD6uAPcw",
     "DhJUIQ6tP2A",
     "DhKbIoSDUJb",
-    "DhKbgPyFPzR"
+    "DhKbgPyFPzR",
+    "DhKiW_dNqo8"
   ],
   "started_at": "2026-12-03T16:56:48.333107+00:00"
 }
