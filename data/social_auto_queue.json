@@ -1,26 +1,6 @@
 {
   "version": 1,
   "enabled": true,
-  "generated_at": "2026-12-20T01:05:58.105863+00:00",
-  "entries": [
-    {
-      "post_id": "watch-ig-a6224a2abd22a091a8fd",
-      "title": "Publicación de Club Volei Sóller",
-      "summary": "La publicación menciona: BENJAMÍ, ESPORLES, CVS, PORTAL, SOCIOS.",
-      "source": "Club Volei Sóller",
-      "source_id": "watched-instagram-clubvoleisoller",
-      "source_type": "social",
-      "category": "news",
-      "language": "es",
-      "published_at": "2026-12-19T19:34:40+00:00",
-      "original_url": "https://www.instagram.com/p/DhJFztAtIxg/",
-      "content_policy": "generated_social_summary",
-      "rights_status": "platform_embed",
-      "platforms": [
-        "facebook"
-      ],
-      "image_url": "",
-      "watch_instagram": true
-    }
-  ]
+  "generated_at": null,
+  "entries": []
 }
