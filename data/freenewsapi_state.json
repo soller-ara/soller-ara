@@ -1,13 +1,25 @@
 {
   "version": 1,
   "month": "2026-12",
-  "requests_this_month": 1359,
-  "credits": 0.9825871550000036,
-  "refilled_at": "2026-12-20T05:00:40.872812+00:00",
+  "requests_this_month": 1362,
+  "credits": 0.9833816033333367,
+  "refilled_at": "2026-12-20T06:00:41.826150+00:00",
   "queries": {
     "Sóller": {
-      "checked_at": "2026-12-20T04:00:37.041136+00:00",
+      "checked_at": "2026-12-20T06:00:41.826150+00:00",
       "results": [
+        {
+          "title": "La presencia de okupas obliga al Ayuntamiento de Palma a renunciar, por ahora, al derribo de las viviendas de la antigua cárcel",
+          "url": "https://www.diariodemallorca.es/fotos/diario-de-palma/2026/12/19/presencia-okupas-obliga-ayuntamiento-palma-renunciar-derribo-viviendas-antigua-carcel-137651075.html",
+          "published_at": "2026-12-19T05:01:41Z",
+          "lang": "es"
+        },
+        {
+          "title": "Pilotades | Las competiciones dirimen la última jornada de 2026",
+          "url": "https://www.diariodemallorca.es/deportes/2026/12/19/pilotades-competiciones-dirimen-ultima-jornada-137653390.html",
+          "published_at": "2026-12-19T05:01:33Z",
+          "lang": "es"
+        },
         {
           "title": "El tranvía de Sóller será gratuito durante las noches de Nochebuena y Nochevieja: estos son los horarios",
           "url": "https://www.diariodemallorca.es/part-forana/2026/12/18/tranvia-soller-sera-gratuito-durante-137647156.html",
@@ -305,8 +317,14 @@
       ]
     },
     "Port de Sóller": {
-      "checked_at": "2026-12-20T04:00:37.041136+00:00",
+      "checked_at": "2026-12-20T06:00:41.826150+00:00",
       "results": [
+        {
+          "title": "Pilotades | Las competiciones dirimen la última jornada de 2026",
+          "url": "https://www.diariodemallorca.es/deportes/2026/12/19/pilotades-competiciones-dirimen-ultima-jornada-137653390.html",
+          "published_at": "2026-12-19T05:01:33Z",
+          "lang": "es"
+        },
         {
           "title": "El tranvía de Sóller será gratuito durante las noches de Nochebuena y Nochevieja: estos son los horarios",
           "url": "https://www.diariodemallorca.es/part-forana/2026/12/18/tranvia-soller-sera-gratuito-durante-137647156.html",
@@ -346,7 +364,7 @@
       ]
     },
     "Fornalutx": {
-      "checked_at": "2026-12-20T04:00:37.041136+00:00",
+      "checked_at": "2026-12-20T06:00:41.826150+00:00",
       "results": [
         {
           "title": "Horarios de las Matines en Mallorca 2026: a qué hora se celebra la misa de Nochebuena en cada iglesia de Palma y los pueblos",
