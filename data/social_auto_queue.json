@@ -1,19 +1,98 @@
 {
   "version": 1,
   "enabled": true,
-  "generated_at": "2026-12-20T10:07:09.995670+00:00",
+  "generated_at": "2026-12-20T11:06:59.406357+00:00",
   "entries": [
     {
-      "post_id": "watch-ig-cf3d8e977c9aa88ea782",
-      "title": "Publicación de Club Volei Sóller",
-      "summary": "La publicación trata de una competición. Referencias: SUPERLLIGA, JORNADA, INDESCAR, ZARAGOZA.",
-      "source": "Club Volei Sóller",
-      "source_id": "watched-instagram-clubvoleisoller",
+      "post_id": "4c6a3a49f67ed890adfe",
+      "title": "Aviso. Nivel amarillo. Costeros. Sierra Tramontana",
+      "summary": "Aviso de costeros de nivel amarillo de 10:00 22-12-2026 CET (UTC+1) a 23:59 22-12-2026 CET (UTC+1).",
+      "source": "AEMET · Serra de Tramuntana",
+      "source_id": "aemet-avisos-mallorca",
+      "source_type": "official",
+      "category": "alerts",
+      "language": "es",
+      "published_at": "2026-12-20T10:45:29+00:00",
+      "alert_status": "scheduled",
+      "alert_valid_from": "2026-12-22T09:00:00+00:00",
+      "alert_valid_until": "2026-12-22T22:59:00+00:00",
+      "original_url": "https://www.aemet.es/documentos_d/eltiempo/prediccion/avisos/cap/Z_CAP_C_LEMM_20261220104529_AFAZ645401COCO2223.xml",
+      "content_policy": "short_factual_excerpt",
+      "rights_status": "reuse_authorized_with_attribution",
+      "platforms": [
+        "facebook",
+        "instagram"
+      ],
+      "image_url": "https://soller-ara.github.io/soller-ara/assets/generated/social/4c6a3a49f67ed890adfe.jpg"
+    },
+    {
+      "post_id": "watch-ig-6dcfaa8270c53f5e132e",
+      "title": "Publicación de Seny i Sentit Sóller",
+      "summary": "La publicación menciona: Ahir, vàrem, viure, matances, Seny.",
+      "source": "Seny i Sentit Sóller",
+      "source_id": "watched-instagram-seny_i_sentit",
+      "source_type": "social",
+      "category": "news",
+      "language": "es",
+      "published_at": "2026-12-20T10:02:07+00:00",
+      "original_url": "https://www.instagram.com/p/DhKpFhFG-BP/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "platforms": [
+        "facebook"
+      ],
+      "image_url": "",
+      "watch_instagram": true
+    },
+    {
+      "post_id": "watch-ig-bbdd839b265ed68a093e",
+      "title": "Publicación de CF Port de Sóller",
+      "summary": "La publicación trata de una competición. Referencias: DIA, PARTIT, Darrera, jornada.",
+      "source": "CF Port de Sóller",
+      "source_id": "watched-instagram-cfportdesoller",
       "source_type": "social",
       "category": "sports",
       "language": "es",
-      "published_at": "2026-12-20T09:03:24+00:00",
-      "original_url": "https://www.instagram.com/p/DhKiW_dNqo8/",
+      "published_at": "2026-12-20T10:01:08+00:00",
+      "original_url": "https://www.instagram.com/p/DhKovhXAcfH/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "platforms": [
+        "facebook"
+      ],
+      "image_url": "",
+      "watch_instagram": true
+    },
+    {
+      "post_id": "watch-ig-48af3865015f4b0d7741",
+      "title": "Publicación de Ajuntament de Sóller Instagram",
+      "summary": "La publicación menciona: carta, entre, mans, tota, il·lusió. Hora mencionada: 16.30.",
+      "source": "Ajuntament de Sóller Instagram",
+      "source_id": "watched-instagram-ajuntament_de_soller",
+      "source_type": "social",
+      "category": "news",
+      "language": "es",
+      "published_at": "2026-12-20T09:57:01+00:00",
+      "original_url": "https://www.instagram.com/p/DhKoSV-gK2c/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "platforms": [
+        "facebook"
+      ],
+      "image_url": "",
+      "watch_instagram": true
+    },
+    {
+      "post_id": "watch-ig-62792db3460fa9581e58",
+      "title": "Publicación de Tren de Sóller",
+      "summary": "La publicación menciona: December, Sunday, Sóller, valley, orange.",
+      "source": "Tren de Sóller",
+      "source_id": "watched-instagram-trendesoller",
+      "source_type": "social",
+      "category": "news",
+      "language": "es",
+      "published_at": "2026-12-20T09:00:09+00:00",
+      "original_url": "https://www.instagram.com/p/DhKh_ceBXca/",
       "content_policy": "generated_social_summary",
       "rights_status": "platform_embed",
       "platforms": [
