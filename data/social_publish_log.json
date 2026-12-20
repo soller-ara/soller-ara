@@ -14539,23 +14539,6 @@
     {
       "post_id": "053b975082803fefe90b",
       "platform": "instagram",
-      "status": "publishing",
-      "remote_id": "",
-      "remote_url": "",
-      "title": "Una càmera capta el moment exacte en què es romp l’arbre de la plaça dels Estiradors",
-      "post_url": "https://www.elsoller.cat/soller/local/2026/11/17/354827/camera-capta-moment-exacte-romp-arbre-placa-dels-estiradors.html",
-      "source": "Setmanari Sóller",
-      "source_id": "setmanari-soller",
-      "mode": "automatic_collected",
-      "recorded_at": "2026-11-17T19:52:22.703866+00:00",
-      "error": "",
-      "retry_requested": true,
-      "container_id": "18126938671905740",
-      "stage": "media_publish"
-    },
-    {
-      "post_id": "053b975082803fefe90b",
-      "platform": "instagram",
       "status": "success",
       "remote_id": "18116594233861482",
       "remote_url": "https://www.instagram.com/p/Df2uZL6D7aU/",
@@ -29125,6 +29108,34 @@
       "source_id": "watched-instagram-iesguillemcolomcasasnoves",
       "mode": "automatic_collected",
       "recorded_at": "2026-12-20T19:07:24.006878+00:00",
+      "error": "No se pudo consultar la vista previa en Meta (RuntimeError) [code=10, subcode=None]."
+    },
+    {
+      "post_id": "watch-ig-8881b41bd55613a41400",
+      "platform": "facebook",
+      "status": "review_required",
+      "remote_id": "",
+      "remote_url": "",
+      "title": "Publicación de Col.legi Sagrats Cors Sóller",
+      "post_url": "https://www.instagram.com/reel/DhLknrlIDI-/",
+      "source": "Col.legi Sagrats Cors Sóller",
+      "source_id": "watched-instagram-col.legisagratscorssoller",
+      "mode": "automatic_collected",
+      "recorded_at": "2026-12-20T20:08:12.863089+00:00",
+      "error": "No se pudo consultar la vista previa en Meta (RuntimeError) [code=10, subcode=None]."
+    },
+    {
+      "post_id": "watch-ig-88f691da4ab6c007be50",
+      "platform": "facebook",
+      "status": "review_required",
+      "remote_id": "",
+      "remote_url": "",
+      "title": "Publicación de IES Guillem Colom Casasnovas",
+      "post_url": "https://www.instagram.com/p/DhLf9TSCO8H/",
+      "source": "IES Guillem Colom Casasnovas",
+      "source_id": "watched-instagram-iesguillemcolomcasasnoves",
+      "mode": "automatic_collected",
+      "recorded_at": "2026-12-20T20:08:13.016689+00:00",
       "error": "No se pudo consultar la vista previa en Meta (RuntimeError) [code=10, subcode=None]."
     }
   ],
