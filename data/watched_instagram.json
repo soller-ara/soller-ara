@@ -6540,6 +6540,27 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true
+    },
+    {
+      "id": "watch-ig-62e49d7f898675556f5a",
+      "source_id": "watched-instagram-cfportdesoller",
+      "source": "CF Port de Sóller",
+      "source_type": "social",
+      "platform": "Instagram",
+      "account": "@cfportdesoller",
+      "language": "es",
+      "category": "sports",
+      "locality": "Sóller",
+      "published_at": "2026-12-20T14:10:12+00:00",
+      "collected_at": "2026-12-20T16:07:57.802268+00:00",
+      "title": "Publicación de CF Port de Sóller",
+      "summary": "La publicación menciona: FINAL, PUNTS, QUEDEN, CASA, passiópesportisoller.",
+      "url": "https://www.instagram.com/p/DhLFZuzgdyx/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "image_allowed": false,
+      "watch_instagram": true,
+      "instagram_caption": "FINAL FINAL FINAL‼️ ELS 3 PUNTS QUEDEN A CASA🏠 #passiópesportisoller⚓️🔵⚪️"
     }
   ],
   "seen": [
@@ -6869,7 +6890,8 @@
     "DhKpFhFG-BP",
     "DhKyMxHACo7",
     "DhKyXWQgRWf",
-    "DhLEOeXNbhm"
+    "DhLEOeXNbhm",
+    "DhLFZuzgdyx"
   ],
   "started_at": "2026-12-03T16:56:48.333107+00:00"
 }
