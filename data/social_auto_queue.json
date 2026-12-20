@@ -1,48 +1,48 @@
 {
   "version": 1,
   "enabled": true,
-  "generated_at": "2026-12-20T12:04:58.688657+00:00",
+  "generated_at": "2026-12-20T12:12:40.762233+00:00",
   "entries": [
     {
-      "post_id": "534bad54741c4e90afc6",
-      "title": "Auch für Mallorca-Urlauber: An diesen Tagen können Sie völlig kostenlos im historischen Sóller-Zug fahren!",
-      "summary": "",
-      "source": "Mallorca Magazin · Sóller",
-      "source_id": "mallorca-magazin-soller",
-      "source_type": "media",
+      "post_id": "watch-ig-866f00dc5a8f1f6c1855",
+      "title": "Publicación de Ajuntament de Sóller Instagram",
+      "summary": "La publicación menciona: Nadal, ens, enlairam, imaginació, Abans. Hora mencionada: 11.30 h.",
+      "source": "Ajuntament de Sóller Instagram",
+      "source_id": "watched-instagram-ajuntament_de_soller",
+      "source_type": "social",
       "category": "news",
-      "language": "de",
-      "published_at": "2026-12-20T12:19:12+01:00",
-      "original_url": "https://www.mallorcamagazin.com/nachrichten/gut-wissen/2026/12/20/161437/auch-fur-mallorca-urlauber-diesen-tagen-konnen-sie-vollig-kostenlos-historischen-soller-zug-fahren.html",
-      "content_policy": "headline_date_link_only",
-      "rights_status": "link_only_no_media_license",
+      "language": "es",
+      "published_at": "2026-12-20T11:24:56+00:00",
+      "original_url": "https://www.instagram.com/p/DhKyXWQgRWf/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
       "platforms": [
-        "facebook",
-        "instagram"
+        "facebook"
       ],
-      "image_url": "https://soller-ara.github.io/soller-ara/assets/generated/social/534bad54741c4e90afc6.jpg"
+      "image_url": "",
+      "watch_instagram": true
     },
     {
-      "post_id": "ed91e74c298547aa624d",
-      "title": "Aviso. Nivel naranja. Costeros. Sierra Tramontana",
-      "summary": "Aviso de costeros de nivel naranja de 18:00 20-12-2026 CET (UTC+1) a 23:59 20-12-2026 CET (UTC+1).",
+      "post_id": "13fab74b77659b4eadde",
+      "title": "Aviso. Nivel amarillo. Costeros. Sierra Tramontana",
+      "summary": "Aviso de costeros de nivel amarillo de 11:00 20-12-2026 CET (UTC+1) a 17:59 20-12-2026 CET (UTC+1).",
       "source": "AEMET · Serra de Tramuntana",
       "source_id": "aemet-avisos-mallorca",
       "source_type": "official",
       "category": "alerts",
       "language": "es",
       "published_at": "2026-12-20T10:26:55+00:00",
-      "alert_status": "scheduled",
-      "alert_valid_from": "2026-12-20T17:00:00+00:00",
-      "alert_valid_until": "2026-12-20T22:59:00+00:00",
-      "original_url": "https://www.aemet.es/documentos_d/eltiempo/prediccion/avisos/cap/Z_CAP_C_LEMM_20261220102655_AFAZ645401COCO2023.xml",
+      "alert_status": "active",
+      "alert_valid_from": "2026-12-20T10:00:00+00:00",
+      "alert_valid_until": "2026-12-20T16:59:00+00:00",
+      "original_url": "https://www.aemet.es/documentos_d/eltiempo/prediccion/avisos/cap/Z_CAP_C_LEMM_20261220102655_AFAZ645401COCO2017.xml",
       "content_policy": "short_factual_excerpt",
       "rights_status": "reuse_authorized_with_attribution",
       "platforms": [
         "facebook",
         "instagram"
       ],
-      "image_url": "https://soller-ara.github.io/soller-ara/assets/generated/social/ed91e74c298547aa624d.jpg"
+      "image_url": "https://soller-ara.github.io/soller-ara/assets/generated/social/13fab74b77659b4eadde.jpg"
     }
   ]
 }

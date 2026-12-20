@@ -6457,6 +6457,48 @@
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "Ahir vàrem viure ses matances de Seny i Sentit, i quin dia! 🐖❤️ Un dia de feina, de rialles i…"
+    },
+    {
+      "id": "watch-ig-d265c385c6b0305099f0",
+      "source_id": "watched-instagram-ajuntament_de_soller",
+      "source": "Ajuntament de Sóller Instagram",
+      "source_type": "social",
+      "platform": "Instagram",
+      "account": "@ajuntament_de_soller",
+      "language": "es",
+      "category": "culture",
+      "locality": "Sóller",
+      "published_at": "2026-12-20T11:21:45+00:00",
+      "collected_at": "2026-12-20T12:12:33.589642+00:00",
+      "title": "Publicación de Ajuntament de Sóller Instagram",
+      "summary": "La publicación trata de un taller. Referencias: Ahir, motiu, festes, Nadal.",
+      "url": "https://www.instagram.com/p/DhKyMxHACo7/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "image_allowed": false,
+      "watch_instagram": true,
+      "instagram_caption": "🎄🌊 Ahir, amb motiu de les festes de Nadal, el maritimmallorca va acollir una activitat molt especial per acostar les…"
+    },
+    {
+      "id": "watch-ig-866f00dc5a8f1f6c1855",
+      "source_id": "watched-instagram-ajuntament_de_soller",
+      "source": "Ajuntament de Sóller Instagram",
+      "source_type": "social",
+      "platform": "Instagram",
+      "account": "@ajuntament_de_soller",
+      "language": "es",
+      "category": "news",
+      "locality": "Sóller",
+      "published_at": "2026-12-20T11:24:56+00:00",
+      "collected_at": "2026-12-20T12:12:33.589642+00:00",
+      "title": "Publicación de Ajuntament de Sóller Instagram",
+      "summary": "La publicación menciona: Nadal, ens, enlairam, imaginació, Abans. Hora mencionada: 11.30 h.",
+      "url": "https://www.instagram.com/p/DhKyXWQgRWf/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "image_allowed": false,
+      "watch_instagram": true,
+      "instagram_caption": "🚀✨ Aquest Nadal, ens enlairam amb la imaginació! Abans de la Nit de Nadal, els més petits tenen una missió…"
     }
   ],
   "seen": [
@@ -6782,7 +6824,9 @@
     "DhKiW_dNqo8",
     "DhKoSV-gK2c",
     "DhKovhXAcfH",
-    "DhKpFhFG-BP"
+    "DhKpFhFG-BP",
+    "DhKyMxHACo7",
+    "DhKyXWQgRWf"
   ],
   "started_at": "2026-12-03T16:56:48.333107+00:00"
 }
