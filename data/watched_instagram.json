@@ -6666,6 +6666,27 @@
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "Nadal a Sóller · 21 de desembre Hi ha poques coses com veure un infant mostrar, ben orgullós, allò que…"
+    },
+    {
+      "id": "watch-ig-3defe9157f7b9a8466e6",
+      "source_id": "watched-instagram-ajuntament_de_soller",
+      "source": "Ajuntament de Sóller Instagram",
+      "source_type": "social",
+      "platform": "Instagram",
+      "account": "@ajuntament_de_soller",
+      "language": "es",
+      "category": "news",
+      "locality": "Sóller",
+      "published_at": "2026-12-20T21:28:52+00:00",
+      "collected_at": "2026-12-20T22:06:40.369035+00:00",
+      "title": "Publicación de Ajuntament de Sóller Instagram",
+      "summary": "La publicación menciona: mitjanit, Nadal, sona, plaça, Nit. Hora mencionada: 00.00 h.",
+      "url": "https://www.instagram.com/p/DhL3eCuAVv1/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "image_allowed": false,
+      "watch_instagram": true,
+      "instagram_caption": "✨ A mitjanit, el Nadal sona a plaça! La Nit de Nadal, després de sopar amb la família, arriba el…"
     }
   ],
   "seen": [
@@ -6995,6 +7016,7 @@
     "DhKpFhFG-BP",
     "DhKyMxHACo7",
     "DhKyXWQgRWf",
+    "DhL3eCuAVv1",
     "DhLEOeXNbhm",
     "DhLFZuzgdyx",
     "DhLf9TSCO8H",
