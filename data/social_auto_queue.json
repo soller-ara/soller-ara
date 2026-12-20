@@ -1,50 +1,12 @@
 {
   "version": 1,
   "enabled": true,
-  "generated_at": "2026-12-20T13:06:56.246005+00:00",
+  "generated_at": "2026-12-20T14:07:12.608432+00:00",
   "entries": [
     {
-      "post_id": "watch-ig-c732a974dd1fcab41d53",
-      "title": "Publicación de Club Volei Sóller",
-      "summary": "La publicación trata de el transporte y una competición. Referencias: PRIMERA, NACIONAL, JORNADA, SANT.",
-      "source": "Club Volei Sóller",
-      "source_id": "watched-instagram-clubvoleisoller",
-      "source_type": "social",
-      "category": "sports",
-      "language": "es",
-      "published_at": "2026-12-20T12:09:13+00:00",
-      "original_url": "https://www.instagram.com/p/DhK3oDQNpqS/",
-      "content_policy": "generated_social_summary",
-      "rights_status": "platform_embed",
-      "platforms": [
-        "facebook"
-      ],
-      "image_url": "",
-      "watch_instagram": true
-    },
-    {
-      "post_id": "watch-ig-d265c385c6b0305099f0",
-      "title": "Publicación de Ajuntament de Sóller Instagram",
-      "summary": "La publicación trata de un taller. Referencias: Ahir, motiu, festes, Nadal.",
-      "source": "Ajuntament de Sóller Instagram",
-      "source_id": "watched-instagram-ajuntament_de_soller",
-      "source_type": "social",
-      "category": "culture",
-      "language": "es",
-      "published_at": "2026-12-20T11:21:45+00:00",
-      "original_url": "https://www.instagram.com/p/DhKyMxHACo7/",
-      "content_policy": "generated_social_summary",
-      "rights_status": "platform_embed",
-      "platforms": [
-        "facebook"
-      ],
-      "image_url": "",
-      "watch_instagram": true
-    },
-    {
-      "post_id": "1d6a89484eaa1fae97b2",
-      "title": "Aviso. Nivel amarillo. Vientos. Sierra Tramontana",
-      "summary": "Aviso de rachas máximas de nivel amarillo de 18:00 20-12-2026 CET (UTC+1) a 04:59 21-12-2026 CET (UTC+1).",
+      "post_id": "c91de6d5fbbca6afb84c",
+      "title": "Aviso. Nivel amarillo. Costeros. Sierra Tramontana",
+      "summary": "Aviso de costeros de nivel amarillo de 00:00 21-12-2026 CET (UTC+1) a 10:59 21-12-2026 CET (UTC+1).",
       "source": "AEMET · Serra de Tramuntana",
       "source_id": "aemet-avisos-mallorca",
       "source_type": "official",
@@ -52,16 +14,35 @@
       "language": "es",
       "published_at": "2026-12-20T10:26:55+00:00",
       "alert_status": "scheduled",
-      "alert_valid_from": "2026-12-20T17:00:00+00:00",
-      "alert_valid_until": "2026-12-21T03:59:00+00:00",
-      "original_url": "https://www.aemet.es/documentos_d/eltiempo/prediccion/avisos/cap/Z_CAP_C_LEMM_20261220102655_AFAZ645401VIRM2104.xml",
+      "alert_valid_from": "2026-12-20T23:00:00+00:00",
+      "alert_valid_until": "2026-12-21T09:59:00+00:00",
+      "original_url": "https://www.aemet.es/documentos_d/eltiempo/prediccion/avisos/cap/Z_CAP_C_LEMM_20261220102655_AFAZ645401COCO2110.xml",
       "content_policy": "short_factual_excerpt",
       "rights_status": "reuse_authorized_with_attribution",
       "platforms": [
         "facebook",
         "instagram"
       ],
-      "image_url": "https://soller-ara.github.io/soller-ara/assets/generated/social/1d6a89484eaa1fae97b2.jpg"
+      "image_url": "https://soller-ara.github.io/soller-ara/assets/generated/social/c91de6d5fbbca6afb84c.jpg"
+    },
+    {
+      "post_id": "watch-ig-3f494b2117921196c3d5",
+      "title": "Publicación de Ajuntament de Sóller Instagram",
+      "summary": "La publicación menciona: Nadal, Sóller, desembre, cartes, repassen. Hora mencionada: 16.30.",
+      "source": "Ajuntament de Sóller Instagram",
+      "source_id": "watched-instagram-ajuntament_de_soller",
+      "source_type": "social",
+      "category": "news",
+      "language": "es",
+      "published_at": "2026-12-20T09:09:39+00:00",
+      "original_url": "https://www.instagram.com/p/DhKi4NNgqQM/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "platforms": [
+        "facebook"
+      ],
+      "image_url": "",
+      "watch_instagram": true
     }
   ]
 }
