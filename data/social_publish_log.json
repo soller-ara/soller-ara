@@ -29112,6 +29112,20 @@
       "mode": "automatic_collected",
       "recorded_at": "2026-12-20T16:08:29.358010+00:00",
       "error": "No se pudo consultar la vista previa en Meta (RuntimeError) [code=10, subcode=None]."
+    },
+    {
+      "post_id": "watch-ig-bae1a6aea0613992d9fa",
+      "platform": "facebook",
+      "status": "review_required",
+      "remote_id": "",
+      "remote_url": "",
+      "title": "Publicación de IES Guillem Colom Casasnovas",
+      "post_url": "https://www.instagram.com/p/DhLgJMloBvl/",
+      "source": "IES Guillem Colom Casasnovas",
+      "source_id": "watched-instagram-iesguillemcolomcasasnoves",
+      "mode": "automatic_collected",
+      "recorded_at": "2026-12-20T19:07:24.006878+00:00",
+      "error": "No se pudo consultar la vista previa en Meta (RuntimeError) [code=10, subcode=None]."
     }
   ],
   "cooldowns": {
