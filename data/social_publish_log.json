@@ -14567,23 +14567,6 @@
     {
       "post_id": "363cdbf6ec2a0191eb90",
       "platform": "instagram",
-      "status": "publishing",
-      "remote_id": "",
-      "remote_url": "",
-      "title": "El viento provoca la caída de un árbol de grandes dimensiones en Sóller",
-      "post_url": "https://www.ultimahora.es/noticias/part-forana/2026/11/17/2752041/viento-provoca-caida-arbol-grandes-dimensiones-soller.html",
-      "source": "Última Hora",
-      "source_id": "ultima-hora-soller",
-      "mode": "automatic_collected",
-      "recorded_at": "2026-11-17T19:52:37.626659+00:00",
-      "error": "",
-      "retry_requested": true,
-      "container_id": "18126938719905740",
-      "stage": "media_publish"
-    },
-    {
-      "post_id": "363cdbf6ec2a0191eb90",
-      "platform": "instagram",
       "status": "success",
       "remote_id": "17883416109545812",
       "remote_url": "https://www.instagram.com/p/Df2ubGnj53X/",
@@ -29164,6 +29147,20 @@
       "source_id": "watched-instagram-ajuntament_de_soller",
       "mode": "automatic_collected",
       "recorded_at": "2026-12-20T22:07:06.794140+00:00",
+      "error": "No se pudo consultar la vista previa en Meta (RuntimeError) [code=10, subcode=None]."
+    },
+    {
+      "post_id": "watch-ig-4fa8ce7d140aa42ecbec",
+      "platform": "facebook",
+      "status": "review_required",
+      "remote_id": "",
+      "remote_url": "",
+      "title": "Publicación de Ajuntament de Sóller Instagram",
+      "post_url": "https://www.instagram.com/reel/DhLr9tYAmUq/",
+      "source": "Ajuntament de Sóller Instagram",
+      "source_id": "watched-instagram-ajuntament_de_soller",
+      "mode": "automatic_collected",
+      "recorded_at": "2026-12-20T23:10:41.388005+00:00",
       "error": "No se pudo consultar la vista previa en Meta (RuntimeError) [code=10, subcode=None]."
     }
   ],
