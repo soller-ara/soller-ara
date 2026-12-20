@@ -1,9 +1,9 @@
 {
   "version": 1,
   "month": "2026-12",
-  "requests_this_month": 1344,
-  "credits": 0.9829064583333365,
-  "refilled_at": "2026-12-20T00:00:41.255976+00:00",
+  "requests_this_month": 1347,
+  "credits": 0.2336183308333366,
+  "refilled_at": "2026-12-20T00:45:42.110223+00:00",
   "queries": {
     "Sóller": {
       "checked_at": "2026-12-20T00:00:41.255976+00:00",
@@ -375,11 +375,11 @@
       ]
     },
     "Biniaraix": {
-      "checked_at": "2026-12-19T22:06:23.838287+00:00",
+      "checked_at": "2026-12-20T00:45:42.110223+00:00",
       "results": []
     },
     "Deià": {
-      "checked_at": "2026-12-19T23:00:37.651230+00:00",
+      "checked_at": "2026-12-20T00:45:42.110223+00:00",
       "results": [
         {
           "title": "Horarios de las Matines en Mallorca 2026: a qué hora se celebra la misa de Nochebuena en cada iglesia de Palma y los pueblos",
@@ -420,7 +420,7 @@
       ]
     },
     "Deia": {
-      "checked_at": "2026-12-19T23:00:37.651230+00:00",
+      "checked_at": "2026-12-20T00:45:42.110223+00:00",
       "results": [
         {
           "title": "Una personalitat i una gran persona felanitxera",
