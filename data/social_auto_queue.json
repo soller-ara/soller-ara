@@ -1,38 +1,19 @@
 {
   "version": 1,
   "enabled": true,
-  "generated_at": "2026-12-20T20:07:48.316685+00:00",
+  "generated_at": "2026-12-20T21:06:29.634591+00:00",
   "entries": [
     {
-      "post_id": "watch-ig-8881b41bd55613a41400",
-      "title": "Publicación de Col.legi Sagrats Cors Sóller",
-      "summary": "La publicación menciona: sessions, d’Educació, Física, primària, treballat.",
-      "source": "Col.legi Sagrats Cors Sóller",
-      "source_id": "watched-instagram-col.legisagratscorssoller",
+      "post_id": "watch-ig-4f9b215f78f35ffe511a",
+      "title": "Publicación de Ajuntament de Sóller Instagram",
+      "summary": "La publicación trata de un taller. Hora mencionada: 16.30.",
+      "source": "Ajuntament de Sóller Instagram",
+      "source_id": "watched-instagram-ajuntament_de_soller",
       "source_type": "social",
-      "category": "news",
+      "category": "agenda",
       "language": "es",
-      "published_at": "2026-12-20T18:45:35+00:00",
-      "original_url": "https://www.instagram.com/reel/DhLknrlIDI-/",
-      "content_policy": "generated_social_summary",
-      "rights_status": "platform_embed",
-      "platforms": [
-        "facebook"
-      ],
-      "image_url": "",
-      "watch_instagram": true
-    },
-    {
-      "post_id": "watch-ig-88f691da4ab6c007be50",
-      "title": "Publicación de IES Guillem Colom Casasnovas",
-      "summary": "La publicación menciona: Festival, Nadales, Memorial, Maria, Rosa.",
-      "source": "IES Guillem Colom Casasnovas",
-      "source_id": "watched-instagram-iesguillemcolomcasasnoves",
-      "source_type": "social",
-      "category": "news",
-      "language": "es",
-      "published_at": "2026-12-20T18:01:36+00:00",
-      "original_url": "https://www.instagram.com/p/DhLf9TSCO8H/",
+      "published_at": "2026-12-20T20:12:32+00:00",
+      "original_url": "https://www.instagram.com/p/DhLu8UEAMdH/",
       "content_policy": "generated_social_summary",
       "rights_status": "platform_embed",
       "platforms": [
