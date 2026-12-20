@@ -14511,23 +14511,6 @@
     {
       "post_id": "738eaf0827ca23fed41b",
       "platform": "instagram",
-      "status": "publishing",
-      "remote_id": "",
-      "remote_url": "",
-      "title": "Convocatòria de subvencions de l'any 2026 per actuacions d'administració electrònica, digitalització i ciberseguretat",
-      "post_url": "https://ajfornalutx.net/ca/noticies/convocatoria-de-subvencions-de-lany-2026-actuacions-dadministracio-electronica",
-      "source": "Ajuntament de Fornalutx",
-      "source_id": "ajuntament-fornalutx-noticies",
-      "mode": "automatic_collected",
-      "recorded_at": "2026-11-17T17:38:23.888809+00:00",
-      "error": "",
-      "retry_requested": true,
-      "container_id": "18126917848905740",
-      "stage": "media_publish"
-    },
-    {
-      "post_id": "738eaf0827ca23fed41b",
-      "platform": "instagram",
       "status": "success",
       "remote_id": "17973569433194294",
       "remote_url": "https://www.instagram.com/p/Df2fDasl8bf/",
@@ -29114,6 +29097,20 @@
       "source_id": "watched-instagram-quintosoller07",
       "mode": "automatic_collected",
       "recorded_at": "2026-12-20T15:10:48.601526+00:00",
+      "error": "No se pudo consultar la vista previa en Meta (RuntimeError) [code=10, subcode=None]."
+    },
+    {
+      "post_id": "watch-ig-62e49d7f898675556f5a",
+      "platform": "facebook",
+      "status": "review_required",
+      "remote_id": "",
+      "remote_url": "",
+      "title": "Publicación de CF Port de Sóller",
+      "post_url": "https://www.instagram.com/p/DhLFZuzgdyx/",
+      "source": "CF Port de Sóller",
+      "source_id": "watched-instagram-cfportdesoller",
+      "mode": "automatic_collected",
+      "recorded_at": "2026-12-20T16:08:29.358010+00:00",
       "error": "No se pudo consultar la vista previa en Meta (RuntimeError) [code=10, subcode=None]."
     }
   ],
