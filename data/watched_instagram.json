@@ -6520,6 +6520,26 @@
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "PRIMERA NACIONAL | JORNADA 12 CV SANT MARTÍ PALTRONETO 2️⃣ CVS TREN DE SÓLLER 3️⃣ [18-25/25-21/25-11/14-25/13-15] CVS Tren de Sóller…"
+    },
+    {
+      "id": "watch-ig-dabb9a8aa6c67616bd1b",
+      "source_id": "watched-instagram-quintosoller07",
+      "source": "Quintos Sóller",
+      "source_type": "social",
+      "platform": "Instagram",
+      "account": "@quintosoller07",
+      "language": "es",
+      "category": "news",
+      "locality": "Sóller",
+      "published_at": "2026-12-20T13:59:55+00:00",
+      "collected_at": "2026-12-20T15:10:19.334256+00:00",
+      "title": "Publicación de Quintos Sóller",
+      "summary": "Publicación sin descripción de la fuente.",
+      "url": "https://www.instagram.com/p/DhLEOeXNbhm/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "image_allowed": false,
+      "watch_instagram": true
     }
   ],
   "seen": [
@@ -6848,7 +6868,8 @@
     "DhKovhXAcfH",
     "DhKpFhFG-BP",
     "DhKyMxHACo7",
-    "DhKyXWQgRWf"
+    "DhKyXWQgRWf",
+    "DhLEOeXNbhm"
   ],
   "started_at": "2026-12-03T16:56:48.333107+00:00"
 }
