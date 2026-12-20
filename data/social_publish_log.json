@@ -29101,6 +29101,20 @@
       "mode": "automatic_collected",
       "recorded_at": "2026-12-20T14:07:51.336783+00:00",
       "error": "No se pudo consultar la vista previa en Meta (RuntimeError) [code=10, subcode=None]."
+    },
+    {
+      "post_id": "watch-ig-dabb9a8aa6c67616bd1b",
+      "platform": "facebook",
+      "status": "review_required",
+      "remote_id": "",
+      "remote_url": "",
+      "title": "Publicación de Quintos Sóller",
+      "post_url": "https://www.instagram.com/p/DhLEOeXNbhm/",
+      "source": "Quintos Sóller",
+      "source_id": "watched-instagram-quintosoller07",
+      "mode": "automatic_collected",
+      "recorded_at": "2026-12-20T15:10:48.601526+00:00",
+      "error": "No se pudo consultar la vista previa en Meta (RuntimeError) [code=10, subcode=None]."
     }
   ],
   "cooldowns": {
