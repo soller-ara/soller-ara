@@ -1,12 +1,12 @@
 {
   "version": 1,
   "month": "2026-12",
-  "requests_this_month": 1365,
-  "credits": 0.9890417883333367,
-  "refilled_at": "2026-12-20T07:00:48.618372+00:00",
+  "requests_this_month": 1368,
+  "credits": 0.9806939291666699,
+  "refilled_at": "2026-12-20T08:00:38.600941+00:00",
   "queries": {
     "Sóller": {
-      "checked_at": "2026-12-20T06:00:41.826150+00:00",
+      "checked_at": "2026-12-20T08:00:38.600941+00:00",
       "results": [
         {
           "title": "La presencia de okupas obliga al Ayuntamiento de Palma a renunciar, por ahora, al derribo de las viviendas de la antigua cárcel",
@@ -317,7 +317,7 @@
       ]
     },
     "Port de Sóller": {
-      "checked_at": "2026-12-20T06:00:41.826150+00:00",
+      "checked_at": "2026-12-20T08:00:38.600941+00:00",
       "results": [
         {
           "title": "Pilotades | Las competiciones dirimen la última jornada de 2026",
@@ -364,7 +364,7 @@
       ]
     },
     "Fornalutx": {
-      "checked_at": "2026-12-20T06:00:41.826150+00:00",
+      "checked_at": "2026-12-20T08:00:38.600941+00:00",
       "results": [
         {
           "title": "Horarios de las Matines en Mallorca 2026: a qué hora se celebra la misa de Nochebuena en cada iglesia de Palma y los pueblos",
