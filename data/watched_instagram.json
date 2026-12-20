@@ -6289,6 +6289,48 @@
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "INFANTIL | SEGONA DIVISIÓ CE SAGRAT COR 3️⃣ CVS AQUALIA SÓLLER 0️⃣ Les infantils CVS Aqualia Sóller han perdut 3…"
+    },
+    {
+      "id": "watch-ig-4fc1d4863cd780b41cc8",
+      "source_id": "watched-instagram-veudesoller",
+      "source": "Veu de Sóller Instagram",
+      "source_type": "social",
+      "platform": "Instagram",
+      "account": "@veudesoller",
+      "language": "es",
+      "category": "news",
+      "locality": "Sóller",
+      "published_at": "2026-12-20T08:00:28+00:00",
+      "collected_at": "2026-12-20T09:06:04.712572+00:00",
+      "title": "Publicación de Veu de Sóller Instagram",
+      "summary": "La publicación menciona: Soller, SaVeu, VeuDeSoller.",
+      "url": "https://www.instagram.com/p/DhKbIoSDUJb/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "image_allowed": false,
+      "watch_instagram": true,
+      "instagram_caption": "https://saveu.cat/noticies/soller-encarrega-la-redaccio-del-nou-cataleg-de-patrimoni-per-actualitzar-el-de-lany-1998/ #Soller #SaVeu…"
+    },
+    {
+      "id": "watch-ig-f2434c1887bb05626d7d",
+      "source_id": "watched-instagram-setmanarisoller",
+      "source": "Setmanari Sóller Instagram",
+      "source_type": "social",
+      "platform": "Instagram",
+      "account": "@setmanarisoller",
+      "language": "es",
+      "category": "news",
+      "locality": "Sóller",
+      "published_at": "2026-12-20T08:03:45+00:00",
+      "collected_at": "2026-12-20T09:06:04.712572+00:00",
+      "title": "Publicación de Setmanari Sóller Instagram",
+      "summary": "La publicación menciona: Pep, Lillo, nomenat, nou, gerent.",
+      "url": "https://www.instagram.com/p/DhKbgPyFPzR/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "image_allowed": false,
+      "watch_instagram": true,
+      "instagram_caption": "Pep Lillo és nomenat nou gerent de la Cooperativa Sant Bartomeu 🔗 Podeu llegir la notícia a l'enllaç de la…"
     }
   ],
   "seen": [
@@ -6606,7 +6648,9 @@
     "DhJHpzrtuzJ",
     "DhJIpSNtC-L",
     "DhJKD6uAPcw",
-    "DhJUIQ6tP2A"
+    "DhJUIQ6tP2A",
+    "DhKbIoSDUJb",
+    "DhKbgPyFPzR"
   ],
   "started_at": "2026-12-03T16:56:48.333107+00:00"
 }
