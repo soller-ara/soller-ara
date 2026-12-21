@@ -2,6 +2,16 @@
   "version": 1,
   "entries": [
     {
+      "id": "97fc78af4d93acc9",
+      "timestamp": "2026-12-21T10:28:34.046258+00:00",
+      "action": "publish",
+      "area": "publications",
+      "target_id": "soller-ara-c9e8348f6088e15d",
+      "title": "soller-ara-c9e8348f6088e15d",
+      "detail": "Publicación propia creada desde Administración",
+      "status": "success"
+    },
+    {
       "id": "bd4af246c0b04fc4",
       "timestamp": "2026-12-14T17:10:00.739046+00:00",
       "action": "publish",
@@ -2488,16 +2498,6 @@
       "area": "publications",
       "target_id": "soller-ara-926b67502865e3b1",
       "title": "Resum d’actuacions policials.",
-      "detail": "Publicación propia creada desde Administración",
-      "status": "success"
-    },
-    {
-      "id": "1b001aebdf5c43fa",
-      "timestamp": "2026-10-01T08:10:22.624261+00:00",
-      "action": "publish",
-      "area": "publications",
-      "target_id": "soller-ara-5d6dc8c23b2feeae",
-      "title": "Oferta de feina al Port de Sóller",
       "detail": "Publicación propia creada desde Administración",
       "status": "success"
     }
