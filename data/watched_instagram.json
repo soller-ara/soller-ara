@@ -6981,6 +6981,48 @@
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "🎨 **TENS TALENT CREATIU? AQUESTA ÉS LA TEVA OPORTUNITAT!** ✨ El Consell de Mallorca ha obert la convocatòria dels **PREMIS…"
+    },
+    {
+      "id": "watch-ig-3504a3c1f010dd414bff",
+      "source_id": "watched-instagram-clubcerclesolleric",
+      "source": "Club Cercle Solleric",
+      "source_type": "social",
+      "platform": "Instagram",
+      "account": "@clubcerclesolleric",
+      "language": "es",
+      "category": "sports",
+      "locality": "Sóller",
+      "published_at": "2026-12-21T11:24:19+00:00",
+      "collected_at": "2026-12-21T13:06:19.159942+00:00",
+      "title": "Publicación de Club Cercle Solleric",
+      "summary": "La publicación trata de una competición. Referencias: CROSS, VIA, VERDA, CIUTAT.",
+      "url": "https://www.instagram.com/p/DhNXSbsJaJd/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "image_allowed": false,
+      "watch_instagram": true,
+      "instagram_caption": "CROSS VIA VERDA CIUTAT DE MANACOR 2026 - VITA COCO TXALENTX CROS MALLORCA 26/27 - CAMPEONATO MALLORCA ESCOLAR INDIVIDUAL DE…"
+    },
+    {
+      "id": "watch-ig-b8254c323b1a75f1e04a",
+      "source_id": "watched-instagram-iesguillemcolomcasasnoves",
+      "source": "IES Guillem Colom Casasnovas",
+      "source_type": "social",
+      "platform": "Instagram",
+      "account": "@iesguillemcolomcasasnoves",
+      "language": "es",
+      "category": "news",
+      "locality": "Sóller",
+      "published_at": "2026-12-21T11:32:29+00:00",
+      "collected_at": "2026-12-21T13:06:19.159942+00:00",
+      "title": "Publicación de IES Guillem Colom Casasnovas",
+      "summary": "La publicación menciona: departament, d’hoteleria, organitzar, passat, divendres.",
+      "url": "https://www.instagram.com/p/DhNYOOwCCj7/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "image_allowed": false,
+      "watch_instagram": true,
+      "instagram_caption": "El departament d’hoteleria va organitzar el passat divendres el dinar de Nadal per al personal del nostre IES. Una saborosa…"
     }
   ],
   "seen": [
@@ -7331,7 +7373,9 @@
     "DhNPit4Ff4O",
     "DhNRTKYFsyO",
     "DhNSjSZFZDz",
-    "DhNWuPDPtTq"
+    "DhNWuPDPtTq",
+    "DhNXSbsJaJd",
+    "DhNYOOwCCj7"
   ],
   "started_at": "2026-12-03T16:56:48.333107+00:00"
 }

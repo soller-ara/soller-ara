@@ -1,12 +1,50 @@
 {
   "version": 1,
   "enabled": true,
-  "generated_at": "2026-12-21T12:28:23.446642+00:00",
+  "generated_at": "2026-12-21T13:06:23.617546+00:00",
   "entries": [
     {
-      "post_id": "fc1fcf86d9566e13f921",
-      "title": "Aviso. Nivel amarillo. Vientos. Sierra Tramontana",
-      "summary": "Aviso de rachas máximas de nivel amarillo de 09:00 22-12-2026 CET (UTC+1) a 14:59 22-12-2026 CET (UTC+1).",
+      "post_id": "watch-ig-b8254c323b1a75f1e04a",
+      "title": "Publicación de IES Guillem Colom Casasnovas",
+      "summary": "La publicación menciona: departament, d’hoteleria, organitzar, passat, divendres.",
+      "source": "IES Guillem Colom Casasnovas",
+      "source_id": "watched-instagram-iesguillemcolomcasasnoves",
+      "source_type": "social",
+      "category": "news",
+      "language": "es",
+      "published_at": "2026-12-21T11:32:29+00:00",
+      "original_url": "https://www.instagram.com/p/DhNYOOwCCj7/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "platforms": [
+        "facebook"
+      ],
+      "image_url": "",
+      "watch_instagram": true
+    },
+    {
+      "post_id": "watch-ig-3504a3c1f010dd414bff",
+      "title": "Publicación de Club Cercle Solleric",
+      "summary": "La publicación trata de una competición. Referencias: CROSS, VIA, VERDA, CIUTAT.",
+      "source": "Club Cercle Solleric",
+      "source_id": "watched-instagram-clubcerclesolleric",
+      "source_type": "social",
+      "category": "sports",
+      "language": "es",
+      "published_at": "2026-12-21T11:24:19+00:00",
+      "original_url": "https://www.instagram.com/p/DhNXSbsJaJd/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "platforms": [
+        "facebook"
+      ],
+      "image_url": "",
+      "watch_instagram": true
+    },
+    {
+      "post_id": "388e7794484b6ac1181e",
+      "title": "Aviso. Nivel amarillo. Costeros. Sierra Tramontana",
+      "summary": "Aviso de costeros de nivel amarillo de 09:00 22-12-2026 CET (UTC+1) a 23:59 22-12-2026 CET (UTC+1).",
       "source": "AEMET · Serra de Tramuntana",
       "source_id": "aemet-avisos-mallorca",
       "source_type": "official",
@@ -15,84 +53,27 @@
       "published_at": "2026-12-21T10:16:31+00:00",
       "alert_status": "scheduled",
       "alert_valid_from": "2026-12-22T08:00:00+00:00",
-      "alert_valid_until": "2026-12-22T13:59:00+00:00",
-      "original_url": "https://www.aemet.es/documentos_d/eltiempo/prediccion/avisos/cap/Z_CAP_C_LEMM_20261221101631_AFAZ645401VIRM2214.xml",
+      "alert_valid_until": "2026-12-22T22:59:00+00:00",
+      "original_url": "https://www.aemet.es/documentos_d/eltiempo/prediccion/avisos/cap/Z_CAP_C_LEMM_20261221101631_AFAZ645401COCO2223.xml",
       "content_policy": "short_factual_excerpt",
       "rights_status": "reuse_authorized_with_attribution",
       "platforms": [
         "facebook",
         "instagram"
       ],
-      "image_url": "https://soller-ara.github.io/soller-ara/assets/generated/social/fc1fcf86d9566e13f921.jpg"
+      "image_url": "https://soller-ara.github.io/soller-ara/assets/generated/social/388e7794484b6ac1181e.jpg"
     },
     {
-      "post_id": "watch-ig-426266e533e48a8aeedd",
-      "title": "Publicación de MUCBO Sóller",
-      "summary": "La publicación trata de un taller. Referencias: Descobrim, fascinant, món, bolets.",
-      "source": "MUCBO Sóller",
-      "source_id": "watched-instagram-mucbosoller",
-      "source_type": "social",
-      "category": "agenda",
-      "language": "es",
-      "published_at": "2026-12-21T10:13:45+00:00",
-      "original_url": "https://www.instagram.com/reel/DhNO_jNhU2F/",
-      "content_policy": "generated_social_summary",
-      "rights_status": "platform_embed",
-      "platforms": [
-        "facebook"
-      ],
-      "image_url": "",
-      "watch_instagram": true
-    },
-    {
-      "post_id": "c07b02abe4ca9d17ad29",
-      "title": "Utetheisa pulchella",
-      "summary": "",
-      "source": "MUCBO · Jardí Botànic i Museu de Ciències Naturals",
-      "source_id": "mucbo-noticies",
-      "source_type": "institution",
-      "category": "culture",
-      "language": "ca",
-      "published_at": "2026-12-21T09:04:36+00:00",
-      "original_url": "https://mucbo.org/utetheisa-pulchella/",
-      "content_policy": "headline_date_link_only",
-      "rights_status": "link_only_no_media_license",
-      "platforms": [
-        "facebook",
-        "instagram"
-      ],
-      "image_url": "https://soller-ara.github.io/soller-ara/assets/generated/social/c07b02abe4ca9d17ad29.jpg"
-    },
-    {
-      "post_id": "watch-ig-0096f395c341ec1f9660",
-      "title": "Publicación de Tren de Sóller",
-      "summary": "La publicación trata de el transporte. Referencias: arriba, solstici, d'hivern, dia.",
-      "source": "Tren de Sóller",
-      "source_id": "watched-instagram-trendesoller",
-      "source_type": "social",
-      "category": "services",
-      "language": "es",
-      "published_at": "2026-12-21T09:00:22+00:00",
-      "original_url": "https://www.instagram.com/p/DhNGz4DPIju/",
-      "content_policy": "generated_social_summary",
-      "rights_status": "platform_embed",
-      "platforms": [
-        "facebook"
-      ],
-      "image_url": "",
-      "watch_instagram": true
-    },
-    {
-      "post_id": "watch-ig-e85b6d9a4e3fb52908f0",
+      "post_id": "watch-ig-80a76af719183ebae45a",
       "title": "Publicación de Club Volei Sóller",
-      "summary": "La publicación trata de una competición. Referencias: BENJAMÍ, ALGAIDA, CVS, MÓN.",
+      "summary": "La publicación trata de una competición. Referencias: TERCERA, BALEAR, CVS, OBRES.",
       "source": "Club Volei Sóller",
       "source_id": "watched-instagram-clubvoleisoller",
       "source_type": "social",
       "category": "sports",
       "language": "es",
-      "published_at": "2026-12-21T08:25:38+00:00",
-      "original_url": "https://www.instagram.com/p/DhNC1PptM5V/",
+      "published_at": "2026-12-21T08:14:21+00:00",
+      "original_url": "https://www.instagram.com/p/DhNBirMNuhi/",
       "content_policy": "generated_social_summary",
       "rights_status": "platform_embed",
       "platforms": [
