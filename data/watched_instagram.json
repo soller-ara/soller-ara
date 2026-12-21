@@ -7023,6 +7023,48 @@
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "El departament d’hoteleria va organitzar el passat divendres el dinar de Nadal per al personal del nostre IES. Una saborosa…"
+    },
+    {
+      "id": "watch-ig-67df3a45361b91686fc5",
+      "source_id": "watched-instagram-ccsantvicencdepaulsoller",
+      "source": "CC Sant Vicenç de Paül Instagram",
+      "source_type": "social",
+      "platform": "Instagram",
+      "account": "@ccsantvicencdepaulsoller",
+      "language": "es",
+      "category": "news",
+      "locality": "Sóller",
+      "published_at": "2026-12-21T12:18:58+00:00",
+      "collected_at": "2026-12-21T14:06:14.163212+00:00",
+      "title": "Publicación de CC Sant Vicenç de Paül Instagram",
+      "summary": "La publicación menciona: Quarta, setmana, d’Advent, L’amor, viu.",
+      "url": "https://www.instagram.com/p/DhNdTHSo8vs/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "image_allowed": false,
+      "watch_instagram": true,
+      "instagram_caption": "🕯️ Quarta setmana d’Advent. L’amor viu en els petits gestos: una abraçada, una mirada o un somriure. Perquè la màgia…"
+    },
+    {
+      "id": "watch-ig-c39b5908a6b15f972c85",
+      "source_id": "watched-instagram-col.legisagratscorssoller",
+      "source": "Col.legi Sagrats Cors Sóller",
+      "source_type": "social",
+      "platform": "Instagram",
+      "account": "@col.legisagratscorssoller",
+      "language": "es",
+      "category": "news",
+      "locality": "Sóller",
+      "published_at": "2026-12-21T13:54:03+00:00",
+      "collected_at": "2026-12-21T14:06:14.163212+00:00",
+      "title": "Publicación de Col.legi Sagrats Cors Sóller",
+      "summary": "La publicación menciona: Càpsul, temps, obrir, Déu, vol.",
+      "url": "https://www.instagram.com/p/DhNobC9iGQ_/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "image_allowed": false,
+      "watch_instagram": true,
+      "instagram_caption": "Càpsul.les del temps per obrir al 2030, si Déu vol... Encara falta... Idò ja veureu que aviat passa el temps…"
     }
   ],
   "seen": [
@@ -7375,7 +7417,9 @@
     "DhNSjSZFZDz",
     "DhNWuPDPtTq",
     "DhNXSbsJaJd",
-    "DhNYOOwCCj7"
+    "DhNYOOwCCj7",
+    "DhNdTHSo8vs",
+    "DhNobC9iGQ_"
   ],
   "started_at": "2026-12-03T16:56:48.333107+00:00"
 }
