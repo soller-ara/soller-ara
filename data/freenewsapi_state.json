@@ -1,12 +1,12 @@
 {
   "version": 1,
   "month": "2026-12",
-  "requests_this_month": 1413,
-  "credits": 0.9910653775000022,
-  "refilled_at": "2026-12-20T23:00:51.046679+00:00",
+  "requests_this_month": 1416,
+  "credits": 0.9820079458333355,
+  "refilled_at": "2026-12-21T00:00:40.177761+00:00",
   "queries": {
     "Sóller": {
-      "checked_at": "2026-12-20T22:00:45.505778+00:00",
+      "checked_at": "2026-12-21T00:00:40.177761+00:00",
       "results": [
         {
           "title": "Joan Moranta elegido presidente del GOB en su asamblea general",
@@ -323,7 +323,7 @@
       ]
     },
     "Port de Sóller": {
-      "checked_at": "2026-12-20T22:00:45.505778+00:00",
+      "checked_at": "2026-12-21T00:00:40.177761+00:00",
       "results": [
         {
           "title": "Pilotades | Las competiciones dirimen la última jornada de 2026",
@@ -370,7 +370,7 @@
       ]
     },
     "Fornalutx": {
-      "checked_at": "2026-12-20T22:00:45.505778+00:00",
+      "checked_at": "2026-12-21T00:00:40.177761+00:00",
       "results": [
         {
           "title": "Horarios de las Matines en Mallorca 2026: a qué hora se celebra la misa de Nochebuena en cada iglesia de Palma y los pueblos",
