@@ -1,19 +1,57 @@
 {
   "version": 1,
   "enabled": true,
-  "generated_at": "2026-12-21T09:06:44.868440+00:00",
+  "generated_at": "2026-12-21T10:06:45.628939+00:00",
   "entries": [
     {
-      "post_id": "watch-ig-72504460b3a9b956686d",
-      "title": "Publicación de Setmanari Sóller Instagram",
-      "summary": "La publicación menciona: Moviment, Jove, Sóller, rep, Premi.",
-      "source": "Setmanari Sóller Instagram",
-      "source_id": "watched-instagram-setmanarisoller",
+      "post_id": "e552b9b76c3d71bf93a6",
+      "title": "El MUCBO celebra un any més la jornada «Nadal i Natura al MUCBO» amb una gran participació de públic.",
+      "summary": "",
+      "source": "MUCBO · Jardí Botànic i Museu de Ciències Naturals",
+      "source_id": "mucbo-noticies",
+      "source_type": "institution",
+      "category": "culture",
+      "language": "ca",
+      "published_at": "2026-12-21T09:28:31+00:00",
+      "original_url": "https://mucbo.org/el-mucbo-celebra-un-any-mes-la-jornada-nadal-i-natura-al-mucbo-amb-una-gran-participacio-de-public/",
+      "content_policy": "headline_date_link_only",
+      "rights_status": "link_only_no_media_license",
+      "platforms": [
+        "facebook",
+        "instagram"
+      ],
+      "image_url": "https://soller-ara.github.io/soller-ara/assets/generated/social/e552b9b76c3d71bf93a6.jpg"
+    },
+    {
+      "post_id": "watch-ig-294ea86c74bbbfc55a1d",
+      "title": "Publicación de Ajuntament de Sóller Instagram",
+      "summary": "La publicación trata de un taller. Hora mencionada: 16.30.",
+      "source": "Ajuntament de Sóller Instagram",
+      "source_id": "watched-instagram-ajuntament_de_soller",
       "source_type": "social",
-      "category": "news",
+      "category": "agenda",
       "language": "es",
-      "published_at": "2026-12-21T08:31:08+00:00",
-      "original_url": "https://www.instagram.com/p/DhNDdhyoeiL/",
+      "published_at": "2026-12-21T08:48:05+00:00",
+      "original_url": "https://www.instagram.com/p/DhNFLUpgy_E/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "platforms": [
+        "facebook"
+      ],
+      "image_url": "",
+      "watch_instagram": true
+    },
+    {
+      "post_id": "watch-ig-08f0376efc82bde240d5",
+      "title": "Publicación de Club Volei Sóller",
+      "summary": "La publicación trata de una competición. Referencias: JUVENIL, PRIMERA, DIVISIÓ, MANACOR.",
+      "source": "Club Volei Sóller",
+      "source_id": "watched-instagram-clubvoleisoller",
+      "source_type": "social",
+      "category": "sports",
+      "language": "es",
+      "published_at": "2026-12-21T08:32:24+00:00",
+      "original_url": "https://www.instagram.com/p/DhNDm1YtoJK/",
       "content_policy": "generated_social_summary",
       "rights_status": "platform_embed",
       "platforms": [
