@@ -1,19 +1,76 @@
 {
   "version": 1,
   "enabled": true,
-  "generated_at": "2026-12-21T11:07:05.367372+00:00",
+  "generated_at": "2026-12-21T12:07:30.864689+00:00",
   "entries": [
     {
-      "post_id": "watch-ig-fabe8d966ec0a4ac5aea",
-      "title": "Publicación de Biblio Sóller",
-      "summary": "La publicación trata de los horarios. Referencias: Horari, especial, Nadal, desitgem.",
-      "source": "Biblio Sóller",
-      "source_id": "watched-instagram-bibliosoller",
+      "post_id": "822747d0c9fa0f5b8b07",
+      "title": "La conservación de las posesiones, los nuevos cultivos y la protección de la flora endémica centran los Premios Serra de Tramuntana de Investigación",
+      "summary": "",
+      "source": "Consell de Mallorca",
+      "source_id": "consell-mallorca-soller",
+      "source_type": "official",
+      "category": "news",
+      "language": "ca",
+      "published_at": "2026-12-21T12:00:00+00:00",
+      "original_url": "https://www.conselldemallorca.es/es/todas-las-noticias/-/asset_publisher/bqOupoVYvgPA/content/la-conservaci%C3%B3-de-les-possessions-els-nous-cultius-i-la-protecci%C3%B3-de-la-flora-end%C3%A8mica-centren-els-premis-serra-de-tramuntana-d-investigaci%C3%B3-del-consell-de-mallorca/695139",
+      "content_policy": "short_factual_excerpt",
+      "rights_status": "official_public_source",
+      "platforms": [
+        "facebook",
+        "instagram"
+      ],
+      "image_url": "https://soller-ara.github.io/soller-ara/assets/generated/social/822747d0c9fa0f5b8b07.jpg"
+    },
+    {
+      "post_id": "3012d8f31a49dda1af08",
+      "title": "La conservació de les possessions, els nous cultius i la protecció de la flora endèmica centren els Premis Serra de Tramuntana d’Investigació",
+      "summary": "",
+      "source": "dBalears",
+      "source_id": "dbalears-soller",
+      "source_type": "media",
+      "category": "news",
+      "language": "ca",
+      "published_at": "2026-12-21T11:52:00+00:00",
+      "original_url": "https://www.dbalears.cat/balears/balears/2026/12/21/425093/conservacio-les-possessions-els-nous-cultius-proteccio-flora-endemica-centren-els-premis-serra-tramuntana-investigacio.html",
+      "content_policy": "headline_date_link_only",
+      "rights_status": "permission_pending",
+      "platforms": [
+        "facebook",
+        "instagram"
+      ],
+      "image_url": "https://soller-ara.github.io/soller-ara/assets/generated/social/3012d8f31a49dda1af08.jpg"
+    },
+    {
+      "post_id": "a6cdb6ccfca1a9e3cf9d",
+      "title": "Programa SOIB Impulsa’T 2025",
+      "summary": "",
+      "source": "Ajuntament de Deià",
+      "source_id": "ajuntament-deia-noticies",
+      "source_type": "official",
+      "category": "news",
+      "language": "ca",
+      "published_at": "2026-12-21T11:49:29+00:00",
+      "original_url": "https://ajdeia.net/ca/noticies/programa-soib-impulsat-2025",
+      "content_policy": "headline_date_link_only",
+      "rights_status": "official_public_source",
+      "platforms": [
+        "facebook",
+        "instagram"
+      ],
+      "image_url": "https://soller-ara.github.io/soller-ara/assets/generated/social/a6cdb6ccfca1a9e3cf9d.jpg"
+    },
+    {
+      "post_id": "watch-ig-398b22cbf8823bb4acc9",
+      "title": "Publicación de Som joves Instagram",
+      "summary": "La publicación trata de las inscripciones. Hora mencionada: 21.00.",
+      "source": "Som joves Instagram",
+      "source_id": "watched-instagram-cijsoller",
       "source_type": "social",
       "category": "news",
       "language": "es",
-      "published_at": "2026-12-21T10:32:00+00:00",
-      "original_url": "https://www.instagram.com/p/DhNRTKYFsyO/",
+      "published_at": "2026-12-21T11:20:07+00:00",
+      "original_url": "https://www.instagram.com/p/DhNWuPDPtTq/",
       "content_policy": "generated_social_summary",
       "rights_status": "platform_embed",
       "platforms": [
@@ -23,76 +80,16 @@
       "watch_instagram": true
     },
     {
-      "post_id": "a663ab7852dcfb17bf1f",
-      "title": "Aviso. Nivel amarillo. Vientos. Sierra Tramontana",
-      "summary": "Aviso de rachas máximas de nivel amarillo de 00:00 23-12-2026 CET (UTC+1) a 11:59 23-12-2026 CET (UTC+1).",
-      "source": "AEMET · Serra de Tramuntana",
-      "source_id": "aemet-avisos-mallorca",
-      "source_type": "official",
-      "category": "alerts",
-      "language": "es",
-      "published_at": "2026-12-21T10:31:31+00:00",
-      "alert_status": "scheduled",
-      "alert_valid_from": "2026-12-22T23:00:00+00:00",
-      "alert_valid_until": "2026-12-23T10:59:00+00:00",
-      "original_url": "https://www.aemet.es/documentos_d/eltiempo/prediccion/avisos/cap/Z_CAP_C_LEMM_20261221103131_AFAZ645401VIRM2311.xml",
-      "content_policy": "short_factual_excerpt",
-      "rights_status": "reuse_authorized_with_attribution",
-      "platforms": [
-        "facebook",
-        "instagram"
-      ],
-      "image_url": "https://soller-ara.github.io/soller-ara/assets/generated/social/a663ab7852dcfb17bf1f.jpg"
-    },
-    {
-      "post_id": "ea548d268698e3704549",
-      "title": "El MUCBO dur a terme un taller familiar al Parc Natural de la Península de Llevant",
-      "summary": "",
-      "source": "MUCBO · Jardí Botànic i Museu de Ciències Naturals",
-      "source_id": "mucbo-noticies",
-      "source_type": "institution",
-      "category": "culture",
-      "language": "ca",
-      "published_at": "2026-12-21T10:24:50+00:00",
-      "original_url": "https://mucbo.org/el-mucbo-dur-a-terme-un-taller-familiar-al-parc-natural-de-la-peninsula-de-llevant/",
-      "content_policy": "headline_date_link_only",
-      "rights_status": "link_only_no_media_license",
-      "platforms": [
-        "facebook",
-        "instagram"
-      ],
-      "image_url": "https://soller-ara.github.io/soller-ara/assets/generated/social/ea548d268698e3704549.jpg"
-    },
-    {
-      "post_id": "watch-ig-66ba3b06810787e6d767",
+      "post_id": "watch-ig-1c8c43b027b581ae3341",
       "title": "Publicación de Aj Fornalutx Instagram",
-      "summary": "La publicación menciona: L'Ajuntament, Fornalutx, vos, desitja, Bon.",
+      "summary": "La publicación menciona: MERCADET, NADAL, ACTIVITAT, INFANTIL, cap.",
       "source": "Aj Fornalutx Instagram",
       "source_id": "watched-instagram-ajuntamentdefornalutx",
       "source_type": "social",
       "category": "news",
       "language": "es",
-      "published_at": "2026-12-21T10:16:38+00:00",
-      "original_url": "https://www.instagram.com/p/DhNPit4Ff4O/",
-      "content_policy": "generated_social_summary",
-      "rights_status": "platform_embed",
-      "platforms": [
-        "facebook"
-      ],
-      "image_url": "",
-      "watch_instagram": true
-    },
-    {
-      "post_id": "watch-ig-e6bd69400d28fe669e07",
-      "title": "Publicación de Ajuntament de Sóller Instagram",
-      "summary": "La publicación trata de un taller. Hora mencionada: 16.30.",
-      "source": "Ajuntament de Sóller Instagram",
-      "source_id": "watched-instagram-ajuntament_de_soller",
-      "source_type": "social",
-      "category": "agenda",
-      "language": "es",
-      "published_at": "2026-12-21T09:40:09+00:00",
-      "original_url": "https://www.instagram.com/p/DhNLCCMgwYE/",
+      "published_at": "2026-12-21T10:42:56+00:00",
+      "original_url": "https://www.instagram.com/p/DhNSjSZFZDz/",
       "content_policy": "generated_social_summary",
       "rights_status": "platform_embed",
       "platforms": [
