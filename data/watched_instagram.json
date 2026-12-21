@@ -7254,6 +7254,27 @@
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "Bàrbara Martí presenta el seu cinquè llibre de receptes «Family Foods» 🔗 Podeu llegir la notícia a l'enllaç de la…"
+    },
+    {
+      "id": "watch-ig-c51927dddfb0c162a462",
+      "source_id": "watched-instagram-ppdesoller",
+      "source": "PP Sóller Instagram",
+      "source_type": "social",
+      "platform": "Instagram",
+      "account": "@ppdesoller",
+      "language": "es",
+      "category": "news",
+      "locality": "Sóller",
+      "published_at": "2026-12-21T18:47:01+00:00",
+      "collected_at": "2026-12-21T20:05:55.342659+00:00",
+      "title": "Publicación de PP Sóller Instagram",
+      "summary": "La publicación menciona: L’any, jaciment, Roca, Roja, Sóller.",
+      "url": "https://www.instagram.com/p/DhOJ6XfItCx/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "image_allowed": false,
+      "watch_instagram": true,
+      "instagram_caption": "L’any 1966, al jaciment de sa Roca Roja de Sóller, es varen descobrir tres extraordinàries estatuetes de bronze datades dels…"
     }
   ],
   "seen": [
@@ -7617,7 +7638,8 @@
     "DhNq-zYvL3O",
     "DhNwrd5jfCg",
     "DhNxLvSICeC",
-    "DhNxoWHj__k"
+    "DhNxoWHj__k",
+    "DhOJ6XfItCx"
   ],
   "started_at": "2026-12-03T16:56:48.333107+00:00"
 }
