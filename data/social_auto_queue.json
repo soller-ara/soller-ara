@@ -1,45 +1,29 @@
 {
   "version": 1,
   "enabled": true,
-  "generated_at": "2026-12-21T18:06:33.042276+00:00",
+  "generated_at": "2026-12-21T18:56:45.408932+00:00",
   "entries": [
     {
-      "post_id": "watch-ig-938c6640be2d8a42b689",
-      "title": "Publicación de Setmanari Sóller Instagram",
-      "summary": "La publicación menciona: Bàrbara, Martí, presenta, seu, cinquè.",
-      "source": "Setmanari Sóller Instagram",
-      "source_id": "watched-instagram-setmanarisoller",
-      "source_type": "social",
-      "category": "news",
+      "post_id": "d0e0e1b5052f8589468f",
+      "title": "Aviso. Nivel amarillo. Costeros. Sierra Tramontana",
+      "summary": "Aviso de costeros de nivel amarillo de 00:00 23-12-2026 CET (UTC+1) a 17:59 23-12-2026 CET (UTC+1).",
+      "source": "AEMET · Serra de Tramuntana",
+      "source_id": "aemet-avisos-mallorca",
+      "source_type": "official",
+      "category": "alerts",
       "language": "es",
-      "published_at": "2026-12-21T16:36:39+00:00",
-      "original_url": "https://www.instagram.com/p/DhN6_sYFKlB/",
-      "content_policy": "generated_social_summary",
-      "rights_status": "platform_embed",
+      "published_at": "2026-12-21T18:01:24+00:00",
+      "alert_status": "scheduled",
+      "alert_valid_from": "2026-12-22T23:00:00+00:00",
+      "alert_valid_until": "2026-12-23T16:59:00+00:00",
+      "original_url": "https://www.aemet.es/documentos_d/eltiempo/prediccion/avisos/cap/Z_CAP_C_LEMM_20261221180124_AFAZ645401COCO2317.xml",
+      "content_policy": "short_factual_excerpt",
+      "rights_status": "reuse_authorized_with_attribution",
       "platforms": [
-        "facebook"
+        "facebook",
+        "instagram"
       ],
-      "image_url": "",
-      "watch_instagram": true
-    },
-    {
-      "post_id": "watch-ig-9a5cbc8cfb22ee75fb59",
-      "title": "Publicación de Veu de Sóller Instagram",
-      "summary": "La publicación menciona: Soller, SaVeu, VeuDeSoller.",
-      "source": "Veu de Sóller Instagram",
-      "source_id": "watched-instagram-veudesoller",
-      "source_type": "social",
-      "category": "news",
-      "language": "es",
-      "published_at": "2026-12-21T15:10:40+00:00",
-      "original_url": "https://www.instagram.com/p/DhNxLvSICeC/",
-      "content_policy": "generated_social_summary",
-      "rights_status": "platform_embed",
-      "platforms": [
-        "facebook"
-      ],
-      "image_url": "",
-      "watch_instagram": true
+      "image_url": "https://soller-ara.github.io/soller-ara/assets/generated/social/d0e0e1b5052f8589468f.jpg"
     }
   ]
 }
