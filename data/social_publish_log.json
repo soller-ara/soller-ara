@@ -15155,23 +15155,6 @@
     {
       "post_id": "0552e7645555ff97facb",
       "platform": "instagram",
-      "status": "publishing",
-      "remote_id": "",
-      "remote_url": "",
-      "title": "«Brot ompliria avui la Plaça de Toros»",
-      "post_url": "https://www.elsoller.cat/soller/societat-i-cultura/2026/11/20/354835/brot-ompliria-avui-placa-toros.html",
-      "source": "Setmanari Sóller",
-      "source_id": "setmanari-soller",
-      "mode": "automatic_collected",
-      "recorded_at": "2026-11-20T09:52:53.411068+00:00",
-      "error": "",
-      "retry_requested": true,
-      "container_id": "18127390114905740",
-      "stage": "media_publish"
-    },
-    {
-      "post_id": "0552e7645555ff97facb",
-      "platform": "instagram",
       "status": "success",
       "remote_id": "18121665110049430",
       "remote_url": "https://www.instagram.com/p/Df9YLAal2R7/",
@@ -29722,6 +29705,20 @@
       "source_id": "watched-instagram-ajuntament_de_soller",
       "mode": "automatic_collected",
       "recorded_at": "2026-12-21T22:07:37.558756+00:00",
+      "error": "No se pudo consultar la vista previa en Meta (RuntimeError) [code=10, subcode=None]."
+    },
+    {
+      "post_id": "watch-ig-3c6fc85eba93f59e5858",
+      "platform": "facebook",
+      "status": "review_required",
+      "remote_id": "",
+      "remote_url": "",
+      "title": "Publicación de Ajuntament de Sóller Instagram",
+      "post_url": "https://www.instagram.com/p/DhOWJcygC1G/",
+      "source": "Ajuntament de Sóller Instagram",
+      "source_id": "watched-instagram-ajuntament_de_soller",
+      "mode": "automatic_collected",
+      "recorded_at": "2026-12-21T23:06:51.330271+00:00",
       "error": "No se pudo consultar la vista previa en Meta (RuntimeError) [code=10, subcode=None]."
     }
   ],
