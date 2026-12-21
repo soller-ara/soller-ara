@@ -1,9 +1,9 @@
 {
   "version": 1,
   "month": "2026-12",
-  "requests_this_month": 1446,
-  "credits": 0.9835778208333363,
-  "refilled_at": "2026-12-21T10:00:42.061611+00:00",
+  "requests_this_month": 1449,
+  "credits": 0.9772068633333362,
+  "refilled_at": "2026-12-21T11:00:34.416462+00:00",
   "queries": {
     "Sóller": {
       "checked_at": "2026-12-21T10:00:42.061611+00:00",
@@ -417,11 +417,11 @@
       ]
     },
     "Biniaraix": {
-      "checked_at": "2026-12-21T08:44:30.628680+00:00",
+      "checked_at": "2026-12-21T11:00:34.416462+00:00",
       "results": []
     },
     "Deià": {
-      "checked_at": "2026-12-21T08:44:30.628680+00:00",
+      "checked_at": "2026-12-21T11:00:34.416462+00:00",
       "results": [
         {
           "title": "Horarios de las Matines en Mallorca 2026: a qué hora se celebra la misa de Nochebuena en cada iglesia de Palma y los pueblos",
@@ -462,7 +462,7 @@
       ]
     },
     "Deia": {
-      "checked_at": "2026-12-21T08:44:30.628680+00:00",
+      "checked_at": "2026-12-21T11:00:34.416462+00:00",
       "results": [
         {
           "title": "Dues pizzes, 10.000 bitcoins i molts de reptes per al dret",
