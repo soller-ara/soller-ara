@@ -7275,6 +7275,48 @@
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "L’any 1966, al jaciment de sa Roca Roja de Sóller, es varen descobrir tres extraordinàries estatuetes de bronze datades dels…"
+    },
+    {
+      "id": "watch-ig-3c6fc85eba93f59e5858",
+      "source_id": "watched-instagram-ajuntament_de_soller",
+      "source": "Ajuntament de Sóller Instagram",
+      "source_type": "social",
+      "platform": "Instagram",
+      "account": "@ajuntament_de_soller",
+      "language": "es",
+      "category": "agenda",
+      "locality": "Sóller",
+      "published_at": "2026-12-21T20:33:36+00:00",
+      "collected_at": "2026-12-21T22:06:45.931193+00:00",
+      "title": "Publicación de Ajuntament de Sóller Instagram",
+      "summary": "La publicación trata de un taller. Hora mencionada: 17.00.",
+      "url": "https://www.instagram.com/p/DhOWJcygC1G/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "image_allowed": false,
+      "watch_instagram": true,
+      "instagram_caption": "🍪✨ Hi ha records de Nadal que comencen amb les mans enfarinades i acaben amb un somriure ben dolç. Demà…"
+    },
+    {
+      "id": "watch-ig-bccfe4d06250eb0f6ea3",
+      "source_id": "watched-instagram-ajuntament_de_soller",
+      "source": "Ajuntament de Sóller Instagram",
+      "source_type": "social",
+      "platform": "Instagram",
+      "account": "@ajuntament_de_soller",
+      "language": "es",
+      "category": "news",
+      "locality": "Sóller",
+      "published_at": "2026-12-21T21:42:24+00:00",
+      "collected_at": "2026-12-21T22:06:45.931193+00:00",
+      "title": "Publicación de Ajuntament de Sóller Instagram",
+      "summary": "La publicación menciona: cançó, vos, aixecar, trobada, amics. Hora mencionada: 20.00 h.",
+      "url": "https://www.instagram.com/p/DhOdxLoAl1U/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "image_allowed": false,
+      "watch_instagram": true,
+      "instagram_caption": "🎶✨ Una cançó que vos fa aixecar, una trobada amb els amics i aquell «quedam un poc més?». Aquest dissabte…"
     }
   ],
   "seen": [
@@ -7639,7 +7681,9 @@
     "DhNwrd5jfCg",
     "DhNxLvSICeC",
     "DhNxoWHj__k",
-    "DhOJ6XfItCx"
+    "DhOJ6XfItCx",
+    "DhOWJcygC1G",
+    "DhOdxLoAl1U"
   ],
   "started_at": "2026-12-03T16:56:48.333107+00:00"
 }
