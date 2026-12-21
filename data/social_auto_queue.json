@@ -1,29 +1,26 @@
 {
   "version": 1,
   "enabled": true,
-  "generated_at": "2026-12-21T18:56:45.408932+00:00",
+  "generated_at": "2026-12-21T19:05:53.852135+00:00",
   "entries": [
     {
-      "post_id": "d0e0e1b5052f8589468f",
-      "title": "Aviso. Nivel amarillo. Costeros. Sierra Tramontana",
-      "summary": "Aviso de costeros de nivel amarillo de 00:00 23-12-2026 CET (UTC+1) a 17:59 23-12-2026 CET (UTC+1).",
-      "source": "AEMET · Serra de Tramuntana",
-      "source_id": "aemet-avisos-mallorca",
-      "source_type": "official",
-      "category": "alerts",
+      "post_id": "watch-ig-16904517871e3379f566",
+      "title": "Publicación de Veu de Sóller Instagram",
+      "summary": "La publicación menciona: Soller, SaVeu, VeuDeSoller.",
+      "source": "Veu de Sóller Instagram",
+      "source_id": "watched-instagram-veudesoller",
+      "source_type": "social",
+      "category": "news",
       "language": "es",
-      "published_at": "2026-12-21T18:01:24+00:00",
-      "alert_status": "scheduled",
-      "alert_valid_from": "2026-12-22T23:00:00+00:00",
-      "alert_valid_until": "2026-12-23T16:59:00+00:00",
-      "original_url": "https://www.aemet.es/documentos_d/eltiempo/prediccion/avisos/cap/Z_CAP_C_LEMM_20261221180124_AFAZ645401COCO2317.xml",
-      "content_policy": "short_factual_excerpt",
-      "rights_status": "reuse_authorized_with_attribution",
+      "published_at": "2026-12-21T15:06:15+00:00",
+      "original_url": "https://www.instagram.com/p/DhNwrd5jfCg/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
       "platforms": [
-        "facebook",
-        "instagram"
+        "facebook"
       ],
-      "image_url": "https://soller-ara.github.io/soller-ara/assets/generated/social/d0e0e1b5052f8589468f.jpg"
+      "image_url": "",
+      "watch_instagram": true
     }
   ]
 }
