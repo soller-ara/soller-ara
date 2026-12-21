@@ -12,7 +12,7 @@
       "count": 10,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2026-12-21T14:06:22.091544+00:00"
+      "checked_at": "2026-12-21T15:06:08.643140+00:00"
     },
     {
       "source_id": "soller-2010",
@@ -23,7 +23,7 @@
       "count": 1,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2026-12-21T14:06:22.091544+00:00"
+      "checked_at": "2026-12-21T15:06:08.643140+00:00"
     },
     {
       "source_id": "aemet-avisos-mallorca",
@@ -34,7 +34,7 @@
       "count": 99,
       "archived_count": 96,
       "error": null,
-      "checked_at": "2026-12-21T14:06:22.091544+00:00"
+      "checked_at": "2026-12-21T15:06:08.643140+00:00"
     },
     {
       "source_id": "youtube-ajuntament-soller",
@@ -45,7 +45,7 @@
       "count": 3,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2026-12-21T14:06:22.091544+00:00"
+      "checked_at": "2026-12-21T15:06:08.643140+00:00"
     },
     {
       "source_id": "youtube-ib3-noticies-soller",
@@ -56,7 +56,7 @@
       "count": 0,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2026-12-21T14:06:22.091544+00:00"
+      "checked_at": "2026-12-21T15:06:08.643140+00:00"
     },
     {
       "source_id": "goib-noticies-soller",
@@ -67,7 +67,7 @@
       "count": 2,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2026-12-21T14:06:22.091544+00:00"
+      "checked_at": "2026-12-21T15:06:08.643140+00:00"
     },
     {
       "source_id": "ib3-noticies-soller",
@@ -78,7 +78,7 @@
       "count": 6,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2026-12-21T14:06:22.091544+00:00"
+      "checked_at": "2026-12-21T15:06:08.643140+00:00"
     },
     {
       "source_id": "dbalears-soller",
@@ -89,7 +89,7 @@
       "count": 1,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2026-12-21T14:06:22.091544+00:00"
+      "checked_at": "2026-12-21T15:06:08.643140+00:00"
     },
     {
       "source_id": "diario-mallorca-soller",
@@ -100,11 +100,11 @@
       "count": 10,
       "archived_count": 0,
       "error": null,
-      "api_oldest_query_checked_at": "2026-12-21T12:18:48.792692+00:00",
-      "api_latest_query_checked_at": "2026-12-21T14:00:38.537840+00:00",
-      "api_requests_this_month": 1458,
+      "api_oldest_query_checked_at": "2026-12-21T14:00:38.537840+00:00",
+      "api_latest_query_checked_at": "2026-12-21T15:00:37.632423+00:00",
+      "api_requests_this_month": 1461,
       "api_monthly_limit": 2700,
-      "checked_at": "2026-12-21T14:06:22.091544+00:00"
+      "checked_at": "2026-12-21T15:06:08.643140+00:00"
     },
     {
       "source_id": "ultima-hora-soller",
@@ -115,7 +115,7 @@
       "count": 18,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2026-12-21T14:06:22.091544+00:00"
+      "checked_at": "2026-12-21T15:06:08.643140+00:00"
     },
     {
       "source_id": "mallorca-directo-soller",
@@ -126,7 +126,7 @@
       "count": 0,
       "retained_count": 0,
       "error": "HTTP 410 Gone: la font ha retirat aquesta pàgina; pendent d'un canal alternatiu verificat.",
-      "checked_at": "2026-12-21T14:06:22.091544+00:00"
+      "checked_at": "2026-12-21T15:06:08.643140+00:00"
     },
     {
       "source_id": "tib-avisos-soller",
@@ -137,7 +137,7 @@
       "count": 1,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2026-12-21T14:06:22.091544+00:00"
+      "checked_at": "2026-12-21T15:06:08.643140+00:00"
     },
     {
       "source_id": "consell-mallorca-soller",
@@ -148,7 +148,7 @@
       "count": 2,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2026-12-21T14:06:22.091544+00:00"
+      "checked_at": "2026-12-21T15:06:08.643140+00:00"
     },
     {
       "source_id": "youtube-can-prunera",
@@ -159,7 +159,7 @@
       "count": 4,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2026-12-21T14:06:22.091544+00:00"
+      "checked_at": "2026-12-21T15:06:08.643140+00:00"
     },
     {
       "source_id": "youtube-aires-sollerics",
@@ -170,7 +170,7 @@
       "count": 0,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2026-12-21T14:06:22.091544+00:00"
+      "checked_at": "2026-12-21T15:06:08.643140+00:00"
     },
     {
       "source_id": "youtube-xeremiers-soller",
@@ -181,7 +181,7 @@
       "count": 1,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2026-12-21T14:06:22.091544+00:00"
+      "checked_at": "2026-12-21T15:06:08.643140+00:00"
     },
     {
       "source_id": "youtube-club-volei-soller",
@@ -192,7 +192,7 @@
       "count": 3,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2026-12-21T14:06:22.091544+00:00"
+      "checked_at": "2026-12-21T15:06:08.643140+00:00"
     },
     {
       "source_id": "youtube-ballades-mallorca-soller",
@@ -203,7 +203,7 @@
       "count": 0,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2026-12-21T14:06:22.091544+00:00"
+      "checked_at": "2026-12-21T15:06:08.643140+00:00"
     },
     {
       "source_id": "youtube-tramuntana-xxi",
@@ -214,7 +214,7 @@
       "count": 0,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2026-12-21T14:06:22.091544+00:00"
+      "checked_at": "2026-12-21T15:06:08.643140+00:00"
     },
     {
       "source_id": "youtube-gob-mallorca-soller",
@@ -225,7 +225,7 @@
       "count": 0,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2026-12-21T14:06:22.091544+00:00"
+      "checked_at": "2026-12-21T15:06:08.643140+00:00"
     },
     {
       "source_id": "youtube-museu-maritim-soller",
@@ -236,7 +236,7 @@
       "count": 0,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2026-12-21T14:06:22.091544+00:00"
+      "checked_at": "2026-12-21T15:06:08.643140+00:00"
     },
     {
       "source_id": "youtube-serra-tramuntana",
@@ -247,7 +247,7 @@
       "count": 1,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2026-12-21T14:06:22.091544+00:00"
+      "checked_at": "2026-12-21T15:06:08.643140+00:00"
     },
     {
       "source_id": "youtube-consell-mallorca-soller",
@@ -258,7 +258,7 @@
       "count": 0,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2026-12-21T14:06:22.091544+00:00"
+      "checked_at": "2026-12-21T15:06:08.643140+00:00"
     },
     {
       "source_id": "mucbo-noticies",
@@ -269,7 +269,7 @@
       "count": 10,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2026-12-21T14:06:22.091544+00:00"
+      "checked_at": "2026-12-21T15:06:08.643140+00:00"
     },
     {
       "source_id": "can-prunera-noticies",
@@ -280,7 +280,7 @@
       "count": 5,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2026-12-21T14:06:22.091544+00:00"
+      "checked_at": "2026-12-21T15:06:08.643140+00:00"
     },
     {
       "source_id": "cronica-balear-soller",
@@ -291,11 +291,11 @@
       "count": 0,
       "archived_count": 0,
       "error": null,
-      "api_oldest_query_checked_at": "2026-12-21T12:18:48.792692+00:00",
-      "api_latest_query_checked_at": "2026-12-21T14:00:38.537840+00:00",
-      "api_requests_this_month": 1458,
+      "api_oldest_query_checked_at": "2026-12-21T14:00:38.537840+00:00",
+      "api_latest_query_checked_at": "2026-12-21T15:00:37.632423+00:00",
+      "api_requests_this_month": 1461,
       "api_monthly_limit": 2700,
-      "checked_at": "2026-12-21T14:06:22.091544+00:00"
+      "checked_at": "2026-12-21T15:06:08.643140+00:00"
     },
     {
       "source_id": "ara-balears-soller",
@@ -306,7 +306,7 @@
       "count": 0,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2026-12-21T14:06:22.091544+00:00"
+      "checked_at": "2026-12-21T15:06:08.643140+00:00"
     },
     {
       "source_id": "fora-vila-soller",
@@ -314,10 +314,10 @@
       "source_type": "media",
       "method": "rss",
       "ok": true,
-      "count": 0,
+      "count": 1,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2026-12-21T14:06:22.091544+00:00"
+      "checked_at": "2026-12-21T15:06:08.643140+00:00"
     },
     {
       "source_id": "tren-soller-noticies",
@@ -328,7 +328,7 @@
       "count": 0,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2026-12-21T14:06:22.091544+00:00"
+      "checked_at": "2026-12-21T15:06:08.643140+00:00"
     },
     {
       "source_id": "ajuntament-fornalutx-noticies",
@@ -339,7 +339,7 @@
       "count": 6,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2026-12-21T14:06:22.091544+00:00"
+      "checked_at": "2026-12-21T15:06:08.643140+00:00"
     },
     {
       "source_id": "futbol-balear-cf-soller",
@@ -350,7 +350,7 @@
       "count": 1,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2026-12-21T14:06:22.091544+00:00"
+      "checked_at": "2026-12-21T15:06:08.643140+00:00"
     },
     {
       "source_id": "mancomunitat-tramuntana-soller",
@@ -361,7 +361,7 @@
       "count": 0,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2026-12-21T14:06:22.091544+00:00"
+      "checked_at": "2026-12-21T15:06:08.643140+00:00"
     },
     {
       "source_id": "youtube-sus-mallorca-soller",
@@ -372,7 +372,7 @@
       "count": 0,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2026-12-21T14:06:22.091544+00:00"
+      "checked_at": "2026-12-21T15:06:08.643140+00:00"
     },
     {
       "source_id": "partido-popular-soller",
@@ -383,7 +383,7 @@
       "count": 0,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2026-12-21T14:06:22.091544+00:00"
+      "checked_at": "2026-12-21T15:06:08.643140+00:00"
     },
     {
       "source_id": "ports-ib-port-soller",
@@ -394,7 +394,7 @@
       "count": 0,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2026-12-21T14:06:22.091544+00:00"
+      "checked_at": "2026-12-21T15:06:08.643140+00:00"
     },
     {
       "source_id": "mes-per-soller",
@@ -405,7 +405,7 @@
       "count": 8,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2026-12-21T14:06:22.091544+00:00"
+      "checked_at": "2026-12-21T15:06:08.643140+00:00"
     },
     {
       "source_id": "psib-psoe-soller",
@@ -416,7 +416,7 @@
       "count": 0,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2026-12-21T14:06:22.091544+00:00"
+      "checked_at": "2026-12-21T15:06:08.643140+00:00"
     },
     {
       "source_id": "uep-mallorca-soller",
@@ -427,7 +427,7 @@
       "count": 1,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2026-12-21T14:06:22.091544+00:00"
+      "checked_at": "2026-12-21T15:06:08.643140+00:00"
     },
     {
       "source_id": "ies-guillem-colom-casasnoves",
@@ -438,7 +438,7 @@
       "count": 0,
       "retained_count": 0,
       "error": "<urlopen error timed out>",
-      "checked_at": "2026-12-21T14:06:22.091544+00:00"
+      "checked_at": "2026-12-21T15:06:08.643140+00:00"
     },
     {
       "source_id": "ajuntament-deia-noticies",
@@ -449,7 +449,7 @@
       "count": 9,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2026-12-21T14:06:22.091544+00:00"
+      "checked_at": "2026-12-21T15:06:08.643140+00:00"
     },
     {
       "source_id": "mallorcadiario-soller",
@@ -460,7 +460,7 @@
       "count": 0,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2026-12-21T14:06:22.091544+00:00"
+      "checked_at": "2026-12-21T15:06:08.643140+00:00"
     },
     {
       "source_id": "fibwi-diario-soller",
@@ -471,7 +471,7 @@
       "count": 0,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2026-12-21T14:06:22.091544+00:00"
+      "checked_at": "2026-12-21T15:06:08.643140+00:00"
     },
     {
       "source_id": "youtube-fibwi-diario-soller",
@@ -482,7 +482,7 @@
       "count": 0,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2026-12-21T14:06:22.091544+00:00"
+      "checked_at": "2026-12-21T15:06:08.643140+00:00"
     },
     {
       "source_id": "gob-mallorca-noticies",
@@ -493,7 +493,7 @@
       "count": 0,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2026-12-21T14:06:22.091544+00:00"
+      "checked_at": "2026-12-21T15:06:08.643140+00:00"
     },
     {
       "source_id": "eldiario-balears-soller",
@@ -504,7 +504,7 @@
       "count": 0,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2026-12-21T14:06:22.091544+00:00"
+      "checked_at": "2026-12-21T15:06:08.643140+00:00"
     },
     {
       "source_id": "majorca-daily-bulletin-soller",
@@ -515,7 +515,7 @@
       "count": 8,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2026-12-21T14:06:22.091544+00:00"
+      "checked_at": "2026-12-21T15:06:08.643140+00:00"
     },
     {
       "source_id": "ceip-es-puig-soller",
@@ -526,7 +526,7 @@
       "count": 0,
       "retained_count": 0,
       "error": "<urlopen error timed out>",
-      "checked_at": "2026-12-21T14:06:22.091544+00:00"
+      "checked_at": "2026-12-21T15:06:08.643140+00:00"
     },
     {
       "source_id": "sagrats-cors-soller",
@@ -537,7 +537,7 @@
       "count": 4,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2026-12-21T14:06:22.091544+00:00"
+      "checked_at": "2026-12-21T15:06:08.643140+00:00"
     },
     {
       "source_id": "europa-press-balears-soller",
@@ -548,7 +548,7 @@
       "count": 0,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2026-12-21T14:06:22.091544+00:00"
+      "checked_at": "2026-12-21T15:06:08.643140+00:00"
     },
     {
       "source_id": "mallorca-confidencial-soller",
@@ -559,7 +559,7 @@
       "count": 0,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2026-12-21T14:06:22.091544+00:00"
+      "checked_at": "2026-12-21T15:06:08.643140+00:00"
     },
     {
       "source_id": "mallorca-global-mag-soller",
@@ -570,7 +570,7 @@
       "count": 1,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2026-12-21T14:06:22.091544+00:00"
+      "checked_at": "2026-12-21T15:06:08.643140+00:00"
     },
     {
       "source_id": "esport-balear-soller",
@@ -581,7 +581,7 @@
       "count": 2,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2026-12-21T14:06:22.091544+00:00"
+      "checked_at": "2026-12-21T15:06:08.643140+00:00"
     },
     {
       "source_id": "ajuntament-deia-agenda",
@@ -592,7 +592,7 @@
       "count": 7,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2026-12-21T14:06:22.091544+00:00"
+      "checked_at": "2026-12-21T15:06:08.643140+00:00"
     },
     {
       "source_id": "mallorca-caprice-soller",
@@ -603,7 +603,7 @@
       "count": 0,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2026-12-21T14:06:22.091544+00:00"
+      "checked_at": "2026-12-21T15:06:08.643140+00:00"
     },
     {
       "source_id": "soller-en-mallorca-noticies",
@@ -614,7 +614,7 @@
       "count": 31,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2026-12-21T14:06:22.091544+00:00"
+      "checked_at": "2026-12-21T15:06:08.643140+00:00"
     },
     {
       "source_id": "ocio-mallorca-soller",
@@ -625,7 +625,7 @@
       "count": 1,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2026-12-21T14:06:22.091544+00:00"
+      "checked_at": "2026-12-21T15:06:08.643140+00:00"
     },
     {
       "source_id": "cooperativa-agricola-soller",
@@ -636,7 +636,7 @@
       "count": 1,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2026-12-21T14:06:22.091544+00:00"
+      "checked_at": "2026-12-21T15:06:08.643140+00:00"
     },
     {
       "source_id": "esport-solleric",
@@ -647,7 +647,7 @@
       "count": 1,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2026-12-21T14:06:22.091544+00:00"
+      "checked_at": "2026-12-21T15:06:08.643140+00:00"
     },
     {
       "source_id": "canal4-diario-zona-soller",
@@ -658,7 +658,7 @@
       "count": 10,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2026-12-21T14:06:22.091544+00:00"
+      "checked_at": "2026-12-21T15:06:08.643140+00:00"
     },
     {
       "source_id": "youtube-mallorca-by-utmb",
@@ -669,7 +669,7 @@
       "count": 7,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2026-12-21T14:06:22.091544+00:00"
+      "checked_at": "2026-12-21T15:06:08.643140+00:00"
     },
     {
       "source_id": "ajuntament-soller-agenda",
@@ -680,7 +680,7 @@
       "count": 10,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2026-12-21T14:06:22.091544+00:00"
+      "checked_at": "2026-12-21T15:06:08.643140+00:00"
     },
     {
       "source_id": "mallorca-magazin-soller",
@@ -691,7 +691,7 @@
       "count": 3,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2026-12-21T14:06:22.091544+00:00"
+      "checked_at": "2026-12-21T15:06:08.643140+00:00"
     },
     {
       "source_id": "boib-soller",
@@ -707,7 +707,7 @@
         "https://www.caib.es/eboibfront/ca/2026/12375",
         "https://www.caib.es/eboibfront/ca/2026/12376"
       ],
-      "checked_at": "2026-12-21T14:06:22.091544+00:00"
+      "checked_at": "2026-12-21T15:06:08.643140+00:00"
     },
     {
       "source_id": "soller-ara",
@@ -717,11 +717,11 @@
       "ok": true,
       "count": 190,
       "error": null,
-      "checked_at": "2026-12-21T14:06:22.091544+00:00"
+      "checked_at": "2026-12-21T15:06:08.643140+00:00"
     }
   ],
   "social_integration_status": [],
-  "post_count": 864,
+  "post_count": 868,
   "related_pair_count": 409,
   "errors": [
     {
@@ -738,6 +738,51 @@
     }
   ],
   "posts": [
+    {
+      "id": "a7a6a27c272f39e4f0d8",
+      "category": "news",
+      "source_id": "fora-vila-soller",
+      "source": "Fora Vila",
+      "source_type": "media",
+      "language": "ca",
+      "locality": "Sóller / Serra de Tramuntana",
+      "published_at": "2026-12-21T14:50:18+00:00",
+      "title": "Tres investigacions estudien el futur del paisatge i la biodiversitat de la Serra de Tramuntana",
+      "summary": "",
+      "url": "https://www.foravila.net/foravilaverd/tres-investigacions-estudien-el-futur-del-paisatge-i-la-biodiversitat-de-la-serra-de-tramuntana/",
+      "platform": null,
+      "account": null,
+      "media_type": null,
+      "content_policy": "headline_date_link_only",
+      "rights_status": "permission_pending",
+      "image_allowed": false,
+      "embed_type": "official_oembed",
+      "embed_url": "https://www.foravila.net/foravilaverd/tres-investigacions-estudien-el-futur-del-paisatge-i-la-biodiversitat-de-la-serra-de-tramuntana/embed/",
+      "related_sources": []
+    },
+    {
+      "id": "watch-ig-9b6c824c68e33d2276f9",
+      "source_id": "watched-instagram-soller_ben_amunt",
+      "source": "Sóller Ben Amunt",
+      "source_type": "social",
+      "platform": "Instagram",
+      "account": "@soller_ben_amunt",
+      "language": "es",
+      "category": "news",
+      "locality": "Sóller",
+      "published_at": "2026-12-21T14:17:00+00:00",
+      "collected_at": "2026-12-21T15:06:04.436413+00:00",
+      "title": "Publicación de Sóller Ben Amunt",
+      "summary": "La publicación menciona: Time, explore, discover, Let's, Mallorca.",
+      "url": "https://www.instagram.com/reel/DhNq-zYvL3O/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "image_allowed": false,
+      "watch_instagram": true,
+      "instagram_caption": "Time to explore. Time to discover. Let's go Mallorca! 🏝️ Running, culture and adventure. All in one place: SÓLLER BEN…",
+      "watch_active": true,
+      "related_sources": []
+    },
     {
       "id": "watch-ig-c39b5908a6b15f972c85",
       "source_id": "watched-instagram-col.legisagratscorssoller",
@@ -758,6 +803,52 @@
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "Càpsul.les del temps per obrir al 2030, si Déu vol... Encara falta... Idò ja veureu que aviat passa el temps…",
+      "watch_active": true,
+      "related_sources": []
+    },
+    {
+      "id": "watch-ig-1c07b4c1c68e763dfc78",
+      "source_id": "watched-instagram-visit_soller",
+      "source": "Visit Sóller",
+      "source_type": "social",
+      "platform": "Instagram",
+      "account": "@visit_soller",
+      "language": "es",
+      "category": "news",
+      "locality": "Sóller",
+      "published_at": "2026-12-21T13:43:13+00:00",
+      "collected_at": "2026-12-21T15:06:04.436413+00:00",
+      "title": "Publicación de Visit Sóller",
+      "summary": "La publicación menciona: acuerdas, momento, Guarda, recuerdo, empieza.",
+      "url": "https://www.instagram.com/reel/DhNnFyFxB4N/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "image_allowed": false,
+      "watch_instagram": true,
+      "instagram_caption": "¿Te acuerdas de este momento? 🚋💛 Guarda el recuerdo… y empieza a imaginar tu próxima visita a Sóller en 2027…",
+      "watch_active": true,
+      "related_sources": []
+    },
+    {
+      "id": "watch-ig-16eb4173509f6b88418e",
+      "source_id": "watched-instagram-ascpcandulce",
+      "source": "ASCP Can Dulce",
+      "source_type": "social",
+      "platform": "Instagram",
+      "account": "@ascpcandulce",
+      "language": "es",
+      "category": "news",
+      "locality": "Sóller",
+      "published_at": "2026-12-21T13:29:04+00:00",
+      "collected_at": "2026-12-21T15:06:04.436413+00:00",
+      "title": "Publicación de ASCP Can Dulce",
+      "summary": "La publicación menciona: Nadal, recuperam, tradició, oral, rebuda. Hora mencionada: 18:30 h.",
+      "url": "https://www.instagram.com/p/DhNljoAIRtZ/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "image_allowed": false,
+      "watch_instagram": true,
+      "instagram_caption": "Aquest Nadal, recuperam la tradició oral rebuda de la gent gran i la memòria cultural del Nadal mallorquí amb una…",
       "watch_active": true,
       "related_sources": []
     },
@@ -25926,7 +26017,7 @@
       "related_sources": []
     }
   ],
-  "sources_checked_at": "2026-12-21T14:06:22.091544+00:00",
-  "fetched_at": "2026-12-21T14:06:22.091544+00:00",
-  "watch_scheduled_at": "2026-12-21T14:06:14.188899+00:00"
+  "sources_checked_at": "2026-12-21T15:06:08.643140+00:00",
+  "fetched_at": "2026-12-21T15:06:08.643140+00:00",
+  "watch_scheduled_at": "2026-12-21T15:06:04.450629+00:00"
 }
