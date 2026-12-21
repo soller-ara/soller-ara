@@ -1,12 +1,12 @@
 {
   "version": 1,
   "month": "2026-12",
-  "requests_this_month": 1437,
-  "credits": 0.9816614125000025,
-  "refilled_at": "2026-12-21T07:00:39.761921+00:00",
+  "requests_this_month": 1440,
+  "credits": 0.9813762516666693,
+  "refilled_at": "2026-12-21T08:00:39.419728+00:00",
   "queries": {
     "Sóller": {
-      "checked_at": "2026-12-21T06:00:55.951614+00:00",
+      "checked_at": "2026-12-21T08:00:39.419728+00:00",
       "results": [
         {
           "title": "Armengol fulmina a Rosario como Aznar a Cañellas",
@@ -341,7 +341,7 @@
       ]
     },
     "Port de Sóller": {
-      "checked_at": "2026-12-21T06:00:55.951614+00:00",
+      "checked_at": "2026-12-21T08:00:39.419728+00:00",
       "results": [
         {
           "title": "Pilotades | Las competiciones dirimen la última jornada de 2026",
@@ -388,7 +388,7 @@
       ]
     },
     "Fornalutx": {
-      "checked_at": "2026-12-21T06:00:55.951614+00:00",
+      "checked_at": "2026-12-21T08:00:39.419728+00:00",
       "results": [
         {
           "title": "Horarios de las Matines en Mallorca 2026: a qué hora se celebra la misa de Nochebuena en cada iglesia de Palma y los pueblos",
