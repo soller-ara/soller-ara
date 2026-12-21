@@ -1,6 +1,26 @@
 {
   "version": 1,
   "enabled": true,
-  "generated_at": null,
-  "entries": []
+  "generated_at": "2026-12-21T09:06:44.868440+00:00",
+  "entries": [
+    {
+      "post_id": "watch-ig-72504460b3a9b956686d",
+      "title": "Publicación de Setmanari Sóller Instagram",
+      "summary": "La publicación menciona: Moviment, Jove, Sóller, rep, Premi.",
+      "source": "Setmanari Sóller Instagram",
+      "source_id": "watched-instagram-setmanarisoller",
+      "source_type": "social",
+      "category": "news",
+      "language": "es",
+      "published_at": "2026-12-21T08:31:08+00:00",
+      "original_url": "https://www.instagram.com/p/DhNDdhyoeiL/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "platforms": [
+        "facebook"
+      ],
+      "image_url": "",
+      "watch_instagram": true
+    }
+  ]
 }

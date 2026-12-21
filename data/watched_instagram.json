@@ -6729,6 +6729,27 @@
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "Bon dia!! Us desitjam molt bones festes, plenes de salut i alegria!!"
+    },
+    {
+      "id": "watch-ig-72504460b3a9b956686d",
+      "source_id": "watched-instagram-setmanarisoller",
+      "source": "Setmanari Sóller Instagram",
+      "source_type": "social",
+      "platform": "Instagram",
+      "account": "@setmanarisoller",
+      "language": "es",
+      "category": "news",
+      "locality": "Sóller",
+      "published_at": "2026-12-21T08:31:08+00:00",
+      "collected_at": "2026-12-21T09:06:37.404560+00:00",
+      "title": "Publicación de Setmanari Sóller Instagram",
+      "summary": "La publicación menciona: Moviment, Jove, Sóller, rep, Premi.",
+      "url": "https://www.instagram.com/p/DhNDdhyoeiL/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "image_allowed": false,
+      "watch_instagram": true,
+      "instagram_caption": "El Moviment Jove de Sóller rep el Premi Alzina del GOB per la mobilització «Sóller al límit» El col·lectiu solleric…"
     }
   ],
   "seen": [
@@ -7067,7 +7088,8 @@
     "DhLr9tYAmUq",
     "DhLu8UEAMdH",
     "DhMyyLAM9tO",
-    "DhMzlFgsV6y"
+    "DhMzlFgsV6y",
+    "DhNDdhyoeiL"
   ],
   "started_at": "2026-12-03T16:56:48.333107+00:00"
 }
