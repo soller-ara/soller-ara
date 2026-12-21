@@ -6687,6 +6687,48 @@
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "✨ A mitjanit, el Nadal sona a plaça! La Nit de Nadal, després de sopar amb la família, arriba el…"
+    },
+    {
+      "id": "watch-ig-9b58f69ecca01d9c6c0d",
+      "source_id": "watched-instagram-policialocaldesoller",
+      "source": "Policia Local Sóller Instagram",
+      "source_type": "social",
+      "platform": "Instagram",
+      "account": "@policialocaldesoller",
+      "language": "es",
+      "category": "alerts",
+      "locality": "Sóller",
+      "published_at": "2026-12-21T06:05:24+00:00",
+      "collected_at": "2026-12-21T07:06:57.657983+00:00",
+      "title": "Publicación de Policia Local Sóller Instagram",
+      "summary": "La publicación menciona: Previsió, Reserves, d’estacionament, Tancaments, Ocupacions.",
+      "url": "https://www.instagram.com/p/DhMyyLAM9tO/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "image_allowed": false,
+      "watch_instagram": true,
+      "instagram_caption": "Previsió de Reserves d’estacionament🚫 / Tancaments ⛔️/ Ocupacions🚧 Per els dies 21 al 22/12/2026. (la procedència d’aquestes dades són…"
+    },
+    {
+      "id": "watch-ig-2df28953f49642d87e2b",
+      "source_id": "watched-instagram-policialocaldesoller",
+      "source": "Policia Local Sóller Instagram",
+      "source_type": "social",
+      "platform": "Instagram",
+      "account": "@policialocaldesoller",
+      "language": "es",
+      "category": "culture",
+      "locality": "Sóller",
+      "published_at": "2026-12-21T06:12:20+00:00",
+      "collected_at": "2026-12-21T07:06:57.657983+00:00",
+      "title": "Publicación de Policia Local Sóller Instagram",
+      "summary": "La publicación menciona: Bon, dia, desitjam, bones, festes.",
+      "url": "https://www.instagram.com/p/DhMzlFgsV6y/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "image_allowed": false,
+      "watch_instagram": true,
+      "instagram_caption": "Bon dia!! Us desitjam molt bones festes, plenes de salut i alegria!!"
     }
   ],
   "seen": [
@@ -7023,7 +7065,9 @@
     "DhLgJMloBvl",
     "DhLknrlIDI-",
     "DhLr9tYAmUq",
-    "DhLu8UEAMdH"
+    "DhLu8UEAMdH",
+    "DhMyyLAM9tO",
+    "DhMzlFgsV6y"
   ],
   "started_at": "2026-12-03T16:56:48.333107+00:00"
 }
