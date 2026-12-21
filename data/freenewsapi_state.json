@@ -1,13 +1,31 @@
 {
   "version": 1,
   "month": "2026-12",
-  "requests_this_month": 1431,
-  "credits": 0.9840941375000019,
-  "refilled_at": "2026-12-21T05:00:42.681191+00:00",
+  "requests_this_month": 1434,
+  "credits": 0.9951528233333353,
+  "refilled_at": "2026-12-21T06:00:55.951614+00:00",
   "queries": {
     "Sóller": {
-      "checked_at": "2026-12-21T04:00:39.988893+00:00",
+      "checked_at": "2026-12-21T06:00:55.951614+00:00",
       "results": [
+        {
+          "title": "Armengol fulmina a Rosario como Aznar a Cañellas",
+          "url": "https://www.diariodemallorca.es/mallorca/2026/12/20/armengol-fulmina-rosario-aznar-canellas-137676825.html",
+          "published_at": "2026-12-20T05:01:44Z",
+          "lang": "es"
+        },
+        {
+          "title": "Palma construye en el Castillo de Bellver un parking y unos accesos del siglo XXI",
+          "url": "https://www.diariodemallorca.es/palma/2026/12/20/castillo-bellver-palma-tendra-parking-accesos-siglo-xxi-137668061.html",
+          "published_at": "2026-12-20T05:01:28Z",
+          "lang": "es"
+        },
+        {
+          "title": "La falta de lluvia obliga a mantener activos los bombeos para abastecer la población de Sóller",
+          "url": "https://www.diariodemallorca.es/part-forana/2026/12/20/falta-lluvia-soller-mantener-activos-bombeos-137671323.html",
+          "published_at": "2026-12-20T05:00:00Z",
+          "lang": "es"
+        },
         {
           "title": "Joan Moranta elegido presidente del GOB en su asamblea general",
           "url": "https://www.diariodemallorca.es/mallorca/2026/12/19/joan-moranta-elegido-presidente-gob-137672357.html",
@@ -323,7 +341,7 @@
       ]
     },
     "Port de Sóller": {
-      "checked_at": "2026-12-21T04:00:39.988893+00:00",
+      "checked_at": "2026-12-21T06:00:55.951614+00:00",
       "results": [
         {
           "title": "Pilotades | Las competiciones dirimen la última jornada de 2026",
@@ -370,7 +388,7 @@
       ]
     },
     "Fornalutx": {
-      "checked_at": "2026-12-21T04:00:39.988893+00:00",
+      "checked_at": "2026-12-21T06:00:55.951614+00:00",
       "results": [
         {
           "title": "Horarios de las Matines en Mallorca 2026: a qué hora se celebra la misa de Nochebuena en cada iglesia de Palma y los pueblos",
