@@ -15127,23 +15127,6 @@
     {
       "post_id": "65cb77c1d3da01a8fd72",
       "platform": "instagram",
-      "status": "publishing",
-      "remote_id": "",
-      "remote_url": "",
-      "title": "L'Ajuntament s’ha acollit a la convocatòria de subvencions als ajuntaments per a la neteja, manteniment i conservació de camins i terrenys de titularitat municipal per a l’any 2026",
-      "post_url": "https://ajsoller.net/ca/noticies/lajuntament-sha-acollit-la-convocatoria-de-subvencions-als-ajuntaments-la-neteja",
-      "source": "Ajuntament de Sóller",
-      "source_id": "ajuntament-soller-noticies",
-      "mode": "automatic_collected",
-      "recorded_at": "2026-11-20T07:39:06.200793+00:00",
-      "error": "",
-      "retry_requested": true,
-      "container_id": "18127374349905740",
-      "stage": "media_publish"
-    },
-    {
-      "post_id": "65cb77c1d3da01a8fd72",
-      "platform": "instagram",
       "status": "success",
       "remote_id": "18067825397796348",
       "remote_url": "https://www.instagram.com/p/Df9I2gIE3wn/",
@@ -29698,6 +29681,20 @@
       "mode": "automatic_collected",
       "recorded_at": "2026-12-21T18:57:44.257311+00:00",
       "error": ""
+    },
+    {
+      "post_id": "watch-ig-16904517871e3379f566",
+      "platform": "facebook",
+      "status": "review_required",
+      "remote_id": "",
+      "remote_url": "",
+      "title": "Publicación de Veu de Sóller Instagram",
+      "post_url": "https://www.instagram.com/p/DhNwrd5jfCg/",
+      "source": "Veu de Sóller Instagram",
+      "source_id": "watched-instagram-veudesoller",
+      "mode": "automatic_collected",
+      "recorded_at": "2026-12-21T19:06:27.647497+00:00",
+      "error": "No se pudo consultar la vista previa en Meta (RuntimeError) [code=10, subcode=None]."
     }
   ],
   "cooldowns": {
