@@ -7317,6 +7317,27 @@
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "🎶✨ Una cançó que vos fa aixecar, una trobada amb els amics i aquell «quedam un poc més?». Aquest dissabte…"
+    },
+    {
+      "id": "watch-ig-3f0abad6af24a60ccc65",
+      "source_id": "watched-instagram-policialocaldesoller",
+      "source": "Policia Local Sóller Instagram",
+      "source_type": "social",
+      "platform": "Instagram",
+      "account": "@policialocaldesoller",
+      "language": "es",
+      "category": "news",
+      "locality": "Sóller",
+      "published_at": "2026-12-22T06:37:30+00:00",
+      "collected_at": "2026-12-22T07:08:00.663237+00:00",
+      "title": "Publicación de Policia Local Sóller Instagram",
+      "summary": "La publicación menciona: Bon, dia, facilitam, recull, d'algunes.",
+      "url": "https://www.instagram.com/p/DhPbQMFsjqN/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "image_allowed": false,
+      "watch_instagram": true,
+      "instagram_caption": "Bon dia!! Us facilitam es recull d'algunes de les incidències més rellevants: ☎️ Ens informen que una persona s'ha desplomat…"
     }
   ],
   "seen": [
@@ -7683,7 +7704,8 @@
     "DhNxoWHj__k",
     "DhOJ6XfItCx",
     "DhOWJcygC1G",
-    "DhOdxLoAl1U"
+    "DhOdxLoAl1U",
+    "DhPbQMFsjqN"
   ],
   "started_at": "2026-12-03T16:56:48.333107+00:00"
 }
