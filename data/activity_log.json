@@ -2,6 +2,16 @@
   "version": 1,
   "entries": [
     {
+      "id": "c7626c6264d0f39e",
+      "timestamp": "2026-12-22T20:11:21.497710+00:00",
+      "action": "publish",
+      "area": "publications",
+      "target_id": "soller-ara-833638f23576fb30",
+      "title": "soller-ara-833638f23576fb30",
+      "detail": "Publicación propia creada desde Administración",
+      "status": "success"
+    },
+    {
       "id": "b54e78384d20e83c",
       "timestamp": "2026-12-22T15:36:31.993519+00:00",
       "action": "publish",
@@ -2489,16 +2499,6 @@
       "target_id": "soller-ara-1a1810a721b7f094",
       "title": "Mobilitat local",
       "detail": "Publicación propia creada desde Administración",
-      "status": "success"
-    },
-    {
-      "id": "004ff1e5ddff22c0",
-      "timestamp": "2026-10-01T18:02:07.811363+00:00",
-      "action": "edit",
-      "area": "publications",
-      "target_id": "soller-ara-926b67502865e3b1",
-      "title": "Resum d’actuacions policials.",
-      "detail": "Publicación propia editada desde Administración",
       "status": "success"
     }
   ]
