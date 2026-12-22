@@ -15603,23 +15603,6 @@
     {
       "post_id": "40761738e1254567f48f",
       "platform": "instagram",
-      "status": "publishing",
-      "remote_id": "",
-      "remote_url": "",
-      "title": "Aviso. Nivel amarillo. Costeros. Sierra Tramontana",
-      "post_url": "https://www.aemet.es/documentos_d/eltiempo/prediccion/avisos/cap/Z_CAP_C_LEMM_20261121101423_AFAZ645401COCO2219.xml",
-      "source": "AEMET · Serra de Tramuntana",
-      "source_id": "aemet-avisos-mallorca",
-      "mode": "automatic_collected",
-      "recorded_at": "2026-11-21T14:08:33.642036+00:00",
-      "error": "",
-      "retry_requested": true,
-      "container_id": "18127628638905740",
-      "stage": "media_publish"
-    },
-    {
-      "post_id": "40761738e1254567f48f",
-      "platform": "instagram",
       "status": "success",
       "remote_id": "18109101494566634",
       "remote_url": "https://www.instagram.com/p/DgAaOpVoOFf/",
@@ -30138,6 +30121,34 @@
       "source_id": "watched-instagram-col.legisagratscorssoller",
       "mode": "automatic_collected",
       "recorded_at": "2026-12-22T22:07:15.355792+00:00",
+      "error": "No se pudo consultar la vista previa en Meta (RuntimeError) [code=10, subcode=None]."
+    },
+    {
+      "post_id": "watch-ig-bb47341c940dde7826f9",
+      "platform": "facebook",
+      "status": "review_required",
+      "remote_id": "",
+      "remote_url": "",
+      "title": "Publicación de IES Guillem Colom Casasnovas",
+      "post_url": "https://www.instagram.com/p/DhRDD7eCCd8/",
+      "source": "IES Guillem Colom Casasnovas",
+      "source_id": "watched-instagram-iesguillemcolomcasasnoves",
+      "mode": "automatic_collected",
+      "recorded_at": "2026-12-22T23:11:02.852227+00:00",
+      "error": "No se pudo consultar la vista previa en Meta (RuntimeError) [code=10, subcode=None]."
+    },
+    {
+      "post_id": "watch-ig-5e2c2b0c9b78039311dd",
+      "platform": "facebook",
+      "status": "review_required",
+      "remote_id": "",
+      "remote_url": "",
+      "title": "Publicación de ASCP Can Dulce",
+      "post_url": "https://www.instagram.com/p/DhRB50bJDHV/",
+      "source": "ASCP Can Dulce",
+      "source_id": "watched-instagram-ascpcandulce",
+      "mode": "automatic_collected",
+      "recorded_at": "2026-12-22T23:11:03.005978+00:00",
       "error": "No se pudo consultar la vista previa en Meta (RuntimeError) [code=10, subcode=None]."
     }
   ],
