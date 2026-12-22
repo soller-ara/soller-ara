@@ -7653,6 +7653,27 @@
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "🎄❤️ Bones festes i Bon Nadal! Avui hem compartit el tradicional brindis de Nadal a l’Ajuntament, una estona per reunir-nos…"
+    },
+    {
+      "id": "watch-ig-c25b12a5a7db23a3a2ab",
+      "source_id": "watched-instagram-setmanarisoller",
+      "source": "Setmanari Sóller Instagram",
+      "source_type": "social",
+      "platform": "Instagram",
+      "account": "@setmanarisoller",
+      "language": "es",
+      "category": "news",
+      "locality": "Sóller",
+      "published_at": "2026-12-22T17:50:09+00:00",
+      "collected_at": "2026-12-22T19:06:52.437201+00:00",
+      "title": "Publicación de Setmanari Sóller Instagram",
+      "summary": "La publicación trata de una reunión. Referencias: Tornen, assemblees, barriada, primera.",
+      "url": "https://www.instagram.com/p/DhQoO4ZxYC-/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "image_allowed": false,
+      "watch_instagram": true,
+      "instagram_caption": "Tornen les assemblees de barriada: la primera reunió serà dia 8 de gener al Port 🔗Podeu llegir la notícia a…"
     }
   ],
   "seen": [
@@ -8035,7 +8056,8 @@
     "DhQWtr6JYMh",
     "DhQXLIUpR_i",
     "DhQXmxJpf27",
-    "DhQYm1SgBt9"
+    "DhQYm1SgBt9",
+    "DhQoO4ZxYC-"
   ],
   "started_at": "2026-12-03T16:56:48.333107+00:00"
 }
