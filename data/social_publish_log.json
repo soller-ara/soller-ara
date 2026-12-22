@@ -15519,23 +15519,6 @@
     {
       "post_id": "ee43c66700f331c6c43c",
       "platform": "instagram",
-      "status": "publishing",
-      "remote_id": "",
-      "remote_url": "",
-      "title": "Aviso. Nivel amarillo. Vientos. Sierra Tramontana",
-      "post_url": "https://www.aemet.es/documentos_d/eltiempo/prediccion/avisos/cap/Z_CAP_C_LEMM_20261121101423_AFAZ645401VIRM2219.xml",
-      "source": "AEMET · Serra de Tramuntana",
-      "source_id": "aemet-avisos-mallorca",
-      "mode": "automatic_collected",
-      "recorded_at": "2026-11-21T11:53:10.025447+00:00",
-      "error": "",
-      "retry_requested": true,
-      "container_id": "18127607968905740",
-      "stage": "media_publish"
-    },
-    {
-      "post_id": "ee43c66700f331c6c43c",
-      "platform": "instagram",
       "status": "success",
       "remote_id": "18126974347894384",
       "remote_url": "https://www.instagram.com/p/DgAKu_BIQq4/",
@@ -30060,6 +30043,34 @@
       "source_id": "watched-instagram-veudesoller",
       "mode": "automatic_collected",
       "recorded_at": "2026-12-22T18:07:32.688593+00:00",
+      "error": "No se pudo consultar la vista previa en Meta (RuntimeError) [code=10, subcode=None]."
+    },
+    {
+      "post_id": "watch-ig-c25b12a5a7db23a3a2ab",
+      "platform": "facebook",
+      "status": "review_required",
+      "remote_id": "",
+      "remote_url": "",
+      "title": "Publicación de Setmanari Sóller Instagram",
+      "post_url": "https://www.instagram.com/p/DhQoO4ZxYC-/",
+      "source": "Setmanari Sóller Instagram",
+      "source_id": "watched-instagram-setmanarisoller",
+      "mode": "automatic_collected",
+      "recorded_at": "2026-12-22T19:07:29.515168+00:00",
+      "error": "No se pudo consultar la vista previa en Meta (RuntimeError) [code=10, subcode=None]."
+    },
+    {
+      "post_id": "watch-ig-138bfd910e13c6c7da8a",
+      "platform": "facebook",
+      "status": "review_required",
+      "remote_id": "",
+      "remote_url": "",
+      "title": "Publicación de Veu de Sóller Instagram",
+      "post_url": "https://www.instagram.com/p/DhQWtr6JYMh/",
+      "source": "Veu de Sóller Instagram",
+      "source_id": "watched-instagram-veudesoller",
+      "mode": "automatic_collected",
+      "recorded_at": "2026-12-22T19:07:29.805259+00:00",
       "error": "No se pudo consultar la vista previa en Meta (RuntimeError) [code=10, subcode=None]."
     }
   ],
