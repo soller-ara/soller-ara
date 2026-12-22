@@ -7716,6 +7716,27 @@
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "🍪✨ Hi ha records de Nadal que es fan amb les mans i es guarden amb un somriure. Aquesta horabaixa…"
+    },
+    {
+      "id": "watch-ig-c08641b0c325b44d59d2",
+      "source_id": "watched-instagram-ajuntament_de_soller",
+      "source": "Ajuntament de Sóller Instagram",
+      "source_type": "social",
+      "platform": "Instagram",
+      "account": "@ajuntament_de_soller",
+      "language": "es",
+      "category": "agenda",
+      "locality": "Sóller",
+      "published_at": "2026-12-22T19:43:36+00:00",
+      "collected_at": "2026-12-22T21:06:02.241831+00:00",
+      "title": "Publicación de Ajuntament de Sóller Instagram",
+      "summary": "La publicación trata de un taller y las inscripciones. Hora mencionada: 10.00.",
+      "url": "https://www.instagram.com/p/DhQ1OHlgD2V/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "image_allowed": false,
+      "watch_instagram": true,
+      "instagram_caption": "💫✨ Hi ha dies de Nadal que es teixeixen entre jocs, misteris i històries per compartir. Demà dimecres, 23 de…"
     }
   ],
   "seen": [
@@ -8093,6 +8114,7 @@
     "DhPq6-NAzwO",
     "DhPrljrNA_A",
     "DhPyIBvAh_V",
+    "DhQ1OHlgD2V",
     "DhQAT9MlVE7",
     "DhQGyHVooFL",
     "DhQWtr6JYMh",

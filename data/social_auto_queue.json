@@ -1,57 +1,19 @@
 {
   "version": 1,
   "enabled": true,
-  "generated_at": "2026-12-22T20:07:02.234175+00:00",
+  "generated_at": "2026-12-22T21:06:08.388320+00:00",
   "entries": [
     {
-      "post_id": "9b0e4fa76d5b136984ad",
-      "title": "Els ports de Pollença, Alcúdia i Sóller acumulen gairebé un miler de pisos turístics en plena emergència de l’habitatge",
-      "summary": "",
-      "source": "ARA Balears",
-      "source_id": "ara-balears-soller",
-      "source_type": "media",
-      "category": "sports",
-      "language": "ca",
-      "published_at": "2026-12-22T19:53:39+00:00",
-      "original_url": "https://www.arabalears.cat/societat/ports-pollenca-alcudia-soller-acumulen-gairebe-miler-pisos-turistics-plena-emergencia-l-habitatge_1_5951489.html",
-      "content_policy": "headline_date_link_only",
-      "rights_status": "permission_pending",
-      "platforms": [
-        "facebook",
-        "instagram"
-      ],
-      "image_url": "https://soller-ara.github.io/soller-ara/assets/generated/social/9b0e4fa76d5b136984ad.jpg"
-    },
-    {
-      "post_id": "watch-ig-a53b2b1a4e4e3aba90cb",
+      "post_id": "watch-ig-c08641b0c325b44d59d2",
       "title": "Publicación de Ajuntament de Sóller Instagram",
-      "summary": "La publicación trata de un taller. Referencias: records, Nadal, fan, mans.",
+      "summary": "La publicación trata de un taller y las inscripciones. Hora mencionada: 10.00.",
       "source": "Ajuntament de Sóller Instagram",
       "source_id": "watched-instagram-ajuntament_de_soller",
       "source_type": "social",
       "category": "agenda",
       "language": "es",
-      "published_at": "2026-12-22T18:27:56+00:00",
-      "original_url": "https://www.instagram.com/p/DhQsj-kgPqi/",
-      "content_policy": "generated_social_summary",
-      "rights_status": "platform_embed",
-      "platforms": [
-        "facebook"
-      ],
-      "image_url": "",
-      "watch_instagram": true
-    },
-    {
-      "post_id": "watch-ig-64499936e6f79c2647db",
-      "title": "Publicación de Visit Sóller",
-      "summary": "La publicación menciona: valle, Sóller, toda, calidez, Mediterráneo.",
-      "source": "Visit Sóller",
-      "source_id": "watched-instagram-visit_soller",
-      "source_type": "social",
-      "category": "news",
-      "language": "es",
-      "published_at": "2026-12-22T18:05:51+00:00",
-      "original_url": "https://www.instagram.com/p/DhQqBkyjbr9/",
+      "published_at": "2026-12-22T19:43:36+00:00",
+      "original_url": "https://www.instagram.com/p/DhQ1OHlgD2V/",
       "content_policy": "generated_social_summary",
       "rights_status": "platform_embed",
       "platforms": [
