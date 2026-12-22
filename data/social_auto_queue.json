@@ -1,26 +1,48 @@
 {
   "version": 1,
   "enabled": true,
-  "generated_at": "2026-12-22T08:06:10.663245+00:00",
+  "generated_at": "2026-12-22T08:49:13.473743+00:00",
   "entries": [
     {
-      "post_id": "53abdcbc301de8ed0f19",
-      "title": "Quatre formigues vengudes de fora de les Balears",
+      "post_id": "5282cedcd61d39198714",
+      "title": "Un endemisme de les Coves del Drac que no ho era",
       "summary": "",
       "source": "MUCBO · Jardí Botànic i Museu de Ciències Naturals",
       "source_id": "mucbo-noticies",
       "source_type": "institution",
       "category": "culture",
       "language": "ca",
-      "published_at": "2026-12-22T07:58:35+00:00",
-      "original_url": "https://mucbo.org/quatre-formigues-vengudes-de-fora-de-les-balears/",
+      "published_at": "2026-12-22T08:12:52+00:00",
+      "original_url": "https://mucbo.org/un-endemisme-de-les-coves-del-drac-que-no-ho-era/",
       "content_policy": "headline_date_link_only",
       "rights_status": "link_only_no_media_license",
       "platforms": [
         "facebook",
         "instagram"
       ],
-      "image_url": "https://soller-ara.github.io/soller-ara/assets/generated/social/53abdcbc301de8ed0f19.jpg"
+      "image_url": "https://soller-ara.github.io/soller-ara/assets/generated/social/5282cedcd61d39198714.jpg"
+    },
+    {
+      "post_id": "9a8192a6646bb739ffdc",
+      "title": "Aviso. Nivel amarillo. Costeros. Sierra Tramontana",
+      "summary": "Aviso de costeros de nivel amarillo de 09:00 22-12-2026 CET (UTC+1) a 23:59 22-12-2026 CET (UTC+1).",
+      "source": "AEMET · Serra de Tramuntana",
+      "source_id": "aemet-avisos-mallorca",
+      "source_type": "official",
+      "category": "alerts",
+      "language": "es",
+      "published_at": "2026-12-22T08:00:01+00:00",
+      "alert_status": "active",
+      "alert_valid_from": "2026-12-22T08:00:00+00:00",
+      "alert_valid_until": "2026-12-22T22:59:00+00:00",
+      "original_url": "https://www.aemet.es/documentos_d/eltiempo/prediccion/avisos/cap/Z_CAP_C_LEMM_20261222080001_AFAZ645401COCO2223.xml",
+      "content_policy": "short_factual_excerpt",
+      "rights_status": "reuse_authorized_with_attribution",
+      "platforms": [
+        "facebook",
+        "instagram"
+      ],
+      "image_url": "https://soller-ara.github.io/soller-ara/assets/generated/social/9a8192a6646bb739ffdc.jpg"
     }
   ]
 }
