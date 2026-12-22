@@ -763,7 +763,7 @@ window.SOLLER_ARA_DATA = {
     },
     {
       "id": "9b0e4fa76d5b136984ad",
-      "category": "sports",
+      "category": "news",
       "source_id": "ara-balears-soller",
       "source": "ARA Balears",
       "source_type": "media",
@@ -27631,6 +27631,6 @@ window.SOLLER_ARA_DATA = {
     }
   ],
   "sources_checked_at": "2026-12-22T20:07:02.014960+00:00",
-  "fetched_at": "2026-12-22T20:11:21.401323+00:00",
+  "fetched_at": "2026-12-22T20:14:55.001084+00:00",
   "watch_scheduled_at": "2026-12-22T20:06:53.086930+00:00"
 };

@@ -2,6 +2,16 @@
   "version": 1,
   "entries": [
     {
+      "id": "888631571d84fb96",
+      "timestamp": "2026-12-22T20:14:55.088476+00:00",
+      "action": "reclassify",
+      "area": "moderation",
+      "target_id": "9b0e4fa76d5b136984ad",
+      "title": "Els ports de Pollença, Alcúdia i Sóller acumulen gairebé un miler de pisos turístics en plena emergència de l’habitatge",
+      "detail": "Acción de moderación completada desde Administración",
+      "status": "success"
+    },
+    {
       "id": "c7626c6264d0f39e",
       "timestamp": "2026-12-22T20:11:21.497710+00:00",
       "action": "publish",
@@ -2488,16 +2498,6 @@
       "area": "publications",
       "target_id": "soller-ara-b73b6be0b00a9022",
       "title": "Article setmanal.",
-      "detail": "Publicación propia creada desde Administración",
-      "status": "success"
-    },
-    {
-      "id": "4143cff96ed0fb6b",
-      "timestamp": "2026-10-01T18:51:19.111954+00:00",
-      "action": "publish",
-      "area": "publications",
-      "target_id": "soller-ara-1a1810a721b7f094",
-      "title": "Mobilitat local",
       "detail": "Publicación propia creada desde Administración",
       "status": "success"
     }
