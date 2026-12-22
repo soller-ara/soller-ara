@@ -1,13 +1,19 @@
 {
   "version": 1,
   "month": "2026-12",
-  "requests_this_month": 1509,
-  "credits": 0.9850638475000038,
-  "refilled_at": "2026-12-22T07:00:43.844843+00:00",
+  "requests_this_month": 1512,
+  "credits": 0.9798441891666707,
+  "refilled_at": "2026-12-22T08:00:37.581253+00:00",
   "queries": {
     "Sóller": {
-      "checked_at": "2026-12-22T06:00:39.976508+00:00",
+      "checked_at": "2026-12-22T08:00:37.581253+00:00",
       "results": [
+        {
+          "title": "La rebaja del canon a los pescadores podría desbloquear la reapertura del servicio sanitario del Port de Sóller",
+          "url": "https://www.diariodemallorca.es/part-forana/2026/12/21/rebaja-canon-pescadores-desbloquear-reapertura-137691473.html",
+          "published_at": "2026-12-21T06:35:39Z",
+          "lang": "es"
+        },
         {
           "title": "Armengol fulmina a Rosario como Aznar a Cañellas",
           "url": "https://www.diariodemallorca.es/mallorca/2026/12/20/armengol-fulmina-rosario-aznar-canellas-137676825.html",
@@ -341,8 +347,14 @@
       ]
     },
     "Port de Sóller": {
-      "checked_at": "2026-12-22T06:00:39.976508+00:00",
+      "checked_at": "2026-12-22T08:00:37.581253+00:00",
       "results": [
+        {
+          "title": "La rebaja del canon a los pescadores podría desbloquear la reapertura del servicio sanitario del Port de Sóller",
+          "url": "https://www.diariodemallorca.es/part-forana/2026/12/21/rebaja-canon-pescadores-desbloquear-reapertura-137691473.html",
+          "published_at": "2026-12-21T06:35:39Z",
+          "lang": "es"
+        },
         {
           "title": "Pilotades | Las competiciones dirimen la última jornada de 2026",
           "url": "https://www.diariodemallorca.es/deportes/2026/12/19/pilotades-competiciones-dirimen-ultima-jornada-137653390.html",
@@ -388,7 +400,7 @@
       ]
     },
     "Fornalutx": {
-      "checked_at": "2026-12-22T06:00:39.976508+00:00",
+      "checked_at": "2026-12-22T08:00:37.581253+00:00",
       "results": [
         {
           "title": "Horarios de las Matines en Mallorca 2026: a qué hora se celebra la misa de Nochebuena en cada iglesia de Palma y los pueblos",
