@@ -2,6 +2,16 @@
   "version": 1,
   "entries": [
     {
+      "id": "b54e78384d20e83c",
+      "timestamp": "2026-12-22T15:36:31.993519+00:00",
+      "action": "publish",
+      "area": "publications",
+      "target_id": "soller-ara-60693353e287993e",
+      "title": "Un racó, una història: Can Prunera",
+      "detail": "Publicación propia creada desde Administración",
+      "status": "success"
+    },
+    {
       "id": "97fc78af4d93acc9",
       "timestamp": "2026-12-21T10:28:34.046258+00:00",
       "action": "publish",
@@ -2489,16 +2499,6 @@
       "target_id": "soller-ara-926b67502865e3b1",
       "title": "Resum d’actuacions policials.",
       "detail": "Publicación propia editada desde Administración",
-      "status": "success"
-    },
-    {
-      "id": "179a25d875c2dc2d",
-      "timestamp": "2026-10-01T14:56:25.606295+00:00",
-      "action": "publish",
-      "area": "publications",
-      "target_id": "soller-ara-926b67502865e3b1",
-      "title": "Resum d’actuacions policials.",
-      "detail": "Publicación propia creada desde Administración",
       "status": "success"
     }
   ]

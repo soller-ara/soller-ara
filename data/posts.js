@@ -721,7 +721,7 @@ window.SOLLER_ARA_DATA = {
     }
   ],
   "social_integration_status": [],
-  "post_count": 897,
+  "post_count": 898,
   "related_pair_count": 438,
   "errors": [
     {
@@ -738,6 +738,27 @@ window.SOLLER_ARA_DATA = {
     }
   ],
   "posts": [
+    {
+      "id": "soller-ara-60693353e287993e",
+      "category": "culture",
+      "source_id": "manual-bcfd5799a31d",
+      "source": "Can Prunera",
+      "source_type": "own",
+      "language": "ca",
+      "locality": "Sóller",
+      "published_at": "2026-12-22T15:36:31.851362+00:00",
+      "show_in_now": true,
+      "content_type": "social_link",
+      "title": "Un racó, una història: Can Prunera",
+      "summary": "Al carrer de sa Lluna, aquesta façana modernista explica una part de la història de Sóller. Can Prunera es va construir entre 1909 i 1911, quan la família Magraner va tornar de França amb el gust per l'Art Nouveau. Avui és un museu modernista. Hi heu entrat mai? Quin detall de la casa vos va cridar més l'atenció? Imatge: Xispa · equip Sóller Ara. Foto: Enric · CC BY-SA 4.0 · Wikimedia Commons. Font: Can Prunera",
+      "url": "https://soller-ara.github.io/soller-ara/noticies/soller-ara-60693353e287993e.html",
+      "content_policy": "manual_link_reference",
+      "rights_status": "no_reuse_reference_only",
+      "image_allowed": true,
+      "original_url": "https://www.instagram.com/p/DhQX8Qvj3xw/",
+      "media_url": "https://soller-ara.github.io/soller-ara/assets/generated/soller-ara-60693353e287993e.jpg",
+      "media_type": "image"
+    },
     {
       "id": "watch-ig-9f3416b98f9df9c0fcb4",
       "source_id": "watched-instagram-serveissocialssoller",
@@ -27162,6 +27183,6 @@ window.SOLLER_ARA_DATA = {
     }
   ],
   "sources_checked_at": "2026-12-22T15:06:35.088716+00:00",
-  "fetched_at": "2026-12-22T15:06:35.088716+00:00",
+  "fetched_at": "2026-12-22T15:36:31.924224+00:00",
   "watch_scheduled_at": "2026-12-22T15:06:27.553024+00:00"
 };
