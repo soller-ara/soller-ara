@@ -2,6 +2,16 @@
   "version": 1,
   "entries": [
     {
+      "id": "bd043ccfc5a2faf3",
+      "timestamp": "2026-12-22T20:15:54.462089+00:00",
+      "action": "reclassify",
+      "area": "moderation",
+      "target_id": "watch-ig-6d9bde650e8aefa6b4b9",
+      "title": "Publicación de Club Basquest Juventut Mariana",
+      "detail": "Acción de moderación completada desde Administración",
+      "status": "success"
+    },
+    {
       "id": "888631571d84fb96",
       "timestamp": "2026-12-22T20:14:55.088476+00:00",
       "action": "reclassify",
@@ -2488,16 +2498,6 @@
       "area": "publications",
       "target_id": "soller-ara-b88e49826baa1d3c",
       "title": "Ajuntament de Deià -",
-      "detail": "Publicación propia creada desde Administración",
-      "status": "success"
-    },
-    {
-      "id": "228819d4681fd43b",
-      "timestamp": "2026-10-02T06:58:35.893741+00:00",
-      "action": "publish",
-      "area": "publications",
-      "target_id": "soller-ara-b73b6be0b00a9022",
-      "title": "Article setmanal.",
       "detail": "Publicación propia creada desde Administración",
       "status": "success"
     }

@@ -1118,7 +1118,7 @@
       "platform": "Instagram",
       "account": "@joventutmariana",
       "language": "es",
-      "category": "news",
+      "category": "sports",
       "locality": "Sóller",
       "published_at": "2026-12-22T12:01:17+00:00",
       "collected_at": "2026-12-22T13:12:23.801102+00:00",
@@ -27631,6 +27631,6 @@
     }
   ],
   "sources_checked_at": "2026-12-22T20:07:02.014960+00:00",
-  "fetched_at": "2026-12-22T20:14:55.001084+00:00",
+  "fetched_at": "2026-12-22T20:15:54.381260+00:00",
   "watch_scheduled_at": "2026-12-22T20:06:53.086930+00:00"
 }
