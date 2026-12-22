@@ -30125,6 +30125,20 @@
       "mode": "automatic_collected",
       "recorded_at": "2026-12-22T21:06:37.406450+00:00",
       "error": "No se pudo consultar la vista previa en Meta (RuntimeError) [code=10, subcode=None]."
+    },
+    {
+      "post_id": "watch-ig-707f1f1b5dc45bc64ff4",
+      "platform": "facebook",
+      "status": "review_required",
+      "remote_id": "",
+      "remote_url": "",
+      "title": "Publicación de Col.legi Sagrats Cors Sóller",
+      "post_url": "https://www.instagram.com/reel/DhQ65RMSfmh/",
+      "source": "Col.legi Sagrats Cors Sóller",
+      "source_id": "watched-instagram-col.legisagratscorssoller",
+      "mode": "automatic_collected",
+      "recorded_at": "2026-12-22T22:07:15.355792+00:00",
+      "error": "No se pudo consultar la vista previa en Meta (RuntimeError) [code=10, subcode=None]."
     }
   ],
   "cooldowns": {
