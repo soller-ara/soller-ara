@@ -1,26 +1,26 @@
 {
   "version": 1,
   "enabled": true,
-  "generated_at": "2026-12-22T08:49:13.473743+00:00",
+  "generated_at": "2026-12-22T09:06:31.414199+00:00",
   "entries": [
     {
-      "post_id": "5282cedcd61d39198714",
-      "title": "Un endemisme de les Coves del Drac que no ho era",
-      "summary": "",
-      "source": "MUCBO · Jardí Botànic i Museu de Ciències Naturals",
-      "source_id": "mucbo-noticies",
-      "source_type": "institution",
-      "category": "culture",
-      "language": "ca",
-      "published_at": "2026-12-22T08:12:52+00:00",
-      "original_url": "https://mucbo.org/un-endemisme-de-les-coves-del-drac-que-no-ho-era/",
-      "content_policy": "headline_date_link_only",
-      "rights_status": "link_only_no_media_license",
+      "post_id": "watch-ig-887d935af6e89ab89a0c",
+      "title": "Publicación de Seny i Sentit Sóller",
+      "summary": "La publicación menciona: Tot, l’equip, Seny, Sentit, vos.",
+      "source": "Seny i Sentit Sóller",
+      "source_id": "watched-instagram-seny_i_sentit",
+      "source_type": "social",
+      "category": "news",
+      "language": "es",
+      "published_at": "2026-12-22T08:28:27+00:00",
+      "original_url": "https://www.instagram.com/reel/DhPntoDRWJM/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
       "platforms": [
-        "facebook",
-        "instagram"
+        "facebook"
       ],
-      "image_url": "https://soller-ara.github.io/soller-ara/assets/generated/social/5282cedcd61d39198714.jpg"
+      "image_url": "",
+      "watch_instagram": true
     },
     {
       "post_id": "9a8192a6646bb739ffdc",
@@ -39,10 +39,28 @@
       "content_policy": "short_factual_excerpt",
       "rights_status": "reuse_authorized_with_attribution",
       "platforms": [
-        "facebook",
         "instagram"
       ],
       "image_url": "https://soller-ara.github.io/soller-ara/assets/generated/social/9a8192a6646bb739ffdc.jpg"
+    },
+    {
+      "post_id": "watch-ig-ab99b205c06dded85b29",
+      "title": "Publicación de MUCBO Sóller",
+      "summary": "La publicación menciona: MUCBO, Fundació, Jardí, Botànic, Sóller.",
+      "source": "MUCBO Sóller",
+      "source_id": "watched-instagram-mucbosoller",
+      "source_type": "social",
+      "category": "news",
+      "language": "es",
+      "published_at": "2026-12-22T07:36:47+00:00",
+      "original_url": "https://www.instagram.com/p/DhPhvmboqvx/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "platforms": [
+        "facebook"
+      ],
+      "image_url": "",
+      "watch_instagram": true
     }
   ]
 }

@@ -7338,6 +7338,48 @@
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "Bon dia!! Us facilitam es recull d'algunes de les incidències més rellevants: ☎️ Ens informen que una persona s'ha desplomat…"
+    },
+    {
+      "id": "watch-ig-ab99b205c06dded85b29",
+      "source_id": "watched-instagram-mucbosoller",
+      "source": "MUCBO Sóller",
+      "source_type": "social",
+      "platform": "Instagram",
+      "account": "@mucbosoller",
+      "language": "es",
+      "category": "news",
+      "locality": "Sóller",
+      "published_at": "2026-12-22T07:36:47+00:00",
+      "collected_at": "2026-12-22T09:06:26.791943+00:00",
+      "title": "Publicación de MUCBO Sóller",
+      "summary": "La publicación menciona: MUCBO, Fundació, Jardí, Botànic, Sóller.",
+      "url": "https://www.instagram.com/p/DhPhvmboqvx/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "image_allowed": false,
+      "watch_instagram": true,
+      "instagram_caption": "Des del MUCBO | Fundació Jardí Botànic de Sóller – Museu Balear de Ciències Naturals, vos desitjam unes molt bones…"
+    },
+    {
+      "id": "watch-ig-887d935af6e89ab89a0c",
+      "source_id": "watched-instagram-seny_i_sentit",
+      "source": "Seny i Sentit Sóller",
+      "source_type": "social",
+      "platform": "Instagram",
+      "account": "@seny_i_sentit",
+      "language": "es",
+      "category": "news",
+      "locality": "Sóller",
+      "published_at": "2026-12-22T08:28:27+00:00",
+      "collected_at": "2026-12-22T09:06:26.791943+00:00",
+      "title": "Publicación de Seny i Sentit Sóller",
+      "summary": "La publicación menciona: Tot, l’equip, Seny, Sentit, vos.",
+      "url": "https://www.instagram.com/reel/DhPntoDRWJM/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "image_allowed": false,
+      "watch_instagram": true,
+      "instagram_caption": "Tot l’equip de Seny I Sentit vos desitjam que tengueu unes festes entranyables amb els vostres estimats. Molts d’anys I…"
     }
   ],
   "seen": [
@@ -7705,7 +7747,9 @@
     "DhOJ6XfItCx",
     "DhOWJcygC1G",
     "DhOdxLoAl1U",
-    "DhPbQMFsjqN"
+    "DhPbQMFsjqN",
+    "DhPhvmboqvx",
+    "DhPntoDRWJM"
   ],
   "started_at": "2026-12-03T16:56:48.333107+00:00"
 }
