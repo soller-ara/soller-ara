@@ -15575,23 +15575,6 @@
     {
       "post_id": "82e6aaea04f389363736",
       "platform": "instagram",
-      "status": "publishing",
-      "remote_id": "",
-      "remote_url": "",
-      "title": "La planta hotelera de Mallorca que roman oberta es concentra a Platja de Palma i a Sóller",
-      "post_url": "https://www.youtube.com/watch?v=FXNjMgziNrw",
-      "source": "IB3 Notícies · YouTube",
-      "source_id": "youtube-ib3-noticies-soller",
-      "mode": "automatic_collected",
-      "recorded_at": "2026-11-21T14:08:15.685587+00:00",
-      "error": "",
-      "retry_requested": true,
-      "container_id": "18127628593905740",
-      "stage": "media_publish"
-    },
-    {
-      "post_id": "82e6aaea04f389363736",
-      "platform": "instagram",
       "status": "success",
       "remote_id": "17925972765220249",
       "remote_url": "https://www.instagram.com/p/DgAaMXboOWW/",
@@ -30127,6 +30110,20 @@
       "source_id": "watched-instagram-visit_soller",
       "mode": "automatic_collected",
       "recorded_at": "2026-12-22T20:07:55.931185+00:00",
+      "error": "No se pudo consultar la vista previa en Meta (RuntimeError) [code=10, subcode=None]."
+    },
+    {
+      "post_id": "watch-ig-c08641b0c325b44d59d2",
+      "platform": "facebook",
+      "status": "review_required",
+      "remote_id": "",
+      "remote_url": "",
+      "title": "Publicación de Ajuntament de Sóller Instagram",
+      "post_url": "https://www.instagram.com/p/DhQ1OHlgD2V/",
+      "source": "Ajuntament de Sóller Instagram",
+      "source_id": "watched-instagram-ajuntament_de_soller",
+      "mode": "automatic_collected",
+      "recorded_at": "2026-12-22T21:06:37.406450+00:00",
       "error": "No se pudo consultar la vista previa en Meta (RuntimeError) [code=10, subcode=None]."
     }
   ],
