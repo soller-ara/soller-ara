@@ -7737,6 +7737,27 @@
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "💫✨ Hi ha dies de Nadal que es teixeixen entre jocs, misteris i històries per compartir. Demà dimecres, 23 de…"
+    },
+    {
+      "id": "watch-ig-707f1f1b5dc45bc64ff4",
+      "source_id": "watched-instagram-col.legisagratscorssoller",
+      "source": "Col.legi Sagrats Cors Sóller",
+      "source_type": "social",
+      "platform": "Instagram",
+      "account": "@col.legisagratscorssoller",
+      "language": "es",
+      "category": "news",
+      "locality": "Sóller",
+      "published_at": "2026-12-22T20:34:19+00:00",
+      "collected_at": "2026-12-22T22:06:36.131661+00:00",
+      "title": "Publicación de Col.legi Sagrats Cors Sóller",
+      "summary": "La publicación menciona: ens, trobam, aquí, Nadal, Compartint.",
+      "url": "https://www.instagram.com/reel/DhQ65RMSfmh/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "image_allowed": false,
+      "watch_instagram": true,
+      "instagram_caption": "Que bé ens trobam aquí, que bé ens trobam per Nadal! Compartint somriures i moments que ens uneixen. Tot l’alumnat…"
     }
   ],
   "seen": [
@@ -8115,6 +8136,7 @@
     "DhPrljrNA_A",
     "DhPyIBvAh_V",
     "DhQ1OHlgD2V",
+    "DhQ65RMSfmh",
     "DhQAT9MlVE7",
     "DhQGyHVooFL",
     "DhQWtr6JYMh",
