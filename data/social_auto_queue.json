@@ -1,26 +1,6 @@
 {
   "version": 1,
   "enabled": true,
-  "generated_at": "2026-12-22T14:07:06.798749+00:00",
-  "entries": [
-    {
-      "post_id": "watch-ig-9f3416b98f9df9c0fcb4",
-      "title": "Publicación de Serveis Socials de Sóller",
-      "summary": "La publicación trata de las inscripciones y los horarios. Referencias: Gimcana, TRIA, NADAL, JUGUEM.",
-      "source": "Serveis Socials de Sóller",
-      "source_id": "watched-instagram-serveissocialssoller",
-      "source_type": "social",
-      "category": "news",
-      "language": "es",
-      "published_at": "2026-12-22T12:57:55+00:00",
-      "original_url": "https://www.instagram.com/p/DhQGyHVooFL/",
-      "content_policy": "generated_social_summary",
-      "rights_status": "platform_embed",
-      "platforms": [
-        "facebook"
-      ],
-      "image_url": "",
-      "watch_instagram": true
-    }
-  ]
+  "generated_at": null,
+  "entries": []
 }

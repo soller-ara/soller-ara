@@ -1,12 +1,12 @@
 {
   "version": 1,
   "month": "2026-12",
-  "requests_this_month": 1530,
-  "credits": 0.9882613916666716,
-  "refilled_at": "2026-12-22T14:00:47.681896+00:00",
+  "requests_this_month": 1533,
+  "credits": 0.9865518416666714,
+  "refilled_at": "2026-12-22T15:00:45.630436+00:00",
   "queries": {
     "Sóller": {
-      "checked_at": "2026-12-22T13:01:04.098859+00:00",
+      "checked_at": "2026-12-22T15:00:45.630436+00:00",
       "results": [
         {
           "title": "La rebaja del canon a los pescadores podría desbloquear la reapertura del servicio sanitario del Port de Sóller",
@@ -429,11 +429,11 @@
       ]
     },
     "Biniaraix": {
-      "checked_at": "2026-12-22T13:01:04.098859+00:00",
+      "checked_at": "2026-12-22T15:00:45.630436+00:00",
       "results": []
     },
     "Deià": {
-      "checked_at": "2026-12-22T13:01:04.098859+00:00",
+      "checked_at": "2026-12-22T15:00:45.630436+00:00",
       "results": [
         {
           "title": "Horarios de las Matines en Mallorca 2026: a qué hora se celebra la misa de Nochebuena en cada iglesia de Palma y los pueblos",
