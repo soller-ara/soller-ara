@@ -1,19 +1,19 @@
 {
   "version": 1,
   "enabled": true,
-  "generated_at": "2026-12-22T12:06:07.377728+00:00",
+  "generated_at": "2026-12-22T13:12:29.864952+00:00",
   "entries": [
     {
-      "post_id": "watch-ig-4b8e56d185bb3882d5f9",
-      "title": "Publicación de Ajuntament de Sóller Instagram",
-      "summary": "La publicación trata de los horarios. Referencias: NOUS, HORARIS, RECOLLIDA, PORTA.",
-      "source": "Ajuntament de Sóller Instagram",
-      "source_id": "watched-instagram-ajuntament_de_soller",
+      "post_id": "watch-ig-6d9bde650e8aefa6b4b9",
+      "title": "Publicación de Club Basquest Juventut Mariana",
+      "summary": "La publicación menciona: Arribam, Nadal, nou, recull, caps.",
+      "source": "Club Basquest Juventut Mariana",
+      "source_id": "watched-instagram-joventutmariana",
       "source_type": "social",
-      "category": "services",
+      "category": "news",
       "language": "es",
-      "published_at": "2026-12-22T11:11:27+00:00",
-      "original_url": "https://www.instagram.com/p/DhP6cqbg6ts/",
+      "published_at": "2026-12-22T12:01:17+00:00",
+      "original_url": "https://www.instagram.com/p/DhQAT9MlVE7/",
       "content_policy": "generated_social_summary",
       "rights_status": "platform_embed",
       "platforms": [
@@ -23,9 +23,47 @@
       "watch_instagram": true
     },
     {
-      "post_id": "2e449ba6f4c09fe0abb7",
-      "title": "Aviso. Nivel amarillo. Vientos. Sierra Tramontana",
-      "summary": "Aviso de rachas máximas de nivel amarillo de 00:00 23-12-2026 CET (UTC+1) a 11:59 23-12-2026 CET (UTC+1).",
+      "post_id": "watch-ig-421c31d6d023ee6b132c",
+      "title": "Publicación de Batualmon Sóller",
+      "summary": "La publicación menciona: batucada, desitgem, Bon, Nadal, tope.",
+      "source": "Batualmon Sóller",
+      "source_id": "watched-instagram-batualmonsoller",
+      "source_type": "social",
+      "category": "news",
+      "language": "es",
+      "published_at": "2026-12-22T11:07:57+00:00",
+      "original_url": "https://www.instagram.com/p/DhP6MEyIRtG/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "platforms": [
+        "facebook"
+      ],
+      "image_url": "",
+      "watch_instagram": true
+    },
+    {
+      "post_id": "watch-ig-e61399d764f90598fac0",
+      "title": "Publicación de Ajuntament de Sóller Instagram",
+      "summary": "La publicación menciona: millors, desitjos, totes, llars, aquestes.",
+      "source": "Ajuntament de Sóller Instagram",
+      "source_id": "watched-instagram-ajuntament_de_soller",
+      "source_type": "social",
+      "category": "news",
+      "language": "es",
+      "published_at": "2026-12-22T11:02:52+00:00",
+      "original_url": "https://www.instagram.com/p/DhP5CeWA0Pc/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "platforms": [
+        "facebook"
+      ],
+      "image_url": "",
+      "watch_instagram": true
+    },
+    {
+      "post_id": "b97f461d6bd15e60df3f",
+      "title": "Aviso. Nivel amarillo. Costeros. Sierra Tramontana",
+      "summary": "Aviso de costeros de nivel amarillo de 11:00 23-12-2026 CET (UTC+1) a 17:59 23-12-2026 CET (UTC+1).",
       "source": "AEMET · Serra de Tramuntana",
       "source_id": "aemet-avisos-mallorca",
       "source_type": "official",
@@ -33,16 +71,16 @@
       "language": "es",
       "published_at": "2026-12-22T09:21:44+00:00",
       "alert_status": "scheduled",
-      "alert_valid_from": "2026-12-22T23:00:00+00:00",
-      "alert_valid_until": "2026-12-23T10:59:00+00:00",
-      "original_url": "https://www.aemet.es/documentos_d/eltiempo/prediccion/avisos/cap/Z_CAP_C_LEMM_20261222092144_AFAZ645401VIRM2311.xml",
+      "alert_valid_from": "2026-12-23T10:00:00+00:00",
+      "alert_valid_until": "2026-12-23T16:59:00+00:00",
+      "original_url": "https://www.aemet.es/documentos_d/eltiempo/prediccion/avisos/cap/Z_CAP_C_LEMM_20261222092144_AFAZ645401COCO2317.xml",
       "content_policy": "short_factual_excerpt",
       "rights_status": "reuse_authorized_with_attribution",
       "platforms": [
         "facebook",
         "instagram"
       ],
-      "image_url": "https://soller-ara.github.io/soller-ara/assets/generated/social/2e449ba6f4c09fe0abb7.jpg"
+      "image_url": "https://soller-ara.github.io/soller-ara/assets/generated/social/b97f461d6bd15e60df3f.jpg"
     }
   ]
 }

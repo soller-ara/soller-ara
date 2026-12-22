@@ -7506,6 +7506,48 @@
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "🚮⚠️NOUS HORARIS DE RECOLLIDA PORTA A PORTA PER AQUESTS PROPERS DIES ⚠️🚮"
+    },
+    {
+      "id": "watch-ig-421c31d6d023ee6b132c",
+      "source_id": "watched-instagram-batualmonsoller",
+      "source": "Batualmon Sóller",
+      "source_type": "social",
+      "platform": "Instagram",
+      "account": "@batualmonsoller",
+      "language": "es",
+      "category": "news",
+      "locality": "Sóller",
+      "published_at": "2026-12-22T11:07:57+00:00",
+      "collected_at": "2026-12-22T13:12:23.801102+00:00",
+      "title": "Publicación de Batualmon Sóller",
+      "summary": "La publicación menciona: batucada, desitgem, Bon, Nadal, tope.",
+      "url": "https://www.instagram.com/p/DhP6MEyIRtG/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "image_allowed": false,
+      "watch_instagram": true,
+      "instagram_caption": "Des de la batucada us desitgem Bon Nadal i un 2027 a tope 🎄🥁 Gràcies per seguir el ritme tot…"
+    },
+    {
+      "id": "watch-ig-6d9bde650e8aefa6b4b9",
+      "source_id": "watched-instagram-joventutmariana",
+      "source": "Club Basquest Juventut Mariana",
+      "source_type": "social",
+      "platform": "Instagram",
+      "account": "@joventutmariana",
+      "language": "es",
+      "category": "news",
+      "locality": "Sóller",
+      "published_at": "2026-12-22T12:01:17+00:00",
+      "collected_at": "2026-12-22T13:12:23.801102+00:00",
+      "title": "Publicación de Club Basquest Juventut Mariana",
+      "summary": "La publicación menciona: Arribam, Nadal, nou, recull, caps.",
+      "url": "https://www.instagram.com/p/DhQAT9MlVE7/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "image_allowed": false,
+      "watch_instagram": true,
+      "instagram_caption": "Arribam al Nadal amb un nou recull dels caps de setmana de la família del joventutmariana 🏀👏! 📷(1/2): Les nostres…"
     }
   ],
   "seen": [
@@ -7875,13 +7917,15 @@
     "DhOdxLoAl1U",
     "DhP15QKn-k4",
     "DhP5CeWA0Pc",
+    "DhP6MEyIRtG",
     "DhP6cqbg6ts",
     "DhPbQMFsjqN",
     "DhPhvmboqvx",
     "DhPntoDRWJM",
     "DhPq6-NAzwO",
     "DhPrljrNA_A",
-    "DhPyIBvAh_V"
+    "DhPyIBvAh_V",
+    "DhQAT9MlVE7"
   ],
   "started_at": "2026-12-03T16:56:48.333107+00:00"
 }
