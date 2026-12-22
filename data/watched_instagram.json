@@ -7758,6 +7758,48 @@
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "Que bé ens trobam aquí, que bé ens trobam per Nadal! Compartint somriures i moments que ens uneixen. Tot l’alumnat…"
+    },
+    {
+      "id": "watch-ig-5e2c2b0c9b78039311dd",
+      "source_id": "watched-instagram-ascpcandulce",
+      "source": "ASCP Can Dulce",
+      "source_type": "social",
+      "platform": "Instagram",
+      "account": "@ascpcandulce",
+      "language": "es",
+      "category": "news",
+      "locality": "Sóller",
+      "published_at": "2026-12-22T21:34:25+00:00",
+      "collected_at": "2026-12-22T23:10:30.157766+00:00",
+      "title": "Publicación de ASCP Can Dulce",
+      "summary": "La publicación menciona: S'altre, dia, donàrem, premis, d'una.",
+      "url": "https://www.instagram.com/p/DhRB50bJDHV/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "image_allowed": false,
+      "watch_instagram": true,
+      "instagram_caption": "S'altre dia donàrem els premis d'una nova edició del concurs de taules parades a Can Dulce! ✨ Un any més…"
+    },
+    {
+      "id": "watch-ig-bb47341c940dde7826f9",
+      "source_id": "watched-instagram-iesguillemcolomcasasnoves",
+      "source": "IES Guillem Colom Casasnovas",
+      "source_type": "social",
+      "platform": "Instagram",
+      "account": "@iesguillemcolomcasasnoves",
+      "language": "es",
+      "category": "news",
+      "locality": "Sóller",
+      "published_at": "2026-12-22T21:44:32+00:00",
+      "collected_at": "2026-12-22T23:10:30.157766+00:00",
+      "title": "Publicación de IES Guillem Colom Casasnovas",
+      "summary": "La publicación menciona: nostre, centre, fet, anys, Quatre.",
+      "url": "https://www.instagram.com/p/DhRDD7eCCd8/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "image_allowed": false,
+      "watch_instagram": true,
+      "instagram_caption": "Aquest 2026 el nostre centre a fet 45 anys! Quatre dècades i mitja treballant de valent per a oferir una…"
     }
   ],
   "seen": [
@@ -8145,7 +8187,9 @@
     "DhQYm1SgBt9",
     "DhQoO4ZxYC-",
     "DhQqBkyjbr9",
-    "DhQsj-kgPqi"
+    "DhQsj-kgPqi",
+    "DhRB50bJDHV",
+    "DhRDD7eCCd8"
   ],
   "started_at": "2026-12-03T16:56:48.333107+00:00"
 }
