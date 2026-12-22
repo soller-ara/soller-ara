@@ -15491,23 +15491,6 @@
     {
       "post_id": "dd3faceb5fcda3f06b1f",
       "platform": "instagram",
-      "status": "publishing",
-      "remote_id": "",
-      "remote_url": "",
-      "title": "Serveis Socials va atendre 123 víctimes de violència de gènere",
-      "post_url": "https://www.elsoller.cat/soller/local/2026/11/21/354845/serveis-socials-atendre-123-victimes-violencia-genere.html",
-      "source": "Setmanari Sóller",
-      "source_id": "setmanari-soller",
-      "mode": "automatic_collected",
-      "recorded_at": "2026-11-21T11:52:54.728384+00:00",
-      "error": "",
-      "retry_requested": true,
-      "container_id": "18127607905905740",
-      "stage": "media_publish"
-    },
-    {
-      "post_id": "dd3faceb5fcda3f06b1f",
-      "platform": "instagram",
       "status": "success",
       "remote_id": "18132526786850714",
       "remote_url": "https://www.instagram.com/p/DgAKsiPDQRg/",
@@ -30035,6 +30018,34 @@
       "source_id": "watched-instagram-serveissocialssoller",
       "mode": "automatic_collected",
       "recorded_at": "2026-12-22T14:07:39.917103+00:00",
+      "error": "No se pudo consultar la vista previa en Meta (RuntimeError) [code=10, subcode=None]."
+    },
+    {
+      "post_id": "watch-ig-963d77eca9861bc1380c",
+      "platform": "facebook",
+      "status": "review_required",
+      "remote_id": "",
+      "remote_url": "",
+      "title": "Publicación de Ajuntament de Sóller Instagram",
+      "post_url": "https://www.instagram.com/p/DhQYm1SgBt9/",
+      "source": "Ajuntament de Sóller Instagram",
+      "source_id": "watched-instagram-ajuntament_de_soller",
+      "mode": "automatic_collected",
+      "recorded_at": "2026-12-22T17:07:10.625108+00:00",
+      "error": "No se pudo consultar la vista previa en Meta (RuntimeError) [code=10, subcode=None]."
+    },
+    {
+      "post_id": "watch-ig-cfcb7138b0b9bb87dd08",
+      "platform": "facebook",
+      "status": "review_required",
+      "remote_id": "",
+      "remote_url": "",
+      "title": "Publicación de Veu de Sóller Instagram",
+      "post_url": "https://www.instagram.com/p/DhQXmxJpf27/",
+      "source": "Veu de Sóller Instagram",
+      "source_id": "watched-instagram-veudesoller",
+      "mode": "automatic_collected",
+      "recorded_at": "2026-12-22T17:07:10.825147+00:00",
       "error": "No se pudo consultar la vista previa en Meta (RuntimeError) [code=10, subcode=None]."
     }
   ],
