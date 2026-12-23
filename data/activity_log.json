@@ -2,6 +2,16 @@
   "version": 1,
   "entries": [
     {
+      "id": "593063166f4bfa0a",
+      "timestamp": "2026-12-23T15:07:19.106037+00:00",
+      "action": "source-enable",
+      "area": "sources",
+      "target_id": "sa-veu-soller",
+      "title": "Sa Veu de Sóller",
+      "detail": "Cambio de fuente completado desde Administración",
+      "status": "success"
+    },
+    {
       "id": "bd043ccfc5a2faf3",
       "timestamp": "2026-12-22T20:15:54.462089+00:00",
       "action": "reclassify",
@@ -2488,16 +2498,6 @@
       "area": "publications",
       "target_id": "soller-ara-20b544a0b3168b6e",
       "title": "Amics Cans i Moixos Sóller",
-      "detail": "Publicación propia creada desde Administración",
-      "status": "success"
-    },
-    {
-      "id": "8ca0a1b0b83610ff",
-      "timestamp": "2026-10-02T07:04:30.217024+00:00",
-      "action": "publish",
-      "area": "publications",
-      "target_id": "soller-ara-b88e49826baa1d3c",
-      "title": "Ajuntament de Deià -",
       "detail": "Publicación propia creada desde Administración",
       "status": "success"
     }
