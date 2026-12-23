@@ -7821,6 +7821,48 @@
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "Some traditions never fade. Since 1913, our tram has been ringing its bell through the orange groves between Sóller and…"
+    },
+    {
+      "id": "watch-ig-27f26bc4c64618efa6a6",
+      "source_id": "watched-instagram-ajuntament_de_soller",
+      "source": "Ajuntament de Sóller Instagram",
+      "source_type": "social",
+      "platform": "Instagram",
+      "account": "@ajuntament_de_soller",
+      "language": "es",
+      "category": "agenda",
+      "locality": "Sóller",
+      "published_at": "2026-12-23T09:41:26+00:00",
+      "collected_at": "2026-12-23T12:10:25.682383+00:00",
+      "title": "Publicación de Ajuntament de Sóller Instagram",
+      "summary": "La publicación trata de un taller y las inscripciones. Hora mencionada: 10.00.",
+      "url": "https://www.instagram.com/p/DhSVBkjgGxb/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "image_allowed": false,
+      "watch_instagram": true,
+      "instagram_caption": "✨ Hi ha dies de Nadal que es teixeixen entre jocs, misteris i històries per compartir. Avui, 23 de desembre…"
+    },
+    {
+      "id": "watch-ig-8635938241819c0f6f8c",
+      "source_id": "watched-instagram-ajuntament_de_soller",
+      "source": "Ajuntament de Sóller Instagram",
+      "source_type": "social",
+      "platform": "Instagram",
+      "account": "@ajuntament_de_soller",
+      "language": "es",
+      "category": "news",
+      "locality": "Sóller",
+      "published_at": "2026-12-23T10:13:31+00:00",
+      "collected_at": "2026-12-23T12:10:25.682383+00:00",
+      "title": "Publicación de Ajuntament de Sóller Instagram",
+      "summary": "La publicación trata de las inscripciones. Hora mencionada: 17.00 h.",
+      "url": "https://www.instagram.com/p/DhSYraXAq3O/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "image_allowed": false,
+      "watch_instagram": true,
+      "instagram_caption": "💚🎄El Grinch diu que no vengueu. Nosaltres vos hi esperam!! No li agraden els llums, les nadales ni tota aquesta…"
     }
   ],
   "seen": [
@@ -8211,7 +8253,9 @@
     "DhQsj-kgPqi",
     "DhRB50bJDHV",
     "DhRDD7eCCd8",
-    "DhSQZsXqGEu"
+    "DhSQZsXqGEu",
+    "DhSVBkjgGxb",
+    "DhSYraXAq3O"
   ],
   "started_at": "2026-12-03T16:56:48.333107+00:00"
 }
