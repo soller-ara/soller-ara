@@ -1,45 +1,6 @@
 {
   "version": 1,
   "enabled": true,
-  "generated_at": "2026-12-22T23:10:36.269285+00:00",
-  "entries": [
-    {
-      "post_id": "watch-ig-bb47341c940dde7826f9",
-      "title": "Publicación de IES Guillem Colom Casasnovas",
-      "summary": "La publicación menciona: nostre, centre, fet, anys, Quatre.",
-      "source": "IES Guillem Colom Casasnovas",
-      "source_id": "watched-instagram-iesguillemcolomcasasnoves",
-      "source_type": "social",
-      "category": "news",
-      "language": "es",
-      "published_at": "2026-12-22T21:44:32+00:00",
-      "original_url": "https://www.instagram.com/p/DhRDD7eCCd8/",
-      "content_policy": "generated_social_summary",
-      "rights_status": "platform_embed",
-      "platforms": [
-        "facebook"
-      ],
-      "image_url": "",
-      "watch_instagram": true
-    },
-    {
-      "post_id": "watch-ig-5e2c2b0c9b78039311dd",
-      "title": "Publicación de ASCP Can Dulce",
-      "summary": "La publicación menciona: S'altre, dia, donàrem, premis, d'una.",
-      "source": "ASCP Can Dulce",
-      "source_id": "watched-instagram-ascpcandulce",
-      "source_type": "social",
-      "category": "news",
-      "language": "es",
-      "published_at": "2026-12-22T21:34:25+00:00",
-      "original_url": "https://www.instagram.com/p/DhRB50bJDHV/",
-      "content_policy": "generated_social_summary",
-      "rights_status": "platform_embed",
-      "platforms": [
-        "facebook"
-      ],
-      "image_url": "",
-      "watch_instagram": true
-    }
-  ]
+  "generated_at": null,
+  "entries": []
 }
