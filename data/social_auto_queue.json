@@ -1,26 +1,6 @@
 {
   "version": 1,
   "enabled": true,
-  "generated_at": "2026-12-23T04:06:46.138133+00:00",
-  "entries": [
-    {
-      "post_id": "444950529f43eee95cb0",
-      "title": "El misterio de los cuadros de Nishimoto: Sóller custodia casi mil obras del pintor japonés",
-      "summary": "",
-      "source": "Última Hora",
-      "source_id": "ultima-hora-soller",
-      "source_type": "media",
-      "category": "culture",
-      "language": "es",
-      "published_at": "2026-12-23T04:48:01+01:00",
-      "original_url": "https://www.ultimahora.es/noticias/part-forana/2026/12/23/2775563/misterio-cuadros-nishimoto-soller-custodia-casi-mil-obras-del-pintor-japones.html",
-      "content_policy": "headline_date_link_only",
-      "rights_status": "permission_pending",
-      "platforms": [
-        "facebook",
-        "instagram"
-      ],
-      "image_url": "https://soller-ara.github.io/soller-ara/assets/generated/social/444950529f43eee95cb0.jpg"
-    }
-  ]
+  "generated_at": null,
+  "entries": []
 }
