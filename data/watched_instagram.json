@@ -7947,6 +7947,48 @@
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "La primera neu de la temporada cobreix el cim del Puig Major 🔗 Podeu llegir la notícia a l'enllaç de…"
+    },
+    {
+      "id": "watch-ig-71763714ca033d4d1ada",
+      "source_id": "watched-instagram-bibliosoller",
+      "source": "Biblio Sóller",
+      "source_type": "social",
+      "platform": "Instagram",
+      "account": "@bibliosoller",
+      "language": "es",
+      "category": "news",
+      "locality": "Sóller",
+      "published_at": "2026-12-23T13:01:08+00:00",
+      "collected_at": "2026-12-23T15:06:07.172479+00:00",
+      "title": "Publicación de Biblio Sóller",
+      "summary": "La publicación menciona: Pistes, nervis, flor, pell, repte.",
+      "url": "https://www.instagram.com/p/DhSr9MjIZxd/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "image_allowed": false,
+      "watch_instagram": true,
+      "instagram_caption": "Pistes, nervis a flor de pell i un repte màgic per davant! ✨🔑 Avui un grup d'infants s'ha endinsat en…"
+    },
+    {
+      "id": "watch-ig-7d1684e813a2e0b0cc2a",
+      "source_id": "watched-instagram-esverges",
+      "source": "Es Verges",
+      "source_type": "social",
+      "platform": "Instagram",
+      "account": "@esverges",
+      "language": "es",
+      "category": "sports",
+      "locality": "Sóller",
+      "published_at": "2026-12-23T13:52:31+00:00",
+      "collected_at": "2026-12-23T15:06:07.172479+00:00",
+      "title": "Publicación de Es Verges",
+      "summary": "La publicación trata de una competición. Referencias: CONVOCATÒRIA, TORNEIG, NADAL, tenim.",
+      "url": "https://www.instagram.com/p/DhSx1jhDEbi/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "image_allowed": false,
+      "watch_instagram": true,
+      "instagram_caption": "🚨CONVOCATÒRIA TORNEIG DE NADAL 2026🚨 Ja tenim la llista dels 9 gladiadors que es deixaran la pell a la pista…"
     }
   ],
   "seen": [
@@ -8343,7 +8385,9 @@
     "DhSl7OoDlhe",
     "DhSlMcSIdN_",
     "DhSlqGADSbW",
-    "DhSq8ljDTUN"
+    "DhSq8ljDTUN",
+    "DhSr9MjIZxd",
+    "DhSx1jhDEbi"
   ],
   "started_at": "2026-12-03T16:56:48.333107+00:00"
 }

@@ -1,19 +1,19 @@
 {
   "version": 1,
   "enabled": true,
-  "generated_at": "2026-12-23T14:06:21.272792+00:00",
+  "generated_at": "2026-12-23T15:06:13.999577+00:00",
   "entries": [
     {
-      "post_id": "watch-ig-b19a716f323fe7d10d96",
-      "title": "Publicación de Setmanari Sóller Instagram",
-      "summary": "La publicación menciona: primera, neu, temporada, cobreix, cim.",
-      "source": "Setmanari Sóller Instagram",
-      "source_id": "watched-instagram-setmanarisoller",
+      "post_id": "watch-ig-7d1684e813a2e0b0cc2a",
+      "title": "Publicación de Es Verges",
+      "summary": "La publicación trata de una competición. Referencias: CONVOCATÒRIA, TORNEIG, NADAL, tenim.",
+      "source": "Es Verges",
+      "source_id": "watched-instagram-esverges",
       "source_type": "social",
-      "category": "news",
+      "category": "sports",
       "language": "es",
-      "published_at": "2026-12-23T12:52:22+00:00",
-      "original_url": "https://www.instagram.com/p/DhSq8ljDTUN/",
+      "published_at": "2026-12-23T13:52:31+00:00",
+      "original_url": "https://www.instagram.com/p/DhSx1jhDEbi/",
       "content_policy": "generated_social_summary",
       "rights_status": "platform_embed",
       "platforms": [
@@ -23,7 +23,26 @@
       "watch_instagram": true
     },
     {
-      "post_id": "watch-ig-17fad8137cc3bef8d3f9",
+      "post_id": "watch-ig-71763714ca033d4d1ada",
+      "title": "Publicación de Biblio Sóller",
+      "summary": "La publicación menciona: Pistes, nervis, flor, pell, repte.",
+      "source": "Biblio Sóller",
+      "source_id": "watched-instagram-bibliosoller",
+      "source_type": "social",
+      "category": "news",
+      "language": "es",
+      "published_at": "2026-12-23T13:01:08+00:00",
+      "original_url": "https://www.instagram.com/p/DhSr9MjIZxd/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "platforms": [
+        "facebook"
+      ],
+      "image_url": "",
+      "watch_instagram": true
+    },
+    {
+      "post_id": "watch-ig-7824507eec286b85ba4f",
       "title": "Publicación de Veu de Sóller Instagram",
       "summary": "La publicación menciona: Soller, SaVeu, VeuDeSoller.",
       "source": "Veu de Sóller Instagram",
@@ -31,8 +50,8 @@
       "source_type": "social",
       "category": "news",
       "language": "es",
-      "published_at": "2026-12-23T12:06:19+00:00",
-      "original_url": "https://www.instagram.com/p/DhSlqGADSbW/",
+      "published_at": "2026-12-23T12:02:06+00:00",
+      "original_url": "https://www.instagram.com/p/DhSlMcSIdN_/",
       "content_policy": "generated_social_summary",
       "rights_status": "platform_embed",
       "platforms": [
