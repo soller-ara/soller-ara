@@ -1,9 +1,9 @@
 {
   "version": 1,
   "month": "2026-12",
-  "requests_this_month": 1563,
-  "credits": 0.9764958250000051,
-  "refilled_at": "2026-12-23T01:00:33.563216+00:00",
+  "requests_this_month": 1566,
+  "credits": 0.9763534025000049,
+  "refilled_at": "2026-12-23T02:00:33.392309+00:00",
   "queries": {
     "Sóller": {
       "checked_at": "2026-12-23T01:00:33.563216+00:00",
@@ -347,7 +347,7 @@
       ]
     },
     "Port de Sóller": {
-      "checked_at": "2026-12-23T00:00:40.550929+00:00",
+      "checked_at": "2026-12-23T02:00:33.392309+00:00",
       "results": [
         {
           "title": "La rebaja del canon a los pescadores podría desbloquear la reapertura del servicio sanitario del Port de Sóller",
@@ -400,7 +400,7 @@
       ]
     },
     "Fornalutx": {
-      "checked_at": "2026-12-23T00:00:40.550929+00:00",
+      "checked_at": "2026-12-23T02:00:33.392309+00:00",
       "results": [
         {
           "title": "Horarios de las Matines en Mallorca 2026: a qué hora se celebra la misa de Nochebuena en cada iglesia de Palma y los pueblos",
@@ -474,7 +474,7 @@
       ]
     },
     "Deia": {
-      "checked_at": "2026-12-23T00:00:40.550929+00:00",
+      "checked_at": "2026-12-23T02:00:33.392309+00:00",
       "results": [
         {
           "title": "Dues pizzes, 10.000 bitcoins i molts de reptes per al dret",
