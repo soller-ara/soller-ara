@@ -1,13 +1,19 @@
 {
   "version": 1,
   "month": "2026-12",
-  "requests_this_month": 1596,
-  "credits": 0.982504387500005,
-  "refilled_at": "2026-12-23T12:00:40.773491+00:00",
+  "requests_this_month": 1599,
+  "credits": 0.9825395566666715,
+  "refilled_at": "2026-12-23T13:00:40.815694+00:00",
   "queries": {
     "Sóller": {
-      "checked_at": "2026-12-23T11:00:40.190325+00:00",
+      "checked_at": "2026-12-23T13:00:40.815694+00:00",
       "results": [
+        {
+          "title": "Jaume Boada recupera en catalán el testimonio de Percy Waxman en el libro 'Mallorca no té preu'",
+          "url": "https://www.diariodemallorca.es/cultura/2026/12/22/jaume-boada-recupera-catalan-testimonio-137747090.html",
+          "published_at": "2026-12-22T11:51:20Z",
+          "lang": "es"
+        },
         {
           "title": "La rebaja del canon a los pescadores podría desbloquear la reapertura del servicio sanitario del Port de Sóller",
           "url": "https://www.diariodemallorca.es/part-forana/2026/12/21/rebaja-canon-pescadores-desbloquear-reapertura-137691473.html",
@@ -435,12 +441,18 @@
       ]
     },
     "Biniaraix": {
-      "checked_at": "2026-12-23T11:00:40.190325+00:00",
+      "checked_at": "2026-12-23T13:00:40.815694+00:00",
       "results": []
     },
     "Deià": {
-      "checked_at": "2026-12-23T11:00:40.190325+00:00",
+      "checked_at": "2026-12-23T13:00:40.815694+00:00",
       "results": [
+        {
+          "title": "Jaume Boada recupera en catalán el testimonio de Percy Waxman en el libro 'Mallorca no té preu'",
+          "url": "https://www.diariodemallorca.es/cultura/2026/12/22/jaume-boada-recupera-catalan-testimonio-137747090.html",
+          "published_at": "2026-12-22T11:51:20Z",
+          "lang": "es"
+        },
         {
           "title": "Horarios de las Matines en Mallorca 2026: a qué hora se celebra la misa de Nochebuena en cada iglesia de Palma y los pueblos",
           "url": "https://www.diariodemallorca.es/cultura/2026/12/18/horarios-matines-mallorca-2026-hora-misa-gallo-palma-pueblos-dvl-137638216.html",
