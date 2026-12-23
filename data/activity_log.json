@@ -2,6 +2,16 @@
   "version": 1,
   "entries": [
     {
+      "id": "a07414d0d056060c",
+      "timestamp": "2026-12-23T15:07:50.227550+00:00",
+      "action": "source-enable",
+      "area": "sources",
+      "target_id": "setmanari-soller",
+      "title": "Setmanari Sóller",
+      "detail": "Cambio de fuente completado desde Administración",
+      "status": "success"
+    },
+    {
       "id": "593063166f4bfa0a",
       "timestamp": "2026-12-23T15:07:19.106037+00:00",
       "action": "source-enable",
@@ -2488,16 +2498,6 @@
       "area": "publications",
       "target_id": "soller-ara-54fc14550237afe9",
       "title": "soller-ara-54fc14550237afe9",
-      "detail": "Publicación propia creada desde Administración",
-      "status": "success"
-    },
-    {
-      "id": "f335d290feebd4b7",
-      "timestamp": "2026-10-02T07:08:22.957647+00:00",
-      "action": "publish",
-      "area": "publications",
-      "target_id": "soller-ara-20b544a0b3168b6e",
-      "title": "Amics Cans i Moixos Sóller",
       "detail": "Publicación propia creada desde Administración",
       "status": "success"
     }
