@@ -7800,6 +7800,27 @@
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "Aquest 2026 el nostre centre a fet 45 anys! Quatre dècades i mitja treballant de valent per a oferir una…"
+    },
+    {
+      "id": "watch-ig-4a337dfda2e7a23929af",
+      "source_id": "watched-instagram-trendesoller",
+      "source": "Tren de Sóller",
+      "source_type": "social",
+      "platform": "Instagram",
+      "account": "@trendesoller",
+      "language": "es",
+      "category": "news",
+      "locality": "Sóller",
+      "published_at": "2026-12-23T09:00:23+00:00",
+      "collected_at": "2026-12-23T10:06:51.921436+00:00",
+      "title": "Publicación de Tren de Sóller",
+      "summary": "La publicación menciona: Some, traditions, never, fade, Since.",
+      "url": "https://www.instagram.com/p/DhSQZsXqGEu/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "image_allowed": false,
+      "watch_instagram": true,
+      "instagram_caption": "Some traditions never fade. Since 1913, our tram has been ringing its bell through the orange groves between Sóller and…"
     }
   ],
   "seen": [
@@ -8189,7 +8210,8 @@
     "DhQqBkyjbr9",
     "DhQsj-kgPqi",
     "DhRB50bJDHV",
-    "DhRDD7eCCd8"
+    "DhRDD7eCCd8",
+    "DhSQZsXqGEu"
   ],
   "started_at": "2026-12-03T16:56:48.333107+00:00"
 }
