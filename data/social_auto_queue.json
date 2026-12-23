@@ -1,26 +1,6 @@
 {
   "version": 1,
   "enabled": true,
-  "generated_at": "2026-12-23T17:06:43.369821+00:00",
-  "entries": [
-    {
-      "post_id": "c092147df52629607aa0",
-      "title": "Impossible anar a peu per la carretera del desviament",
-      "summary": "",
-      "source": "Sa Veu de Sóller",
-      "source_id": "sa-veu-soller",
-      "source_type": "media",
-      "category": "services",
-      "language": "ca",
-      "published_at": "2026-12-23T11:49:49+00:00",
-      "original_url": "https://saveu.cat/noticies/impossible-anar-a-peu-per-la-carretera-del-desviament/",
-      "content_policy": "headline_date_link_only",
-      "rights_status": "permission_pending",
-      "platforms": [
-        "facebook",
-        "instagram"
-      ],
-      "image_url": "https://soller-ara.github.io/soller-ara/assets/generated/social/c092147df52629607aa0.jpg"
-    }
-  ]
+  "generated_at": null,
+  "entries": []
 }
