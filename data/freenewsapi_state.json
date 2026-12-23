@@ -1,9 +1,9 @@
 {
   "version": 1,
   "month": "2026-12",
-  "requests_this_month": 1621,
-  "credits": 0.11972660416667047,
-  "refilled_at": "2026-12-23T20:03:25.440151+00:00",
+  "requests_this_month": 1623,
+  "credits": 0.9834565008333369,
+  "refilled_at": "2026-12-23T21:00:41.916027+00:00",
   "queries": {
     "Sóller": {
       "checked_at": "2026-12-23T20:03:25.440151+00:00",
@@ -441,11 +441,11 @@
       ]
     },
     "Biniaraix": {
-      "checked_at": "2026-12-23T19:00:39.160006+00:00",
+      "checked_at": "2026-12-23T21:00:41.916027+00:00",
       "results": []
     },
     "Deià": {
-      "checked_at": "2026-12-23T19:00:39.160006+00:00",
+      "checked_at": "2026-12-23T21:00:41.916027+00:00",
       "results": [
         {
           "title": "Jaume Boada recupera en catalán el testimonio de Percy Waxman en el libro 'Mallorca no té preu'",
