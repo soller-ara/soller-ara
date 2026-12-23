@@ -15827,23 +15827,6 @@
     {
       "post_id": "c4f5b2d8a158d2db7316",
       "platform": "instagram",
-      "status": "publishing",
-      "remote_id": "",
-      "remote_url": "",
-      "title": "El carrer de Bauzà entra en obres per renovar el paviment",
-      "post_url": "https://saveu.cat/noticies/el-carrer-de-bauza-entra-en-obres-per-renovar-el-paviment/",
-      "source": "Sa Veu de Sóller",
-      "source_id": "sa-veu-soller",
-      "mode": "automatic_collected",
-      "recorded_at": "2026-11-23T17:08:48.161683+00:00",
-      "error": "",
-      "retry_requested": true,
-      "container_id": "18128025025905740",
-      "stage": "media_publish"
-    },
-    {
-      "post_id": "c4f5b2d8a158d2db7316",
-      "platform": "instagram",
       "status": "success",
       "remote_id": "17962100967015669",
       "remote_url": "https://www.instagram.com/p/DgF4cb9Fz-f/",
@@ -30364,6 +30347,20 @@
       "source_id": "watched-instagram-ajuntament_de_soller",
       "mode": "automatic_collected",
       "recorded_at": "2026-12-23T21:06:59.170339+00:00",
+      "error": "No se pudo consultar la vista previa en Meta (RuntimeError) [code=10, subcode=None]."
+    },
+    {
+      "post_id": "watch-ig-ed8d9832db71307f7461",
+      "platform": "facebook",
+      "status": "review_required",
+      "remote_id": "",
+      "remote_url": "",
+      "title": "Publicación de Ajuntament de Sóller Instagram",
+      "post_url": "https://www.instagram.com/p/DhTcOz_P7d-/",
+      "source": "Ajuntament de Sóller Instagram",
+      "source_id": "watched-instagram-ajuntament_de_soller",
+      "mode": "automatic_collected",
+      "recorded_at": "2026-12-23T22:07:15.170419+00:00",
       "error": "No se pudo consultar la vista previa en Meta (RuntimeError) [code=10, subcode=None]."
     }
   ],
