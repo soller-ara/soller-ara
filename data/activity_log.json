@@ -2,6 +2,16 @@
   "version": 1,
   "entries": [
     {
+      "id": "57cd92d1587e5100",
+      "timestamp": "2026-12-23T15:08:10.583109+00:00",
+      "action": "source-enable",
+      "area": "sources",
+      "target_id": "sa-veu-soller",
+      "title": "Sa Veu de Sóller",
+      "detail": "Cambio de fuente completado desde Administración",
+      "status": "success"
+    },
+    {
       "id": "a07414d0d056060c",
       "timestamp": "2026-12-23T15:07:50.227550+00:00",
       "action": "source-enable",
@@ -2488,16 +2498,6 @@
       "area": "publications",
       "target_id": "soller-ara-65ff40bec3800e52",
       "title": "soller-ara-65ff40bec3800e52",
-      "detail": "Publicación propia creada desde Administración",
-      "status": "success"
-    },
-    {
-      "id": "423d45dbd67d13ec",
-      "timestamp": "2026-10-02T08:37:46.530879+00:00",
-      "action": "publish",
-      "area": "publications",
-      "target_id": "soller-ara-54fc14550237afe9",
-      "title": "soller-ara-54fc14550237afe9",
       "detail": "Publicación propia creada desde Administración",
       "status": "success"
     }
