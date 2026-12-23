@@ -7926,6 +7926,27 @@
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "https://sge.st/v2s6nmR #Soller #SaVeu #VeuDeSoller"
+    },
+    {
+      "id": "watch-ig-b19a716f323fe7d10d96",
+      "source_id": "watched-instagram-setmanarisoller",
+      "source": "Setmanari Sóller Instagram",
+      "source_type": "social",
+      "platform": "Instagram",
+      "account": "@setmanarisoller",
+      "language": "es",
+      "category": "news",
+      "locality": "Sóller",
+      "published_at": "2026-12-23T12:52:22+00:00",
+      "collected_at": "2026-12-23T14:06:13.189772+00:00",
+      "title": "Publicación de Setmanari Sóller Instagram",
+      "summary": "La publicación menciona: primera, neu, temporada, cobreix, cim.",
+      "url": "https://www.instagram.com/p/DhSq8ljDTUN/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "image_allowed": false,
+      "watch_instagram": true,
+      "instagram_caption": "La primera neu de la temporada cobreix el cim del Puig Major 🔗 Podeu llegir la notícia a l'enllaç de…"
     }
   ],
   "seen": [
@@ -8321,7 +8342,8 @@
     "DhSYraXAq3O",
     "DhSl7OoDlhe",
     "DhSlMcSIdN_",
-    "DhSlqGADSbW"
+    "DhSlqGADSbW",
+    "DhSq8ljDTUN"
   ],
   "started_at": "2026-12-03T16:56:48.333107+00:00"
 }
