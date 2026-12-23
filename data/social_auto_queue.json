@@ -1,64 +1,64 @@
 {
   "version": 1,
   "enabled": true,
-  "generated_at": "2026-12-23T15:06:13.999577+00:00",
+  "generated_at": "2026-12-23T16:07:03.930623+00:00",
   "entries": [
     {
-      "post_id": "watch-ig-7d1684e813a2e0b0cc2a",
-      "title": "Publicación de Es Verges",
-      "summary": "La publicación trata de una competición. Referencias: CONVOCATÒRIA, TORNEIG, NADAL, tenim.",
-      "source": "Es Verges",
-      "source_id": "watched-instagram-esverges",
+      "post_id": "watch-ig-082a62775c537e765d7a",
+      "title": "Publicación de Club Basquest Juventut Mariana",
+      "summary": "La publicación menciona: família, joventutmariana, vos, desitjam, bon.",
+      "source": "Club Basquest Juventut Mariana",
+      "source_id": "watched-instagram-joventutmariana",
       "source_type": "social",
+      "category": "news",
+      "language": "es",
+      "published_at": "2026-12-23T15:39:43+00:00",
+      "original_url": "https://www.instagram.com/p/DhS-CwZhOyc/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "platforms": [
+        "facebook"
+      ],
+      "image_url": "",
+      "watch_instagram": true
+    },
+    {
+      "post_id": "0f6ec5c332f89e99866d",
+      "title": "El vent fa volar la reixa i diversos panells publicitaris del camp d’en Maiol",
+      "summary": "",
+      "source": "Sa Veu de Sóller",
+      "source_id": "sa-veu-soller",
+      "source_type": "media",
       "category": "sports",
-      "language": "es",
-      "published_at": "2026-12-23T13:52:31+00:00",
-      "original_url": "https://www.instagram.com/p/DhSx1jhDEbi/",
-      "content_policy": "generated_social_summary",
-      "rights_status": "platform_embed",
+      "language": "ca",
+      "published_at": "2026-12-23T14:25:22+00:00",
+      "original_url": "https://saveu.cat/noticies/el-vent-fa-volar-la-reixa-i-diversos-panells-publicitaris-del-camp-den-maiol/",
+      "content_policy": "headline_date_link_only",
+      "rights_status": "permission_pending",
       "platforms": [
-        "facebook"
+        "facebook",
+        "instagram"
       ],
-      "image_url": "",
-      "watch_instagram": true
+      "image_url": "https://soller-ara.github.io/soller-ara/assets/generated/social/0f6ec5c332f89e99866d.jpg"
     },
     {
-      "post_id": "watch-ig-71763714ca033d4d1ada",
-      "title": "Publicación de Biblio Sóller",
-      "summary": "La publicación menciona: Pistes, nervis, flor, pell, repte.",
-      "source": "Biblio Sóller",
-      "source_id": "watched-instagram-bibliosoller",
-      "source_type": "social",
+      "post_id": "bf99ceb66baaaa3cb1c7",
+      "title": "La primera neu de la temporada cobreix el cim del Puig Major",
+      "summary": "",
+      "source": "Setmanari Sóller",
+      "source_id": "setmanari-soller",
+      "source_type": "media",
       "category": "news",
-      "language": "es",
-      "published_at": "2026-12-23T13:01:08+00:00",
-      "original_url": "https://www.instagram.com/p/DhSr9MjIZxd/",
-      "content_policy": "generated_social_summary",
-      "rights_status": "platform_embed",
+      "language": "ca",
+      "published_at": "2026-12-23T13:49:31+01:00",
+      "original_url": "https://www.elsoller.cat/soller/local/2026/12/23/355141/primera-neu-temporada-cobreix-cim-del-puig-major.html",
+      "content_policy": "headline_date_link_only",
+      "rights_status": "permission_pending",
       "platforms": [
-        "facebook"
+        "facebook",
+        "instagram"
       ],
-      "image_url": "",
-      "watch_instagram": true
-    },
-    {
-      "post_id": "watch-ig-7824507eec286b85ba4f",
-      "title": "Publicación de Veu de Sóller Instagram",
-      "summary": "La publicación menciona: Soller, SaVeu, VeuDeSoller.",
-      "source": "Veu de Sóller Instagram",
-      "source_id": "watched-instagram-veudesoller",
-      "source_type": "social",
-      "category": "news",
-      "language": "es",
-      "published_at": "2026-12-23T12:02:06+00:00",
-      "original_url": "https://www.instagram.com/p/DhSlMcSIdN_/",
-      "content_policy": "generated_social_summary",
-      "rights_status": "platform_embed",
-      "platforms": [
-        "facebook"
-      ],
-      "image_url": "",
-      "watch_instagram": true
+      "image_url": "https://soller-ara.github.io/soller-ara/assets/generated/social/bf99ceb66baaaa3cb1c7.jpg"
     }
   ]
 }
