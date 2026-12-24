@@ -1,9 +1,9 @@
 {
   "version": 1,
   "month": "2026-12",
-  "requests_this_month": 1644,
-  "credits": 0.9778931558333368,
-  "refilled_at": "2026-12-24T04:00:35.240013+00:00",
+  "requests_this_month": 1647,
+  "credits": 0.9814062433333368,
+  "refilled_at": "2026-12-24T05:00:39.455718+00:00",
   "queries": {
     "Sóller": {
       "checked_at": "2026-12-24T04:00:35.240013+00:00",
@@ -441,11 +441,11 @@
       ]
     },
     "Biniaraix": {
-      "checked_at": "2026-12-24T03:00:36.383051+00:00",
+      "checked_at": "2026-12-24T05:00:39.455718+00:00",
       "results": []
     },
     "Deià": {
-      "checked_at": "2026-12-24T03:00:36.383051+00:00",
+      "checked_at": "2026-12-24T05:00:39.455718+00:00",
       "results": [
         {
           "title": "Jaume Boada recupera en catalán el testimonio de Percy Waxman en el libro 'Mallorca no té preu'",
@@ -492,7 +492,7 @@
       ]
     },
     "Deia": {
-      "checked_at": "2026-12-24T03:00:36.383051+00:00",
+      "checked_at": "2026-12-24T05:00:39.455718+00:00",
       "results": [
         {
           "title": "Dues pizzes, 10.000 bitcoins i molts de reptes per al dret",
