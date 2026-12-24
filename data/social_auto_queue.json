@@ -1,38 +1,76 @@
 {
   "version": 1,
   "enabled": true,
-  "generated_at": "2026-12-24T17:08:33.702707+00:00",
+  "generated_at": "2026-12-24T18:11:23.382795+00:00",
   "entries": [
     {
-      "post_id": "53489c6812bafa6a90cc",
-      "title": "Recuperem casa nostra. Volem viure bé a Sóller!",
-      "summary": "",
-      "source": "MÉS per Sóller",
-      "source_id": "mes-per-soller",
-      "source_type": "political_party",
-      "category": "politics",
-      "language": "ca",
-      "published_at": "2026-12-24T16:59:27+00:00",
-      "original_url": "https://mespersoller.cat/recuperem-casa-nostra-volem-viure-be-a-soller/",
-      "content_policy": "headline_date_link_only",
-      "rights_status": "official_party_source",
-      "platforms": [
-        "facebook",
-        "instagram"
-      ],
-      "image_url": "https://soller-ara.github.io/soller-ara/assets/generated/social/53489c6812bafa6a90cc.jpg"
-    },
-    {
-      "post_id": "watch-ig-c55256b912c2dda73115",
-      "title": "Publicación de Sóller Ben Amunt",
-      "summary": "La publicación menciona: Tancam, altre, any, ple, bons.",
-      "source": "Sóller Ben Amunt",
-      "source_id": "watched-instagram-soller_ben_amunt",
+      "post_id": "watch-ig-da1bb1bc53a0e9b921d3",
+      "title": "Publicación de Protección Civil Sóller",
+      "summary": "Publicación sin descripción de la fuente.",
+      "source": "Protección Civil Sóller",
+      "source_id": "watched-instagram-protecciocivilsoller",
       "source_type": "social",
       "category": "news",
       "language": "es",
-      "published_at": "2026-12-24T16:01:16+00:00",
-      "original_url": "https://www.instagram.com/p/DhVlXNXv7ZP/",
+      "published_at": "2026-12-24T17:17:21+00:00",
+      "original_url": "https://www.instagram.com/p/DhVuCfVsN1v/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "platforms": [
+        "facebook"
+      ],
+      "image_url": "",
+      "watch_instagram": true
+    },
+    {
+      "post_id": "watch-ig-bd74169e1aefa2c55339",
+      "title": "Publicación de Visit Sóller",
+      "summary": "La publicación menciona: Chocolate, taza, ensaimada, invierno, saboreado.",
+      "source": "Visit Sóller",
+      "source_id": "watched-instagram-visit_soller",
+      "source_type": "social",
+      "category": "news",
+      "language": "es",
+      "published_at": "2026-12-24T17:08:03+00:00",
+      "original_url": "https://www.instagram.com/p/DhVtADjjpF5/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "platforms": [
+        "facebook"
+      ],
+      "image_url": "",
+      "watch_instagram": true
+    },
+    {
+      "post_id": "watch-ig-ca0dfc33bc80025dda3b",
+      "title": "Publicación de PP Sóller Instagram",
+      "summary": "La publicación trata de una competición. Referencias: Vos, desitjam, bon, Nadal.",
+      "source": "PP Sóller Instagram",
+      "source_id": "watched-instagram-ppdesoller",
+      "source_type": "social",
+      "category": "sports",
+      "language": "es",
+      "published_at": "2026-12-24T17:06:26+00:00",
+      "original_url": "https://www.instagram.com/p/DhVstDOI1_0/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "platforms": [
+        "facebook"
+      ],
+      "image_url": "",
+      "watch_instagram": true
+    },
+    {
+      "post_id": "watch-ig-75944bb52f51c94b672e",
+      "title": "Publicación de Ajuntament de Sóller Instagram",
+      "summary": "La publicación menciona: comprovat, tocar, estrelles, basta, posar-se.",
+      "source": "Ajuntament de Sóller Instagram",
+      "source_id": "watched-instagram-ajuntament_de_soller",
+      "source_type": "social",
+      "category": "news",
+      "language": "es",
+      "published_at": "2026-12-24T16:51:53+00:00",
+      "original_url": "https://www.instagram.com/p/DhVrKPcAMn4/",
       "content_policy": "generated_social_summary",
       "rights_status": "platform_embed",
       "platforms": [
