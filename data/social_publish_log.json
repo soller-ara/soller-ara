@@ -30676,6 +30676,20 @@
       "mode": "automatic_collected",
       "recorded_at": "2026-12-24T18:11:51.701553+00:00",
       "error": "No se pudo consultar la vista previa en Meta (RuntimeError) [code=10, subcode=None]."
+    },
+    {
+      "post_id": "watch-ig-9c4762c03ea9106d5864",
+      "platform": "facebook",
+      "status": "review_required",
+      "remote_id": "",
+      "remote_url": "",
+      "title": "Publicación de Mes per Sóller Instagram",
+      "post_url": "https://www.instagram.com/p/DhVzSSghsYY/",
+      "source": "Mes per Sóller Instagram",
+      "source_id": "watched-instagram-mespersoller",
+      "mode": "automatic_collected",
+      "recorded_at": "2026-12-24T19:08:12.058058+00:00",
+      "error": "No se pudo consultar la vista previa en Meta (RuntimeError) [code=10, subcode=None]."
     }
   ],
   "cooldowns": {
