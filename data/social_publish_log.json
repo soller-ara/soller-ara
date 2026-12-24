@@ -30690,6 +30690,20 @@
       "mode": "automatic_collected",
       "recorded_at": "2026-12-24T19:08:12.058058+00:00",
       "error": "No se pudo consultar la vista previa en Meta (RuntimeError) [code=10, subcode=None]."
+    },
+    {
+      "post_id": "watch-ig-a472e79d72909b688896",
+      "platform": "facebook",
+      "status": "review_required",
+      "remote_id": "",
+      "remote_url": "",
+      "title": "Publicación de CF Port de Sóller",
+      "post_url": "https://www.instagram.com/p/DhV27qmAl96/",
+      "source": "CF Port de Sóller",
+      "source_id": "watched-instagram-cfportdesoller",
+      "mode": "automatic_collected",
+      "recorded_at": "2026-12-24T20:08:27.485851+00:00",
+      "error": "No se pudo consultar la vista previa en Meta (RuntimeError) [code=10, subcode=None]."
     }
   ],
   "cooldowns": {
