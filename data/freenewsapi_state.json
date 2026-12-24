@@ -1,9 +1,9 @@
 {
   "version": 1,
   "month": "2026-12",
-  "requests_this_month": 1662,
-  "credits": 0.9812069758333375,
-  "refilled_at": "2026-12-24T10:00:39.216597+00:00",
+  "requests_this_month": 1665,
+  "credits": 0.9828527883333371,
+  "refilled_at": "2026-12-24T11:00:41.191572+00:00",
   "queries": {
     "Sóller": {
       "checked_at": "2026-12-24T10:00:39.216597+00:00",
@@ -453,11 +453,11 @@
       ]
     },
     "Biniaraix": {
-      "checked_at": "2026-12-24T09:00:42.840820+00:00",
+      "checked_at": "2026-12-24T11:00:41.191572+00:00",
       "results": []
     },
     "Deià": {
-      "checked_at": "2026-12-24T09:00:42.840820+00:00",
+      "checked_at": "2026-12-24T11:00:41.191572+00:00",
       "results": [
         {
           "title": "¿Podría ocurrir en Mallorca un terremoto como el de Granada? La isla ya ha sufrido dos de mayor magnitud",
@@ -510,7 +510,7 @@
       ]
     },
     "Deia": {
-      "checked_at": "2026-12-24T09:00:42.840820+00:00",
+      "checked_at": "2026-12-24T11:00:41.191572+00:00",
       "results": [
         {
           "title": "Dues pizzes, 10.000 bitcoins i molts de reptes per al dret",
