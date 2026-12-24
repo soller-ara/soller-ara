@@ -1,12 +1,12 @@
 {
   "version": 1,
   "month": "2026-12",
-  "requests_this_month": 1665,
-  "credits": 0.9828527883333371,
-  "refilled_at": "2026-12-24T11:00:41.191572+00:00",
+  "requests_this_month": 1668,
+  "credits": 0.9838237775000036,
+  "refilled_at": "2026-12-24T12:00:42.356759+00:00",
   "queries": {
     "Sóller": {
-      "checked_at": "2026-12-24T10:00:39.216597+00:00",
+      "checked_at": "2026-12-24T12:00:42.356759+00:00",
       "results": [
         {
           "title": "¿Podría ocurrir en Mallorca un terremoto como el de Granada? La isla ya ha sufrido dos de mayor magnitud",
@@ -365,7 +365,7 @@
       ]
     },
     "Port de Sóller": {
-      "checked_at": "2026-12-24T10:00:39.216597+00:00",
+      "checked_at": "2026-12-24T12:00:42.356759+00:00",
       "results": [
         {
           "title": "Jaume Boada recupera en catalán el testimonio de Percy Waxman en el libro 'Mallorca no té preu'",
@@ -424,7 +424,7 @@
       ]
     },
     "Fornalutx": {
-      "checked_at": "2026-12-24T10:00:39.216597+00:00",
+      "checked_at": "2026-12-24T12:00:42.356759+00:00",
       "results": [
         {
           "title": "Horarios de las Matines en Mallorca 2026: a qué hora se celebra la misa de Nochebuena en cada iglesia de Palma y los pueblos",
