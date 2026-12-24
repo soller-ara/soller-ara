@@ -8407,6 +8407,27 @@
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "Vivim temps de grans canvis i incerteses, i Sóller no n'és una excepció. Ha estat un any intens, en què…"
+    },
+    {
+      "id": "watch-ig-a472e79d72909b688896",
+      "source_id": "watched-instagram-cfportdesoller",
+      "source": "CF Port de Sóller",
+      "source_type": "social",
+      "platform": "Instagram",
+      "account": "@cfportdesoller",
+      "language": "es",
+      "category": "news",
+      "locality": "Sóller",
+      "published_at": "2026-12-24T18:35:42+00:00",
+      "collected_at": "2026-12-24T20:07:41.871615+00:00",
+      "title": "Publicación de CF Port de Sóller",
+      "summary": "La publicación menciona: Port, Sóller, desitjam, BON, NADAL.",
+      "url": "https://www.instagram.com/p/DhV27qmAl96/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "image_allowed": false,
+      "watch_instagram": true,
+      "instagram_caption": "Desde el CF Port de Sóller us desitjam BON NADAL i un feliç any 2027🎄⚓️🔵⚪️"
     }
   ],
   "seen": [
@@ -8815,6 +8836,7 @@
     "DhU99hOgecE",
     "DhUsi4-AsZo",
     "DhUuAEwgY5I",
+    "DhV27qmAl96",
     "DhVS6EZO6Hh",
     "DhVSv2KAGtC",
     "DhVT2yrAotU",
