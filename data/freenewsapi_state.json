@@ -1,13 +1,19 @@
 {
   "version": 1,
   "month": "2026-12",
-  "requests_this_month": 1659,
-  "credits": 0.9842271616666709,
-  "refilled_at": "2026-12-24T09:00:42.840820+00:00",
+  "requests_this_month": 1662,
+  "credits": 0.9812069758333375,
+  "refilled_at": "2026-12-24T10:00:39.216597+00:00",
   "queries": {
     "Sóller": {
-      "checked_at": "2026-12-24T08:00:35.851512+00:00",
+      "checked_at": "2026-12-24T10:00:39.216597+00:00",
       "results": [
+        {
+          "title": "¿Podría ocurrir en Mallorca un terremoto como el de Granada? La isla ya ha sufrido dos de mayor magnitud",
+          "url": "https://www.diariodemallorca.es/mallorca/2026/12/23/ocurrir-mallorca-terremoto-granada-isla-seismos-dvl-137774402.html",
+          "published_at": "2026-12-23T08:38:55Z",
+          "lang": "es"
+        },
         {
           "title": "Miguel Ángel Benito: \"El futuro del agua en Baleares pasa por la digitalización, la desalación y la reutilización\"",
           "url": "https://www.diariodemallorca.es/mallorca/2026/12/23/miguel-angel-benito-futuro-agua-bc-137746385.html",
@@ -359,7 +365,7 @@
       ]
     },
     "Port de Sóller": {
-      "checked_at": "2026-12-24T08:00:35.851512+00:00",
+      "checked_at": "2026-12-24T10:00:39.216597+00:00",
       "results": [
         {
           "title": "Jaume Boada recupera en catalán el testimonio de Percy Waxman en el libro 'Mallorca no té preu'",
@@ -418,7 +424,7 @@
       ]
     },
     "Fornalutx": {
-      "checked_at": "2026-12-24T08:00:35.851512+00:00",
+      "checked_at": "2026-12-24T10:00:39.216597+00:00",
       "results": [
         {
           "title": "Horarios de las Matines en Mallorca 2026: a qué hora se celebra la misa de Nochebuena en cada iglesia de Palma y los pueblos",

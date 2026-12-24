@@ -8094,6 +8094,27 @@
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "🚀✨ Aquest Nadal, ens enlairam amb la imaginació! Abans de la Nit de Nadal, els més petits tenen una missió…"
+    },
+    {
+      "id": "watch-ig-fe406e9f7273bcc496bb",
+      "source_id": "watched-instagram-trendesoller",
+      "source": "Tren de Sóller",
+      "source_type": "social",
+      "platform": "Instagram",
+      "account": "@trendesoller",
+      "language": "es",
+      "category": "services",
+      "locality": "Sóller",
+      "published_at": "2026-12-24T09:00:16+00:00",
+      "collected_at": "2026-12-24T10:06:37.715221+00:00",
+      "title": "Publicación de Tren de Sóller",
+      "summary": "La publicación trata de el transporte. Hora mencionada: 21:30.",
+      "url": "https://www.instagram.com/p/DhU1LqSqspq/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "image_allowed": false,
+      "watch_instagram": true,
+      "instagram_caption": "Nit de Nadal, nit de TramNit: aquesta nit el tramvia de Sóller no s'atura. Surt cada hora entre el poble…"
     }
   ],
   "seen": [
@@ -8496,6 +8517,7 @@
     "DhSx1jhDEbi",
     "DhTcOz_P7d-",
     "DhTcr5cj2cE",
+    "DhU1LqSqspq",
     "DhUsi4-AsZo",
     "DhUuAEwgY5I"
   ],
