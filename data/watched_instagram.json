@@ -8386,6 +8386,27 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true
+    },
+    {
+      "id": "watch-ig-9c4762c03ea9106d5864",
+      "source_id": "watched-instagram-mespersoller",
+      "source": "Mes per Sóller Instagram",
+      "source_type": "social",
+      "platform": "Instagram",
+      "account": "@mespersoller",
+      "language": "es",
+      "category": "news",
+      "locality": "Sóller",
+      "published_at": "2026-12-24T18:02:56+00:00",
+      "collected_at": "2026-12-24T19:07:04.321776+00:00",
+      "title": "Publicación de Mes per Sóller Instagram",
+      "summary": "La publicación menciona: Vivim, temps, grans, canvis, incerteses.",
+      "url": "https://www.instagram.com/p/DhVzSSghsYY/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "image_allowed": false,
+      "watch_instagram": true,
+      "instagram_caption": "Vivim temps de grans canvis i incerteses, i Sóller no n'és una excepció. Ha estat un any intens, en què…"
     }
   ],
   "seen": [
@@ -8803,7 +8824,8 @@
     "DhVrKPcAMn4",
     "DhVstDOI1_0",
     "DhVtADjjpF5",
-    "DhVuCfVsN1v"
+    "DhVuCfVsN1v",
+    "DhVzSSghsYY"
   ],
   "started_at": "2026-12-03T16:56:48.333107+00:00"
 }
