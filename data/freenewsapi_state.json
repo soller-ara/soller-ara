@@ -1,12 +1,12 @@
 {
   "version": 1,
   "month": "2026-12",
-  "requests_this_month": 1641,
-  "credits": 0.9788456875000038,
-  "refilled_at": "2026-12-24T03:00:36.383051+00:00",
+  "requests_this_month": 1644,
+  "credits": 0.9778931558333368,
+  "refilled_at": "2026-12-24T04:00:35.240013+00:00",
   "queries": {
     "Sóller": {
-      "checked_at": "2026-12-24T02:00:38.435613+00:00",
+      "checked_at": "2026-12-24T04:00:35.240013+00:00",
       "results": [
         {
           "title": "Jaume Boada recupera en catalán el testimonio de Percy Waxman en el libro 'Mallorca no té preu'",
@@ -353,7 +353,7 @@
       ]
     },
     "Port de Sóller": {
-      "checked_at": "2026-12-24T02:00:38.435613+00:00",
+      "checked_at": "2026-12-24T04:00:35.240013+00:00",
       "results": [
         {
           "title": "Jaume Boada recupera en catalán el testimonio de Percy Waxman en el libro 'Mallorca no té preu'",
@@ -412,7 +412,7 @@
       ]
     },
     "Fornalutx": {
-      "checked_at": "2026-12-24T02:00:38.435613+00:00",
+      "checked_at": "2026-12-24T04:00:35.240013+00:00",
       "results": [
         {
           "title": "Horarios de las Matines en Mallorca 2026: a qué hora se celebra la misa de Nochebuena en cada iglesia de Palma y los pueblos",
