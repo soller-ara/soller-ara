@@ -1,13 +1,19 @@
 {
   "version": 1,
   "month": "2026-12",
-  "requests_this_month": 1647,
-  "credits": 0.9814062433333368,
-  "refilled_at": "2026-12-24T05:00:39.455718+00:00",
+  "requests_this_month": 1650,
+  "credits": 0.9932196200000036,
+  "refilled_at": "2026-12-24T06:00:53.631770+00:00",
   "queries": {
     "Sóller": {
-      "checked_at": "2026-12-24T04:00:35.240013+00:00",
+      "checked_at": "2026-12-24T06:00:53.631770+00:00",
       "results": [
+        {
+          "title": "Miguel Ángel Benito: \"El futuro del agua en Baleares pasa por la digitalización, la desalación y la reutilización\"",
+          "url": "https://www.diariodemallorca.es/mallorca/2026/12/23/miguel-angel-benito-futuro-agua-bc-137746385.html",
+          "published_at": "2026-12-23T05:00:21Z",
+          "lang": "es"
+        },
         {
           "title": "Jaume Boada recupera en catalán el testimonio de Percy Waxman en el libro 'Mallorca no té preu'",
           "url": "https://www.diariodemallorca.es/cultura/2026/12/22/jaume-boada-recupera-catalan-testimonio-137747090.html",
@@ -353,7 +359,7 @@
       ]
     },
     "Port de Sóller": {
-      "checked_at": "2026-12-24T04:00:35.240013+00:00",
+      "checked_at": "2026-12-24T06:00:53.631770+00:00",
       "results": [
         {
           "title": "Jaume Boada recupera en catalán el testimonio de Percy Waxman en el libro 'Mallorca no té preu'",
@@ -412,7 +418,7 @@
       ]
     },
     "Fornalutx": {
-      "checked_at": "2026-12-24T04:00:35.240013+00:00",
+      "checked_at": "2026-12-24T06:00:53.631770+00:00",
       "results": [
         {
           "title": "Horarios de las Matines en Mallorca 2026: a qué hora se celebra la misa de Nochebuena en cada iglesia de Palma y los pueblos",
