@@ -1,12 +1,12 @@
 {
   "version": 1,
   "month": "2026-12",
-  "requests_this_month": 1653,
-  "credits": 0.9812698491666705,
-  "refilled_at": "2026-12-24T07:00:39.292045+00:00",
+  "requests_this_month": 1656,
+  "credits": 0.9784027383333376,
+  "refilled_at": "2026-12-24T08:00:35.851512+00:00",
   "queries": {
     "Sóller": {
-      "checked_at": "2026-12-24T06:00:53.631770+00:00",
+      "checked_at": "2026-12-24T08:00:35.851512+00:00",
       "results": [
         {
           "title": "Miguel Ángel Benito: \"El futuro del agua en Baleares pasa por la digitalización, la desalación y la reutilización\"",
@@ -359,7 +359,7 @@
       ]
     },
     "Port de Sóller": {
-      "checked_at": "2026-12-24T06:00:53.631770+00:00",
+      "checked_at": "2026-12-24T08:00:35.851512+00:00",
       "results": [
         {
           "title": "Jaume Boada recupera en catalán el testimonio de Percy Waxman en el libro 'Mallorca no té preu'",
@@ -418,7 +418,7 @@
       ]
     },
     "Fornalutx": {
-      "checked_at": "2026-12-24T06:00:53.631770+00:00",
+      "checked_at": "2026-12-24T08:00:35.851512+00:00",
       "results": [
         {
           "title": "Horarios de las Matines en Mallorca 2026: a qué hora se celebra la misa de Nochebuena en cada iglesia de Palma y los pueblos",
