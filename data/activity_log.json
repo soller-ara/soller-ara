@@ -2,6 +2,16 @@
   "version": 1,
   "entries": [
     {
+      "id": "ff18b9ac3225b884",
+      "timestamp": "2026-12-24T11:25:13.561529+00:00",
+      "action": "publish",
+      "area": "publications",
+      "target_id": "soller-ara-cd240c612a9c872c",
+      "title": "🎄 Bones festes de Nadal i un pròsper any nou a tothom!",
+      "detail": "Publicación propia creada desde Administración",
+      "status": "success"
+    },
+    {
       "id": "2ea3f07f9a1e8fe0",
       "timestamp": "2026-12-24T08:58:30.621377+00:00",
       "action": "publish",
@@ -2488,16 +2498,6 @@
       "area": "publications",
       "target_id": "soller-ara-dec9134c7b827cbc",
       "title": "soller-ara-dec9134c7b827cbc",
-      "detail": "Publicación propia creada desde Administración",
-      "status": "success"
-    },
-    {
-      "id": "66f67f16f67b4930",
-      "timestamp": "2026-10-02T09:56:07.002633+00:00",
-      "action": "publish",
-      "area": "publications",
-      "target_id": "soller-ara-6b014b2344ba1428",
-      "title": "Oferta de feina",
       "detail": "Publicación propia creada desde Administración",
       "status": "success"
     }

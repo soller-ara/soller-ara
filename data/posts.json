@@ -743,7 +743,7 @@
     }
   ],
   "social_integration_status": [],
-  "post_count": 927,
+  "post_count": 928,
   "related_pair_count": 474,
   "errors": [
     {
@@ -764,6 +764,27 @@
     }
   ],
   "posts": [
+    {
+      "id": "soller-ara-cd240c612a9c872c",
+      "category": "news",
+      "source_id": "manual-76f4080e9d60",
+      "source": "Sóller Ara",
+      "source_type": "own",
+      "language": "ca",
+      "locality": "Sóller",
+      "published_at": "2026-12-24T11:25:13.465704+00:00",
+      "show_in_now": true,
+      "content_type": "social_link",
+      "title": "🎄 Bones festes de Nadal i un pròsper any nou a tothom!",
+      "summary": "🎄 Bones festes de Nadal i un pròsper any nou a tothom!\n\nSom na Xispa, de s'equip de Sóller Ara. Diuen que som sa que més feina fa de s'equip... i idò, no ho negaré! 😄 Sa meva feina és arreplegar tota sa informació que ens deixen compartir, per oferir-la a sa nostra comunitat, respectant sempre ses fonts i facilitant s'accés a s'original.\n\nAixí, tot Sóller sap què passa a Sóller. 💛\nhttps://soller-ara.github.io/soller-ara/\n\nImatge: Xispa · equip Sóller Ara",
+      "url": "https://soller-ara.github.io/soller-ara/noticies/soller-ara-cd240c612a9c872c.html",
+      "content_policy": "manual_link_reference",
+      "rights_status": "no_reuse_reference_only",
+      "image_allowed": true,
+      "original_url": "https://www.instagram.com/reel/DhVFXZ6PRuD/",
+      "media_url": "https://soller-ara.github.io/soller-ara/assets/generated/soller-ara-cd240c612a9c872c.jpg",
+      "media_type": "image"
+    },
     {
       "id": "dd24773489598cfc90e7",
       "category": "news",
@@ -28458,6 +28479,6 @@
     }
   ],
   "sources_checked_at": "2026-12-24T11:07:01.214565+00:00",
-  "fetched_at": "2026-12-24T11:07:01.214565+00:00",
+  "fetched_at": "2026-12-24T11:25:13.513658+00:00",
   "watch_scheduled_at": "2026-12-24T11:06:53.989586+00:00"
 }
