@@ -8282,6 +8282,27 @@
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "Veu de Sóller. 18 de desembre 2026"
+    },
+    {
+      "id": "watch-ig-c55256b912c2dda73115",
+      "source_id": "watched-instagram-soller_ben_amunt",
+      "source": "Sóller Ben Amunt",
+      "source_type": "social",
+      "platform": "Instagram",
+      "account": "@soller_ben_amunt",
+      "language": "es",
+      "category": "news",
+      "locality": "Sóller",
+      "published_at": "2026-12-24T16:01:16+00:00",
+      "collected_at": "2026-12-24T17:08:26.020024+00:00",
+      "title": "Publicación de Sóller Ben Amunt",
+      "summary": "La publicación menciona: Tancam, altre, any, ple, bons.",
+      "url": "https://www.instagram.com/p/DhVlXNXv7ZP/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "image_allowed": false,
+      "watch_instagram": true,
+      "instagram_caption": "Tancam un altre any ple de bons moments, aventures i natura, i no podem fer més que donar-vos les gràcies…"
     }
   ],
   "seen": [
@@ -8694,7 +8715,8 @@
     "DhVSv2KAGtC",
     "DhVT2yrAotU",
     "DhVYNwAIaE7",
-    "DhVYvHAojs_"
+    "DhVYvHAojs_",
+    "DhVlXNXv7ZP"
   ],
   "started_at": "2026-12-03T16:56:48.333107+00:00"
 }

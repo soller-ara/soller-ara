@@ -1,6 +1,45 @@
 {
   "version": 1,
   "enabled": true,
-  "generated_at": null,
-  "entries": []
+  "generated_at": "2026-12-24T17:08:33.702707+00:00",
+  "entries": [
+    {
+      "post_id": "53489c6812bafa6a90cc",
+      "title": "Recuperem casa nostra. Volem viure bé a Sóller!",
+      "summary": "",
+      "source": "MÉS per Sóller",
+      "source_id": "mes-per-soller",
+      "source_type": "political_party",
+      "category": "politics",
+      "language": "ca",
+      "published_at": "2026-12-24T16:59:27+00:00",
+      "original_url": "https://mespersoller.cat/recuperem-casa-nostra-volem-viure-be-a-soller/",
+      "content_policy": "headline_date_link_only",
+      "rights_status": "official_party_source",
+      "platforms": [
+        "facebook",
+        "instagram"
+      ],
+      "image_url": "https://soller-ara.github.io/soller-ara/assets/generated/social/53489c6812bafa6a90cc.jpg"
+    },
+    {
+      "post_id": "watch-ig-c55256b912c2dda73115",
+      "title": "Publicación de Sóller Ben Amunt",
+      "summary": "La publicación menciona: Tancam, altre, any, ple, bons.",
+      "source": "Sóller Ben Amunt",
+      "source_id": "watched-instagram-soller_ben_amunt",
+      "source_type": "social",
+      "category": "news",
+      "language": "es",
+      "published_at": "2026-12-24T16:01:16+00:00",
+      "original_url": "https://www.instagram.com/p/DhVlXNXv7ZP/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "platforms": [
+        "facebook"
+      ],
+      "image_url": "",
+      "watch_instagram": true
+    }
+  ]
 }
