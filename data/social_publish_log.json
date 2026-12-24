@@ -16099,15 +16099,6 @@
       "error": ""
     },
     {
-      "post_id": "soller-ara-714ac1601ff0046b",
-      "platform": "facebook",
-      "status": "error",
-      "remote_id": "",
-      "post_url": "https://soller-ara.github.io/soller-ara/noticies/soller-ara-714ac1601ff0046b.html",
-      "recorded_at": "2026-11-25T10:30:30.892711+00:00",
-      "error": "The url you supplied is invalid [code=1500, subcode=1611248]"
-    },
-    {
       "post_id": "9713c122f211bc156d85",
       "platform": "facebook",
       "status": "success",
@@ -16120,23 +16111,6 @@
       "mode": "automatic_collected",
       "recorded_at": "2026-11-25T13:52:29.301048+00:00",
       "error": ""
-    },
-    {
-      "post_id": "9713c122f211bc156d85",
-      "platform": "instagram",
-      "status": "publishing",
-      "remote_id": "",
-      "remote_url": "",
-      "title": "Jornada d’anellament científic d’aus a les marjades de Son Angelats",
-      "post_url": "https://mucbo.org/jornada-danellament-cientific-daus-a-les-marjades-de-son-angelats/",
-      "source": "MUCBO · Jardí Botànic i Museu de Ciències Naturals",
-      "source_id": "mucbo-noticies",
-      "mode": "automatic_collected",
-      "recorded_at": "2026-11-25T13:52:42.129745+00:00",
-      "error": "",
-      "retry_requested": true,
-      "container_id": "18128348044905740",
-      "stage": "media_publish"
     },
     {
       "post_id": "9713c122f211bc156d85",
@@ -30645,6 +30619,62 @@
       "source_id": "watched-instagram-soller_ben_amunt",
       "mode": "automatic_collected",
       "recorded_at": "2026-12-24T17:09:24.152208+00:00",
+      "error": "No se pudo consultar la vista previa en Meta (RuntimeError) [code=10, subcode=None]."
+    },
+    {
+      "post_id": "watch-ig-da1bb1bc53a0e9b921d3",
+      "platform": "facebook",
+      "status": "review_required",
+      "remote_id": "",
+      "remote_url": "",
+      "title": "Publicación de Protección Civil Sóller",
+      "post_url": "https://www.instagram.com/p/DhVuCfVsN1v/",
+      "source": "Protección Civil Sóller",
+      "source_id": "watched-instagram-protecciocivilsoller",
+      "mode": "automatic_collected",
+      "recorded_at": "2026-12-24T18:11:50.946067+00:00",
+      "error": "No se pudo consultar la vista previa en Meta (RuntimeError) [code=10, subcode=None]."
+    },
+    {
+      "post_id": "watch-ig-bd74169e1aefa2c55339",
+      "platform": "facebook",
+      "status": "review_required",
+      "remote_id": "",
+      "remote_url": "",
+      "title": "Publicación de Visit Sóller",
+      "post_url": "https://www.instagram.com/p/DhVtADjjpF5/",
+      "source": "Visit Sóller",
+      "source_id": "watched-instagram-visit_soller",
+      "mode": "automatic_collected",
+      "recorded_at": "2026-12-24T18:11:51.107510+00:00",
+      "error": "No se pudo consultar la vista previa en Meta (RuntimeError) [code=10, subcode=None]."
+    },
+    {
+      "post_id": "watch-ig-ca0dfc33bc80025dda3b",
+      "platform": "facebook",
+      "status": "review_required",
+      "remote_id": "",
+      "remote_url": "",
+      "title": "Publicación de PP Sóller Instagram",
+      "post_url": "https://www.instagram.com/p/DhVstDOI1_0/",
+      "source": "PP Sóller Instagram",
+      "source_id": "watched-instagram-ppdesoller",
+      "mode": "automatic_collected",
+      "recorded_at": "2026-12-24T18:11:51.553262+00:00",
+      "error": "No se pudo consultar la vista previa en Meta (RuntimeError) [code=10, subcode=None]."
+    },
+    {
+      "post_id": "watch-ig-75944bb52f51c94b672e",
+      "platform": "facebook",
+      "status": "review_required",
+      "remote_id": "",
+      "remote_url": "",
+      "title": "Publicación de Ajuntament de Sóller Instagram",
+      "post_url": "https://www.instagram.com/p/DhVrKPcAMn4/",
+      "source": "Ajuntament de Sóller Instagram",
+      "source_id": "watched-instagram-ajuntament_de_soller",
+      "mode": "automatic_collected",
+      "recorded_at": "2026-12-24T18:11:51.701553+00:00",
       "error": "No se pudo consultar la vista previa en Meta (RuntimeError) [code=10, subcode=None]."
     }
   ],
