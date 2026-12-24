@@ -1,6 +1,64 @@
 {
   "version": 1,
   "enabled": true,
-  "generated_at": null,
-  "entries": []
+  "generated_at": "2026-12-24T09:06:51.805401+00:00",
+  "entries": [
+    {
+      "post_id": "808c3b32c801d5499102",
+      "title": "Arriben avui les Matines amb l’ancestral cant de la Sibil·la a les diferents parròquies de la Vall",
+      "summary": "",
+      "source": "Setmanari Sóller",
+      "source_id": "setmanari-soller",
+      "source_type": "media",
+      "category": "news",
+      "language": "ca",
+      "published_at": "2026-12-24T10:00:00+01:00",
+      "original_url": "https://www.elsoller.cat/soller/societat-i-cultura/2026/12/24/355145/arriben-avui-les-matines-amb-ancestral-cant-sibil-les-diferents-parroquies-vall.html",
+      "content_policy": "headline_date_link_only",
+      "rights_status": "permission_pending",
+      "platforms": [
+        "facebook",
+        "instagram"
+      ],
+      "image_url": "https://soller-ara.github.io/soller-ara/assets/generated/social/808c3b32c801d5499102.jpg"
+    },
+    {
+      "post_id": "736c79e54e3ae1a02ac2",
+      "title": "“Per a molta gent la turistificació implica tristesa, frustració i preocupació”",
+      "summary": "",
+      "source": "Sa Veu de Sóller",
+      "source_id": "sa-veu-soller",
+      "source_type": "media",
+      "category": "news",
+      "language": "ca",
+      "published_at": "2026-12-24T08:49:16+00:00",
+      "original_url": "https://saveu.cat/entrevistes/per-a-molta-gent-la-turistificacio-implica-tristesa-frustracio-i-preocupacio/",
+      "content_policy": "headline_date_link_only",
+      "rights_status": "permission_pending",
+      "platforms": [
+        "facebook",
+        "instagram"
+      ],
+      "image_url": "https://soller-ara.github.io/soller-ara/assets/generated/social/736c79e54e3ae1a02ac2.jpg"
+    },
+    {
+      "post_id": "watch-ig-9dc202e2140311b390f5",
+      "title": "Publicación de Ajuntament de Sóller Instagram",
+      "summary": "La publicación menciona: Nadal, ens, enlairam, imaginació, Abans. Hora mencionada: 11.30 h.",
+      "source": "Ajuntament de Sóller Instagram",
+      "source_id": "watched-instagram-ajuntament_de_soller",
+      "source_type": "social",
+      "category": "news",
+      "language": "es",
+      "published_at": "2026-12-24T07:57:59+00:00",
+      "original_url": "https://www.instagram.com/p/DhUuAEwgY5I/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "platforms": [
+        "facebook"
+      ],
+      "image_url": "",
+      "watch_instagram": true
+    }
+  ]
 }
