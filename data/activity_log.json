@@ -2,6 +2,16 @@
   "version": 1,
   "entries": [
     {
+      "id": "2ea3f07f9a1e8fe0",
+      "timestamp": "2026-12-24T08:58:30.621377+00:00",
+      "action": "publish",
+      "area": "publications",
+      "target_id": "soller-ara-9f669d5e62e4e2be",
+      "title": "Què passa avui a Sóller? 🎄 Dijous 24 de desembre · Bon Nadal!",
+      "detail": "Publicación propia creada desde Administración",
+      "status": "success"
+    },
+    {
       "id": "eec167b6d59c28d9",
       "timestamp": "2026-12-23T15:08:46.225163+00:00",
       "action": "source-enable",
@@ -2488,16 +2498,6 @@
       "area": "publications",
       "target_id": "soller-ara-6b014b2344ba1428",
       "title": "Oferta de feina",
-      "detail": "Publicación propia creada desde Administración",
-      "status": "success"
-    },
-    {
-      "id": "582e5ee20583d50f",
-      "timestamp": "2026-10-02T08:53:17.045925+00:00",
-      "action": "publish",
-      "area": "publications",
-      "target_id": "soller-ara-ca6a0a53b4ebf9f1",
-      "title": "soller-ara-ca6a0a53b4ebf9f1",
       "detail": "Publicación propia creada desde Administración",
       "status": "success"
     }
