@@ -1,19 +1,76 @@
 {
   "version": 1,
   "enabled": true,
-  "generated_at": "2026-12-24T14:07:42.213271+00:00",
+  "generated_at": "2026-12-24T15:07:24.438462+00:00",
   "entries": [
     {
-      "post_id": "watch-ig-1d31ef513da1a329fd7f",
-      "title": "Publicación de CF Port de Sóller",
-      "summary": "La publicación menciona: SOPAR, NADAL, Dimarts, vàrem, celebrar.",
-      "source": "CF Port de Sóller",
-      "source_id": "watched-instagram-cfportdesoller",
+      "post_id": "watch-ig-c5c7276e2bbdeb87a14d",
+      "title": "Publicación de IES Guillem Colom Casasnovas",
+      "summary": "La publicación menciona: Veu, Sóller, desembre.",
+      "source": "IES Guillem Colom Casasnovas",
+      "source_id": "watched-instagram-iesguillemcolomcasasnoves",
       "source_type": "social",
       "category": "news",
       "language": "es",
-      "published_at": "2026-12-24T13:18:34+00:00",
-      "original_url": "https://www.instagram.com/p/DhVSv2KAGtC/",
+      "published_at": "2026-12-24T14:11:19+00:00",
+      "original_url": "https://www.instagram.com/p/DhVYvHAojs_/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "platforms": [
+        "facebook"
+      ],
+      "image_url": "",
+      "watch_instagram": true
+    },
+    {
+      "post_id": "watch-ig-96a82cec05f55584500a",
+      "title": "Publicación de Col.legi Sagrats Cors Sóller",
+      "summary": "La publicación menciona: Nadal, ens, trobi, junts, compartint.",
+      "source": "Col.legi Sagrats Cors Sóller",
+      "source_id": "watched-instagram-col.legisagratscorssoller",
+      "source_type": "social",
+      "category": "news",
+      "language": "es",
+      "published_at": "2026-12-24T14:06:25+00:00",
+      "original_url": "https://www.instagram.com/p/DhVYNwAIaE7/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "platforms": [
+        "facebook"
+      ],
+      "image_url": "",
+      "watch_instagram": true
+    },
+    {
+      "post_id": "watch-ig-70cacc9ca6127906687b",
+      "title": "Publicación de Club Volei Sóller",
+      "summary": "La publicación menciona: BON, NADAL, FELIÇ, ANY, NOU.",
+      "source": "Club Volei Sóller",
+      "source_id": "watched-instagram-clubvoleisoller",
+      "source_type": "social",
+      "category": "news",
+      "language": "es",
+      "published_at": "2026-12-24T13:28:18+00:00",
+      "original_url": "https://www.instagram.com/p/DhVT2yrAotU/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "platforms": [
+        "facebook"
+      ],
+      "image_url": "",
+      "watch_instagram": true
+    },
+    {
+      "post_id": "watch-ig-04da2aa5b834cac52920",
+      "title": "Publicación de Poliesportiu Son Angelats",
+      "summary": "La publicación menciona: BON, NADAL, BONES, FESTES, Poliesportiu.",
+      "source": "Poliesportiu Son Angelats",
+      "source_id": "watched-instagram-sonangelats_soller",
+      "source_type": "social",
+      "category": "sports",
+      "language": "es",
+      "published_at": "2026-12-24T13:20:42+00:00",
+      "original_url": "https://www.instagram.com/p/DhVS6EZO6Hh/",
       "content_policy": "generated_social_summary",
       "rights_status": "platform_embed",
       "platforms": [
