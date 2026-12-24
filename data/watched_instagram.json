@@ -8177,6 +8177,27 @@
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "🧶✨ Entre punt i punt, una estona per compartir ✨🧶 Tant si ja en sabeu com si vos fa ganes…"
+    },
+    {
+      "id": "watch-ig-1d31ef513da1a329fd7f",
+      "source_id": "watched-instagram-cfportdesoller",
+      "source": "CF Port de Sóller",
+      "source_type": "social",
+      "platform": "Instagram",
+      "account": "@cfportdesoller",
+      "language": "es",
+      "category": "news",
+      "locality": "Sóller",
+      "published_at": "2026-12-24T13:18:34+00:00",
+      "collected_at": "2026-12-24T14:07:34.696395+00:00",
+      "title": "Publicación de CF Port de Sóller",
+      "summary": "La publicación menciona: SOPAR, NADAL, Dimarts, vàrem, celebrar.",
+      "url": "https://www.instagram.com/p/DhVSv2KAGtC/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "image_allowed": false,
+      "watch_instagram": true,
+      "instagram_caption": "🎄SOPAR DE NADAL🔵⚪️ Dimarts vàrem celebrar el tradicional sopar de nadal de l’equip 🍍 Un sopar on vàrem deixar a…"
     }
   ],
   "seen": [
@@ -8584,7 +8605,8 @@
     "DhU8ukrAF2b",
     "DhU99hOgecE",
     "DhUsi4-AsZo",
-    "DhUuAEwgY5I"
+    "DhUuAEwgY5I",
+    "DhVSv2KAGtC"
   ],
   "started_at": "2026-12-03T16:56:48.333107+00:00"
 }
