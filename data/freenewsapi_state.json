@@ -1,12 +1,12 @@
 {
   "version": 1,
   "month": "2026-12",
-  "requests_this_month": 1721,
-  "credits": 0.0018576641666667726,
-  "refilled_at": "2026-12-25T18:00:42.173444+00:00",
+  "requests_this_month": 1723,
+  "credits": 0.9980894183333335,
+  "refilled_at": "2026-12-25T19:00:37.651549+00:00",
   "queries": {
     "Sóller": {
-      "checked_at": "2026-12-25T17:00:53.510052+00:00",
+      "checked_at": "2026-12-25T19:00:37.651549+00:00",
       "results": [
         {
           "title": "El tranvía vuelve a traquetear por las calles de Sóller",
@@ -465,7 +465,7 @@
       ]
     },
     "Biniaraix": {
-      "checked_at": "2026-12-25T17:00:53.510052+00:00",
+      "checked_at": "2026-12-25T19:00:37.651549+00:00",
       "results": []
     },
     "Deià": {
