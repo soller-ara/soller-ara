@@ -1,9 +1,9 @@
 {
   "version": 1,
   "month": "2026-12",
-  "requests_this_month": 1723,
-  "credits": 0.9980894183333335,
-  "refilled_at": "2026-12-25T19:00:37.651549+00:00",
+  "requests_this_month": 1727,
+  "credits": 0.0011237524999998527,
+  "refilled_at": "2026-12-25T20:00:41.292750+00:00",
   "queries": {
     "Sóller": {
       "checked_at": "2026-12-25T19:00:37.651549+00:00",
@@ -371,7 +371,7 @@
       ]
     },
     "Port de Sóller": {
-      "checked_at": "2026-12-25T18:00:42.173444+00:00",
+      "checked_at": "2026-12-25T20:00:41.292750+00:00",
       "results": [
         {
           "title": "El tranvía vuelve a traquetear por las calles de Sóller",
@@ -436,7 +436,7 @@
       ]
     },
     "Fornalutx": {
-      "checked_at": "2026-12-25T18:00:42.173444+00:00",
+      "checked_at": "2026-12-25T20:00:41.292750+00:00",
       "results": [
         {
           "title": "Horarios de las Matines en Mallorca 2026: a qué hora se celebra la misa de Nochebuena en cada iglesia de Palma y los pueblos",
@@ -469,7 +469,7 @@
       "results": []
     },
     "Deià": {
-      "checked_at": "2026-12-25T17:00:53.510052+00:00",
+      "checked_at": "2026-12-25T20:00:41.292750+00:00",
       "results": [
         {
           "title": "¿Podría ocurrir en Mallorca un terremoto como el de Granada? La isla ya ha sufrido dos de mayor magnitud",
@@ -522,7 +522,7 @@
       ]
     },
     "Deia": {
-      "checked_at": "2026-12-25T18:00:42.173444+00:00",
+      "checked_at": "2026-12-25T20:00:41.292750+00:00",
       "results": [
         {
           "title": "El somni ibèric dels Maragall i un possible llegat",
