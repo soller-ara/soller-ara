@@ -1,45 +1,6 @@
 {
   "version": 1,
   "enabled": true,
-  "generated_at": "2026-12-25T09:09:49.141808+00:00",
-  "entries": [
-    {
-      "post_id": "watch-ig-ff486535f052d8cf16fb",
-      "title": "Publicación de ASCP Can Dulce",
-      "summary": "Publicación sin descripción de la fuente.",
-      "source": "ASCP Can Dulce",
-      "source_id": "watched-instagram-ascpcandulce",
-      "source_type": "social",
-      "category": "news",
-      "language": "es",
-      "published_at": "2026-12-25T08:46:34+00:00",
-      "original_url": "https://www.instagram.com/p/DhXYaIqPpqE/",
-      "content_policy": "generated_social_summary",
-      "rights_status": "platform_embed",
-      "platforms": [
-        "facebook"
-      ],
-      "image_url": "",
-      "watch_instagram": true
-    },
-    {
-      "post_id": "9c34cd5defb1c2740cd4",
-      "title": "Les Matines i el cant de la Sibil·la anuncien l’arribada de Nadal",
-      "summary": "",
-      "source": "Sa Veu de Sóller",
-      "source_id": "sa-veu-soller",
-      "source_type": "media",
-      "category": "news",
-      "language": "ca",
-      "published_at": "2026-12-25T08:15:57+00:00",
-      "original_url": "https://saveu.cat/noticies/les-matines-i-el-cant-de-la-sibilla-anuncien-larribada-de-nadal/",
-      "content_policy": "headline_date_link_only",
-      "rights_status": "permission_pending",
-      "platforms": [
-        "facebook",
-        "instagram"
-      ],
-      "image_url": "https://soller-ara.github.io/soller-ara/assets/generated/social/9c34cd5defb1c2740cd4.jpg"
-    }
-  ]
+  "generated_at": null,
+  "entries": []
 }
