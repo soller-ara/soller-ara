@@ -1,9 +1,9 @@
 {
   "version": 1,
   "month": "2026-12",
-  "requests_this_month": 1730,
-  "credits": 0.001828194999999866,
-  "refilled_at": "2026-12-25T21:00:42.138081+00:00",
+  "requests_this_month": 1732,
+  "credits": 0.9970036525000001,
+  "refilled_at": "2026-12-25T22:00:36.348630+00:00",
   "queries": {
     "Sóller": {
       "checked_at": "2026-12-25T21:00:42.138081+00:00",
@@ -436,7 +436,7 @@
       ]
     },
     "Fornalutx": {
-      "checked_at": "2026-12-25T20:00:41.292750+00:00",
+      "checked_at": "2026-12-25T22:00:36.348630+00:00",
       "results": [
         {
           "title": "Horarios de las Matines en Mallorca 2026: a qué hora se celebra la misa de Nochebuena en cada iglesia de Palma y los pueblos",
@@ -469,7 +469,7 @@
       "results": []
     },
     "Deià": {
-      "checked_at": "2026-12-25T20:00:41.292750+00:00",
+      "checked_at": "2026-12-25T22:00:36.348630+00:00",
       "results": [
         {
           "title": "¿Podría ocurrir en Mallorca un terremoto como el de Granada? La isla ya ha sufrido dos de mayor magnitud",
