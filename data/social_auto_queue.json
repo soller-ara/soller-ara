@@ -1,6 +1,45 @@
 {
   "version": 1,
   "enabled": true,
-  "generated_at": null,
-  "entries": []
+  "generated_at": "2026-12-25T11:07:06.658925+00:00",
+  "entries": [
+    {
+      "post_id": "watch-ig-be1065f8fd2dec3c3539",
+      "title": "Publicación de Club Volei Sóller",
+      "summary": "La publicación menciona: Moltes, gràcies, tots, ahir, vàreu.",
+      "source": "Club Volei Sóller",
+      "source_id": "watched-instagram-clubvoleisoller",
+      "source_type": "social",
+      "category": "news",
+      "language": "es",
+      "published_at": "2026-12-25T09:36:09+00:00",
+      "original_url": "https://www.instagram.com/p/DhXeFTZAfs4/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "platforms": [
+        "facebook"
+      ],
+      "image_url": "",
+      "watch_instagram": true
+    },
+    {
+      "post_id": "watch-ig-927ff3eed46bb54fa491",
+      "title": "Publicación de Tren de Sóller",
+      "summary": "La publicación trata de el transporte. Referencias: Bon, Nadal, dia, taula.",
+      "source": "Tren de Sóller",
+      "source_id": "watched-instagram-trendesoller",
+      "source_type": "social",
+      "category": "services",
+      "language": "es",
+      "published_at": "2026-12-25T09:00:07+00:00",
+      "original_url": "https://www.instagram.com/p/DhXZ9mMB--w/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "platforms": [
+        "facebook"
+      ],
+      "image_url": "",
+      "watch_instagram": true
+    }
+  ]
 }

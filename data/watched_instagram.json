@@ -8448,6 +8448,48 @@
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true
+    },
+    {
+      "id": "watch-ig-927ff3eed46bb54fa491",
+      "source_id": "watched-instagram-trendesoller",
+      "source": "Tren de Sóller",
+      "source_type": "social",
+      "platform": "Instagram",
+      "account": "@trendesoller",
+      "language": "es",
+      "category": "services",
+      "locality": "Sóller",
+      "published_at": "2026-12-25T09:00:07+00:00",
+      "collected_at": "2026-12-25T11:06:59.043906+00:00",
+      "title": "Publicación de Tren de Sóller",
+      "summary": "La publicación trata de el transporte. Referencias: Bon, Nadal, dia, taula.",
+      "url": "https://www.instagram.com/p/DhXZ9mMB--w/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "image_allowed": false,
+      "watch_instagram": true,
+      "instagram_caption": "Bon Nadal! Avui és dia de taula compartida, de família i de records. I entre aquests records, molts guarden un…"
+    },
+    {
+      "id": "watch-ig-be1065f8fd2dec3c3539",
+      "source_id": "watched-instagram-clubvoleisoller",
+      "source": "Club Volei Sóller",
+      "source_type": "social",
+      "platform": "Instagram",
+      "account": "@clubvoleisoller",
+      "language": "es",
+      "category": "news",
+      "locality": "Sóller",
+      "published_at": "2026-12-25T09:36:09+00:00",
+      "collected_at": "2026-12-25T11:06:59.043906+00:00",
+      "title": "Publicación de Club Volei Sóller",
+      "summary": "La publicación menciona: Moltes, gràcies, tots, ahir, vàreu.",
+      "url": "https://www.instagram.com/p/DhXeFTZAfs4/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "image_allowed": false,
+      "watch_instagram": true,
+      "instagram_caption": "Moltes gràcies a tots els que ahir vàreu venir a cantar nadales amb nosaltres i a compartir una estona tan…"
     }
   ],
   "seen": [
@@ -8868,7 +8910,9 @@
     "DhVtADjjpF5",
     "DhVuCfVsN1v",
     "DhVzSSghsYY",
-    "DhXYaIqPpqE"
+    "DhXYaIqPpqE",
+    "DhXZ9mMB--w",
+    "DhXeFTZAfs4"
   ],
   "started_at": "2026-12-03T16:56:48.333107+00:00"
 }
