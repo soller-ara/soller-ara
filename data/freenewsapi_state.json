@@ -1,12 +1,12 @@
 {
   "version": 1,
   "month": "2026-12",
-  "requests_this_month": 1711,
-  "credits": 0.9990761616666668,
-  "refilled_at": "2026-12-25T15:00:38.835641+00:00",
+  "requests_this_month": 1715,
+  "credits": 1.787666666697163e-05,
+  "refilled_at": "2026-12-25T16:00:39.965699+00:00",
   "queries": {
     "Sóller": {
-      "checked_at": "2026-12-25T14:00:39.036085+00:00",
+      "checked_at": "2026-12-25T16:00:39.965699+00:00",
       "results": [
         {
           "title": "El tranvía vuelve a traquetear por las calles de Sóller",
@@ -371,7 +371,7 @@
       ]
     },
     "Port de Sóller": {
-      "checked_at": "2026-12-25T14:00:39.036085+00:00",
+      "checked_at": "2026-12-25T16:00:39.965699+00:00",
       "results": [
         {
           "title": "El tranvía vuelve a traquetear por las calles de Sóller",
@@ -436,7 +436,7 @@
       ]
     },
     "Fornalutx": {
-      "checked_at": "2026-12-25T15:00:38.835641+00:00",
+      "checked_at": "2026-12-25T16:00:39.965699+00:00",
       "results": [
         {
           "title": "Horarios de las Matines en Mallorca 2026: a qué hora se celebra la misa de Nochebuena en cada iglesia de Palma y los pueblos",
@@ -522,7 +522,7 @@
       ]
     },
     "Deia": {
-      "checked_at": "2026-12-25T14:00:39.036085+00:00",
+      "checked_at": "2026-12-25T16:00:39.965699+00:00",
       "results": [
         {
           "title": "El somni ibèric dels Maragall i un possible llegat",
