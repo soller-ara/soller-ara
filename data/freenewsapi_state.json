@@ -1,12 +1,12 @@
 {
   "version": 1,
   "month": "2026-12",
-  "requests_this_month": 1732,
-  "credits": 0.9970036525000001,
-  "refilled_at": "2026-12-25T22:00:36.348630+00:00",
+  "requests_this_month": 1735,
+  "credits": 0.18224968499999994,
+  "refilled_at": "2026-12-25T22:44:18.643869+00:00",
   "queries": {
     "Sóller": {
-      "checked_at": "2026-12-25T21:00:42.138081+00:00",
+      "checked_at": "2026-12-25T22:44:18.643869+00:00",
       "results": [
         {
           "title": "El tranvía vuelve a traquetear por las calles de Sóller",
@@ -371,7 +371,7 @@
       ]
     },
     "Port de Sóller": {
-      "checked_at": "2026-12-25T21:00:42.138081+00:00",
+      "checked_at": "2026-12-25T22:44:18.643869+00:00",
       "results": [
         {
           "title": "El tranvía vuelve a traquetear por las calles de Sóller",
@@ -522,7 +522,7 @@
       ]
     },
     "Deia": {
-      "checked_at": "2026-12-25T20:00:41.292750+00:00",
+      "checked_at": "2026-12-25T22:44:18.643869+00:00",
       "results": [
         {
           "title": "El somni ibèric dels Maragall i un possible llegat",
