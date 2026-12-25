@@ -8490,6 +8490,27 @@
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "Moltes gràcies a tots els que ahir vàreu venir a cantar nadales amb nosaltres i a compartir una estona tan…"
+    },
+    {
+      "id": "watch-ig-6b72ec95cef41cb834d9",
+      "source_id": "watched-instagram-ajuntament_de_soller",
+      "source": "Ajuntament de Sóller Instagram",
+      "source_type": "social",
+      "platform": "Instagram",
+      "account": "@ajuntament_de_soller",
+      "language": "es",
+      "category": "news",
+      "locality": "Sóller",
+      "published_at": "2026-12-25T16:27:30+00:00",
+      "collected_at": "2026-12-25T18:06:19.618173+00:00",
+      "title": "Publicación de Ajuntament de Sóller Instagram",
+      "summary": "La publicación menciona: retrobaments, comencen, abraçada, continuen, ritme. Hora mencionada: 20.00 h.",
+      "url": "https://www.instagram.com/p/DhYNKcggHLA/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "image_allowed": false,
+      "watch_instagram": true,
+      "instagram_caption": "🎶✨ Hi ha retrobaments que comencen amb una abraçada i continuen al ritme d’una cançó. Aquest dissabte, 26 de desembre…"
     }
   ],
   "seen": [
@@ -8912,7 +8933,8 @@
     "DhVzSSghsYY",
     "DhXYaIqPpqE",
     "DhXZ9mMB--w",
-    "DhXeFTZAfs4"
+    "DhXeFTZAfs4",
+    "DhYNKcggHLA"
   ],
   "started_at": "2026-12-03T16:56:48.333107+00:00"
 }
