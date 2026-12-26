@@ -8637,6 +8637,27 @@
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "Des del CF Sóller volem expressar el nostre més sincer condol a en Marc Torres per la pèrdua del seu…"
+    },
+    {
+      "id": "watch-ig-ad17d4122d30208f854d",
+      "source_id": "watched-instagram-visit_soller",
+      "source": "Visit Sóller",
+      "source_type": "social",
+      "platform": "Instagram",
+      "account": "@visit_soller",
+      "language": "es",
+      "category": "news",
+      "locality": "Sóller",
+      "published_at": "2026-12-26T18:03:02+00:00",
+      "collected_at": "2026-12-26T19:10:41.895259+00:00",
+      "title": "Publicación de Visit Sóller",
+      "summary": "La publicación menciona: Próxima, parada, Nuevos, caminos, recorrer.",
+      "url": "https://www.instagram.com/p/Dha84gWoMYc/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "image_allowed": false,
+      "watch_instagram": true,
+      "instagram_caption": "Próxima parada: 2027. 🚋✨ Nuevos caminos por recorrer, nuevos rincones por descubrir, nuevos sabores por probar y nuevas historias a…"
     }
   ],
   "seen": [
@@ -9062,6 +9083,7 @@
     "DhXeFTZAfs4",
     "DhYNKcggHLA",
     "DhZ-xvnsvvO",
+    "Dha84gWoMYc",
     "DhaTU9WK5_k",
     "DhaTUOCgSk9",
     "DhaTnH3gmA_",
