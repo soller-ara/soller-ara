@@ -1,9 +1,9 @@
 {
   "version": 1,
   "month": "2026-12",
-  "requests_this_month": 1760,
-  "credits": 0.0003372783333333018,
-  "refilled_at": "2026-12-26T07:00:40.348981+00:00",
+  "requests_this_month": 1762,
+  "credits": 0.9988024891666667,
+  "refilled_at": "2026-12-26T08:00:38.507234+00:00",
   "queries": {
     "Sóller": {
       "checked_at": "2026-12-26T07:00:40.348981+00:00",
@@ -442,7 +442,7 @@
       ]
     },
     "Fornalutx": {
-      "checked_at": "2026-12-26T06:00:36.524149+00:00",
+      "checked_at": "2026-12-26T08:00:38.507234+00:00",
       "results": [
         {
           "title": "Horarios de las Matines en Mallorca 2026: a qué hora se celebra la misa de Nochebuena en cada iglesia de Palma y los pueblos",
@@ -471,7 +471,7 @@
       ]
     },
     "Biniaraix": {
-      "checked_at": "2026-12-26T06:00:36.524149+00:00",
+      "checked_at": "2026-12-26T08:00:38.507234+00:00",
       "results": []
     },
     "Deià": {
