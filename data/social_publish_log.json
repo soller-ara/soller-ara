@@ -16404,23 +16404,6 @@
     {
       "post_id": "a1fc9664f5aaf4fc3493",
       "platform": "instagram",
-      "status": "publishing",
-      "remote_id": "",
-      "remote_url": "",
-      "title": "L’Ajuntament de Deià s’ha acollit a la convocatòria de subvencions de 2026 als ajuntaments de Mallorca per al compliment de les obligacions derivades de la Llei 7/2023, de 8 de març, de protecció dels drets i el benestar dels animals",
-      "post_url": "https://ajdeia.net/ca/noticies/lajuntament-de-deia-sha-acollit-la-convocatoria-de-subvencions-de-2026-als-ajuntaments-de",
-      "source": "Ajuntament de Deià",
-      "source_id": "ajuntament-deia-noticies",
-      "mode": "automatic_collected",
-      "recorded_at": "2026-11-26T08:38:23.471681+00:00",
-      "error": "",
-      "retry_requested": true,
-      "container_id": "18128485309905740",
-      "stage": "media_publish"
-    },
-    {
-      "post_id": "a1fc9664f5aaf4fc3493",
-      "platform": "instagram",
       "status": "success",
       "remote_id": "18202171324384935",
       "remote_url": "https://www.instagram.com/p/DgMsaM8l-7g/",
@@ -30960,6 +30943,20 @@
       "source_id": "watched-instagram-ajuntament_de_soller",
       "mode": "automatic_collected",
       "recorded_at": "2026-12-26T15:09:50.692657+00:00",
+      "error": "No se pudo consultar la vista previa en Meta (RuntimeError) [code=10, subcode=None]."
+    },
+    {
+      "post_id": "watch-ig-ad17d4122d30208f854d",
+      "platform": "facebook",
+      "status": "review_required",
+      "remote_id": "",
+      "remote_url": "",
+      "title": "Publicación de Visit Sóller",
+      "post_url": "https://www.instagram.com/p/Dha84gWoMYc/",
+      "source": "Visit Sóller",
+      "source_id": "watched-instagram-visit_soller",
+      "mode": "automatic_collected",
+      "recorded_at": "2026-12-26T19:11:19.611713+00:00",
       "error": "No se pudo consultar la vista previa en Meta (RuntimeError) [code=10, subcode=None]."
     }
   ],
