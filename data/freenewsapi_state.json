@@ -1,12 +1,12 @@
 {
   "version": 1,
   "month": "2026-12",
-  "requests_this_month": 1756,
-  "credits": 0.9971499183333332,
-  "refilled_at": "2026-12-26T06:00:36.524149+00:00",
+  "requests_this_month": 1760,
+  "credits": 0.0003372783333333018,
+  "refilled_at": "2026-12-26T07:00:40.348981+00:00",
   "queries": {
     "Sóller": {
-      "checked_at": "2026-12-26T06:00:36.524149+00:00",
+      "checked_at": "2026-12-26T07:00:40.348981+00:00",
       "results": [
         {
           "title": "Deià prevé poner fin a los apagones eléctricos en 2027 con la interconexión con Sóller",
@@ -377,7 +377,7 @@
       ]
     },
     "Port de Sóller": {
-      "checked_at": "2026-12-26T05:00:38.912729+00:00",
+      "checked_at": "2026-12-26T07:00:40.348981+00:00",
       "results": [
         {
           "title": "El tranvía vuelve a traquetear por las calles de Sóller",
@@ -475,7 +475,7 @@
       "results": []
     },
     "Deià": {
-      "checked_at": "2026-12-26T05:00:38.912729+00:00",
+      "checked_at": "2026-12-26T07:00:40.348981+00:00",
       "results": [
         {
           "title": "Deià prevé poner fin a los apagones eléctricos en 2027 con la interconexión con Sóller",
@@ -534,7 +534,7 @@
       ]
     },
     "Deia": {
-      "checked_at": "2026-12-26T05:00:38.912729+00:00",
+      "checked_at": "2026-12-26T07:00:40.348981+00:00",
       "results": [
         {
           "title": "El somni ibèric dels Maragall i un possible llegat",
