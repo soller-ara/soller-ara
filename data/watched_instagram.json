@@ -8658,6 +8658,27 @@
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "Próxima parada: 2027. 🚋✨ Nuevos caminos por recorrer, nuevos rincones por descubrir, nuevos sabores por probar y nuevas historias a…"
+    },
+    {
+      "id": "watch-ig-3a9bb89852b950bad902",
+      "source_id": "watched-instagram-clubvoleisoller",
+      "source": "Club Volei Sóller",
+      "source_type": "social",
+      "platform": "Instagram",
+      "account": "@clubvoleisoller",
+      "language": "es",
+      "category": "services",
+      "locality": "Sóller",
+      "published_at": "2026-12-26T21:15:36+00:00",
+      "collected_at": "2026-12-26T22:10:47.696495+00:00",
+      "title": "Publicación de Club Volei Sóller",
+      "summary": "La publicación trata de los horarios y el transporte. Hora mencionada: 08:30.",
+      "url": "https://www.instagram.com/p/DhbS7digDHF/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "image_allowed": false,
+      "watch_instagram": true,
+      "instagram_caption": "COPA D'ESPANYA 2026 🏆⭐️ Els nostres 4 equips que juguen la Copa d'Espanya 2026 ja son a Almería i Guadalajara…"
     }
   ],
   "seen": [
@@ -9088,7 +9109,8 @@
     "DhaTUOCgSk9",
     "DhaTnH3gmA_",
     "DhagPlUvSI9",
-    "DhaiA1goQlY"
+    "DhaiA1goQlY",
+    "DhbS7digDHF"
   ],
   "started_at": "2026-12-03T16:56:48.333107+00:00"
 }

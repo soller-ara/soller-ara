@@ -1,12 +1,12 @@
 {
   "version": 1,
   "month": "2026-12",
-  "requests_this_month": 1801,
-  "credits": 0.26477020000000184,
-  "refilled_at": "2026-12-26T20:45:57.668487+00:00",
+  "requests_this_month": 1805,
+  "credits": 0.008017804166668974,
+  "refilled_at": "2026-12-26T22:00:49.565612+00:00",
   "queries": {
     "Sóller": {
-      "checked_at": "2026-12-26T20:45:57.668487+00:00",
+      "checked_at": "2026-12-26T22:00:49.565612+00:00",
       "results": [
         {
           "title": "Una bióloga mallorquina se lanza a las redes sociales para dar voz al mar: \"Nadie echa de menos algo que no conoce\"",
@@ -477,11 +477,11 @@
       ]
     },
     "Biniaraix": {
-      "checked_at": "2026-12-26T20:00:36.887473+00:00",
+      "checked_at": "2026-12-26T22:00:49.565612+00:00",
       "results": []
     },
     "Deià": {
-      "checked_at": "2026-12-26T20:00:36.887473+00:00",
+      "checked_at": "2026-12-26T22:00:49.565612+00:00",
       "results": [
         {
           "title": "Deià prevé poner fin a los apagones eléctricos en 2027 con la interconexión con Sóller",
@@ -540,7 +540,7 @@
       ]
     },
     "Deia": {
-      "checked_at": "2026-12-26T19:00:43.545175+00:00",
+      "checked_at": "2026-12-26T22:00:49.565612+00:00",
       "results": [
         {
           "title": "El somni ibèric dels Maragall i un possible llegat",
