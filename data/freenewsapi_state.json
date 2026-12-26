@@ -1,13 +1,19 @@
 {
   "version": 1,
   "month": "2026-12",
-  "requests_this_month": 1753,
-  "credits": 0.9991404016666667,
-  "refilled_at": "2026-12-26T05:00:38.912729+00:00",
+  "requests_this_month": 1756,
+  "credits": 0.9971499183333332,
+  "refilled_at": "2026-12-26T06:00:36.524149+00:00",
   "queries": {
     "Sóller": {
-      "checked_at": "2026-12-26T03:04:47.001401+00:00",
+      "checked_at": "2026-12-26T06:00:36.524149+00:00",
       "results": [
+        {
+          "title": "Deià prevé poner fin a los apagones eléctricos en 2027 con la interconexión con Sóller",
+          "url": "https://www.diariodemallorca.es/part-forana/2026/12/25/deia-preve-poner-apagones-electricos-137739606.html",
+          "published_at": "2026-12-25T05:00:43Z",
+          "lang": "es"
+        },
         {
           "title": "El tranvía vuelve a traquetear por las calles de Sóller",
           "url": "https://www.diariodemallorca.es/part-forana/2026/12/23/tranvia-vuelve-traquetear-calles-soller-137796319.html",
@@ -436,7 +442,7 @@
       ]
     },
     "Fornalutx": {
-      "checked_at": "2026-12-26T04:00:39.303506+00:00",
+      "checked_at": "2026-12-26T06:00:36.524149+00:00",
       "results": [
         {
           "title": "Horarios de las Matines en Mallorca 2026: a qué hora se celebra la misa de Nochebuena en cada iglesia de Palma y los pueblos",
@@ -465,7 +471,7 @@
       ]
     },
     "Biniaraix": {
-      "checked_at": "2026-12-26T04:00:39.303506+00:00",
+      "checked_at": "2026-12-26T06:00:36.524149+00:00",
       "results": []
     },
     "Deià": {
