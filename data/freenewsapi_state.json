@@ -1,13 +1,19 @@
 {
   "version": 1,
   "month": "2026-12",
-  "requests_this_month": 1771,
-  "credits": 0.9986071616666674,
-  "refilled_at": "2026-12-26T11:00:38.272841+00:00",
+  "requests_this_month": 1775,
+  "credits": 0.0015205641666673486,
+  "refilled_at": "2026-12-26T12:00:41.768924+00:00",
   "queries": {
     "Sóller": {
-      "checked_at": "2026-12-26T10:01:00.099226+00:00",
+      "checked_at": "2026-12-26T12:00:41.768924+00:00",
       "results": [
+        {
+          "title": "Una bióloga mallorquina se lanza a las redes sociales para dar voz al mar: \"Nadie echa de menos algo que no conoce\"",
+          "url": "https://www.diariodemallorca.es/mallorca/2026/12/25/biologa-mallorquina-lanza-redes-sociales-divulgacion-marina-divulgacion-cientifica-medio-ambiente-137809828.html",
+          "published_at": "2026-12-25T05:01:03Z",
+          "lang": "es"
+        },
         {
           "title": "Deià prevé poner fin a los apagones eléctricos en 2027 con la interconexión con Sóller",
           "url": "https://www.diariodemallorca.es/part-forana/2026/12/25/deia-preve-poner-apagones-electricos-137739606.html",
@@ -442,7 +448,7 @@
       ]
     },
     "Fornalutx": {
-      "checked_at": "2026-12-26T10:01:00.099226+00:00",
+      "checked_at": "2026-12-26T12:00:41.768924+00:00",
       "results": [
         {
           "title": "Horarios de las Matines en Mallorca 2026: a qué hora se celebra la misa de Nochebuena en cada iglesia de Palma y los pueblos",
@@ -471,7 +477,7 @@
       ]
     },
     "Biniaraix": {
-      "checked_at": "2026-12-26T10:01:00.099226+00:00",
+      "checked_at": "2026-12-26T12:00:41.768924+00:00",
       "results": []
     },
     "Deià": {
@@ -534,7 +540,7 @@
       ]
     },
     "Deia": {
-      "checked_at": "2026-12-26T09:00:54.417955+00:00",
+      "checked_at": "2026-12-26T12:00:41.768924+00:00",
       "results": [
         {
           "title": "El somni ibèric dels Maragall i un possible llegat",

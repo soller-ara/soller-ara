@@ -8532,6 +8532,27 @@
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "Happy Boxing Day to all our British friends! After the Christmas feast, nothing beats a gentle stroll: wander through Sóller…"
+    },
+    {
+      "id": "watch-ig-0709646e42ab81daa616",
+      "source_id": "watched-instagram-corriolateatresoller",
+      "source": "Corriola Teatre",
+      "source_type": "social",
+      "platform": "Instagram",
+      "account": "@corriolateatresoller",
+      "language": "es",
+      "category": "culture",
+      "locality": "Sóller",
+      "published_at": "2026-12-26T11:59:55+00:00",
+      "collected_at": "2026-12-26T12:06:49.072678+00:00",
+      "title": "Publicación de Corriola Teatre",
+      "summary": "La publicación menciona: Vos, desitjam, bones, festes, tengueu.",
+      "url": "https://www.instagram.com/p/DhaTU9WK5_k/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "image_allowed": false,
+      "watch_instagram": true,
+      "instagram_caption": "Vos desitjam molt bones festes!💖💖💖 Que tengueu tots tan bon rotllo i \"catxondeo\" com aquestes membres de atrezzo, apunt i…"
     }
   ],
   "seen": [
@@ -8956,7 +8977,8 @@
     "DhXZ9mMB--w",
     "DhXeFTZAfs4",
     "DhYNKcggHLA",
-    "DhZ-xvnsvvO"
+    "DhZ-xvnsvvO",
+    "DhaTU9WK5_k"
   ],
   "started_at": "2026-12-03T16:56:48.333107+00:00"
 }
