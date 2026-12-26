@@ -1,9 +1,9 @@
 {
   "version": 1,
   "month": "2026-12",
-  "requests_this_month": 1778,
-  "credits": 0.0036588900000009694,
-  "refilled_at": "2026-12-26T13:00:44.334915+00:00",
+  "requests_this_month": 1781,
+  "credits": 0.0006493466666679382,
+  "refilled_at": "2026-12-26T14:00:40.723463+00:00",
   "queries": {
     "Sóller": {
       "checked_at": "2026-12-26T13:00:44.334915+00:00",
@@ -448,7 +448,7 @@
       ]
     },
     "Fornalutx": {
-      "checked_at": "2026-12-26T12:00:41.768924+00:00",
+      "checked_at": "2026-12-26T14:00:40.723463+00:00",
       "results": [
         {
           "title": "Horarios de las Matines en Mallorca 2026: a qué hora se celebra la misa de Nochebuena en cada iglesia de Palma y los pueblos",
@@ -477,7 +477,7 @@
       ]
     },
     "Biniaraix": {
-      "checked_at": "2026-12-26T12:00:41.768924+00:00",
+      "checked_at": "2026-12-26T14:00:40.723463+00:00",
       "results": []
     },
     "Deià": {
@@ -540,7 +540,7 @@
       ]
     },
     "Deia": {
-      "checked_at": "2026-12-26T12:00:41.768924+00:00",
+      "checked_at": "2026-12-26T14:00:40.723463+00:00",
       "results": [
         {
           "title": "El somni ibèric dels Maragall i un possible llegat",
