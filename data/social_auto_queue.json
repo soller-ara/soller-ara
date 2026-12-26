@@ -1,26 +1,26 @@
 {
   "version": 1,
   "enabled": true,
-  "generated_at": "2026-12-26T08:06:16.650859+00:00",
+  "generated_at": "2026-12-26T09:09:33.969132+00:00",
   "entries": [
     {
-      "post_id": "33b5be60e8fed42c8fe2",
-      "title": "L’Hospital entra en fase de buidatge",
+      "post_id": "ba23ee5bae8eb87af43e",
+      "title": "El cost dels serveis de fems, neteja i jardineria s’encareix un 46%",
       "summary": "",
-      "source": "Sa Veu de Sóller",
-      "source_id": "sa-veu-soller",
+      "source": "Setmanari Sóller",
+      "source_id": "setmanari-soller",
       "source_type": "media",
-      "category": "news",
+      "category": "services",
       "language": "ca",
-      "published_at": "2026-12-26T08:00:00+00:00",
-      "original_url": "https://saveu.cat/noticies/lhospital-entra-en-fase-de-buidatge/",
+      "published_at": "2026-12-26T10:00:00+01:00",
+      "original_url": "https://www.elsoller.cat/soller/local/2026/12/26/355149/cost-dels-serveis-fems-neteja-jardineria-encareix.html",
       "content_policy": "headline_date_link_only",
       "rights_status": "permission_pending",
       "platforms": [
         "facebook",
         "instagram"
       ],
-      "image_url": "https://soller-ara.github.io/soller-ara/assets/generated/social/33b5be60e8fed42c8fe2.jpg"
+      "image_url": "https://soller-ara.github.io/soller-ara/assets/generated/social/ba23ee5bae8eb87af43e.jpg"
     }
   ]
 }
