@@ -1,45 +1,6 @@
 {
   "version": 1,
   "enabled": true,
-  "generated_at": "2026-12-26T10:10:54.416830+00:00",
-  "entries": [
-    {
-      "post_id": "9dc642795f15457457ef",
-      "title": "La Vila encarrega un cens de cases buides i de sòl vacant",
-      "summary": "",
-      "source": "Setmanari Sóller",
-      "source_id": "setmanari-soller",
-      "source_type": "media",
-      "category": "news",
-      "language": "ca",
-      "published_at": "2026-12-26T11:00:00+01:00",
-      "original_url": "https://www.elsoller.cat/soller/local/2026/12/26/355151/vila-encarrega-cens-cases-buides-sol-vacant.html",
-      "content_policy": "headline_date_link_only",
-      "rights_status": "permission_pending",
-      "platforms": [
-        "facebook",
-        "instagram"
-      ],
-      "image_url": "https://soller-ara.github.io/soller-ara/assets/generated/social/9dc642795f15457457ef.jpg"
-    },
-    {
-      "post_id": "watch-ig-e6fe27c3af414bceba4f",
-      "title": "Publicación de Tren de Sóller",
-      "summary": "La publicación menciona: Happy, Boxing, Day, all, British.",
-      "source": "Tren de Sóller",
-      "source_id": "watched-instagram-trendesoller",
-      "source_type": "social",
-      "category": "news",
-      "language": "es",
-      "published_at": "2026-12-26T09:00:17+00:00",
-      "original_url": "https://www.instagram.com/p/DhZ-xvnsvvO/",
-      "content_policy": "generated_social_summary",
-      "rights_status": "platform_embed",
-      "platforms": [
-        "facebook"
-      ],
-      "image_url": "",
-      "watch_instagram": true
-    }
-  ]
+  "generated_at": null,
+  "entries": []
 }
