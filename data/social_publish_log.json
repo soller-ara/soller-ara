@@ -16376,23 +16376,6 @@
     {
       "post_id": "c54a28080022d25ed0e9",
       "platform": "instagram",
-      "status": "publishing",
-      "remote_id": "",
-      "remote_url": "",
-      "title": "Sóller celebra el 25N amb els joves com a protagonistes",
-      "post_url": "https://www.elsoller.cat/soller/local/2026/11/25/354857/soller-celebra-25n-amb-els-infants-com-protagonistes.html",
-      "source": "Setmanari Sóller",
-      "source_id": "setmanari-soller",
-      "mode": "automatic_collected",
-      "recorded_at": "2026-11-25T18:53:26.262343+00:00",
-      "error": "",
-      "retry_requested": true,
-      "container_id": "18128391037905740",
-      "stage": "media_publish"
-    },
-    {
-      "post_id": "c54a28080022d25ed0e9",
-      "platform": "instagram",
       "status": "success",
       "remote_id": "18170015797492603",
       "remote_url": "https://www.instagram.com/p/DgLOAjFFyQe/",
@@ -30935,6 +30918,20 @@
       "source_id": "watched-instagram-ajuntament_de_soller",
       "mode": "automatic_collected",
       "recorded_at": "2026-12-26T13:06:45.505906+00:00",
+      "error": "No se pudo consultar la vista previa en Meta (RuntimeError) [code=10, subcode=None]."
+    },
+    {
+      "post_id": "watch-ig-e6d8fea65bed3b549f9c",
+      "platform": "facebook",
+      "status": "review_required",
+      "remote_id": "",
+      "remote_url": "",
+      "title": "Publicación de Ajuntament de Sóller Instagram",
+      "post_url": "https://www.instagram.com/p/DhaTUOCgSk9/",
+      "source": "Ajuntament de Sóller Instagram",
+      "source_id": "watched-instagram-ajuntament_de_soller",
+      "mode": "automatic_collected",
+      "recorded_at": "2026-12-26T14:08:16.970123+00:00",
       "error": "No se pudo consultar la vista previa en Meta (RuntimeError) [code=10, subcode=None]."
     }
   ],
