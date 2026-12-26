@@ -1,26 +1,6 @@
 {
   "version": 1,
   "enabled": true,
-  "generated_at": "2026-12-26T19:10:48.895886+00:00",
-  "entries": [
-    {
-      "post_id": "watch-ig-ad17d4122d30208f854d",
-      "title": "Publicación de Visit Sóller",
-      "summary": "La publicación menciona: Próxima, parada, Nuevos, caminos, recorrer.",
-      "source": "Visit Sóller",
-      "source_id": "watched-instagram-visit_soller",
-      "source_type": "social",
-      "category": "news",
-      "language": "es",
-      "published_at": "2026-12-26T18:03:02+00:00",
-      "original_url": "https://www.instagram.com/p/Dha84gWoMYc/",
-      "content_policy": "generated_social_summary",
-      "rights_status": "platform_embed",
-      "platforms": [
-        "facebook"
-      ],
-      "image_url": "",
-      "watch_instagram": true
-    }
-  ]
+  "generated_at": null,
+  "entries": []
 }
