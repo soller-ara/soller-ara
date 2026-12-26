@@ -1,5 +1,5 @@
 {
-  "version": 24,
+  "version": 25,
   "enabled": true,
   "platforms": {
     "facebook": true,
@@ -275,6 +275,14 @@
       "instagram": true
     },
     "boib-soller": {
+      "facebook": true,
+      "instagram": true
+    },
+    "consorci-serra-tramuntana-noticies": {
+      "facebook": true,
+      "instagram": true
+    },
+    "diario-marratxi-soller": {
       "facebook": true,
       "instagram": true
     }

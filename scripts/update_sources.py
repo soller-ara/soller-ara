@@ -691,9 +691,10 @@ class ArticleMetaParser(HTMLParser):
 
 def fetch_bytes(url: str, accept: str, *, retry_not_found: bool = False) -> tuple[bytes, str]:
     request = Request(url, headers={"User-Agent": USER_AGENT, "Accept": accept})
-    for attempt in range(3):
+    supplement = urlparse(url).hostname in {"serradetramuntana.net", "www.diariodemarratxi.com"}
+    for attempt in range(1 if supplement else 3):
         try:
-            with urlopen(request, timeout=30) as response:
+            with urlopen(request, timeout=6 if supplement else 30) as response:
                 payload = response.read()
                 charset = response.headers.get_content_charset() or "utf-8"
             return payload, charset
@@ -701,10 +702,10 @@ def fetch_bytes(url: str, accept: str, *, retry_not_found: bool = False) -> tupl
             retryable = {429, 500, 502, 503, 504}
             if retry_not_found:
                 retryable.add(404)
-            if exc.code not in retryable or attempt == 2:
+            if supplement or exc.code not in retryable or attempt == 2:
                 raise
         except (URLError, TimeoutError):
-            if attempt == 2:
+            if supplement or attempt == 2:
                 raise
         time.sleep(1.5 * (attempt + 1))
     raise RuntimeError("No s'ha pogut descarregar la font després de tres intents.")
@@ -1199,6 +1200,11 @@ def fetch_html_listing_regex(source: dict) -> list[dict]:
                 parse_date(meta.meta.get("article:published_time"))
                 or parse_date(meta.meta.get("datepublished"))
             )
+            if source.get("id") == "consorci-serra-tramuntana-noticies":
+                # Liferay mostra la data original entre parèntesis, sense hora.
+                stamp = re.search(r'<p class="text-muted">\s*\((\d{1,2}/\d{1,2}/\d{4})\)\s*</p>', article_html)
+                article_date = parse_numeric_date_from_text(stamp[1]) if stamp else None
+                title = re.sub(r"\s+- serradetramuntana$", "", title, flags=re.I)
             published_at = article_date if strict_publication_date else (
                 article_date
                 or parse_date(meta.meta.get("date"))
@@ -1642,6 +1648,42 @@ def load_disabled_source_posts(sources: list[dict]) -> list[dict]:
     return retained
 
 
+def supplement_posts(source, candidates, existing):
+    """Only add new, dated local stories from the two complementary feeds."""
+    start = datetime.fromisoformat(source["collect_from"]).timestamp()
+    host = source["allowed_host"]
+    accepted = []
+    for post in candidates:
+        url = urlparse(post["url"])
+        if (url.scheme != "https" or url.netloc not in {host, "www." + host}
+                or not url.path.strip("/") or sort_key(post) < start):
+            continue
+        if any(other["url"] == post["url"] or (
+                abs(sort_key(post) - sort_key(other)) <= 48 * 3600
+                and same_supplement_story(post["title"], other["title"]))
+               for other in existing + accepted):
+            continue
+        accepted.append(post)
+    return accepted
+
+
+def same_supplement_story(left, right):
+    # Compare distinctive words in the two languages only for new supplements.
+    def terms(title):
+        equivalents = {"premios": "premis", "investigacion": "investigacio",
+                       "conservacion": "conservacio", "posesiones": "possessions",
+                       "cultivos": "cultius", "proteccion": "proteccio", "consejo": "consell",
+                       "fotografias": "fotografies", "mejores": "millors",
+                       "tranvia": "tramvia", "navidad": "nadal", "nochebuena": "nadal",
+                       "nochevieja": "capdany", "gratuito": "gratis", "gratuit": "gratis"}
+        words = normalize_title(title).replace("cap any", "capdany").split()
+        return {equivalents.get(w, w) for w in words if len(w) >= 4 or w.isdigit()}
+    a, b = terms(left), terms(right)
+    shared = a & b
+    return (normalize_title(left) == normalize_title(right)
+            or (len(shared) >= 5 and len(shared) >= .8 * min(len(a), len(b))))
+
+
 def main() -> int:
     global FREENEWSAPI_CLIENT
     config = json.loads(SOURCES_FILE.read_text(encoding="utf-8"))
@@ -1681,6 +1723,8 @@ def main() -> int:
                 source_posts = fetch_source(source)
             source_posts = filter_by_keywords(source, source_posts)
             source_posts = filter_by_max_age(source, source_posts)
+            if source.get("collect_from"):
+                source_posts = supplement_posts(source, source_posts, posts)
             archived_count = 0
             if source.get("type") == "aemet_alerts":
                 current_ids = {post["id"] for post in source_posts}

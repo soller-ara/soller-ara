@@ -183,7 +183,9 @@
         const facebookControls=node("div",undefined,"watch-controls");
         facebookControls.append(anchor("Abrir para compartir en Facebook",share.href,"facebook"),
           markButton(post,"facebook","Marcar Facebook como publicado"));
-        card.append(node("p","Facebook · pendiente de compartir"),pendingSince(post.facebookPendingSince),facebookControls,
+        const reason=node("small",previewReasons.get(post.id)||"Comprueba si ya la compartiste antes de publicarla manualmente.","hint");
+        reason.dataset.previewReason=post.id;
+        card.append(node("p","Facebook · pendiente de compartir"),reason,pendingSince(post.facebookPendingSince),facebookControls,
           desktopFacebookShare(original.href));
       }
       if (post.instagram==="manual") {
@@ -223,6 +225,28 @@
       node("p","Copia el enlace y pégalo en una publicación nueva de la página de Sóller Ara.","hint"),
       controls,manualLink,feedback);
     return section;
+  }
+  // El registro público aporta contexto. El Worker sigue decidiendo cada estado.
+  let previewReasons=new Map(),previewChecked=0;
+  async function explainManualShares(version){
+    try{
+      const response=await fetch("../data/social_publish_log.json",{cache:"no-cache",signal:AbortSignal.timeout(8000)});
+      if(!response.ok)return;
+      const {entries}=await response.json();
+      if(version!==pendingGeneration||!current()||!Array.isArray(entries))return;
+      const reasons=new Map();
+      for(const row of entries){
+        if(row.platform!=="facebook"||row.status!=="review_required"||!/vista previa/i.test(row.error||""))continue;
+        reasons.set(row.post_id,/code=10\b/.test(row.error)
+          ?"Meta no permitió consultar la vista previa. El enlace puede tener imagen."
+          :"Facebook no confirmó una imagen en la vista previa. Comprueba el enlace antes de compartir.");
+      }
+      previewReasons=reasons;previewChecked=Date.now();
+      for(const label of panel.querySelectorAll("[data-preview-reason]")){
+        const reason=reasons.get(label.dataset.previewReason);
+        if(reason)label.textContent=reason;
+      }
+    }catch{ /* La lista y sus botones funcionan también sin el registro. */ }
   }
   function pendingSince(stamp) {
     const label=Number.isFinite(stamp)?time.format(new Date(stamp)):"fecha no registrada";
@@ -274,6 +298,7 @@
       const instagram=pending.filter(post=>post.instagram!=="done").length;
       pendingMessage.textContent=pending.length?"Acciones manuales pendientes: Facebook · "+facebook+". Instagram · "+instagram+".":"No hay publicaciones pendientes.";
       renderPending();
+      if(facebook&&Date.now()-previewChecked>60000)void explainManualShares(version);
     } catch (error) {
       if (version===pendingGeneration&&current()) pendingMessage.textContent=error.message;
     }

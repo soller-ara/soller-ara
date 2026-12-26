@@ -1,5 +1,5 @@
 {
-  "version": 64,
+  "version": 65,
   "sources": [
     {
       "id": "ajuntament-soller-noticies",
@@ -1826,6 +1826,70 @@
       "verification_method": "official_issue_rss_and_individual_pdf",
       "verified_at": "2026-12-18",
       "badge_label": "BOIB"
+    },
+    {
+      "language": "ca",
+      "locality": "Sóller / Port de Sóller / Fornalutx / Biniaraix / Deià / Serra de Tramuntana",
+      "max_age_days": 60,
+      "enabled": true,
+      "image_policy": "disabled_until_rights_verified",
+      "content_policy": "headline_date_link_only",
+      "rights_status": "link_only_no_media_license",
+      "verified_at": "2026-12-26",
+      "filter_title_only": true,
+      "include_keywords": [
+        "Sóller",
+        "Soller",
+        "Port de Sóller",
+        "Fornalutx",
+        "Biniaraix",
+        "Deià",
+        "Deia",
+        "Serra de Tramuntana"
+      ],
+      "collect_from": "2026-12-26T17:00:00+00:00",
+      "id": "consorci-serra-tramuntana-noticies",
+      "name": "Consorci Serra de Tramuntana",
+      "type": "html_listing_regex",
+      "url": "https://serradetramuntana.net/totes-les-noticies",
+      "allowed_host": "serradetramuntana.net",
+      "article_url_regex": "/content/[^/?#]+/695139$",
+      "max_items": 6,
+      "source_type": "official",
+      "strict_publication_date": true,
+      "verification_method": "official_dated_articles",
+      "verification_url": "https://serradetramuntana.net/totes-les-noticies"
+    },
+    {
+      "language": "es",
+      "locality": "Sóller / Port de Sóller / Fornalutx / Biniaraix / Deià / Serra de Tramuntana",
+      "max_age_days": 60,
+      "enabled": true,
+      "image_policy": "disabled_until_rights_verified",
+      "content_policy": "headline_date_link_only",
+      "rights_status": "link_only_no_media_license",
+      "verified_at": "2026-12-26",
+      "filter_title_only": true,
+      "include_keywords": [
+        "Sóller",
+        "Soller",
+        "Port de Sóller",
+        "Fornalutx",
+        "Biniaraix",
+        "Deià",
+        "Deia",
+        "Serra de Tramuntana"
+      ],
+      "collect_from": "2026-12-26T17:00:00+00:00",
+      "id": "diario-marratxi-soller",
+      "name": "Diario de Marratxí",
+      "type": "rss",
+      "url": "https://www.diariodemarratxi.com/?s=s%C3%B3ller&feed=rss2",
+      "allowed_host": "diariodemarratxi.com",
+      "max_items": 25,
+      "source_type": "media",
+      "verification_method": "public_feed_and_original_dated_entries",
+      "verification_url": "https://www.diariodemarratxi.com/?s=s%C3%B3ller&feed=rss2"
     }
   ],
   "manual_sources": [

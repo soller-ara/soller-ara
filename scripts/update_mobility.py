@@ -76,6 +76,7 @@ def street_key(text):
 
 # Verified naming variants of the same street in the police and OSM lists.
 STREET_ALIASES = {
+    'passeig de sa platja': 'passeig de la platja',
     'cami de can vives': 'cami de ca n vives',
     'cami des cingle': 'cami dels cingles',
     'espanya aparcament de motos': 'espanya',
