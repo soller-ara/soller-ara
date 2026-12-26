@@ -1,12 +1,12 @@
 {
   "version": 1,
   "month": "2026-12",
-  "requests_this_month": 1781,
-  "credits": 0.0006493466666679382,
-  "refilled_at": "2026-12-26T14:00:40.723463+00:00",
+  "requests_this_month": 1784,
+  "credits": 0.004730140000001715,
+  "refilled_at": "2026-12-26T15:00:45.620415+00:00",
   "queries": {
     "Sóller": {
-      "checked_at": "2026-12-26T13:00:44.334915+00:00",
+      "checked_at": "2026-12-26T15:00:45.620415+00:00",
       "results": [
         {
           "title": "Una bióloga mallorquina se lanza a las redes sociales para dar voz al mar: \"Nadie echa de menos algo que no conoce\"",
@@ -383,7 +383,7 @@
       ]
     },
     "Port de Sóller": {
-      "checked_at": "2026-12-26T13:00:44.334915+00:00",
+      "checked_at": "2026-12-26T15:00:45.620415+00:00",
       "results": [
         {
           "title": "El tranvía vuelve a traquetear por las calles de Sóller",
@@ -481,7 +481,7 @@
       "results": []
     },
     "Deià": {
-      "checked_at": "2026-12-26T13:00:44.334915+00:00",
+      "checked_at": "2026-12-26T15:00:45.620415+00:00",
       "results": [
         {
           "title": "Deià prevé poner fin a los apagones eléctricos en 2027 con la interconexión con Sóller",

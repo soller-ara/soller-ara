@@ -8595,6 +8595,48 @@
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "👟🎭 Acomiadam l’any amb la Sant Silvestre i un bon grapat de rialles! Una disfressa improvisada, els amics que s’hi…"
+    },
+    {
+      "id": "watch-ig-a7d97cde8e73b74351a4",
+      "source_id": "watched-instagram-ajuntament_de_soller",
+      "source": "Ajuntament de Sóller Instagram",
+      "source_type": "social",
+      "platform": "Instagram",
+      "account": "@ajuntament_de_soller",
+      "language": "es",
+      "category": "news",
+      "locality": "Sóller",
+      "published_at": "2026-12-26T14:02:10+00:00",
+      "collected_at": "2026-12-26T15:09:19.305335+00:00",
+      "title": "Publicación de Ajuntament de Sóller Instagram",
+      "summary": "La publicación menciona: dotze, campanades, dolces, l’any, celebracions. Hora mencionada: 12.00 h.",
+      "url": "https://www.instagram.com/p/DhagPlUvSI9/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "image_allowed": false,
+      "watch_instagram": true,
+      "instagram_caption": "🍬🎶 Les dotze campanades més dolces de l’any! Hi ha celebracions que fa il·lusió viure amb els més petits: comptar…"
+    },
+    {
+      "id": "watch-ig-0e2328859a856f24c20a",
+      "source_id": "watched-instagram-cfsoller",
+      "source": "CF Sóller",
+      "source_type": "social",
+      "platform": "Instagram",
+      "account": "@cfsoller",
+      "language": "es",
+      "category": "news",
+      "locality": "Sóller",
+      "published_at": "2026-12-26T14:08:28+00:00",
+      "collected_at": "2026-12-26T15:09:19.305335+00:00",
+      "title": "Publicación de CF Sóller",
+      "summary": "La publicación menciona: Sóller, volem, expressar, nostre, sincer.",
+      "url": "https://www.instagram.com/p/DhaiA1goQlY/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "image_allowed": false,
+      "watch_instagram": true,
+      "instagram_caption": "Des del CF Sóller volem expressar el nostre més sincer condol a en Marc Torres per la pèrdua del seu…"
     }
   ],
   "seen": [
@@ -9022,7 +9064,9 @@
     "DhZ-xvnsvvO",
     "DhaTU9WK5_k",
     "DhaTUOCgSk9",
-    "DhaTnH3gmA_"
+    "DhaTnH3gmA_",
+    "DhagPlUvSI9",
+    "DhaiA1goQlY"
   ],
   "started_at": "2026-12-03T16:56:48.333107+00:00"
 }
