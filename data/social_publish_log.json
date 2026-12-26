@@ -30908,6 +30908,20 @@
       "mode": "automatic_collected",
       "recorded_at": "2026-12-26T10:11:39.422300+00:00",
       "error": "No se pudo consultar la vista previa en Meta (RuntimeError) [code=10, subcode=None]."
+    },
+    {
+      "post_id": "watch-ig-0709646e42ab81daa616",
+      "platform": "facebook",
+      "status": "review_required",
+      "remote_id": "",
+      "remote_url": "",
+      "title": "Publicación de Corriola Teatre",
+      "post_url": "https://www.instagram.com/p/DhaTU9WK5_k/",
+      "source": "Corriola Teatre",
+      "source_id": "watched-instagram-corriolateatresoller",
+      "mode": "automatic_collected",
+      "recorded_at": "2026-12-26T12:07:26.895597+00:00",
+      "error": "No se pudo consultar la vista previa en Meta (RuntimeError) [code=10, subcode=None]."
     }
   ],
   "cooldowns": {
