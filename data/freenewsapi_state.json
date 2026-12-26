@@ -1,12 +1,12 @@
 {
   "version": 1,
   "month": "2026-12",
-  "requests_this_month": 1786,
-  "credits": 0.9960084591666685,
-  "refilled_at": "2026-12-26T16:00:35.154398+00:00",
+  "requests_this_month": 1789,
+  "credits": 0.9981238908333352,
+  "refilled_at": "2026-12-26T17:00:37.692916+00:00",
   "queries": {
     "Sóller": {
-      "checked_at": "2026-12-26T15:00:45.620415+00:00",
+      "checked_at": "2026-12-26T17:00:37.692916+00:00",
       "results": [
         {
           "title": "Una bióloga mallorquina se lanza a las redes sociales para dar voz al mar: \"Nadie echa de menos algo que no conoce\"",
@@ -383,7 +383,7 @@
       ]
     },
     "Port de Sóller": {
-      "checked_at": "2026-12-26T15:00:45.620415+00:00",
+      "checked_at": "2026-12-26T17:00:37.692916+00:00",
       "results": [
         {
           "title": "El tranvía vuelve a traquetear por las calles de Sóller",
@@ -540,7 +540,7 @@
       ]
     },
     "Deia": {
-      "checked_at": "2026-12-26T14:00:40.723463+00:00",
+      "checked_at": "2026-12-26T17:00:37.692916+00:00",
       "results": [
         {
           "title": "El somni ibèric dels Maragall i un possible llegat",
