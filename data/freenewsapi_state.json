@@ -1,12 +1,12 @@
 {
   "version": 1,
   "month": "2026-12",
-  "requests_this_month": 1735,
-  "credits": 0.18224968499999994,
-  "refilled_at": "2026-12-25T22:44:18.643869+00:00",
+  "requests_this_month": 1739,
+  "credits": 0.01335091333333338,
+  "refilled_at": "2026-12-26T00:00:55.965343+00:00",
   "queries": {
     "Sóller": {
-      "checked_at": "2026-12-25T22:44:18.643869+00:00",
+      "checked_at": "2026-12-26T00:00:55.965343+00:00",
       "results": [
         {
           "title": "El tranvía vuelve a traquetear por las calles de Sóller",
@@ -436,7 +436,7 @@
       ]
     },
     "Fornalutx": {
-      "checked_at": "2026-12-25T22:00:36.348630+00:00",
+      "checked_at": "2026-12-26T00:00:55.965343+00:00",
       "results": [
         {
           "title": "Horarios de las Matines en Mallorca 2026: a qué hora se celebra la misa de Nochebuena en cada iglesia de Palma y los pueblos",
@@ -465,11 +465,11 @@
       ]
     },
     "Biniaraix": {
-      "checked_at": "2026-12-25T21:00:42.138081+00:00",
+      "checked_at": "2026-12-26T00:00:55.965343+00:00",
       "results": []
     },
     "Deià": {
-      "checked_at": "2026-12-25T22:00:36.348630+00:00",
+      "checked_at": "2026-12-26T00:00:55.965343+00:00",
       "results": [
         {
           "title": "¿Podría ocurrir en Mallorca un terremoto como el de Granada? La isla ya ha sufrido dos de mayor magnitud",
