@@ -8553,6 +8553,48 @@
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "Vos desitjam molt bones festes!💖💖💖 Que tengueu tots tan bon rotllo i \"catxondeo\" com aquestes membres de atrezzo, apunt i…"
+    },
+    {
+      "id": "watch-ig-e6d8fea65bed3b549f9c",
+      "source_id": "watched-instagram-ajuntament_de_soller",
+      "source": "Ajuntament de Sóller Instagram",
+      "source_type": "social",
+      "platform": "Instagram",
+      "account": "@ajuntament_de_soller",
+      "language": "es",
+      "category": "news",
+      "locality": "Sóller",
+      "published_at": "2026-12-26T12:00:36+00:00",
+      "collected_at": "2026-12-26T13:06:12.642305+00:00",
+      "title": "Publicación de Ajuntament de Sóller Instagram",
+      "summary": "La publicación menciona: retrobaments, comencen, abraçada, continuen, ritme. Hora mencionada: 20.00 h.",
+      "url": "https://www.instagram.com/p/DhaTUOCgSk9/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "image_allowed": false,
+      "watch_instagram": true,
+      "instagram_caption": "🎶✨ Hi ha retrobaments que comencen amb una abraçada i continuen al ritme d’una cançó. Aquest dissabte, 26 de desembre…"
+    },
+    {
+      "id": "watch-ig-8308d5a34535766ebbcf",
+      "source_id": "watched-instagram-ajuntament_de_soller",
+      "source": "Ajuntament de Sóller Instagram",
+      "source_type": "social",
+      "platform": "Instagram",
+      "account": "@ajuntament_de_soller",
+      "language": "es",
+      "category": "news",
+      "locality": "Sóller",
+      "published_at": "2026-12-26T12:08:36+00:00",
+      "collected_at": "2026-12-26T13:06:12.642305+00:00",
+      "title": "Publicación de Ajuntament de Sóller Instagram",
+      "summary": "La publicación menciona: Acomiadam, l’any, Sant, Silvestre, bon. Hora mencionada: 11.00 h.",
+      "url": "https://www.instagram.com/p/DhaTnH3gmA_/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "image_allowed": false,
+      "watch_instagram": true,
+      "instagram_caption": "👟🎭 Acomiadam l’any amb la Sant Silvestre i un bon grapat de rialles! Una disfressa improvisada, els amics que s’hi…"
     }
   ],
   "seen": [
@@ -8978,7 +9020,9 @@
     "DhXeFTZAfs4",
     "DhYNKcggHLA",
     "DhZ-xvnsvvO",
-    "DhaTU9WK5_k"
+    "DhaTU9WK5_k",
+    "DhaTUOCgSk9",
+    "DhaTnH3gmA_"
   ],
   "started_at": "2026-12-03T16:56:48.333107+00:00"
 }
