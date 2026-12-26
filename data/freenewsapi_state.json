@@ -1,12 +1,12 @@
 {
   "version": 1,
   "month": "2026-12",
-  "requests_this_month": 1747,
-  "credits": 0.6613098891666667,
-  "refilled_at": "2026-12-26T02:53:53.516114+00:00",
+  "requests_this_month": 1748,
+  "credits": 0.2058809616666668,
+  "refilled_at": "2026-12-26T03:04:47.001401+00:00",
   "queries": {
     "Sóller": {
-      "checked_at": "2026-12-26T02:00:43.007300+00:00",
+      "checked_at": "2026-12-26T03:04:47.001401+00:00",
       "results": [
         {
           "title": "El tranvía vuelve a traquetear por las calles de Sóller",
