@@ -1,9 +1,9 @@
 {
   "version": 1,
   "month": "2026-12",
-  "requests_this_month": 1844,
-  "credits": 0.015741894166669823,
-  "refilled_at": "2026-12-27T11:00:58.834520+00:00",
+  "requests_this_month": 1846,
+  "credits": 1.0109106958333363,
+  "refilled_at": "2026-12-27T12:00:53.037082+00:00",
   "queries": {
     "Sóller": {
       "checked_at": "2026-12-27T11:00:58.834520+00:00",
@@ -483,12 +483,18 @@
       ]
     },
     "Biniaraix": {
-      "checked_at": "2026-12-27T10:00:44.880406+00:00",
+      "checked_at": "2026-12-27T12:00:53.037082+00:00",
       "results": []
     },
     "Deià": {
-      "checked_at": "2026-12-27T10:00:44.880406+00:00",
+      "checked_at": "2026-12-27T12:00:53.037082+00:00",
       "results": [
+        {
+          "title": "El Consell multiplica por más de siete las ayudas concedidas para recuperar el patrimonio histórico",
+          "url": "https://www.diariodemallorca.es/cultura/2026/12/26/consell-multiplica-siete-ayudas-concedidas-137835550.html",
+          "published_at": "2026-12-26T10:06:43Z",
+          "lang": "es"
+        },
         {
           "title": "Deià prevé poner fin a los apagones eléctricos en 2027 con la interconexión con Sóller",
           "url": "https://www.diariodemallorca.es/part-forana/2026/12/25/deia-preve-poner-apagones-electricos-137739606.html",

@@ -8700,6 +8700,27 @@
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "Darrer diumenge de l'any i un pla que mai falla: pujar al tramvia al centre de Sóller, passar entre tarongers…"
+    },
+    {
+      "id": "watch-ig-0792805458f7116da531",
+      "source_id": "watched-instagram-ajuntament_de_soller",
+      "source": "Ajuntament de Sóller Instagram",
+      "source_type": "social",
+      "platform": "Instagram",
+      "account": "@ajuntament_de_soller",
+      "language": "es",
+      "category": "agenda",
+      "locality": "Sóller",
+      "published_at": "2026-12-27T10:36:13+00:00",
+      "collected_at": "2026-12-27T12:10:42.028836+00:00",
+      "title": "Publicación de Ajuntament de Sóller Instagram",
+      "summary": "La publicación trata de un taller. Hora mencionada: 10.00.",
+      "url": "https://www.instagram.com/p/Dhcudp8AtSI/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "image_allowed": false,
+      "watch_instagram": true,
+      "instagram_caption": "🎲✨ Hi ha matins de vacances que es guarden entre una partida compartida, una idea feta amb les mans i…"
     }
   ],
   "seen": [
@@ -9132,7 +9153,8 @@
     "DhagPlUvSI9",
     "DhaiA1goQlY",
     "DhbS7digDHF",
-    "DhcjjheMhiT"
+    "DhcjjheMhiT",
+    "Dhcudp8AtSI"
   ],
   "started_at": "2026-12-03T16:56:48.333107+00:00"
 }
