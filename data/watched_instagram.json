@@ -8721,6 +8721,48 @@
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "🎲✨ Hi ha matins de vacances que es guarden entre una partida compartida, una idea feta amb les mans i…"
+    },
+    {
+      "id": "watch-ig-95b723e56163f68f4135",
+      "source_id": "watched-instagram-ajuntamentdefornalutx",
+      "source": "Aj Fornalutx Instagram",
+      "source_type": "social",
+      "platform": "Instagram",
+      "account": "@ajuntamentdefornalutx",
+      "language": "es",
+      "category": "culture",
+      "locality": "Sóller",
+      "published_at": "2026-12-27T12:21:27+00:00",
+      "collected_at": "2026-12-27T14:06:33.193659+00:00",
+      "title": "Publicación de Aj Fornalutx Instagram",
+      "summary": "La publicación menciona: FESTA, CAP, D’ANY, Marxifiesta, 30h-3h. Hora mencionada: 23:30h.",
+      "url": "https://www.instagram.com/p/Dhc6ItThwzG/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "image_allowed": false,
+      "watch_instagram": true,
+      "instagram_caption": "FESTA DE CAP D’ANY🥂🎄❤️🍾 Dj Marxifiesta 23:30h-3h🎧🎹🎶 Ens veim dia 31 a Sa Plaça!!"
+    },
+    {
+      "id": "watch-ig-6ffc1303b35d09495954",
+      "source_id": "watched-instagram-ajuntament_de_soller",
+      "source": "Ajuntament de Sóller Instagram",
+      "source_type": "social",
+      "platform": "Instagram",
+      "account": "@ajuntament_de_soller",
+      "language": "es",
+      "category": "news",
+      "locality": "Sóller",
+      "published_at": "2026-12-27T13:36:44+00:00",
+      "collected_at": "2026-12-27T14:06:33.193659+00:00",
+      "title": "Publicación de Ajuntament de Sóller Instagram",
+      "summary": "La publicación menciona: Dijous, acomiadam, l’any, d’una, manera. Hora mencionada: 11.00 h.",
+      "url": "https://www.instagram.com/p/DhdDNcngBd1/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "image_allowed": false,
+      "watch_instagram": true,
+      "instagram_caption": "👟🍇Dijous que ve acomiadam l’any d’una manera ben especial amb la SANT SILVESTRE i la FESTA INFANTIL DE CAP D’ANY…"
     }
   ],
   "seen": [
@@ -9153,8 +9195,10 @@
     "DhagPlUvSI9",
     "DhaiA1goQlY",
     "DhbS7digDHF",
+    "Dhc6ItThwzG",
     "DhcjjheMhiT",
-    "Dhcudp8AtSI"
+    "Dhcudp8AtSI",
+    "DhdDNcngBd1"
   ],
   "started_at": "2026-12-03T16:56:48.333107+00:00"
 }
