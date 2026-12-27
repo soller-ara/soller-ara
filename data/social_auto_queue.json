@@ -1,26 +1,26 @@
 {
   "version": 1,
   "enabled": true,
-  "generated_at": "2026-12-27T22:06:45.458829+00:00",
+  "generated_at": "2026-12-27T23:06:53.034601+00:00",
   "entries": [
     {
-      "post_id": "45d671d80a2678d2a8c5",
-      "title": "CVS Salsa Picante Martínez - CD Torreón Albolote. Copa de España '26. Cadet Femení D. Grups",
-      "summary": "Vídeo publicat per Club Vòlei Sóller · YouTube.",
-      "source": "Club Vòlei Sóller · YouTube",
-      "source_id": "youtube-club-volei-soller",
+      "post_id": "watch-ig-9070f15470b20d13251e",
+      "title": "Publicación de Ajuntament de Sóller Instagram",
+      "summary": "La publicación menciona: darreres, campanades, l’any, plaça, moment. Hora mencionada: 23.30 h.",
+      "source": "Ajuntament de Sóller Instagram",
+      "source_id": "watched-instagram-ajuntament_de_soller",
       "source_type": "social",
-      "category": "sports",
-      "language": "ca",
-      "published_at": "2026-12-27T21:03:25+00:00",
-      "original_url": "https://www.youtube.com/watch?v=rVpEncwn2So",
+      "category": "news",
+      "language": "es",
+      "published_at": "2026-12-27T20:59:02+00:00",
+      "original_url": "https://www.instagram.com/p/DhdzXwtA6ZR/",
       "content_policy": "generated_social_summary",
       "rights_status": "platform_embed",
       "platforms": [
-        "facebook",
-        "instagram"
+        "facebook"
       ],
-      "image_url": "https://soller-ara.github.io/soller-ara/assets/generated/social/45d671d80a2678d2a8c5.jpg"
+      "image_url": "",
+      "watch_instagram": true
     }
   ]
 }

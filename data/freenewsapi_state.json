@@ -1,9 +1,9 @@
 {
   "version": 1,
   "month": "2026-12",
-  "requests_this_month": 1876,
-  "credits": 0.9986647000000044,
-  "refilled_at": "2026-12-27T22:00:38.341887+00:00",
+  "requests_this_month": 1879,
+  "credits": 0.9978544725000043,
+  "refilled_at": "2026-12-27T23:00:37.369614+00:00",
   "queries": {
     "Sóller": {
       "checked_at": "2026-12-27T22:00:38.341887+00:00",
@@ -395,7 +395,7 @@
       ]
     },
     "Port de Sóller": {
-      "checked_at": "2026-12-27T21:00:42.634232+00:00",
+      "checked_at": "2026-12-27T23:00:37.369614+00:00",
       "results": [
         {
           "title": "El tranvía vuelve a traquetear por las calles de Sóller",
@@ -460,7 +460,7 @@
       ]
     },
     "Fornalutx": {
-      "checked_at": "2026-12-27T21:00:42.634232+00:00",
+      "checked_at": "2026-12-27T23:00:37.369614+00:00",
       "results": [
         {
           "title": "Horarios de las Matines en Mallorca 2026: a qué hora se celebra la misa de Nochebuena en cada iglesia de Palma y los pueblos",
@@ -558,7 +558,7 @@
       ]
     },
     "Deia": {
-      "checked_at": "2026-12-27T20:00:54.318149+00:00",
+      "checked_at": "2026-12-27T23:00:37.369614+00:00",
       "results": [
         {
           "title": "Mossèn Nadal Bernat, camí de l’Amat",

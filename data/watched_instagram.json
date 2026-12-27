@@ -8847,6 +8847,27 @@
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "✉️✨ Hi ha cartes que guarden molt més que paraules: dibuixos, desitjos i tota la il·lusió de qui les escriu…"
+    },
+    {
+      "id": "watch-ig-9070f15470b20d13251e",
+      "source_id": "watched-instagram-ajuntament_de_soller",
+      "source": "Ajuntament de Sóller Instagram",
+      "source_type": "social",
+      "platform": "Instagram",
+      "account": "@ajuntament_de_soller",
+      "language": "es",
+      "category": "news",
+      "locality": "Sóller",
+      "published_at": "2026-12-27T20:59:02+00:00",
+      "collected_at": "2026-12-27T23:06:47.494733+00:00",
+      "title": "Publicación de Ajuntament de Sóller Instagram",
+      "summary": "La publicación menciona: darreres, campanades, l’any, plaça, moment. Hora mencionada: 23.30 h.",
+      "url": "https://www.instagram.com/p/DhdzXwtA6ZR/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "image_allowed": false,
+      "watch_instagram": true,
+      "instagram_caption": "✨🎶 Les darreres campanades de l’any, les compartim a plaça! Hi ha un moment en què tots miram el rellotge…"
     }
   ],
   "seen": [
@@ -9286,7 +9307,8 @@
     "DhdbfYbgFjB",
     "DhdcNHSgzXH",
     "Dhdd3JjveoH",
-    "Dhdsai0AfEY"
+    "Dhdsai0AfEY",
+    "DhdzXwtA6ZR"
   ],
   "started_at": "2026-12-03T16:56:48.333107+00:00"
 }
