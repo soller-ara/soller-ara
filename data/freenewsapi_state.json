@@ -1,12 +1,12 @@
 {
   "version": 1,
   "month": "2026-12",
-  "requests_this_month": 1867,
-  "credits": 0.9988301133333364,
-  "refilled_at": "2026-12-27T19:00:38.540383+00:00",
+  "requests_this_month": 1871,
+  "credits": 0.011978251666670658,
+  "refilled_at": "2026-12-27T20:00:54.318149+00:00",
   "queries": {
     "Sóller": {
-      "checked_at": "2026-12-27T19:00:38.540383+00:00",
+      "checked_at": "2026-12-27T20:00:54.318149+00:00",
       "results": [
         {
           "title": "Sóller externalizará la gestión del futuro centro de día",
@@ -489,11 +489,11 @@
       ]
     },
     "Biniaraix": {
-      "checked_at": "2026-12-27T17:00:42.342283+00:00",
+      "checked_at": "2026-12-27T20:00:54.318149+00:00",
       "results": []
     },
     "Deià": {
-      "checked_at": "2026-12-27T18:00:41.238192+00:00",
+      "checked_at": "2026-12-27T20:00:54.318149+00:00",
       "results": [
         {
           "title": "El Consell multiplica por más de siete las ayudas concedidas para recuperar el patrimonio histórico",
@@ -558,7 +558,7 @@
       ]
     },
     "Deia": {
-      "checked_at": "2026-12-27T18:00:41.238192+00:00",
+      "checked_at": "2026-12-27T20:00:54.318149+00:00",
       "results": [
         {
           "title": "Mossèn Nadal Bernat, camí de l’Amat",

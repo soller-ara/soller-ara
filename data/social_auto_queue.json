@@ -1,26 +1,26 @@
 {
   "version": 1,
   "enabled": true,
-  "generated_at": "2026-12-27T19:07:19.272629+00:00",
+  "generated_at": "2026-12-27T20:10:54.442886+00:00",
   "entries": [
     {
-      "post_id": "watch-ig-e19b2ff609557646656c",
-      "title": "Publicación de Ajuntament de Sóller Instagram",
-      "summary": "La publicación trata de un taller. Hora mencionada: 11.00.",
-      "source": "Ajuntament de Sóller Instagram",
-      "source_id": "watched-instagram-ajuntament_de_soller",
+      "post_id": "e7cb13e8648033babf86",
+      "title": "El canal Club Volei Sóller està reproduint contingut en directe",
+      "summary": "Retransmissió publicada per Club Vòlei Sóller · YouTube.",
+      "source": "Club Vòlei Sóller · YouTube",
+      "source_id": "youtube-club-volei-soller",
       "source_type": "social",
-      "category": "agenda",
-      "language": "es",
-      "published_at": "2026-12-27T17:08:53+00:00",
-      "original_url": "https://www.instagram.com/p/DhdbfYbgFjB/",
+      "category": "sports",
+      "language": "ca",
+      "published_at": "2026-12-27T19:07:15+00:00",
+      "original_url": "https://www.youtube.com/watch?v=JDpI8SjjEDo",
       "content_policy": "generated_social_summary",
       "rights_status": "platform_embed",
       "platforms": [
-        "facebook"
+        "facebook",
+        "instagram"
       ],
-      "image_url": "",
-      "watch_instagram": true
+      "image_url": "https://soller-ara.github.io/soller-ara/assets/generated/social/e7cb13e8648033babf86.jpg"
     }
   ]
 }
