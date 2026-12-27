@@ -1,12 +1,12 @@
 {
   "version": 1,
   "month": "2026-12",
-  "requests_this_month": 1852,
-  "credits": 0.9999954041666692,
-  "refilled_at": "2026-12-27T14:00:39.938732+00:00",
+  "requests_this_month": 1855,
+  "credits": 0.9956146483333357,
+  "refilled_at": "2026-12-27T15:00:34.681825+00:00",
   "queries": {
     "Sóller": {
-      "checked_at": "2026-12-27T13:00:37.439307+00:00",
+      "checked_at": "2026-12-27T15:00:34.681825+00:00",
       "results": [
         {
           "title": "Sóller tendrá un nuevo catálogo de patrimonio tras casi tres décadas sin actualizarlo",
@@ -389,7 +389,7 @@
       ]
     },
     "Port de Sóller": {
-      "checked_at": "2026-12-27T13:00:37.439307+00:00",
+      "checked_at": "2026-12-27T15:00:34.681825+00:00",
       "results": [
         {
           "title": "El tranvía vuelve a traquetear por las calles de Sóller",
@@ -454,7 +454,7 @@
       ]
     },
     "Fornalutx": {
-      "checked_at": "2026-12-27T13:00:37.439307+00:00",
+      "checked_at": "2026-12-27T15:00:34.681825+00:00",
       "results": [
         {
           "title": "Horarios de las Matines en Mallorca 2026: a qué hora se celebra la misa de Nochebuena en cada iglesia de Palma y los pueblos",

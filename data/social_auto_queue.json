@@ -1,64 +1,26 @@
 {
   "version": 1,
   "enabled": true,
-  "generated_at": "2026-12-27T14:06:43.842756+00:00",
+  "generated_at": "2026-12-27T15:06:44.843290+00:00",
   "entries": [
     {
-      "post_id": "watch-ig-6ffc1303b35d09495954",
-      "title": "Publicación de Ajuntament de Sóller Instagram",
-      "summary": "La publicación menciona: Dijous, acomiadam, l’any, d’una, manera. Hora mencionada: 11.00 h.",
-      "source": "Ajuntament de Sóller Instagram",
-      "source_id": "watched-instagram-ajuntament_de_soller",
-      "source_type": "social",
-      "category": "news",
-      "language": "es",
-      "published_at": "2026-12-27T13:36:44+00:00",
-      "original_url": "https://www.instagram.com/p/DhdDNcngBd1/",
-      "content_policy": "generated_social_summary",
-      "rights_status": "platform_embed",
-      "platforms": [
-        "facebook"
-      ],
-      "image_url": "",
-      "watch_instagram": true
-    },
-    {
-      "post_id": "fce619cbcadc55e9b4f4",
-      "title": "El canal Club Volei Sóller està reproduint contingut en directe",
-      "summary": "Retransmissió publicada per Club Vòlei Sóller · YouTube.",
-      "source": "Club Vòlei Sóller · YouTube",
-      "source_id": "youtube-club-volei-soller",
-      "source_type": "social",
-      "category": "sports",
+      "post_id": "7c62704351e0b092d408",
+      "title": "Sóller renovarà l’emissari submarí de la depuradora després de més de trenta anys",
+      "summary": "",
+      "source": "ARA Balears",
+      "source_id": "ara-balears-soller",
+      "source_type": "media",
+      "category": "services",
       "language": "ca",
-      "published_at": "2026-12-27T13:11:38+00:00",
-      "original_url": "https://www.youtube.com/watch?v=7xdgJ4OvH0o",
-      "content_policy": "generated_social_summary",
-      "rights_status": "platform_embed",
+      "published_at": "2026-12-27T11:28:30+00:00",
+      "original_url": "https://www.arabalears.cat/societat/soller-renovara-l-emissari-submari-anys-depuradora-despres-mes-trenta_1_5954703.html",
+      "content_policy": "headline_date_link_only",
+      "rights_status": "permission_pending",
       "platforms": [
         "facebook",
         "instagram"
       ],
-      "image_url": "https://soller-ara.github.io/soller-ara/assets/generated/social/fce619cbcadc55e9b4f4.jpg"
-    },
-    {
-      "post_id": "watch-ig-95b723e56163f68f4135",
-      "title": "Publicación de Aj Fornalutx Instagram",
-      "summary": "La publicación menciona: FESTA, CAP, D’ANY, Marxifiesta, 30h-3h. Hora mencionada: 23:30h.",
-      "source": "Aj Fornalutx Instagram",
-      "source_id": "watched-instagram-ajuntamentdefornalutx",
-      "source_type": "social",
-      "category": "culture",
-      "language": "es",
-      "published_at": "2026-12-27T12:21:27+00:00",
-      "original_url": "https://www.instagram.com/p/Dhc6ItThwzG/",
-      "content_policy": "generated_social_summary",
-      "rights_status": "platform_embed",
-      "platforms": [
-        "facebook"
-      ],
-      "image_url": "",
-      "watch_instagram": true
+      "image_url": "https://soller-ara.github.io/soller-ara/assets/generated/social/7c62704351e0b092d408.jpg"
     }
   ]
 }
