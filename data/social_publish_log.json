@@ -31047,6 +31047,20 @@
       "mode": "automatic_collected",
       "recorded_at": "2026-12-27T09:11:45.100680+00:00",
       "error": ""
+    },
+    {
+      "post_id": "watch-ig-ae0120121cb1098e7687",
+      "platform": "facebook",
+      "status": "review_required",
+      "remote_id": "",
+      "remote_url": "",
+      "title": "Publicación de Tren de Sóller",
+      "post_url": "https://www.instagram.com/p/DhcjjheMhiT/",
+      "source": "Tren de Sóller",
+      "source_id": "watched-instagram-trendesoller",
+      "mode": "automatic_collected",
+      "recorded_at": "2026-12-27T10:06:54.201982+00:00",
+      "error": "No se pudo consultar la vista previa en Meta (RuntimeError) [code=10, subcode=None]."
     }
   ],
   "cooldowns": {
