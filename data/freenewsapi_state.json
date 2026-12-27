@@ -1,9 +1,9 @@
 {
   "version": 1,
   "month": "2026-12",
-  "requests_this_month": 1855,
-  "credits": 0.9956146483333357,
-  "refilled_at": "2026-12-27T15:00:34.681825+00:00",
+  "requests_this_month": 1858,
+  "credits": 0.9990019083333359,
+  "refilled_at": "2026-12-27T16:00:38.746537+00:00",
   "queries": {
     "Sóller": {
       "checked_at": "2026-12-27T15:00:34.681825+00:00",
@@ -483,11 +483,11 @@
       ]
     },
     "Biniaraix": {
-      "checked_at": "2026-12-27T14:00:39.938732+00:00",
+      "checked_at": "2026-12-27T16:00:38.746537+00:00",
       "results": []
     },
     "Deià": {
-      "checked_at": "2026-12-27T14:00:39.938732+00:00",
+      "checked_at": "2026-12-27T16:00:38.746537+00:00",
       "results": [
         {
           "title": "El Consell multiplica por más de siete las ayudas concedidas para recuperar el patrimonio histórico",
@@ -552,7 +552,7 @@
       ]
     },
     "Deia": {
-      "checked_at": "2026-12-27T14:00:39.938732+00:00",
+      "checked_at": "2026-12-27T16:00:38.746537+00:00",
       "results": [
         {
           "title": "Mossèn Nadal Bernat, camí de l’Amat",
