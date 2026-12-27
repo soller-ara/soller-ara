@@ -16444,15 +16444,6 @@
       "error": ""
     },
     {
-      "post_id": "soller-ara-308b2742de67b6aa",
-      "platform": "facebook",
-      "status": "error",
-      "remote_id": "",
-      "post_url": "https://soller-ara.github.io/soller-ara/noticies/soller-ara-308b2742de67b6aa.html",
-      "recorded_at": "2026-11-26T10:51:14.875859+00:00",
-      "error": "The url you supplied is invalid [code=1500, subcode=1611248]"
-    },
-    {
       "post_id": "ebae87fe3916b717d289",
       "platform": "facebook",
       "status": "success",
@@ -16465,23 +16456,6 @@
       "mode": "automatic_collected",
       "recorded_at": "2026-11-26T12:22:01.958907+00:00",
       "error": ""
-    },
-    {
-      "post_id": "ebae87fe3916b717d289",
-      "platform": "instagram",
-      "status": "publishing",
-      "remote_id": "",
-      "remote_url": "",
-      "title": "La reforma del carrer de Bauzà completa la primera fase amb la retirada de les llambordes",
-      "post_url": "https://saveu.cat/noticies/la-reforma-del-carrer-de-bauza-completa-la-primera-fase-amb-la-retirada-de-les-llambordes/",
-      "source": "Sa Veu de Sóller",
-      "source_id": "sa-veu-soller",
-      "mode": "automatic_collected",
-      "recorded_at": "2026-11-26T12:22:10.240772+00:00",
-      "error": "",
-      "retry_requested": true,
-      "container_id": "18128515810905740",
-      "stage": "media_publish"
     },
     {
       "post_id": "ebae87fe3916b717d289",
@@ -30999,6 +30973,51 @@
       "source_id": "youtube-club-volei-soller",
       "mode": "automatic_collected",
       "recorded_at": "2026-12-26T23:07:12.493183+00:00",
+      "error": ""
+    },
+    {
+      "post_id": "d857555a1c4a02ff62e4",
+      "platform": "facebook",
+      "status": "success",
+      "remote_id": "1384755221378998_122144259693467310",
+      "remote_url": "https://www.facebook.com/1384755221378998_122144259693467310",
+      "title": "Més del 80% de l’aigua que arriba a la depuradora supera el màxim de sal",
+      "post_url": "https://saveu.cat/noticies/mes-del-80-de-laigua-que-arriba-a-la-depuradora-supera-el-maxim-de-sal/",
+      "source": "Sa Veu de Sóller",
+      "source_id": "sa-veu-soller",
+      "mode": "automatic_collected",
+      "recorded_at": "2026-12-27T08:08:00.050329+00:00",
+      "error": ""
+    },
+    {
+      "post_id": "d857555a1c4a02ff62e4",
+      "platform": "instagram",
+      "status": "publishing",
+      "remote_id": "",
+      "remote_url": "",
+      "title": "Més del 80% de l’aigua que arriba a la depuradora supera el màxim de sal",
+      "post_url": "https://saveu.cat/noticies/mes-del-80-de-laigua-que-arriba-a-la-depuradora-supera-el-maxim-de-sal/",
+      "source": "Sa Veu de Sóller",
+      "source_id": "sa-veu-soller",
+      "mode": "automatic_collected",
+      "recorded_at": "2026-12-27T08:08:12.134665+00:00",
+      "error": "",
+      "retry_requested": true,
+      "container_id": "18134009737905740",
+      "stage": "media_publish"
+    },
+    {
+      "post_id": "d857555a1c4a02ff62e4",
+      "platform": "instagram",
+      "status": "success",
+      "remote_id": "18208374580326384",
+      "remote_url": "https://www.instagram.com/p/DhcdmrWGuc8/",
+      "title": "Més del 80% de l’aigua que arriba a la depuradora supera el màxim de sal",
+      "post_url": "https://saveu.cat/noticies/mes-del-80-de-laigua-que-arriba-a-la-depuradora-supera-el-maxim-de-sal/",
+      "source": "Sa Veu de Sóller",
+      "source_id": "sa-veu-soller",
+      "mode": "automatic_collected",
+      "recorded_at": "2026-12-27T08:08:15.956115+00:00",
       "error": ""
     }
   ],
