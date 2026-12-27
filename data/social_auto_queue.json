@@ -1,26 +1,26 @@
 {
   "version": 1,
   "enabled": true,
-  "generated_at": "2026-12-27T10:06:26.426069+00:00",
+  "generated_at": "2026-12-27T11:10:58.466721+00:00",
   "entries": [
     {
-      "post_id": "watch-ig-ae0120121cb1098e7687",
-      "title": "Publicación de Tren de Sóller",
-      "summary": "La publicación trata de el transporte. Referencias: Darrer, diumenge, l'any, pla.",
-      "source": "Tren de Sóller",
-      "source_id": "watched-instagram-trendesoller",
+      "post_id": "fabf3adeae221fbacd5b",
+      "title": "Copa d'Espanya Cadet Femení - Fase de Grups - P2 contra Mijas",
+      "summary": "Vídeo publicat per Club Vòlei Sóller · YouTube.",
+      "source": "Club Vòlei Sóller · YouTube",
+      "source_id": "youtube-club-volei-soller",
       "source_type": "social",
-      "category": "services",
-      "language": "es",
-      "published_at": "2026-12-27T09:00:08+00:00",
-      "original_url": "https://www.instagram.com/p/DhcjjheMhiT/",
+      "category": "sports",
+      "language": "ca",
+      "published_at": "2026-12-27T10:24:50+00:00",
+      "original_url": "https://www.youtube.com/watch?v=OVGY8CzuTfo",
       "content_policy": "generated_social_summary",
       "rights_status": "platform_embed",
       "platforms": [
-        "facebook"
+        "facebook",
+        "instagram"
       ],
-      "image_url": "",
-      "watch_instagram": true
+      "image_url": "https://soller-ara.github.io/soller-ara/assets/generated/social/fabf3adeae221fbacd5b.jpg"
     }
   ]
 }
