@@ -1,6 +1,45 @@
 {
   "version": 1,
   "enabled": true,
-  "generated_at": null,
-  "entries": []
+  "generated_at": "2026-12-27T18:06:45.378942+00:00",
+  "entries": [
+    {
+      "post_id": "watch-ig-7028601589e8caef79c7",
+      "title": "Publicación de ASCP Can Dulce",
+      "summary": "La publicación menciona: Ens, agradarà, poc, Però, aqui.",
+      "source": "ASCP Can Dulce",
+      "source_id": "watched-instagram-ascpcandulce",
+      "source_type": "social",
+      "category": "news",
+      "language": "es",
+      "published_at": "2026-12-27T17:30:30+00:00",
+      "original_url": "https://www.instagram.com/reel/Dhdd3JjveoH/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "platforms": [
+        "facebook"
+      ],
+      "image_url": "",
+      "watch_instagram": true
+    },
+    {
+      "post_id": "watch-ig-5f7a3d22a2511b6299f9",
+      "title": "Publicación de Ajuntament de Sóller Instagram",
+      "summary": "La publicación trata de un taller. Hora mencionada: 11.00.",
+      "source": "Ajuntament de Sóller Instagram",
+      "source_id": "watched-instagram-ajuntament_de_soller",
+      "source_type": "social",
+      "category": "agenda",
+      "language": "es",
+      "published_at": "2026-12-27T17:16:26+00:00",
+      "original_url": "https://www.instagram.com/p/DhdcNHSgzXH/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "platforms": [
+        "facebook"
+      ],
+      "image_url": "",
+      "watch_instagram": true
+    }
+  ]
 }
