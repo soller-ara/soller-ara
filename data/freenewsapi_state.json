@@ -1,12 +1,12 @@
 {
   "version": 1,
   "month": "2026-12",
-  "requests_this_month": 1858,
-  "credits": 0.9990019083333359,
-  "refilled_at": "2026-12-27T16:00:38.746537+00:00",
+  "requests_this_month": 1862,
+  "credits": 0.0019983633333362505,
+  "refilled_at": "2026-12-27T17:00:42.342283+00:00",
   "queries": {
     "Sóller": {
-      "checked_at": "2026-12-27T15:00:34.681825+00:00",
+      "checked_at": "2026-12-27T17:00:42.342283+00:00",
       "results": [
         {
           "title": "Sóller tendrá un nuevo catálogo de patrimonio tras casi tres décadas sin actualizarlo",
@@ -389,7 +389,7 @@
       ]
     },
     "Port de Sóller": {
-      "checked_at": "2026-12-27T15:00:34.681825+00:00",
+      "checked_at": "2026-12-27T17:00:42.342283+00:00",
       "results": [
         {
           "title": "El tranvía vuelve a traquetear por las calles de Sóller",
@@ -454,7 +454,7 @@
       ]
     },
     "Fornalutx": {
-      "checked_at": "2026-12-27T15:00:34.681825+00:00",
+      "checked_at": "2026-12-27T17:00:42.342283+00:00",
       "results": [
         {
           "title": "Horarios de las Matines en Mallorca 2026: a qué hora se celebra la misa de Nochebuena en cada iglesia de Palma y los pueblos",
@@ -483,7 +483,7 @@
       ]
     },
     "Biniaraix": {
-      "checked_at": "2026-12-27T16:00:38.746537+00:00",
+      "checked_at": "2026-12-27T17:00:42.342283+00:00",
       "results": []
     },
     "Deià": {
