@@ -1,45 +1,26 @@
 {
   "version": 1,
   "enabled": true,
-  "generated_at": "2026-12-27T12:10:49.169774+00:00",
+  "generated_at": "2026-12-27T13:06:20.612172+00:00",
   "entries": [
     {
-      "post_id": "e97e70604c12bcd881a2",
-      "title": "Sóller renovarà l’emissari submarí de la depuradora després de més de trenta anys",
-      "summary": "",
-      "source": "ARA Balears",
-      "source_id": "ara-balears-soller",
-      "source_type": "media",
-      "category": "services",
+      "post_id": "fc46a78d60f2c426c3fa",
+      "title": "CVS Salsa Picante Martínez - Mintonette Almería. Copa España '26. Grupos",
+      "summary": "Vídeo publicat per Club Vòlei Sóller · YouTube.",
+      "source": "Club Vòlei Sóller · YouTube",
+      "source_id": "youtube-club-volei-soller",
+      "source_type": "social",
+      "category": "sports",
       "language": "ca",
-      "published_at": "2026-12-27T11:28:30+00:00",
-      "original_url": "https://www.arabalears.cat/societat/soller-renovara-l-emissari-submari-depuradora-despres-mes-trenta-anys_1_5954703.html",
-      "content_policy": "headline_date_link_only",
-      "rights_status": "permission_pending",
+      "published_at": "2026-12-27T12:48:45+00:00",
+      "original_url": "https://www.youtube.com/watch?v=qwHNa_SKJCM",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
       "platforms": [
         "facebook",
         "instagram"
       ],
-      "image_url": "https://soller-ara.github.io/soller-ara/assets/generated/social/e97e70604c12bcd881a2.jpg"
-    },
-    {
-      "post_id": "watch-ig-0792805458f7116da531",
-      "title": "Publicación de Ajuntament de Sóller Instagram",
-      "summary": "La publicación trata de un taller. Hora mencionada: 10.00.",
-      "source": "Ajuntament de Sóller Instagram",
-      "source_id": "watched-instagram-ajuntament_de_soller",
-      "source_type": "social",
-      "category": "agenda",
-      "language": "es",
-      "published_at": "2026-12-27T10:36:13+00:00",
-      "original_url": "https://www.instagram.com/p/Dhcudp8AtSI/",
-      "content_policy": "generated_social_summary",
-      "rights_status": "platform_embed",
-      "platforms": [
-        "facebook"
-      ],
-      "image_url": "",
-      "watch_instagram": true
+      "image_url": "https://soller-ara.github.io/soller-ara/assets/generated/social/fc46a78d60f2c426c3fa.jpg"
     }
   ]
 }
