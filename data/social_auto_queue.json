@@ -1,26 +1,26 @@
 {
   "version": 1,
   "enabled": true,
-  "generated_at": "2026-12-27T09:10:57.375090+00:00",
+  "generated_at": "2026-12-27T10:06:26.426069+00:00",
   "entries": [
     {
-      "post_id": "9616afae3e7a37fe6352",
-      "title": "ABAQUA inicia la tramitació per contractar la construcció del nou emissari submarí de la depuradora de Sóller",
-      "summary": "",
-      "source": "Govern de les Illes Balears",
-      "source_id": "goib-noticies-soller",
-      "source_type": "official",
-      "category": "news",
-      "language": "ca",
-      "published_at": "2026-12-27T09:25:00+01:00",
-      "original_url": "https://intranet.caib.es/pidip2front/jsp/ca/fitxa-convocatoria/abaqua-inicia-la-tramitacio-per-construir-un-nou-emissari-submari-a-la-depuradora-de-soller",
-      "content_policy": "short_factual_excerpt",
-      "rights_status": "cc_by_open_data",
+      "post_id": "watch-ig-ae0120121cb1098e7687",
+      "title": "Publicación de Tren de Sóller",
+      "summary": "La publicación trata de el transporte. Referencias: Darrer, diumenge, l'any, pla.",
+      "source": "Tren de Sóller",
+      "source_id": "watched-instagram-trendesoller",
+      "source_type": "social",
+      "category": "services",
+      "language": "es",
+      "published_at": "2026-12-27T09:00:08+00:00",
+      "original_url": "https://www.instagram.com/p/DhcjjheMhiT/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
       "platforms": [
-        "facebook",
-        "instagram"
+        "facebook"
       ],
-      "image_url": "https://soller-ara.github.io/soller-ara/assets/generated/social/9616afae3e7a37fe6352.jpg"
+      "image_url": "",
+      "watch_instagram": true
     }
   ]
 }

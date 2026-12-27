@@ -1,9 +1,9 @@
 {
   "version": 1,
   "month": "2026-12",
-  "requests_this_month": 1838,
-  "credits": 0.014272407500002693,
-  "refilled_at": "2026-12-27T09:00:57.071136+00:00",
+  "requests_this_month": 1840,
+  "credits": 1.0041134658333362,
+  "refilled_at": "2026-12-27T10:00:44.880406+00:00",
   "queries": {
     "Sóller": {
       "checked_at": "2026-12-27T09:00:57.071136+00:00",
@@ -483,11 +483,11 @@
       ]
     },
     "Biniaraix": {
-      "checked_at": "2026-12-27T08:00:39.049135+00:00",
+      "checked_at": "2026-12-27T10:00:44.880406+00:00",
       "results": []
     },
     "Deià": {
-      "checked_at": "2026-12-27T08:00:39.049135+00:00",
+      "checked_at": "2026-12-27T10:00:44.880406+00:00",
       "results": [
         {
           "title": "Deià prevé poner fin a los apagones eléctricos en 2027 con la interconexión con Sóller",

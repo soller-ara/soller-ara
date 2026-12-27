@@ -8679,6 +8679,27 @@
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "COPA D'ESPANYA 2026 🏆⭐️ Els nostres 4 equips que juguen la Copa d'Espanya 2026 ja son a Almería i Guadalajara…"
+    },
+    {
+      "id": "watch-ig-ae0120121cb1098e7687",
+      "source_id": "watched-instagram-trendesoller",
+      "source": "Tren de Sóller",
+      "source_type": "social",
+      "platform": "Instagram",
+      "account": "@trendesoller",
+      "language": "es",
+      "category": "services",
+      "locality": "Sóller",
+      "published_at": "2026-12-27T09:00:08+00:00",
+      "collected_at": "2026-12-27T10:06:16.010881+00:00",
+      "title": "Publicación de Tren de Sóller",
+      "summary": "La publicación trata de el transporte. Referencias: Darrer, diumenge, l'any, pla.",
+      "url": "https://www.instagram.com/p/DhcjjheMhiT/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "image_allowed": false,
+      "watch_instagram": true,
+      "instagram_caption": "Darrer diumenge de l'any i un pla que mai falla: pujar al tramvia al centre de Sóller, passar entre tarongers…"
     }
   ],
   "seen": [
@@ -9110,7 +9131,8 @@
     "DhaTnH3gmA_",
     "DhagPlUvSI9",
     "DhaiA1goQlY",
-    "DhbS7digDHF"
+    "DhbS7digDHF",
+    "DhcjjheMhiT"
   ],
   "started_at": "2026-12-03T16:56:48.333107+00:00"
 }
