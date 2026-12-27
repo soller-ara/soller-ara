@@ -1,26 +1,6 @@
 {
   "version": 1,
   "enabled": true,
-  "generated_at": "2026-12-26T23:06:19.746171+00:00",
-  "entries": [
-    {
-      "post_id": "9b43582cd29af12ffae9",
-      "title": "CVS Salsa Picante Martínez - CD Cádiz 2012 Torre Tavira",
-      "summary": "Vídeo publicat per Club Vòlei Sóller · YouTube.",
-      "source": "Club Vòlei Sóller · YouTube",
-      "source_id": "youtube-club-volei-soller",
-      "source_type": "social",
-      "category": "sports",
-      "language": "ca",
-      "published_at": "2026-12-26T22:08:42+00:00",
-      "original_url": "https://www.youtube.com/watch?v=xwis-YrBzao",
-      "content_policy": "generated_social_summary",
-      "rights_status": "platform_embed",
-      "platforms": [
-        "facebook",
-        "instagram"
-      ],
-      "image_url": "https://soller-ara.github.io/soller-ara/assets/generated/social/9b43582cd29af12ffae9.jpg"
-    }
-  ]
+  "generated_at": null,
+  "entries": []
 }
