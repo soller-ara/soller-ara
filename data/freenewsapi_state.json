@@ -1,12 +1,12 @@
 {
   "version": 1,
   "month": "2026-12",
-  "requests_this_month": 1873,
-  "credits": 1.0022416541666708,
-  "refilled_at": "2026-12-27T21:00:42.634232+00:00",
+  "requests_this_month": 1876,
+  "credits": 0.9986647000000044,
+  "refilled_at": "2026-12-27T22:00:38.341887+00:00",
   "queries": {
     "Sóller": {
-      "checked_at": "2026-12-27T20:00:54.318149+00:00",
+      "checked_at": "2026-12-27T22:00:38.341887+00:00",
       "results": [
         {
           "title": "Sóller externalizará la gestión del futuro centro de día",
@@ -489,11 +489,11 @@
       ]
     },
     "Biniaraix": {
-      "checked_at": "2026-12-27T20:00:54.318149+00:00",
+      "checked_at": "2026-12-27T22:00:38.341887+00:00",
       "results": []
     },
     "Deià": {
-      "checked_at": "2026-12-27T20:00:54.318149+00:00",
+      "checked_at": "2026-12-27T22:00:38.341887+00:00",
       "results": [
         {
           "title": "El Consell multiplica por más de siete las ayudas concedidas para recuperar el patrimonio histórico",

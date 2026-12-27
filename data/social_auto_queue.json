@@ -1,45 +1,26 @@
 {
   "version": 1,
   "enabled": true,
-  "generated_at": "2026-12-27T21:06:21.715603+00:00",
+  "generated_at": "2026-12-27T22:06:45.458829+00:00",
   "entries": [
     {
-      "post_id": "8723fe582ccb491ab59d",
-      "title": "Copa d’Espanya Cadet Femení - P1",
+      "post_id": "45d671d80a2678d2a8c5",
+      "title": "CVS Salsa Picante Martínez - CD Torreón Albolote. Copa de España '26. Cadet Femení D. Grups",
       "summary": "Vídeo publicat per Club Vòlei Sóller · YouTube.",
       "source": "Club Vòlei Sóller · YouTube",
       "source_id": "youtube-club-volei-soller",
       "source_type": "social",
       "category": "sports",
       "language": "ca",
-      "published_at": "2026-12-27T20:54:04+00:00",
-      "original_url": "https://www.youtube.com/watch?v=v3g108eF1TI",
+      "published_at": "2026-12-27T21:03:25+00:00",
+      "original_url": "https://www.youtube.com/watch?v=rVpEncwn2So",
       "content_policy": "generated_social_summary",
       "rights_status": "platform_embed",
       "platforms": [
         "facebook",
         "instagram"
       ],
-      "image_url": "https://soller-ara.github.io/soller-ara/assets/generated/social/8723fe582ccb491ab59d.jpg"
-    },
-    {
-      "post_id": "watch-ig-5d1957a95c1391546343",
-      "title": "Publicación de Ajuntament de Sóller Instagram",
-      "summary": "La publicación trata de un taller. Hora mencionada: 17.00.",
-      "source": "Ajuntament de Sóller Instagram",
-      "source_id": "watched-instagram-ajuntament_de_soller",
-      "source_type": "social",
-      "category": "agenda",
-      "language": "es",
-      "published_at": "2026-12-27T19:39:46+00:00",
-      "original_url": "https://www.instagram.com/p/Dhdsai0AfEY/",
-      "content_policy": "generated_social_summary",
-      "rights_status": "platform_embed",
-      "platforms": [
-        "facebook"
-      ],
-      "image_url": "",
-      "watch_instagram": true
+      "image_url": "https://soller-ara.github.io/soller-ara/assets/generated/social/45d671d80a2678d2a8c5.jpg"
     }
   ]
 }
