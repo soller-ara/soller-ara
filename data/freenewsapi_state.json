@@ -1,13 +1,19 @@
 {
   "version": 1,
   "month": "2026-12",
-  "requests_this_month": 1822,
-  "credits": 0.9944658733333358,
-  "refilled_at": "2026-12-27T04:00:33.303295+00:00",
+  "requests_this_month": 1826,
+  "credits": 0.003934154166669757,
+  "refilled_at": "2026-12-27T05:00:44.665232+00:00",
   "queries": {
     "Sóller": {
-      "checked_at": "2026-12-27T03:00:40.049243+00:00",
+      "checked_at": "2026-12-27T05:00:44.665232+00:00",
       "results": [
+        {
+          "title": "Sóller tendrá un nuevo catálogo de patrimonio tras casi tres décadas sin actualizarlo",
+          "url": "https://www.diariodemallorca.es/part-forana/2026/12/26/soller-tendra-nuevo-catalogo-patrimonio-137813107.html",
+          "published_at": "2026-12-26T05:01:08Z",
+          "lang": "es"
+        },
         {
           "title": "Una bióloga mallorquina se lanza a las redes sociales para dar voz al mar: \"Nadie echa de menos algo que no conoce\"",
           "url": "https://www.diariodemallorca.es/mallorca/2026/12/25/biologa-mallorquina-lanza-redes-sociales-divulgacion-marina-divulgacion-cientifica-medio-ambiente-137809828.html",
@@ -383,7 +389,7 @@
       ]
     },
     "Port de Sóller": {
-      "checked_at": "2026-12-27T03:00:40.049243+00:00",
+      "checked_at": "2026-12-27T05:00:44.665232+00:00",
       "results": [
         {
           "title": "El tranvía vuelve a traquetear por las calles de Sóller",
@@ -448,7 +454,7 @@
       ]
     },
     "Fornalutx": {
-      "checked_at": "2026-12-27T03:00:40.049243+00:00",
+      "checked_at": "2026-12-27T05:00:44.665232+00:00",
       "results": [
         {
           "title": "Horarios de las Matines en Mallorca 2026: a qué hora se celebra la misa de Nochebuena en cada iglesia de Palma y los pueblos",
@@ -540,8 +546,20 @@
       ]
     },
     "Deia": {
-      "checked_at": "2026-12-27T03:00:40.049243+00:00",
+      "checked_at": "2026-12-27T05:00:44.665232+00:00",
       "results": [
+        {
+          "title": "Mossèn Nadal Bernat, camí de l’Amat",
+          "url": "https://www.diariodemallorca.es/mallorca/2026/12/26/mossen-nadal-bernat-cami-l-137831791.html",
+          "published_at": "2026-12-26T05:01:28Z",
+          "lang": "es"
+        },
+        {
+          "title": "Podria ser un conte de Nadal",
+          "url": "https://www.diariodemallorca.es/opinion/2026/12/26/conte-nadal-137831758.html",
+          "published_at": "2026-12-26T05:01:26Z",
+          "lang": "es"
+        },
         {
           "title": "El somni ibèric dels Maragall i un possible llegat",
           "url": "https://www.diariodemallorca.es/opinion/2026/12/24/somni-iberic-dels-maragall-possible-137798821.html",
