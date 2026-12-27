@@ -1,6 +1,26 @@
 {
   "version": 1,
   "enabled": true,
-  "generated_at": null,
-  "entries": []
+  "generated_at": "2026-12-27T08:07:16.722742+00:00",
+  "entries": [
+    {
+      "post_id": "d857555a1c4a02ff62e4",
+      "title": "Més del 80% de l’aigua que arriba a la depuradora supera el màxim de sal",
+      "summary": "",
+      "source": "Sa Veu de Sóller",
+      "source_id": "sa-veu-soller",
+      "source_type": "media",
+      "category": "services",
+      "language": "ca",
+      "published_at": "2026-12-27T08:00:00+00:00",
+      "original_url": "https://saveu.cat/noticies/mes-del-80-de-laigua-que-arriba-a-la-depuradora-supera-el-maxim-de-sal/",
+      "content_policy": "headline_date_link_only",
+      "rights_status": "permission_pending",
+      "platforms": [
+        "facebook",
+        "instagram"
+      ],
+      "image_url": "https://soller-ara.github.io/soller-ara/assets/generated/social/d857555a1c4a02ff62e4.jpg"
+    }
+  ]
 }
