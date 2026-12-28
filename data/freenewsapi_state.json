@@ -1,12 +1,12 @@
 {
   "version": 1,
   "month": "2026-12",
-  "requests_this_month": 1901,
-  "credits": 0.33872439333333815,
-  "refilled_at": "2026-12-28T06:07:26.413519+00:00",
+  "requests_this_month": 1904,
+  "credits": 0.005825795833338532,
+  "refilled_at": "2026-12-28T07:00:46.935202+00:00",
   "queries": {
     "Sóller": {
-      "checked_at": "2026-12-28T05:58:49.633045+00:00",
+      "checked_at": "2026-12-28T07:00:46.935202+00:00",
       "results": [
         {
           "title": "Francisco Bailón, el mallorquín que ha ganado el premio mundial de fotografía meteorológica: “Ya he hecho historia”",
@@ -472,7 +472,7 @@
       ]
     },
     "Fornalutx": {
-      "checked_at": "2026-12-28T05:00:41.409032+00:00",
+      "checked_at": "2026-12-28T07:00:46.935202+00:00",
       "results": [
         {
           "title": "Horarios de las Matines en Mallorca 2026: a qué hora se celebra la misa de Nochebuena en cada iglesia de Palma y los pueblos",
@@ -576,7 +576,7 @@
       ]
     },
     "Deia": {
-      "checked_at": "2026-12-28T05:00:41.409032+00:00",
+      "checked_at": "2026-12-28T07:00:46.935202+00:00",
       "results": [
         {
           "title": "Mossèn Nadal Bernat, camí de l’Amat",
