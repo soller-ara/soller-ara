@@ -1,9 +1,9 @@
 {
   "version": 1,
   "month": "2026-12",
-  "requests_this_month": 1900,
-  "credits": 0.9080739983333381,
-  "refilled_at": "2026-12-28T05:58:49.633045+00:00",
+  "requests_this_month": 1901,
+  "credits": 0.33872439333333815,
+  "refilled_at": "2026-12-28T06:07:26.413519+00:00",
   "queries": {
     "Sóller": {
       "checked_at": "2026-12-28T05:58:49.633045+00:00",
@@ -505,8 +505,14 @@
       "results": []
     },
     "Deià": {
-      "checked_at": "2026-12-28T04:00:41.579361+00:00",
+      "checked_at": "2026-12-28T06:07:26.413519+00:00",
       "results": [
+        {
+          "title": "Seis de cada diez habitantes de Mallorca viven ya en municipios donde los nacidos en Baleares son minoría",
+          "url": "https://www.diariodemallorca.es/mallorca/2026/12/27/seis-diez-habitantes-mallorca-viven-137703605.html",
+          "published_at": "2026-12-27T05:00:58Z",
+          "lang": "es"
+        },
         {
           "title": "El Consell multiplica por más de siete las ayudas concedidas para recuperar el patrimonio histórico",
           "url": "https://www.diariodemallorca.es/cultura/2026/12/26/consell-multiplica-siete-ayudas-concedidas-137835550.html",
