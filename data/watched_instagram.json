@@ -8868,6 +8868,48 @@
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "✨🎶 Les darreres campanades de l’any, les compartim a plaça! Hi ha un moment en què tots miram el rellotge…"
+    },
+    {
+      "id": "watch-ig-3d9308979b7055ac677a",
+      "source_id": "watched-instagram-clubvoleisoller",
+      "source": "Club Volei Sóller",
+      "source_type": "social",
+      "platform": "Instagram",
+      "account": "@clubvoleisoller",
+      "language": "es",
+      "category": "sports",
+      "locality": "Sóller",
+      "published_at": "2026-12-28T06:52:54+00:00",
+      "collected_at": "2026-12-28T09:06:42.569094+00:00",
+      "title": "Publicación de Club Volei Sóller",
+      "summary": "La publicación trata de el transporte y una competición. Referencias: RESUM, PRIMERA, JORNADA, COPA.",
+      "url": "https://www.instagram.com/p/Dhe5ykYAPjF/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "image_allowed": false,
+      "watch_instagram": true,
+      "instagram_caption": "🏐 RESUM PRIMERA JORNADA DE LA COPA D'ESPANYA! 🇪🇸 Els nostres quatre equips ja han debutat a la Copa d'Espanya…"
+    },
+    {
+      "id": "watch-ig-8e7d4bfb8ae8f892ce8b",
+      "source_id": "watched-instagram-mespersoller",
+      "source": "Mes per Sóller Instagram",
+      "source_type": "social",
+      "platform": "Instagram",
+      "account": "@mespersoller",
+      "language": "es",
+      "category": "news",
+      "locality": "Sóller",
+      "published_at": "2026-12-28T07:36:51+00:00",
+      "collected_at": "2026-12-28T09:06:42.569094+00:00",
+      "title": "Publicación de Mes per Sóller Instagram",
+      "summary": "La publicación menciona: tenim, ple, extraordinari, Segueix-lo, directe.",
+      "url": "https://www.instagram.com/p/Dhe-znxKCrM/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "image_allowed": false,
+      "watch_instagram": true,
+      "instagram_caption": "✊🏾 Avui tenim ple extraordinari. Segueix-lo en directe a través del canal de l'Ajuntament: https://www.youtube.com/ajuntamentdesoller_"
     }
   ],
   "seen": [
@@ -9308,7 +9350,9 @@
     "DhdcNHSgzXH",
     "Dhdd3JjveoH",
     "Dhdsai0AfEY",
-    "DhdzXwtA6ZR"
+    "DhdzXwtA6ZR",
+    "Dhe-znxKCrM",
+    "Dhe5ykYAPjF"
   ],
   "started_at": "2026-12-03T16:56:48.333107+00:00"
 }

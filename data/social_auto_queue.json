@@ -1,45 +1,45 @@
 {
   "version": 1,
   "enabled": true,
-  "generated_at": "2026-12-28T08:06:08.552987+00:00",
+  "generated_at": "2026-12-28T09:06:53.356352+00:00",
   "entries": [
     {
-      "post_id": "42b29b745879f8898fff",
-      "title": "CVS Salsa Picante Martínez - CD Torreón Albolote. Copa de España '26. Cadet Femení D. Grups",
-      "summary": "Vídeo publicat per Club Vòlei Sóller · YouTube.",
-      "source": "Club Vòlei Sóller · YouTube",
-      "source_id": "youtube-club-volei-soller",
+      "post_id": "watch-ig-8e7d4bfb8ae8f892ce8b",
+      "title": "Publicación de Mes per Sóller Instagram",
+      "summary": "La publicación menciona: tenim, ple, extraordinari, Segueix-lo, directe.",
+      "source": "Mes per Sóller Instagram",
+      "source_id": "watched-instagram-mespersoller",
       "source_type": "social",
-      "category": "sports",
-      "language": "ca",
-      "published_at": "2026-12-28T07:58:23+00:00",
-      "original_url": "https://www.youtube.com/watch?v=-lviSSHHRdU",
+      "category": "news",
+      "language": "es",
+      "published_at": "2026-12-28T07:36:51+00:00",
+      "original_url": "https://www.instagram.com/p/Dhe-znxKCrM/",
       "content_policy": "generated_social_summary",
       "rights_status": "platform_embed",
       "platforms": [
-        "facebook",
-        "instagram"
+        "facebook"
       ],
-      "image_url": "https://soller-ara.github.io/soller-ara/assets/generated/social/42b29b745879f8898fff.jpg"
+      "image_url": "",
+      "watch_instagram": true
     },
     {
-      "post_id": "0299aff9d012bad655bd",
-      "title": "Immer mehr Deutsche verbringen die Feiertage auf Mallorca: So voll die Hotels in Sóller",
-      "summary": "",
-      "source": "Mallorca Magazin · Sóller",
-      "source_id": "mallorca-magazin-soller",
-      "source_type": "media",
-      "category": "news",
-      "language": "de",
-      "published_at": "2026-12-28T08:54:00+01:00",
-      "original_url": "https://www.mallorcamagazin.com/nachrichten/tourismus/2026/12/28/161793/immer-mehr-deutsche-verbringen-die-feiertage-auf-mallorca-voll-die-hotels-rund-soller.html",
-      "content_policy": "headline_date_link_only",
-      "rights_status": "link_only_no_media_license",
+      "post_id": "watch-ig-3d9308979b7055ac677a",
+      "title": "Publicación de Club Volei Sóller",
+      "summary": "La publicación trata de el transporte y una competición. Referencias: RESUM, PRIMERA, JORNADA, COPA.",
+      "source": "Club Volei Sóller",
+      "source_id": "watched-instagram-clubvoleisoller",
+      "source_type": "social",
+      "category": "sports",
+      "language": "es",
+      "published_at": "2026-12-28T06:52:54+00:00",
+      "original_url": "https://www.instagram.com/p/Dhe5ykYAPjF/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
       "platforms": [
-        "facebook",
-        "instagram"
+        "facebook"
       ],
-      "image_url": "https://soller-ara.github.io/soller-ara/assets/generated/social/0299aff9d012bad655bd.jpg"
+      "image_url": "",
+      "watch_instagram": true
     }
   ]
 }
