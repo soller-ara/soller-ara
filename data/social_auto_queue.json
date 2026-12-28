@@ -1,6 +1,26 @@
 {
   "version": 1,
   "enabled": true,
-  "generated_at": null,
-  "entries": []
+  "generated_at": "2026-12-28T04:08:11.852595+00:00",
+  "entries": [
+    {
+      "post_id": "7267e020d4ab5222e2c0",
+      "title": "El turismo de montaña y el senderismo sostienen la actividad hotelera navideña en Sóller",
+      "summary": "",
+      "source": "Última Hora",
+      "source_id": "ultima-hora-soller",
+      "source_type": "media",
+      "category": "news",
+      "language": "es",
+      "published_at": "2026-12-28T04:48:02+01:00",
+      "original_url": "https://www.ultimahora.es/noticias/part-forana/2026/12/28/2776149/turismo-montana-senderismo-sostienen-actividad-hotelera-navidena-soller.html",
+      "content_policy": "headline_date_link_only",
+      "rights_status": "permission_pending",
+      "platforms": [
+        "facebook",
+        "instagram"
+      ],
+      "image_url": "https://soller-ara.github.io/soller-ara/assets/generated/social/7267e020d4ab5222e2c0.jpg"
+    }
+  ]
 }
