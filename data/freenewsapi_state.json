@@ -1,9 +1,9 @@
 {
   "version": 1,
   "month": "2026-12",
-  "requests_this_month": 1925,
-  "credits": 0.005766139166671902,
-  "refilled_at": "2026-12-28T14:00:46.863614+00:00",
+  "requests_this_month": 1928,
+  "credits": 0.004052569166672182,
+  "refilled_at": "2026-12-28T15:00:44.807330+00:00",
   "queries": {
     "Sóller": {
       "checked_at": "2026-12-28T14:00:46.863614+00:00",
@@ -478,7 +478,7 @@
       ]
     },
     "Fornalutx": {
-      "checked_at": "2026-12-28T13:00:45.495032+00:00",
+      "checked_at": "2026-12-28T15:00:44.807330+00:00",
       "results": [
         {
           "title": "El nuevo emisario submarino de la depuradora de Sóller costará 4,8 millones de euros",
@@ -517,7 +517,7 @@
       "results": []
     },
     "Deià": {
-      "checked_at": "2026-12-28T13:00:45.495032+00:00",
+      "checked_at": "2026-12-28T15:00:44.807330+00:00",
       "results": [
         {
           "title": "Seis de cada diez habitantes de Mallorca viven ya en municipios donde los nacidos en Baleares son minoría",
@@ -588,7 +588,7 @@
       ]
     },
     "Deia": {
-      "checked_at": "2026-12-28T13:00:45.495032+00:00",
+      "checked_at": "2026-12-28T15:00:44.807330+00:00",
       "results": [
         {
           "title": "Mossèn Nadal Bernat, camí de l’Amat",
