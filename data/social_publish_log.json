@@ -17328,23 +17328,6 @@
     {
       "post_id": "749ee69efb630e14d1ac",
       "platform": "instagram",
-      "status": "publishing",
-      "remote_id": "",
-      "remote_url": "",
-      "title": "El PP guanya a Sóller i governarà a Espanya de la mà d’Alberto Núñez Feijóo",
-      "post_url": "https://saveu.cat/noticies/el-pp-guanya-a-soller-i-governara-espanya-de-la-ma-dalberto-nunez-feijoo/",
-      "source": "Sa Veu de Sóller",
-      "source_id": "sa-veu-soller",
-      "mode": "automatic_collected",
-      "recorded_at": "2026-11-29T22:53:20.931728+00:00",
-      "error": "",
-      "retry_requested": true,
-      "container_id": "18129119521905740",
-      "stage": "media_publish"
-    },
-    {
-      "post_id": "749ee69efb630e14d1ac",
-      "platform": "instagram",
       "status": "success",
       "remote_id": "18031641275870038",
       "remote_url": "https://www.instagram.com/p/DgV8pUcjrwv/",
@@ -31869,6 +31852,20 @@
       "mode": "automatic_collected",
       "recorded_at": "2026-12-28T18:08:07.874866+00:00",
       "error": ""
+    },
+    {
+      "post_id": "watch-ig-7d021eeaac20d0caed2a",
+      "platform": "facebook",
+      "status": "review_required",
+      "remote_id": "",
+      "remote_url": "",
+      "title": "Publicación de Ajuntament de Sóller Instagram",
+      "post_url": "https://www.instagram.com/reel/DhgG0j-P7tG/",
+      "source": "Ajuntament de Sóller Instagram",
+      "source_id": "watched-instagram-ajuntament_de_soller",
+      "mode": "automatic_collected",
+      "recorded_at": "2026-12-28T19:07:21.010720+00:00",
+      "error": "No se pudo consultar la vista previa en Meta (RuntimeError) [code=10, subcode=None]."
     }
   ],
   "cooldowns": {
