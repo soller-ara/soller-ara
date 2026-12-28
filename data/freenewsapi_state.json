@@ -1,13 +1,19 @@
 {
   "version": 1,
   "month": "2026-12",
-  "requests_this_month": 1916,
-  "credits": 0.00842239166667147,
-  "refilled_at": "2026-12-28T11:00:50.051117+00:00",
+  "requests_this_month": 1919,
+  "credits": 0.002154020833337711,
+  "refilled_at": "2026-12-28T12:00:42.529072+00:00",
   "queries": {
     "Sóller": {
-      "checked_at": "2026-12-28T10:00:49.380619+00:00",
+      "checked_at": "2026-12-28T12:00:42.529072+00:00",
       "results": [
+        {
+          "title": "El nuevo emisario submarino de la depuradora de Sóller costará 4,8 millones de euros",
+          "url": "https://www.diariodemallorca.es/part-forana/2026/12/27/nuevo-emisario-submarino-depuradora-soller-137853103.html",
+          "published_at": "2026-12-27T11:23:41Z",
+          "lang": "es"
+        },
         {
           "title": "Francisco Bailón, el mallorquín que ha ganado el premio mundial de fotografía meteorológica: “Ya he hecho historia”",
           "url": "https://www.diariodemallorca.es/cultura/2026/12/27/francisco-bailon-mallorquin-ganado-premio-137244695.html",
@@ -401,7 +407,7 @@
       ]
     },
     "Port de Sóller": {
-      "checked_at": "2026-12-28T10:00:49.380619+00:00",
+      "checked_at": "2026-12-28T12:00:42.529072+00:00",
       "results": [
         {
           "title": "Francisco Bailón, el mallorquín que ha ganado el premio mundial de fotografía meteorológica: “Ya he hecho historia”",
@@ -501,7 +507,7 @@
       ]
     },
     "Biniaraix": {
-      "checked_at": "2026-12-28T10:00:49.380619+00:00",
+      "checked_at": "2026-12-28T12:00:42.529072+00:00",
       "results": []
     },
     "Deià": {
