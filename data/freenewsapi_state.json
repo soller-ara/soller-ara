@@ -1,9 +1,9 @@
 {
   "version": 1,
   "month": "2026-12",
-  "requests_this_month": 1904,
-  "credits": 0.005825795833338532,
-  "refilled_at": "2026-12-28T07:00:46.935202+00:00",
+  "requests_this_month": 1906,
+  "credits": 0.9957568425000054,
+  "refilled_at": "2026-12-28T08:00:34.852458+00:00",
   "queries": {
     "Sóller": {
       "checked_at": "2026-12-28T07:00:46.935202+00:00",
@@ -401,7 +401,7 @@
       ]
     },
     "Port de Sóller": {
-      "checked_at": "2026-12-28T05:58:49.633045+00:00",
+      "checked_at": "2026-12-28T08:00:34.852458+00:00",
       "results": [
         {
           "title": "Francisco Bailón, el mallorquín que ha ganado el premio mundial de fotografía meteorológica: “Ya he hecho historia”",
@@ -501,7 +501,7 @@
       ]
     },
     "Biniaraix": {
-      "checked_at": "2026-12-28T05:58:49.633045+00:00",
+      "checked_at": "2026-12-28T08:00:34.852458+00:00",
       "results": []
     },
     "Deià": {
