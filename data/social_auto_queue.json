@@ -1,76 +1,19 @@
 {
   "version": 1,
   "enabled": true,
-  "generated_at": "2026-12-28T18:06:25.916557+00:00",
+  "generated_at": "2026-12-28T19:06:52.372576+00:00",
   "entries": [
     {
-      "post_id": "c47a665d48cdc9597e09",
-      "title": "Rescatado un hombre herido tras caerse pescando en Sóller",
-      "summary": "",
-      "source": "Canal 4 Diario · Sóller y alrededores",
-      "source_id": "canal4-diario-zona-soller",
-      "source_type": "media",
-      "category": "news",
-      "language": "es",
-      "published_at": "2026-12-28T17:58:46+00:00",
-      "original_url": "https://canal4diario.com/sucesos-y-tribunales/2026/12/28/rescatado-un-hombre-herido-tras-caerse-pescando-en-soller/",
-      "content_policy": "headline_date_link_only",
-      "rights_status": "link_only_no_media_license",
-      "platforms": [
-        "facebook",
-        "instagram"
-      ],
-      "image_url": "https://soller-ara.github.io/soller-ara/assets/generated/social/c47a665d48cdc9597e09.jpg"
-    },
-    {
-      "post_id": "9b706dc97600534c1fae",
-      "title": "Rescate contrarreloj en Sóller a un pescador tras fracturarse el tobillo",
-      "summary": "",
-      "source": "Diario de Marratxí",
-      "source_id": "diario-marratxi-soller",
-      "source_type": "media",
-      "category": "news",
-      "language": "es",
-      "published_at": "2026-12-28T17:20:06+00:00",
-      "original_url": "https://www.diariodemarratxi.com/rescate-contrarreloj-en-soller-a-un-pescador-tras-fracturarse-el-tobillo/",
-      "content_policy": "headline_date_link_only",
-      "rights_status": "link_only_no_media_license",
-      "platforms": [
-        "facebook",
-        "instagram"
-      ],
-      "image_url": "https://soller-ara.github.io/soller-ara/assets/generated/social/9b706dc97600534c1fae.jpg"
-    },
-    {
-      "post_id": "watch-ig-1ae5e201eaddf03a968c",
-      "title": "Publicación de Visit Sóller",
-      "summary": "La publicación menciona: Sóller, también, punto, partida, perderse.",
-      "source": "Visit Sóller",
-      "source_id": "watched-instagram-visit_soller",
-      "source_type": "social",
-      "category": "news",
-      "language": "es",
-      "published_at": "2026-12-28T17:00:05+00:00",
-      "original_url": "https://www.instagram.com/p/Dhdaf6ZkVNe/",
-      "content_policy": "generated_social_summary",
-      "rights_status": "platform_embed",
-      "platforms": [
-        "facebook"
-      ],
-      "image_url": "",
-      "watch_instagram": true
-    },
-    {
-      "post_id": "watch-ig-6ff67886458b9f822b63",
+      "post_id": "watch-ig-7d021eeaac20d0caed2a",
       "title": "Publicación de Ajuntament de Sóller Instagram",
-      "summary": "La publicación trata de un taller. Hora mencionada: 11.00.",
+      "summary": "La publicación menciona: tram, camí, Cas, Manyo, renova.",
       "source": "Ajuntament de Sóller Instagram",
       "source_id": "watched-instagram-ajuntament_de_soller",
       "source_type": "social",
-      "category": "agenda",
+      "category": "news",
       "language": "es",
-      "published_at": "2026-12-28T16:50:46+00:00",
-      "original_url": "https://www.instagram.com/p/Dhf-Nh2AKr9/",
+      "published_at": "2026-12-28T18:07:23+00:00",
+      "original_url": "https://www.instagram.com/reel/DhgG0j-P7tG/",
       "content_policy": "generated_social_summary",
       "rights_status": "platform_embed",
       "platforms": [
@@ -78,25 +21,6 @@
       ],
       "image_url": "",
       "watch_instagram": true
-    },
-    {
-      "post_id": "71156901daaf8cc80904",
-      "title": "Rescaten un pescador ferit després de caure en una zona rocosa de la costa",
-      "summary": "",
-      "source": "Sa Veu de Sóller",
-      "source_id": "sa-veu-soller",
-      "source_type": "media",
-      "category": "news",
-      "language": "ca",
-      "published_at": "2026-12-28T15:07:35+00:00",
-      "original_url": "https://saveu.cat/noticies/rescaten-un-pescador-ferit-despres-de-caure-en-una-zona-rocosa-de-la-costa/",
-      "content_policy": "headline_date_link_only",
-      "rights_status": "permission_pending",
-      "platforms": [
-        "facebook",
-        "instagram"
-      ],
-      "image_url": "https://soller-ara.github.io/soller-ara/assets/generated/social/71156901daaf8cc80904.jpg"
     }
   ]
 }

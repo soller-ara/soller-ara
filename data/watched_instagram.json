@@ -9098,6 +9098,27 @@
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "Sóller es también el punto de partida para perderse entre olivos centenarios y caminos de la Serra de Tramuntana. 🥾🌿…"
+    },
+    {
+      "id": "watch-ig-7d021eeaac20d0caed2a",
+      "source_id": "watched-instagram-ajuntament_de_soller",
+      "source": "Ajuntament de Sóller Instagram",
+      "source_type": "social",
+      "platform": "Instagram",
+      "account": "@ajuntament_de_soller",
+      "language": "es",
+      "category": "news",
+      "locality": "Sóller",
+      "published_at": "2026-12-28T18:07:23+00:00",
+      "collected_at": "2026-12-28T19:06:46.537293+00:00",
+      "title": "Publicación de Ajuntament de Sóller Instagram",
+      "summary": "La publicación menciona: tram, camí, Cas, Manyo, renova.",
+      "url": "https://www.instagram.com/reel/DhgG0j-P7tG/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "image_allowed": false,
+      "watch_instagram": true,
+      "instagram_caption": "🪨🔨Un tram del camí de Cas Manyo es renova amb un acabat de pedra Continuam millorant els carrers i camins…"
     }
   ],
   "seen": [
@@ -9549,7 +9570,8 @@
     "DhfIZt5pvYx",
     "DhfjMxfgJFu",
     "Dhfkq8AJLQH",
-    "DhfrkPLgonA"
+    "DhfrkPLgonA",
+    "DhgG0j-P7tG"
   ],
   "started_at": "2026-12-03T16:56:48.333107+00:00"
 }
