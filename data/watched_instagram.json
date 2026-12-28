@@ -8973,6 +8973,47 @@
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "Olivos centenarios, bancales de piedra en seco y muros levantados a mano generación tras generación. La Serra de Tramuntana que…"
+    },
+    {
+      "id": "watch-ig-ea9f2273605e681a9ee7",
+      "source_id": "watched-instagram-musicsdesoller",
+      "source": "Associació de Musics de Sóller",
+      "source_type": "social",
+      "platform": "Instagram",
+      "account": "@musicsdesoller",
+      "language": "es",
+      "category": "news",
+      "locality": "Sóller",
+      "published_at": "2026-12-28T12:54:50+00:00",
+      "collected_at": "2026-12-28T14:07:15.228650+00:00",
+      "title": "Publicación de Associació de Musics de Sóller",
+      "summary": "Publicación sin descripción de la fuente.",
+      "url": "https://www.instagram.com/p/DhfjMxfgJFu/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "image_allowed": false,
+      "watch_instagram": true
+    },
+    {
+      "id": "watch-ig-05756dc28dca2db5a08b",
+      "source_id": "watched-instagram-ascpcandulce",
+      "source": "ASCP Can Dulce",
+      "source_type": "social",
+      "platform": "Instagram",
+      "account": "@ascpcandulce",
+      "language": "es",
+      "category": "news",
+      "locality": "Sóller",
+      "published_at": "2026-12-28T13:07:36+00:00",
+      "collected_at": "2026-12-28T14:07:15.228650+00:00",
+      "title": "Publicación de ASCP Can Dulce",
+      "summary": "La publicación menciona: Can, Dulce, aquests, dies, gaudit. Hora mencionada: 18.30h.",
+      "url": "https://www.instagram.com/p/Dhfkq8AJLQH/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "image_allowed": false,
+      "watch_instagram": true,
+      "instagram_caption": "A Can Dulce aquests dies hem gaudit d'activitats nadalenques per tota la família. Ahir de la mà del grup Sibil·la…"
     }
   ],
   "seen": [
@@ -9418,7 +9459,9 @@
     "Dhe5ykYAPjF",
     "DhfBZSBA2qO",
     "DhfEGOGACsI",
-    "DhfIZt5pvYx"
+    "DhfIZt5pvYx",
+    "DhfjMxfgJFu",
+    "Dhfkq8AJLQH"
   ],
   "started_at": "2026-12-03T16:56:48.333107+00:00"
 }
