@@ -1,12 +1,12 @@
 {
   "version": 1,
   "month": "2026-12",
-  "requests_this_month": 1933,
-  "credits": 0.9998566508333382,
-  "refilled_at": "2026-12-28T17:00:39.772228+00:00",
+  "requests_this_month": 1937,
+  "credits": 0.0031488466666713677,
+  "refilled_at": "2026-12-28T18:00:43.722863+00:00",
   "queries": {
     "Sóller": {
-      "checked_at": "2026-12-28T16:00:39.900030+00:00",
+      "checked_at": "2026-12-28T18:00:43.722863+00:00",
       "results": [
         {
           "title": "El nuevo emisario submarino de la depuradora de Sóller costará 4,8 millones de euros",
@@ -407,7 +407,7 @@
       ]
     },
     "Port de Sóller": {
-      "checked_at": "2026-12-28T16:00:39.900030+00:00",
+      "checked_at": "2026-12-28T18:00:43.722863+00:00",
       "results": [
         {
           "title": "Francisco Bailón, el mallorquín que ha ganado el premio mundial de fotografía meteorológica: “Ya he hecho historia”",
@@ -478,7 +478,7 @@
       ]
     },
     "Fornalutx": {
-      "checked_at": "2026-12-28T17:00:39.772228+00:00",
+      "checked_at": "2026-12-28T18:00:43.722863+00:00",
       "results": [
         {
           "title": "El nuevo emisario submarino de la depuradora de Sóller costará 4,8 millones de euros",
@@ -588,8 +588,14 @@
       ]
     },
     "Deia": {
-      "checked_at": "2026-12-28T15:00:44.807330+00:00",
+      "checked_at": "2026-12-28T18:00:43.722863+00:00",
       "results": [
+        {
+          "title": "Concepció Oliver, Conxa: Adéu a la dona que va fer créixer i brillar les joves veus de Mallorca",
+          "url": "https://www.diariodemallorca.es/cultura/2026/12/27/concepcio-oliver-conxa-adeu-dona-137860147.html",
+          "published_at": "2026-12-27T16:08:24Z",
+          "lang": "es"
+        },
         {
           "title": "Mossèn Nadal Bernat, camí de l’Amat",
           "url": "https://www.diariodemallorca.es/mallorca/2026/12/26/mossen-nadal-bernat-cami-l-137831791.html",

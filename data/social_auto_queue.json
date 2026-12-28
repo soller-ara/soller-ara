@@ -1,38 +1,57 @@
 {
   "version": 1,
   "enabled": true,
-  "generated_at": "2026-12-28T17:06:40.947309+00:00",
+  "generated_at": "2026-12-28T18:06:25.916557+00:00",
   "entries": [
     {
-      "post_id": "7605a8a95fceeba13d85",
-      "title": "CVS Salsa Picante Martínez - Manzanares Voley",
-      "summary": "Vídeo publicat per Club Vòlei Sóller · YouTube.",
-      "source": "Club Vòlei Sóller · YouTube",
-      "source_id": "youtube-club-volei-soller",
-      "source_type": "social",
-      "category": "sports",
-      "language": "ca",
-      "published_at": "2026-12-28T16:16:42+00:00",
-      "original_url": "https://www.youtube.com/watch?v=-n95xT9hYMw",
-      "content_policy": "generated_social_summary",
-      "rights_status": "platform_embed",
+      "post_id": "c47a665d48cdc9597e09",
+      "title": "Rescatado un hombre herido tras caerse pescando en Sóller",
+      "summary": "",
+      "source": "Canal 4 Diario · Sóller y alrededores",
+      "source_id": "canal4-diario-zona-soller",
+      "source_type": "media",
+      "category": "news",
+      "language": "es",
+      "published_at": "2026-12-28T17:58:46+00:00",
+      "original_url": "https://canal4diario.com/sucesos-y-tribunales/2026/12/28/rescatado-un-hombre-herido-tras-caerse-pescando-en-soller/",
+      "content_policy": "headline_date_link_only",
+      "rights_status": "link_only_no_media_license",
       "platforms": [
         "facebook",
         "instagram"
       ],
-      "image_url": "https://soller-ara.github.io/soller-ara/assets/generated/social/7605a8a95fceeba13d85.jpg"
+      "image_url": "https://soller-ara.github.io/soller-ara/assets/generated/social/c47a665d48cdc9597e09.jpg"
     },
     {
-      "post_id": "watch-ig-168a3429725b4ecc649c",
-      "title": "Publicación de Aj Fornalutx Instagram",
-      "summary": "La publicación menciona: Ens, veim, Dissabte, 17h, show. Hora mencionada: 18:30h.",
-      "source": "Aj Fornalutx Instagram",
-      "source_id": "watched-instagram-ajuntamentdefornalutx",
+      "post_id": "9b706dc97600534c1fae",
+      "title": "Rescate contrarreloj en Sóller a un pescador tras fracturarse el tobillo",
+      "summary": "",
+      "source": "Diario de Marratxí",
+      "source_id": "diario-marratxi-soller",
+      "source_type": "media",
+      "category": "news",
+      "language": "es",
+      "published_at": "2026-12-28T17:20:06+00:00",
+      "original_url": "https://www.diariodemarratxi.com/rescate-contrarreloj-en-soller-a-un-pescador-tras-fracturarse-el-tobillo/",
+      "content_policy": "headline_date_link_only",
+      "rights_status": "link_only_no_media_license",
+      "platforms": [
+        "facebook",
+        "instagram"
+      ],
+      "image_url": "https://soller-ara.github.io/soller-ara/assets/generated/social/9b706dc97600534c1fae.jpg"
+    },
+    {
+      "post_id": "watch-ig-1ae5e201eaddf03a968c",
+      "title": "Publicación de Visit Sóller",
+      "summary": "La publicación menciona: Sóller, también, punto, partida, perderse.",
+      "source": "Visit Sóller",
+      "source_id": "watched-instagram-visit_soller",
       "source_type": "social",
       "category": "news",
       "language": "es",
-      "published_at": "2026-12-28T15:57:38+00:00",
-      "original_url": "https://www.instagram.com/p/Dhf3r72qdyO/",
+      "published_at": "2026-12-28T17:00:05+00:00",
+      "original_url": "https://www.instagram.com/p/Dhdaf6ZkVNe/",
       "content_policy": "generated_social_summary",
       "rights_status": "platform_embed",
       "platforms": [
@@ -42,23 +61,42 @@
       "watch_instagram": true
     },
     {
-      "post_id": "9f0ec4cea14547f3d756",
-      "title": "ABAQUA prepara una inversió de 4,8 milions per renovar l’emissari submarí",
+      "post_id": "watch-ig-6ff67886458b9f822b63",
+      "title": "Publicación de Ajuntament de Sóller Instagram",
+      "summary": "La publicación trata de un taller. Hora mencionada: 11.00.",
+      "source": "Ajuntament de Sóller Instagram",
+      "source_id": "watched-instagram-ajuntament_de_soller",
+      "source_type": "social",
+      "category": "agenda",
+      "language": "es",
+      "published_at": "2026-12-28T16:50:46+00:00",
+      "original_url": "https://www.instagram.com/p/Dhf-Nh2AKr9/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "platforms": [
+        "facebook"
+      ],
+      "image_url": "",
+      "watch_instagram": true
+    },
+    {
+      "post_id": "71156901daaf8cc80904",
+      "title": "Rescaten un pescador ferit després de caure en una zona rocosa de la costa",
       "summary": "",
       "source": "Sa Veu de Sóller",
       "source_id": "sa-veu-soller",
       "source_type": "media",
-      "category": "services",
+      "category": "news",
       "language": "ca",
-      "published_at": "2026-12-28T15:12:17+00:00",
-      "original_url": "https://saveu.cat/noticies/abaqua-prepara-una-inversio-de-48-milions-per-renovar-lemissari-submari/",
+      "published_at": "2026-12-28T15:07:35+00:00",
+      "original_url": "https://saveu.cat/noticies/rescaten-un-pescador-ferit-despres-de-caure-en-una-zona-rocosa-de-la-costa/",
       "content_policy": "headline_date_link_only",
       "rights_status": "permission_pending",
       "platforms": [
         "facebook",
         "instagram"
       ],
-      "image_url": "https://soller-ara.github.io/soller-ara/assets/generated/social/9f0ec4cea14547f3d756.jpg"
+      "image_url": "https://soller-ara.github.io/soller-ara/assets/generated/social/71156901daaf8cc80904.jpg"
     }
   ]
 }
