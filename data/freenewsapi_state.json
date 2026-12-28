@@ -1,9 +1,9 @@
 {
   "version": 1,
   "month": "2026-12",
-  "requests_this_month": 1949,
-  "credits": 0.0028766908333377472,
-  "refilled_at": "2026-12-28T22:00:43.396276+00:00",
+  "requests_this_month": 1951,
+  "credits": 0.9989743058333374,
+  "refilled_at": "2026-12-28T23:00:38.713414+00:00",
   "queries": {
     "Sóller": {
       "checked_at": "2026-12-28T22:00:43.396276+00:00",
@@ -513,11 +513,11 @@
       ]
     },
     "Biniaraix": {
-      "checked_at": "2026-12-28T21:00:36.115574+00:00",
+      "checked_at": "2026-12-28T23:00:38.713414+00:00",
       "results": []
     },
     "Deià": {
-      "checked_at": "2026-12-28T21:00:36.115574+00:00",
+      "checked_at": "2026-12-28T23:00:38.713414+00:00",
       "results": [
         {
           "title": "Seis de cada diez habitantes de Mallorca viven ya en municipios donde los nacidos en Baleares son minoría",
