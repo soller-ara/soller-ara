@@ -1,57 +1,19 @@
 {
   "version": 1,
   "enabled": true,
-  "generated_at": "2026-12-28T10:10:56.536030+00:00",
+  "generated_at": "2026-12-28T11:10:55.012351+00:00",
   "entries": [
     {
-      "post_id": "6d981ea3b5716fa87037",
-      "title": "Soller hotels defy the winter slowdown as Christmas bookings soar",
-      "summary": "",
-      "source": "Majorca Daily Bulletin · Sóller",
-      "source_id": "majorca-daily-bulletin-soller",
-      "source_type": "media",
-      "category": "news",
-      "language": "en",
-      "published_at": "2026-12-28T10:44:00+01:00",
-      "original_url": "https://www.majorcadailybulletin.com/news/local/2026/12/28/148685/soller-hotels-defy-the-winter-slowdown-christmas-bookings-soar.html",
-      "content_policy": "headline_date_link_only",
-      "rights_status": "link_only_no_media_license",
-      "platforms": [
-        "facebook",
-        "instagram"
-      ],
-      "image_url": "https://soller-ara.github.io/soller-ara/assets/generated/social/6d981ea3b5716fa87037.jpg"
-    },
-    {
-      "post_id": "watch-ig-fc7e1ab476b5960e5fb2",
-      "title": "Publicación de Tren de Sóller",
-      "summary": "La publicación trata de el transporte. Referencias: Olivos, centenarios, bancales, piedra.",
-      "source": "Tren de Sóller",
-      "source_id": "watched-instagram-trendesoller",
-      "source_type": "social",
-      "category": "services",
-      "language": "es",
-      "published_at": "2026-12-28T09:00:36+00:00",
-      "original_url": "https://www.instagram.com/p/DhfIZt5pvYx/",
-      "content_policy": "generated_social_summary",
-      "rights_status": "platform_embed",
-      "platforms": [
-        "facebook"
-      ],
-      "image_url": "",
-      "watch_instagram": true
-    },
-    {
-      "post_id": "watch-ig-a1452183cfdd8fc8d2ee",
+      "post_id": "watch-ig-9c1b24d83ca56849138d",
       "title": "Publicación de Ajuntament de Sóller Instagram",
-      "summary": "La publicación menciona: Anunci, convocatòria, pròxim, ple, extraordinari. Hora mencionada: 11:00 h.",
+      "summary": "La publicación trata de un taller. Hora mencionada: 11.00.",
       "source": "Ajuntament de Sóller Instagram",
       "source_id": "watched-instagram-ajuntament_de_soller",
       "source_type": "social",
       "category": "agenda",
       "language": "es",
-      "published_at": "2026-12-28T08:22:58+00:00",
-      "original_url": "https://www.instagram.com/p/DhfEGOGACsI/",
+      "published_at": "2026-12-28T08:00:09+00:00",
+      "original_url": "https://www.instagram.com/p/DhfBZSBA2qO/",
       "content_policy": "generated_social_summary",
       "rights_status": "platform_embed",
       "platforms": [

@@ -1,9 +1,9 @@
 {
   "version": 1,
   "month": "2026-12",
-  "requests_this_month": 1913,
-  "credits": 0.00786364333333811,
-  "refilled_at": "2026-12-28T10:00:49.380619+00:00",
+  "requests_this_month": 1916,
+  "credits": 0.00842239166667147,
+  "refilled_at": "2026-12-28T11:00:50.051117+00:00",
   "queries": {
     "Sóller": {
       "checked_at": "2026-12-28T10:00:49.380619+00:00",
@@ -472,7 +472,7 @@
       ]
     },
     "Fornalutx": {
-      "checked_at": "2026-12-28T09:00:42.702380+00:00",
+      "checked_at": "2026-12-28T11:00:50.051117+00:00",
       "results": [
         {
           "title": "Horarios de las Matines en Mallorca 2026: a qué hora se celebra la misa de Nochebuena en cada iglesia de Palma y los pueblos",
@@ -505,7 +505,7 @@
       "results": []
     },
     "Deià": {
-      "checked_at": "2026-12-28T09:00:42.702380+00:00",
+      "checked_at": "2026-12-28T11:00:50.051117+00:00",
       "results": [
         {
           "title": "Seis de cada diez habitantes de Mallorca viven ya en municipios donde los nacidos en Baleares son minoría",
@@ -576,7 +576,7 @@
       ]
     },
     "Deia": {
-      "checked_at": "2026-12-28T09:00:42.702380+00:00",
+      "checked_at": "2026-12-28T11:00:50.051117+00:00",
       "results": [
         {
           "title": "Mossèn Nadal Bernat, camí de l’Amat",
