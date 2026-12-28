@@ -1,26 +1,64 @@
 {
   "version": 1,
   "enabled": true,
-  "generated_at": "2026-12-28T15:06:40.464212+00:00",
+  "generated_at": "2026-12-28T16:06:45.969932+00:00",
   "entries": [
     {
-      "post_id": "watch-ig-cb57fb7b0f18a729de3d",
-      "title": "Publicación de Ajuntament de Sóller Instagram",
-      "summary": "La publicación trata de un taller. Hora mencionada: 11.00.",
-      "source": "Ajuntament de Sóller Instagram",
-      "source_id": "watched-instagram-ajuntament_de_soller",
-      "source_type": "social",
-      "category": "agenda",
+      "post_id": "c9d36d249bbccb724ce1",
+      "title": "Intervención en la costa de Sóller tras la caída de un pescador sobre las rocas",
+      "summary": "",
+      "source": "Última Hora",
+      "source_id": "ultima-hora-soller",
+      "source_type": "media",
+      "category": "news",
       "language": "es",
-      "published_at": "2026-12-28T14:12:03+00:00",
-      "original_url": "https://www.instagram.com/p/DhfrkPLgonA/",
-      "content_policy": "generated_social_summary",
-      "rights_status": "platform_embed",
+      "published_at": "2026-12-28T16:54:00+01:00",
+      "original_url": "https://www.ultimahora.es/sucesos/ultimas/2026/12/28/2778271/intervencion-costa-soller-tras-caida-pescador-sobre-rocas.html",
+      "content_policy": "headline_date_link_only",
+      "rights_status": "permission_pending",
       "platforms": [
-        "facebook"
+        "facebook",
+        "instagram"
       ],
-      "image_url": "",
-      "watch_instagram": true
+      "image_url": "https://soller-ara.github.io/soller-ara/assets/generated/social/c9d36d249bbccb724ce1.jpg"
+    },
+    {
+      "post_id": "a62cabdfad849ae2bad9",
+      "title": "El petit comerç registra un Nadal més fluix que el 2025",
+      "summary": "",
+      "source": "Setmanari Sóller",
+      "source_id": "setmanari-soller",
+      "source_type": "media",
+      "category": "commerce",
+      "language": "ca",
+      "published_at": "2026-12-28T16:30:00+01:00",
+      "original_url": "https://www.elsoller.cat/soller/local/2026/12/28/355191/petit-comerc-registra-nadal-mes-fluix-2025.html",
+      "content_policy": "headline_date_link_only",
+      "rights_status": "permission_pending",
+      "platforms": [
+        "facebook",
+        "instagram"
+      ],
+      "image_url": "https://soller-ara.github.io/soller-ara/assets/generated/social/a62cabdfad849ae2bad9.jpg"
+    },
+    {
+      "post_id": "9ef83c02ebd56458d544",
+      "title": "El PP aprova en solitari una pujada del 18% de la taxa de fems",
+      "summary": "",
+      "source": "Sa Veu de Sóller",
+      "source_id": "sa-veu-soller",
+      "source_type": "media",
+      "category": "services",
+      "language": "ca",
+      "published_at": "2026-12-28T15:20:53+00:00",
+      "original_url": "https://saveu.cat/noticies/el-pp-aprova-en-solitari-una-pujada-del-18-de-la-taxa-de-fems/",
+      "content_policy": "headline_date_link_only",
+      "rights_status": "permission_pending",
+      "platforms": [
+        "facebook",
+        "instagram"
+      ],
+      "image_url": "https://soller-ara.github.io/soller-ara/assets/generated/social/9ef83c02ebd56458d544.jpg"
     }
   ]
 }

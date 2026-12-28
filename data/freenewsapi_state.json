@@ -1,12 +1,12 @@
 {
   "version": 1,
   "month": "2026-12",
-  "requests_this_month": 1928,
-  "credits": 0.004052569166672182,
-  "refilled_at": "2026-12-28T15:00:44.807330+00:00",
+  "requests_this_month": 1930,
+  "credits": 0.9999631525000052,
+  "refilled_at": "2026-12-28T16:00:39.900030+00:00",
   "queries": {
     "Sóller": {
-      "checked_at": "2026-12-28T14:00:46.863614+00:00",
+      "checked_at": "2026-12-28T16:00:39.900030+00:00",
       "results": [
         {
           "title": "El nuevo emisario submarino de la depuradora de Sóller costará 4,8 millones de euros",
@@ -407,7 +407,7 @@
       ]
     },
     "Port de Sóller": {
-      "checked_at": "2026-12-28T14:00:46.863614+00:00",
+      "checked_at": "2026-12-28T16:00:39.900030+00:00",
       "results": [
         {
           "title": "Francisco Bailón, el mallorquín que ha ganado el premio mundial de fotografía meteorológica: “Ya he hecho historia”",
