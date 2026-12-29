@@ -1,9 +1,9 @@
 {
   "version": 1,
   "month": "2026-12",
-  "requests_this_month": 1988,
-  "credits": 0.003096498333337472,
-  "refilled_at": "2026-12-29T11:00:43.660045+00:00",
+  "requests_this_month": 1990,
+  "credits": 1.000312617500004,
+  "refilled_at": "2026-12-29T12:00:40.319388+00:00",
   "queries": {
     "Sóller": {
       "checked_at": "2026-12-29T11:00:43.660045+00:00",
@@ -502,7 +502,7 @@
       ]
     },
     "Fornalutx": {
-      "checked_at": "2026-12-29T10:00:37.358136+00:00",
+      "checked_at": "2026-12-29T12:00:40.319388+00:00",
       "results": [
         {
           "title": "Los pueblos de Mallorca que tendrán hasta seis días seguidos de fiesta en 2027 sin pedir vacaciones",
@@ -553,7 +553,7 @@
       "results": []
     },
     "Deià": {
-      "checked_at": "2026-12-29T10:00:37.358136+00:00",
+      "checked_at": "2026-12-29T12:00:40.319388+00:00",
       "results": [
         {
           "title": "Calendario laboral de Mallorca 2027: todos los festivos y puentes del año, pueblo por pueblo",
