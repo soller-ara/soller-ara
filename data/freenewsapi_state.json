@@ -1,9 +1,9 @@
 {
   "version": 1,
   "month": "2026-12",
-  "requests_this_month": 1969,
-  "credits": 0.9996563850000051,
-  "refilled_at": "2026-12-29T05:00:39.531909+00:00",
+  "requests_this_month": 1973,
+  "credits": 0.005805779166671243,
+  "refilled_at": "2026-12-29T06:00:46.911182+00:00",
   "queries": {
     "Sóller": {
       "checked_at": "2026-12-29T05:00:39.531909+00:00",
@@ -419,7 +419,7 @@
       ]
     },
     "Port de Sóller": {
-      "checked_at": "2026-12-29T04:01:02.634220+00:00",
+      "checked_at": "2026-12-29T06:00:46.911182+00:00",
       "results": [
         {
           "title": "Francisco Bailón, el mallorquín que ha ganado el premio mundial de fotografía meteorológica: “Ya he hecho historia”",
@@ -490,7 +490,7 @@
       ]
     },
     "Fornalutx": {
-      "checked_at": "2026-12-29T04:01:02.634220+00:00",
+      "checked_at": "2026-12-29T06:00:46.911182+00:00",
       "results": [
         {
           "title": "El nuevo emisario submarino de la depuradora de Sóller costará 4,8 millones de euros",
@@ -529,7 +529,7 @@
       "results": []
     },
     "Deià": {
-      "checked_at": "2026-12-29T03:00:41.826947+00:00",
+      "checked_at": "2026-12-29T06:00:46.911182+00:00",
       "results": [
         {
           "title": "Seis de cada diez habitantes de Mallorca viven ya en municipios donde los nacidos en Baleares son minoría",
@@ -600,7 +600,7 @@
       ]
     },
     "Deia": {
-      "checked_at": "2026-12-29T04:01:02.634220+00:00",
+      "checked_at": "2026-12-29T06:00:46.911182+00:00",
       "results": [
         {
           "title": "Concepció Oliver, Conxa: Adéu a la dona que va fer créixer i brillar les joves veus de Mallorca",
