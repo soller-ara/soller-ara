@@ -3707,6 +3707,25 @@
       "original_url": "https://www.instagram.com/reel/DhVFXZ6PRuD/",
       "media_url": "https://soller-ara.github.io/soller-ara/assets/generated/soller-ara-cd240c612a9c872c.jpg",
       "media_type": "image"
+    },
+    {
+      "id": "soller-ara-a6fddbcdb7cb318a",
+      "category": "news",
+      "source_id": "manual-76f4080e9d60",
+      "source": "Sóller Ara",
+      "source_type": "own",
+      "language": "ca",
+      "locality": "Sóller",
+      "published_at": "2026-12-29T15:40:52.046905+00:00",
+      "show_in_now": true,
+      "content_type": "social_link",
+      "title": "",
+      "summary": "🗺️ Abans de sortir, mira es mapa de mobilitat de Sóller Ara!\n\nHi veuràs talls, obres i reserves d'aparcament de Sóller, i te'l pots instal·lar al mòbil com una aplicació, amb un toc. 📱\n\nhttps://soller-ara.github.io/soller-ara/mapa/\n\nImatge: Xispa · equip Sóller Ara",
+      "url": "https://soller-ara.github.io/soller-ara/noticies/soller-ara-a6fddbcdb7cb318a.html",
+      "content_policy": "manual_link_reference",
+      "rights_status": "no_reuse_reference_only",
+      "image_allowed": false,
+      "original_url": "https://www.instagram.com/reel/DhiWxW8OC0w/"
     }
   ]
 }

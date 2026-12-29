@@ -2,6 +2,16 @@
   "version": 1,
   "entries": [
     {
+      "id": "c01ae57bab4fe07e",
+      "timestamp": "2026-12-29T15:40:52.138392+00:00",
+      "action": "publish",
+      "area": "publications",
+      "target_id": "soller-ara-a6fddbcdb7cb318a",
+      "title": "soller-ara-a6fddbcdb7cb318a",
+      "detail": "Publicación propia creada desde Administración",
+      "status": "success"
+    },
+    {
       "id": "09af039237cbd29d",
       "timestamp": "2026-12-29T11:52:53.708930+00:00",
       "action": "hide",
@@ -2488,16 +2498,6 @@
       "area": "publications",
       "target_id": "soller-ara-d8b5c98dc2827f87",
       "title": "Oferta de feina. Som joves.",
-      "detail": "Publicación propia creada desde Administración",
-      "status": "success"
-    },
-    {
-      "id": "59f9874d1082e095",
-      "timestamp": "2026-10-02T10:09:04.925224+00:00",
-      "action": "publish",
-      "area": "publications",
-      "target_id": "soller-ara-0fb3a9b47c46a335",
-      "title": "soller-ara-0fb3a9b47c46a335",
       "detail": "Publicación propia creada desde Administración",
       "status": "success"
     }
