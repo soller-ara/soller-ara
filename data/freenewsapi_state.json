@@ -1,12 +1,12 @@
 {
   "version": 1,
   "month": "2026-12",
-  "requests_this_month": 1973,
-  "credits": 0.005805779166671243,
-  "refilled_at": "2026-12-29T06:00:46.911182+00:00",
+  "requests_this_month": 1976,
+  "credits": 0.007500519166671271,
+  "refilled_at": "2026-12-29T07:00:48.944870+00:00",
   "queries": {
     "Sóller": {
-      "checked_at": "2026-12-29T05:00:39.531909+00:00",
+      "checked_at": "2026-12-29T07:00:48.944870+00:00",
       "results": [
         {
           "title": "Sóller empieza a vaciar el antiguo Hospital para convertirlo en trece viviendas protegidas",
@@ -419,7 +419,7 @@
       ]
     },
     "Port de Sóller": {
-      "checked_at": "2026-12-29T06:00:46.911182+00:00",
+      "checked_at": "2026-12-29T07:00:48.944870+00:00",
       "results": [
         {
           "title": "Francisco Bailón, el mallorquín que ha ganado el premio mundial de fotografía meteorológica: “Ya he hecho historia”",
@@ -525,7 +525,7 @@
       ]
     },
     "Biniaraix": {
-      "checked_at": "2026-12-29T05:00:39.531909+00:00",
+      "checked_at": "2026-12-29T07:00:48.944870+00:00",
       "results": []
     },
     "Deià": {
