@@ -9308,6 +9308,48 @@
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "🎲✨ Mans que creen, jocs que ens ajunten. Un bon record de Nadal. Vos recordam que demà «Patis oberts a…"
+    },
+    {
+      "id": "watch-ig-0ce0e04772c3592f150a",
+      "source_id": "watched-instagram-esverges",
+      "source": "Es Verges",
+      "source_type": "social",
+      "platform": "Instagram",
+      "account": "@esverges",
+      "language": "es",
+      "category": "news",
+      "locality": "Sóller",
+      "published_at": "2026-12-29T18:46:35+00:00",
+      "collected_at": "2026-12-29T20:06:30.321512+00:00",
+      "title": "Publicación de Es Verges",
+      "summary": "La publicación menciona: VPC, vespre, dissabte, ser, increïble.",
+      "url": "https://www.instagram.com/p/DhiwQstI3GX/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "image_allowed": false,
+      "watch_instagram": true,
+      "instagram_caption": "VPC 03🪩💛 Es vespre de dissabte va ser increïble, només tenim paraules d’agraïment per tots voltrus. Gràcies a tots per…"
+    },
+    {
+      "id": "watch-ig-18965efb5acb6adcf85f",
+      "source_id": "watched-instagram-ajuntament_de_soller",
+      "source": "Ajuntament de Sóller Instagram",
+      "source_type": "social",
+      "platform": "Instagram",
+      "account": "@ajuntament_de_soller",
+      "language": "es",
+      "category": "culture",
+      "locality": "Sóller",
+      "published_at": "2026-12-29T19:14:13+00:00",
+      "collected_at": "2026-12-29T20:06:30.321512+00:00",
+      "title": "Publicación de Ajuntament de Sóller Instagram",
+      "summary": "La publicación menciona: Mentre, esperam, Reis, soni, música. Hora mencionada: 18.00 h.",
+      "url": "https://www.instagram.com/p/DhizGFkPP8E/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "image_allowed": false,
+      "watch_instagram": true,
+      "instagram_caption": "👑🎶👑 Mentre esperam els Reis, que soni la música! Aquest dissabte ens trobam a plaça amb el Tardeo de Reis…"
     }
   ],
   "seen": [
@@ -9769,7 +9811,9 @@
     "DhhxiRXg8Fe",
     "DhiWnGmg-6D",
     "DhijawyAPr5",
-    "DhijoR0A2du"
+    "DhijoR0A2du",
+    "DhiwQstI3GX",
+    "DhizGFkPP8E"
   ],
   "started_at": "2026-12-03T16:56:48.333107+00:00"
 }

@@ -1,19 +1,38 @@
 {
   "version": 1,
   "enabled": true,
-  "generated_at": "2026-12-29T19:06:16.159333+00:00",
+  "generated_at": "2026-12-29T20:06:41.352233+00:00",
   "entries": [
     {
-      "post_id": "watch-ig-1856159386d292e8f94b",
+      "post_id": "watch-ig-18965efb5acb6adcf85f",
       "title": "Publicación de Ajuntament de Sóller Instagram",
-      "summary": "La publicación trata de un taller. Hora mencionada: 10.00.",
+      "summary": "La publicación menciona: Mentre, esperam, Reis, soni, música. Hora mencionada: 18.00 h.",
       "source": "Ajuntament de Sóller Instagram",
       "source_id": "watched-instagram-ajuntament_de_soller",
       "source_type": "social",
-      "category": "agenda",
+      "category": "culture",
       "language": "es",
-      "published_at": "2026-12-29T16:54:22+00:00",
-      "original_url": "https://www.instagram.com/p/DhijawyAPr5/",
+      "published_at": "2026-12-29T19:14:13+00:00",
+      "original_url": "https://www.instagram.com/p/DhizGFkPP8E/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "platforms": [
+        "facebook"
+      ],
+      "image_url": "",
+      "watch_instagram": true
+    },
+    {
+      "post_id": "watch-ig-0ce0e04772c3592f150a",
+      "title": "Publicación de Es Verges",
+      "summary": "La publicación menciona: VPC, vespre, dissabte, ser, increïble.",
+      "source": "Es Verges",
+      "source_id": "watched-instagram-esverges",
+      "source_type": "social",
+      "category": "news",
+      "language": "es",
+      "published_at": "2026-12-29T18:46:35+00:00",
+      "original_url": "https://www.instagram.com/p/DhiwQstI3GX/",
       "content_policy": "generated_social_summary",
       "rights_status": "platform_embed",
       "platforms": [
