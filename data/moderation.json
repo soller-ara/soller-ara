@@ -5,7 +5,8 @@
     "e786162f3a68426e418f",
     "25d28367d7df7edce288",
     "353ec93257e658c713b1",
-    "53518279c195d89793a1"
+    "53518279c195d89793a1",
+    "82a8dc63030acf477465"
   ],
   "notes": {},
   "hidden_posts": {
@@ -108,6 +109,26 @@
       "media_type": null,
       "content_policy": "headline_date_link_only",
       "rights_status": "permission_pending",
+      "image_allowed": false,
+      "related_sources": []
+    },
+    "82a8dc63030acf477465": {
+      "id": "82a8dc63030acf477465",
+      "category": "news",
+      "source_id": "ajuntament-deia-noticies",
+      "source": "Ajuntament de Deià",
+      "source_type": "official",
+      "language": "ca",
+      "locality": "Deià / Serra de Tramuntana",
+      "published_at": "2026-12-29T07:34:09+00:00",
+      "title": "Biblioteca municipal tancada",
+      "summary": "",
+      "url": "https://ajdeia.net/ca/noticies/biblioteca-municipal-tancada",
+      "platform": null,
+      "account": null,
+      "media_type": null,
+      "content_policy": "headline_date_link_only",
+      "rights_status": "official_public_source",
       "image_allowed": false,
       "related_sources": []
     }

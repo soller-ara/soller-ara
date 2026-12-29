@@ -765,7 +765,7 @@ window.SOLLER_ARA_DATA = {
     }
   ],
   "social_integration_status": [],
-  "post_count": 995,
+  "post_count": 994,
   "related_pair_count": 489,
   "errors": [
     {
@@ -936,26 +936,6 @@ window.SOLLER_ARA_DATA = {
       "title": "Millora de l’espai públic a Can Boi",
       "summary": "",
       "url": "https://ajdeia.net/ca/noticies/millora-de-lespai-public-can-boi",
-      "platform": null,
-      "account": null,
-      "media_type": null,
-      "content_policy": "headline_date_link_only",
-      "rights_status": "official_public_source",
-      "image_allowed": false,
-      "related_sources": []
-    },
-    {
-      "id": "82a8dc63030acf477465",
-      "category": "news",
-      "source_id": "ajuntament-deia-noticies",
-      "source": "Ajuntament de Deià",
-      "source_type": "official",
-      "language": "ca",
-      "locality": "Deià / Serra de Tramuntana",
-      "published_at": "2026-12-29T07:34:09+00:00",
-      "title": "Biblioteca municipal tancada",
-      "summary": "",
-      "url": "https://ajdeia.net/ca/noticies/biblioteca-municipal-tancada",
       "platform": null,
       "account": null,
       "media_type": null,
@@ -30242,6 +30222,6 @@ window.SOLLER_ARA_DATA = {
     }
   ],
   "sources_checked_at": "2026-12-29T11:07:27.635636+00:00",
-  "fetched_at": "2026-12-29T11:07:27.635636+00:00",
+  "fetched_at": "2026-12-29T11:52:53.633389+00:00",
   "watch_scheduled_at": "2026-12-29T11:07:19.585235+00:00"
 };
