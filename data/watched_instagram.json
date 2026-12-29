@@ -9161,6 +9161,27 @@
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "👑✨ Hi ha una màgia que passa de carrer en carrer i ens fa tornar a mirar el món amb…"
+    },
+    {
+      "id": "watch-ig-6a05270e5bbe0af4f5d8",
+      "source_id": "watched-instagram-joventutmariana",
+      "source": "Club Basquest Juventut Mariana",
+      "source_type": "social",
+      "platform": "Instagram",
+      "account": "@joventutmariana",
+      "language": "es",
+      "category": "sports",
+      "locality": "Sóller",
+      "published_at": "2026-12-29T08:32:54+00:00",
+      "collected_at": "2026-12-29T10:06:39.814557+00:00",
+      "title": "Publicación de Club Basquest Juventut Mariana",
+      "summary": "La publicación trata de una competición. Referencias: Partit, nostres, Infantil, Femení.",
+      "url": "https://www.instagram.com/p/DhhqB9ElbPE/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "image_allowed": false,
+      "watch_instagram": true,
+      "instagram_caption": "Partit de les nostres Infantil Femení B joventutmariana adrec_soller vs mares i pares! Qui va gianyar😜? Un pla de Nadal…"
     }
   ],
   "seen": [
@@ -9615,7 +9636,8 @@
     "DhfrkPLgonA",
     "DhgG0j-P7tG",
     "DhhlGbsA-Rq",
-    "DhhneUWAeNZ"
+    "DhhneUWAeNZ",
+    "DhhqB9ElbPE"
   ],
   "started_at": "2026-12-03T16:56:48.333107+00:00"
 }

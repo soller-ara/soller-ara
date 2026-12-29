@@ -1,19 +1,19 @@
 {
   "version": 1,
   "enabled": true,
-  "generated_at": "2026-12-29T09:06:19.317272+00:00",
+  "generated_at": "2026-12-29T10:06:47.997420+00:00",
   "entries": [
     {
-      "post_id": "watch-ig-86d4e0c68405ade8a32b",
-      "title": "Publicación de Ajuntament de Sóller Instagram",
-      "summary": "La publicación trata de los horarios. Hora mencionada: 11.00 h.",
-      "source": "Ajuntament de Sóller Instagram",
-      "source_id": "watched-instagram-ajuntament_de_soller",
+      "post_id": "watch-ig-6a05270e5bbe0af4f5d8",
+      "title": "Publicación de Club Basquest Juventut Mariana",
+      "summary": "La publicación trata de una competición. Referencias: Partit, nostres, Infantil, Femení.",
+      "source": "Club Basquest Juventut Mariana",
+      "source_id": "watched-instagram-joventutmariana",
       "source_type": "social",
-      "category": "news",
+      "category": "sports",
       "language": "es",
-      "published_at": "2026-12-29T08:18:55+00:00",
-      "original_url": "https://www.instagram.com/p/DhhneUWAeNZ/",
+      "published_at": "2026-12-29T08:32:54+00:00",
+      "original_url": "https://www.instagram.com/p/DhhqB9ElbPE/",
       "content_policy": "generated_social_summary",
       "rights_status": "platform_embed",
       "platforms": [
@@ -23,42 +23,42 @@
       "watch_instagram": true
     },
     {
-      "post_id": "82a8dc63030acf477465",
-      "title": "Biblioteca municipal tancada",
+      "post_id": "watch-ig-c317c5c5dc3b6e52695a",
+      "title": "Publicación de Ajuntament de Sóller Instagram",
+      "summary": "La publicación trata de un taller. Hora mencionada: 11.00.",
+      "source": "Ajuntament de Sóller Instagram",
+      "source_id": "watched-instagram-ajuntament_de_soller",
+      "source_type": "social",
+      "category": "agenda",
+      "language": "es",
+      "published_at": "2026-12-29T07:50:25+00:00",
+      "original_url": "https://www.instagram.com/p/DhhlGbsA-Rq/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "platforms": [
+        "facebook"
+      ],
+      "image_url": "",
+      "watch_instagram": true
+    },
+    {
+      "post_id": "8257e82ca2a36bfb1328",
+      "title": "25.000 € de subvenció per al transport d’aigua en època de sequera",
       "summary": "",
       "source": "Ajuntament de Deià",
       "source_id": "ajuntament-deia-noticies",
       "source_type": "official",
-      "category": "news",
+      "category": "services",
       "language": "ca",
-      "published_at": "2026-12-29T07:34:09+00:00",
-      "original_url": "https://ajdeia.net/ca/noticies/biblioteca-municipal-tancada",
+      "published_at": "2026-12-29T07:33:14+00:00",
+      "original_url": "https://ajdeia.net/ca/noticies/25000-eu-de-subvencio-al-transport-daigua-en-epoca-de-sequera",
       "content_policy": "headline_date_link_only",
       "rights_status": "official_public_source",
       "platforms": [
         "facebook",
         "instagram"
       ],
-      "image_url": "https://soller-ara.github.io/soller-ara/assets/generated/social/82a8dc63030acf477465.jpg"
-    },
-    {
-      "post_id": "6c403c92ceba00539e27",
-      "title": "CVS Salsa Picante Martínez - CV Al-Kazar. Copa de España '26. Cadete Femenino D. Grupo 7-12",
-      "summary": "Vídeo publicat per Club Vòlei Sóller · YouTube.",
-      "source": "Club Vòlei Sóller · YouTube",
-      "source_id": "youtube-club-volei-soller",
-      "source_type": "social",
-      "category": "sports",
-      "language": "ca",
-      "published_at": "2026-12-29T07:06:41+00:00",
-      "original_url": "https://www.youtube.com/watch?v=rITXFeSs99E",
-      "content_policy": "generated_social_summary",
-      "rights_status": "platform_embed",
-      "platforms": [
-        "facebook",
-        "instagram"
-      ],
-      "image_url": "https://soller-ara.github.io/soller-ara/assets/generated/social/6c403c92ceba00539e27.jpg"
+      "image_url": "https://soller-ara.github.io/soller-ara/assets/generated/social/8257e82ca2a36bfb1328.jpg"
     }
   ]
 }
