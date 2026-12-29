@@ -172,6 +172,19 @@ class SeoTests(unittest.TestCase):
             self.assertIsNone(seo.last_change(self.root, 'privacy.html'))
         run.assert_called_once()
 
+    def test_public_map_includes_installation_files_only_with_public_assets(self):
+        self.inventories()
+        folder = self.root / 'mapa'
+        folder.mkdir()
+        public = {'index.html', 'install.js', 'manifest.webmanifest', 'service-worker.js',
+                  'map-icon-180.png', 'map-icon-192.png', 'map-icon-512.png', 'notices.json'}
+        for name in public | {'review.json', 'corrections.json', 'streets.json'}:
+            (folder / name).write_text(name)
+        with tempfile.TemporaryDirectory() as temporary:
+            output = Path(temporary) / 'site'
+            seo.build(self.root, output=output)
+            self.assertEqual({p.name for p in (output / 'mapa').iterdir()}, public)
+
     def test_deployment_copy_leaves_checkout_clean_for_social_receipt_rebase(self):
         self.inventories()
         self.git('init')

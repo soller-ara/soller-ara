@@ -34,7 +34,6 @@
     if (!helpDialog.open) helpDialog.showModal();
   }
 
-  installButton.hidden = standalone();
   updateLabel();
   languageSelect.addEventListener('change', updateLabel);
   window.addEventListener('beforeinstallprompt', event => {
@@ -64,6 +63,8 @@
   helpDialog.addEventListener('click', event => {
     if (event.target === helpDialog) helpDialog.close();
   });
+  // Reveal the control only after its tap handler is ready.
+  installButton.hidden = standalone();
   if ('serviceWorker' in navigator && location.protocol === 'https:') {
     navigator.serviceWorker.register('./service-worker.js', {scope: './', updateViaCache: 'none'})
       .catch(error => console.info('Mapa PWA: no s’ha pogut registrar el service worker.', error));

@@ -14,9 +14,7 @@ const CACHEABLE = new Set([
   'map-icon-192.png',
   'map-icon-512.png',
   'vendor/leaflet/leaflet.css',
-  'vendor/leaflet/leaflet.js',
-  'notices.json',
-  'street-index.json'
+  'vendor/leaflet/leaflet.js'
 ]);
 
 self.addEventListener('install', event => {
@@ -40,10 +38,10 @@ self.addEventListener('fetch', event => {
   if (url.origin !== MAP_SCOPE.origin || !url.pathname.startsWith(MAP_SCOPE.pathname)) return;
   const relativePath = decodeURIComponent(url.pathname.slice(MAP_SCOPE.pathname.length));
   if (!CACHEABLE.has(relativePath)) return;
-  if (relativePath.endsWith('.json') && url.searchParams.has('refresh')) return;
 
   event.respondWith((async () => {
-    const cache = await caches.open(CACHE_NAME);
+    let cache;
+    try { cache = await caches.open(CACHE_NAME); } catch { return fetch(request); }
     try {
       const response = await fetch(request);
       if (response.ok) {
