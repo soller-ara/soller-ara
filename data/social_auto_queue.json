@@ -1,26 +1,45 @@
 {
   "version": 1,
   "enabled": true,
-  "generated_at": "2026-12-29T15:07:09.765930+00:00",
+  "generated_at": "2026-12-29T16:06:30.287218+00:00",
   "entries": [
     {
-      "post_id": "0714a3865ac51a0c470b",
-      "title": "Unes 300 persones utilitzen el Tramnit durant la nit de Nadal",
+      "post_id": "watch-ig-b330009d074c6a2aab7b",
+      "title": "Publicación de Ajuntament de Sóller Instagram",
+      "summary": "La publicación trata de un taller. Referencias: fil, idea, algú, devora.",
+      "source": "Ajuntament de Sóller Instagram",
+      "source_id": "watched-instagram-ajuntament_de_soller",
+      "source_type": "social",
+      "category": "agenda",
+      "language": "es",
+      "published_at": "2026-12-29T15:04:54+00:00",
+      "original_url": "https://www.instagram.com/reel/DhiWnGmg-6D/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "platforms": [
+        "facebook"
+      ],
+      "image_url": "",
+      "watch_instagram": true
+    },
+    {
+      "post_id": "3599f8a348d6a0d287c9",
+      "title": "Roben els poms de llautó de l’escala de l’Ajuntament de Sóller",
       "summary": "",
       "source": "Sa Veu de Sóller",
       "source_id": "sa-veu-soller",
       "source_type": "media",
       "category": "services",
       "language": "ca",
-      "published_at": "2026-12-29T14:55:23+00:00",
-      "original_url": "https://saveu.cat/noticies/unes-300-persones-utilitzen-el-tramnit-durant-la-nit-de-nadal/",
+      "published_at": "2026-12-29T14:49:25+00:00",
+      "original_url": "https://saveu.cat/noticies/roben-els-poms-de-llauto-de-lescala-de-lajuntament-de-soller/",
       "content_policy": "headline_date_link_only",
       "rights_status": "permission_pending",
       "platforms": [
         "facebook",
         "instagram"
       ],
-      "image_url": "https://soller-ara.github.io/soller-ara/assets/generated/social/0714a3865ac51a0c470b.jpg"
+      "image_url": "https://soller-ara.github.io/soller-ara/assets/generated/social/3599f8a348d6a0d287c9.jpg"
     }
   ]
 }
