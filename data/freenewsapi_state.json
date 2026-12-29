@@ -1,9 +1,9 @@
 {
   "version": 1,
   "month": "2026-12",
-  "requests_this_month": 2018,
-  "credits": 0.01769531750000386,
-  "refilled_at": "2026-12-29T21:01:01.178628+00:00",
+  "requests_this_month": 2020,
+  "credits": 0.9995561816666707,
+  "refilled_at": "2026-12-29T22:00:39.411665+00:00",
   "queries": {
     "Sóller": {
       "checked_at": "2026-12-29T21:01:01.178628+00:00",
@@ -520,7 +520,7 @@
       ]
     },
     "Fornalutx": {
-      "checked_at": "2026-12-29T20:00:40.094304+00:00",
+      "checked_at": "2026-12-29T22:00:39.411665+00:00",
       "results": [
         {
           "title": "Los pueblos de Mallorca que tendrán hasta seis días seguidos de fiesta en 2027 sin pedir vacaciones",
@@ -571,7 +571,7 @@
       "results": []
     },
     "Deià": {
-      "checked_at": "2026-12-29T20:00:40.094304+00:00",
+      "checked_at": "2026-12-29T22:00:39.411665+00:00",
       "results": [
         {
           "title": "Dónde celebrar la Nochevieja en Mallorca: fiestas, conciertos y verbenas en los pueblos para recibir 2027",
