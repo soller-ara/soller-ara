@@ -40,6 +40,10 @@ footer{border-top:1px solid var(--line);display:grid;grid-template-columns:1fr a
 .map-top{left:auto;right:.75rem;top:.75rem;min-height:0;padding:.25rem .5rem;gap:.6rem;border:1px solid var(--line);border-radius:1.5rem;box-shadow:0 2px 9px #20212424;background:#fff}
 .map-top .logo{background:#167461;width:1.75rem}.map-top .brand{font-size:.85rem}.map-top .language select{border:0;min-height:2rem;padding:.2rem .35rem}
 .map-tools{top:.75rem;width:min(22rem,calc(100% - 17rem))}.tool-card{box-shadow:0 2px 9px #2021242b}
+.map-install{width:100%;display:flex;align-items:center;justify-content:center;gap:.45rem;min-height:2.55rem;padding:.45rem .7rem;border-color:#b8d5ca;background:#fff;color:#075b49;font-size:.82rem;line-height:1.2;box-shadow:0 2px 9px #2021242b}
+.map-install svg{flex:0 0 auto}.map-install:hover{background:#edf7f2;border-color:#8bb9a8}
+.map-install-copy{display:grid;gap:.1rem;text-align:center}.map-install-copy small{color:#506963;font-size:.67rem;font-weight:550;line-height:1.25}
+.install-help{text-align:left}.install-help h2{padding-right:4rem}.install-help .install-close{float:right;min-height:2.35rem;padding:.35rem .7rem}
 .search-card{position:relative}.search-card input{padding:.6rem .75rem .6rem 2.35rem;min-height:2.75rem;font-size:1rem;border-color:var(--line);background:#f8f9fa}.search-icon{position:absolute;top:.75rem;left:.7rem;color:var(--muted);pointer-events:none}
 .notice-card{justify-self:start;max-width:100%;border-radius:1rem}.notice-card[open]{width:100%}
 .map-status{bottom:.3rem;width:min(22rem,calc(100% - 4.4rem))}
@@ -86,3 +90,4 @@ footer{border-top:1px solid var(--line);display:grid;grid-template-columns:1fr a
 @keyframes map-refresh-spin{to{transform:rotate(360deg)}}
 @media(prefers-reduced-motion:reduce){#refresh-map[aria-busy="true"] svg{animation:none}}
 @media(max-height:500px){.map-shell .map-actions{top:3.75rem;gap:.35rem}}
+

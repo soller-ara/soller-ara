@@ -62,3 +62,53 @@ fr:['Actualiser la carte','Actualisation de la carte…','Carte actualisée.','I
 }).forEach(([locale,[refreshMap,refreshingMap,mapRefreshed,refreshMapFail]])=>Object.assign(messages[locale],{refreshMap,refreshingMap,mapRefreshed,refreshMapFail}));
 
 Object.entries({ca:'Tanca',es:'Cerrar',en:'Close',de:'Schließen',fr:'Fermer'}).forEach(([locale,label])=>{messages[locale].closeNotice=label;});
+
+const installMessages = {
+  ca: {
+    installMap:'Instal·la el mapa', installHome:'Afegeix a l’inici',
+    installTitle:'Instal·lació opcional',
+    installIos:'A Safari, toca «Compartir» i després «Afegir a la pantalla d’inici».',
+    installAndroid:'Obre el menú de Chrome (⋮) i toca «Instal·la l’aplicació».',
+    installBrowser:'Obre el menú del navegador i tria «Instal·la l’aplicació» o «Instal·la el lloc com a aplicació».',
+    installContinue:'També pots continuar fent servir el mapa al navegador.',
+    installClose:'Tanca', installIosHint:'Safari · Compartir → Afegeix a la pantalla d’inici'
+  },
+  es: {
+    installMap:'Instalar el mapa', installHome:'Añadir al inicio',
+    installTitle:'Instalación opcional',
+    installIos:'En Safari, toca «Compartir» y después «Añadir a pantalla de inicio».',
+    installAndroid:'Abre el menú de Chrome (⋮) y toca «Instalar aplicación».',
+    installBrowser:'Abre el menú del navegador y elige «Instalar aplicación» o «Instalar sitio como aplicación».',
+    installContinue:'También puedes seguir usando el mapa en el navegador.',
+    installClose:'Cerrar', installIosHint:'Safari · Compartir → Añadir a pantalla de inicio'
+  },
+  en: {
+    installMap:'Install map', installHome:'Add to Home Screen',
+    installTitle:'Optional installation',
+    installIos:'In Safari, tap Share, then choose “Add to Home Screen”.',
+    installAndroid:'Open the Chrome menu (⋮) and tap “Install app”.',
+    installBrowser:'Open your browser menu and choose “Install app” or “Install this site as an app”.',
+    installContinue:'You can also keep using the map in your browser.',
+    installClose:'Close', installIosHint:'Safari · Share → Add to Home Screen'
+  },
+  de: {
+    installMap:'Karte installieren', installHome:'Zum Home-Bildschirm',
+    installTitle:'Optionale Installation',
+    installIos:'Tippe in Safari auf „Teilen“ und anschließend auf „Zum Home-Bildschirm“.',
+    installAndroid:'Öffne das Chrome-Menü (⋮) und tippe auf „App installieren“.',
+    installBrowser:'Öffne das Browsermenü und wähle „App installieren“ oder „Website als App installieren“.',
+    installContinue:'Du kannst die Karte auch weiterhin im Browser nutzen.',
+    installClose:'Schließen', installIosHint:'Safari · Teilen → Zum Home-Bildschirm'
+  },
+  fr: {
+    installMap:'Installer la carte', installHome:'Ajouter à l’écran d’accueil',
+    installTitle:'Installation facultative',
+    installIos:'Dans Safari, touchez « Partager », puis « Sur l’écran d’accueil ».',
+    installAndroid:'Ouvrez le menu Chrome (⋮), puis touchez « Installer l’application ».',
+    installBrowser:'Ouvrez le menu du navigateur et choisissez « Installer l’application » ou « Installer le site comme application ».',
+    installContinue:'Vous pouvez aussi continuer à utiliser la carte dans le navigateur.',
+    installClose:'Fermer', installIosHint:'Safari · Partager → Sur l’écran d’accueil'
+  }
+};
+Object.entries(installMessages).forEach(([locale,values])=>Object.assign(messages[locale],values));
+

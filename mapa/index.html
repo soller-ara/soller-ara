@@ -3,20 +3,29 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#076853">
+<meta name="application-name" content="Mapa Sóller">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Mapa Sóller">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
 <title>Mapa de mobilitat · Sóller Ara</title>
 <meta name="description" content="Consulta talls, reserves d’estacionament, obres i ocupacions a Sóller i al Port. Font: Policia Local de Sóller.">
 <link rel="canonical" href="https://soller-ara.github.io/soller-ara/mapa/">
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="192x192" href="./map-icon-192.png">
+<link rel="apple-touch-icon" sizes="180x180" href="./map-icon-180.png">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Mapa de mobilitat · Sóller Ara">
 <meta property="og:description" content="Talls, reserves, obres i ocupacions a Sóller i al Port.">
 <meta property="og:url" content="https://soller-ara.github.io/soller-ara/mapa/">
 <meta property="og:image" content="https://soller-ara.github.io/soller-ara/assets/brand/logo-soller-ara.png">
 <link rel="stylesheet" href="vendor/leaflet/leaflet.css">
-<link rel="stylesheet" href="style.css?v=6">
+<link rel="stylesheet" href="style.css?v=8">
 <script defer src="vendor/leaflet/leaflet.js"></script>
-<script defer src="i18n.js?v=10"></script>
+<script defer src="i18n.js?v=12"></script>
 <script defer src="basemap.js?v=3"></script>
 <script defer src="app.js?v=13"></script>
+<script defer src="install.js?v=1"></script>
 </head>
 <body class="map-page">
 <main class="map-shell">
@@ -24,9 +33,10 @@
   <header class="map-top">
     <a href="../" class="brand" aria-label="Sóller Ara"><span class="logo">SA</span><span>Sóller Ara</span></a>
     <h1 id="map-title" class="sr" data-t="title">Mapa de mobilitat</h1>
-    <label class="language"><span class="sr" data-t="language">Idioma</span><span aria-hidden="true">◎</span><select id="lang"><option value="ca">Català</option><option value="es">Español</option><option value="en">English</option><option value="de">Deutsch</option><option value="fr">Français</option></select></label>
+    <label class="language"><span class="sr" data-t="language">Idioma</span><span aria-hidden="true">◎</span><select id="lang"><option value="ca">Català</option><option value="es">Castellano</option><option value="en">English</option><option value="de">Deutsch</option><option value="fr">Français</option></select></label>
   </header>
   <aside class="map-tools">
+    <button id="install-map" class="map-install tool-card" type="button" aria-haspopup="dialog"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="2.5"/><path d="M12 7v7m-3-3 3 3 3-3M8 17h8"/></svg><span class="map-install-copy"><span id="install-label" data-t="installMap">Instal·la el mapa</span><small id="install-hint" hidden></small></span></button>
     <details class="tool-card notice-card">
       <summary><span id="notices-label" data-t="notices">Avisos al mapa</span><span id="notice-count" aria-hidden="true"></span></summary>
       <div class="panel" role="region" aria-labelledby="notices-label" tabindex="0">
@@ -81,4 +91,11 @@
   </div>
   <p id="welcome-privacy" data-t="geoOptional">Compartir la ubicació és opcional.</p>
 </dialog>
+<dialog id="install-help" class="map-welcome install-help" aria-labelledby="install-title" aria-describedby="install-instructions install-browser-note">
+  <button id="install-close" type="button" class="install-close secondary" data-t="installClose">Tanca</button>
+  <h2 id="install-title" data-t="installTitle">Instal·lació opcional</h2>
+  <p id="install-instructions"></p>
+  <p id="install-browser-note" data-t="installContinue">També pots continuar fent servir el mapa al navegador.</p>
+</dialog>
 </body></html>
+
