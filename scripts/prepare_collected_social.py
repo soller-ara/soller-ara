@@ -111,7 +111,7 @@ def draw_category_icon(draw: ImageDraw.ImageDraw, category: str, box: tuple[int,
     x0, y0, x1, y1 = box
     w, h = x1 - x0, y1 - y0
     cx, cy = (x0 + x1) // 2, (y0 + y1) // 2
-    line = max(7, int(w * 0.055))
+    line = max(4, int(w * 0.055))
     inset = int(w * 0.20)
 
     if category == "agenda":
@@ -205,72 +205,99 @@ def draw_category_icon(draw: ImageDraw.ImageDraw, category: str, box: tuple[int,
     draw.line((x0+int(w*.26), y0+int(h*.72), x1-int(w*.26), y0+int(h*.72)), fill=color, width=max(4,line//2))
 
 
+def fit_block(draw, text, width, height, maximum, minimum):
+    """Fit actual glyph bounds, including accents and long unbroken words."""
+    for size in range(maximum, minimum - 1, -2):
+        font = load_font(size, bold=True)
+        step = round(size * 1.18)
+        lines = wrap(draw, text, font, width)
+        if len(lines) * step <= height and all(draw.textlength(line, font=font) <= width for line in lines):
+            return font, lines, step
+    # Keep unusually long tokens within the margins, too.
+    rows = []
+    limit = max(1, height // step)
+    for line in lines:
+        while line and len(rows) <= limit:
+            end = min(len(line), 100)
+            while end > 1 and draw.textlength(line[:end], font=font) > width:
+                end -= 1
+            rows.append(line[:end])
+            line = line[end:]
+        if len(rows) > limit:
+            break
+    if len(rows) > limit:
+        rows = rows[:limit]
+        while rows[-1] and draw.textlength(rows[-1] + "…", font=font) > width:
+            rows[-1] = rows[-1][:-1]
+        rows[-1] += "…"
+    return font, rows, step
+
+
+def draw_block(draw, text, top, height, largest, smallest, color):
+    font, lines, step = fit_block(draw, text, 916, height, largest, smallest)
+    y = top + (height - step * len(lines)) // 2
+    for line in lines:
+        draw.text((82, y + step // 2), line, anchor="lm", fill=color, font=font)
+        y += step
+
+
 def generate_card(post: dict) -> str:
+    from zoneinfo import ZoneInfo
     CARD_DIR.mkdir(parents=True, exist_ok=True)
     post_id = str(post.get("id") or "")
     path = CARD_DIR / f"{post_id}.jpg"
-
-    width, height = 1080, 1350
-    image = Image.new("RGB", (width, height), "#f6f7f5")
+    paper, ink, teal, mint = "#FAF9F3", "#112F33", "#05474B", "#ABF2D9"
+    image = Image.new("RGB", (1080, 1350), paper)
     draw = ImageDraw.Draw(image)
-
-    primary = "#0f766e"
-    text_color = "#1e2927"
-    muted = "#64716f"
-    surface = "#ffffff"
     category = str(post.get("category") or "news")
     category_label, accent = CATEGORY_CARD_STYLES.get(category, CATEGORY_CARD_STYLES["news"])
-
     boib = post.get("source_id") == "boib-soller"
     if boib:
         category_label, accent = "BUTLLETÍ OFICIAL", "#16466b"
 
-    draw.rounded_rectangle((70, 70, width - 70, height - 70), radius=52, fill=surface)
+    # The masthead always identifies the publisher. Never infer the location
+    # from feed area, headline keywords or the Sóller Ara brand.
+    source = " ".join(str(post.get("source") or "").split()) or ("BOIB" if boib else "Font no indicada")
+    draw.rectangle((0, 0, 1080, 510), fill=teal)
+    draw.line((82, 98, 143, 98), fill=mint, width=5)
+    draw.text((164, 98), "FONT ORIGINAL", anchor="lm", font=load_font(30, True), fill=mint)
+    municipal = source.removesuffix(" · Agenda").removesuffix(" Instagram")
+    if municipal in {"Ajuntament de Deià", "Ajuntament de Sóller", "Ajuntament de Fornalutx"}:
+        draw.text((82, 184), "Ajuntament de", anchor="lm", font=load_font(60, True), fill="white")
+        draw_block(draw, municipal.removeprefix("Ajuntament de ").upper(), 230, 178, 150, 88, mint)
+    else:
+        draw_block(draw, source, 135, 264, 96, 42, "white")
 
+    # Tramuntana skyline and sunset.
+    draw.ellipse((842, 405, 946, 509), fill="#FFBD65")
+    draw.polygon([(0,464),(181,433),(300,457),(442,417),(597,461),(726,437),
+                  (876,480),(996,424),(1080,445),(1080,511),(0,511)], fill="#127074")
+    draw.polygon([(0,480),(126,465),(241,483),(385,449),(612,493),(786,458),
+                  (898,487),(1080,457),(1080,511),(0,511)], fill="#41A399")
+    draw.polygon([(0,493),(240,504),(465,480),(681,501),(939,491),(1080,477),
+                  (1080,511),(0,511)], fill=mint)
+
+    draw.rounded_rectangle((82, 569, 162, 649), radius=20, fill=accent)
+    if boib:
+        draw.text((122, 609), "BOIB", anchor="mm", fill="white", font=load_font(25, True))
+    else:
+        draw_category_icon(draw, category, (82, 569, 162, 649), "white")
+    draw.text((185, 609), category_label, font=load_font(36, True), anchor="lm", fill=accent)
+    stamp = parse_date(post.get("published_at"))
+    if stamp:
+        date = stamp.astimezone(ZoneInfo("Europe/Madrid")).strftime("%d.%m.%Y")
+        draw.text((998, 609), date, anchor="rm", font=load_font(36), fill="#405C5B")
+    draw_block(draw, str(post.get("title") or ""), 672, 428, 100, 44, ink)
+    draw.line((82, 1140, 998, 1140), fill="#BACEC7", width=3)
     if LOGO_FILE.exists():
         with Image.open(LOGO_FILE) as source_logo:
-            logo = source_logo.convert("RGBA").resize((160, 160), Image.Resampling.LANCZOS)
-            image.paste(logo, (110, 110), logo)
-    else:
-        draw.rounded_rectangle((110, 110, 270, 270), radius=42, fill=primary)
-        draw.text((142, 148), "SA", font=load_font(68, bold=True), fill="#ffffff")
-
-    brand_font = load_font(38, bold=True)
-    title_font = load_font(72, bold=True)
-    source_font = load_font(34, bold=True)
-    footer_font = load_font(30, bold=False)
-
-    draw.text((310, 140), "SÓLLER ARA", font=brand_font, fill=primary)
-    draw.text((310, 200), category_label, font=footer_font, fill=accent)
-    draw.rounded_rectangle((790, 105, 970, 285), radius=42, fill=accent)
-    if boib:
-        draw.text((880, 195), "BOIB", font=load_font(49, bold=True), fill="#ffffff", anchor="mm")
-        stamp = parse_date(post.get("published_at"))
-        if stamp:
-            draw.text((110, 309), stamp.strftime("%d/%m/%Y"), font=source_font, fill=accent)
-        title_font = load_font(52, bold=True)
-    else:
-        draw_category_icon(draw, category, (790, 105, 970, 285), "#ffffff")
-
-    lines = wrap(draw, str(post.get("title") or ""), title_font, width - 220)
-    limit = 9 if boib else 7
-    if len(lines) > limit:
-        lines = lines[:limit]
-        lines[-1] = lines[-1].rstrip(" .,:;") + "…"
-
-    y = 390
-    for line in lines:
-        draw.text((110, y), line, font=title_font, fill=text_color)
-        box = draw.textbbox((0, 0), line, font=title_font)
-        y += (box[3] - box[1]) + 24
-
-    draw.line((110, height - 310, width - 110, height - 310), fill=accent, width=5)
-    draw.text((110, height - 255), f"Font: {post.get('source') or 'Font original'}", font=source_font, fill=text_color)
-    draw.text((110, height - 205), "Informació recopilada per Sóller Ara", font=footer_font, fill=muted)
-    draw.text((110, height - 145), "soller-ara.github.io/soller-ara/", font=footer_font, fill=muted)
-
+            logo = source_logo.convert("RGBA").resize((100, 100), Image.Resampling.LANCZOS)
+            image.paste(logo, (82, 1190), logo)
+    draw.text((202, 1240), "Sóller Ara", anchor="lm", fill=teal, font=load_font(45, True))
+    draw.text((998, 1240), "soller-ara.github.io/soller-ara/", anchor="rm", fill="#405C5B", font=load_font(29))
     image.save(path, "JPEG", quality=92, optimize=True)
     return f"{IMAGE_BASE}/{post_id}.jpg"
+
 
 def success_pairs(log: dict) -> set[tuple[str, str]]:
     pairs: set[tuple[str, str]] = set()

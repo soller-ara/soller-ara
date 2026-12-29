@@ -159,6 +159,22 @@
     }
   }
 
+  function cardPreview(post) {
+    const source = String(post.source || "Font no indicada").trim();
+    const town = /^Ajuntament de (Deià|Fornalutx|Sóller)(?: · Agenda| Instagram)?$/.exec(source);
+    const heading = town ? `Ajuntament de <b>${esc(town[1].toUpperCase())}</b>` : esc(source);
+    const date = new Date(post.published_at || "");
+    const stamp = Number.isFinite(date.getTime()) ? date.toLocaleDateString("es-ES",
+      {day:"2-digit", month:"2-digit", year:"numeric", timeZone:"Europe/Madrid"}).replaceAll("/", ".") : "";
+    const category = post.source_id === "boib-soller" ? "BUTLLETÍ OFICIAL" : ({
+      news:"NOTÍCIES", agenda:"AGENDA", alerts:"AVISOS", services:"SERVEIS", culture:"CULTURA",
+      sports:"ESPORTS", commerce:"COMERÇ", politics:"POLÍTICA", social:"XARXES"
+    })[post.category] || "NOTÍCIES";
+    return `<div class="instagram-card" lang="ca"><div class="card-origin"><small>FONT ORIGINAL</small>${heading}</div>
+      <div class="card-section">${esc(category)} <span>${esc(stamp)}</span></div><h4>${esc(post.title)}</h4>
+      <div class="card-brand"><img src="../assets/brand/logo-soller-ara-web.png" width="26" height="26" alt="" />Sóller Ara</div></div>`;
+  }
+
   function renderPreview() {
     const target = document.getElementById("socialPreview");
     if (!target || !state) return;
@@ -174,7 +190,7 @@
     const text = [post.title, summary, `Fuente: ${post.source || "Fuente original"}`, `Información original: ${post.url || ""}`].filter(Boolean).join("\n\n");
     target.innerHTML = `<div class="social-preview-grid">
       ${selected.includes("facebook") ? `<article class="network-preview"><strong>Facebook</strong><p>${esc(text)}</p>${link ? `<a href="${esc(link)}" target="_blank" rel="noopener noreferrer">${esc(link)}</a>` : ""}</article>` : ""}
-      ${selected.includes("instagram") ? `<article class="network-preview instagram"><strong>Instagram · tarjeta propia</strong><div class="instagram-card"><img src="../assets/brand/logo-soller-ara-web.png" width="54" height="54" alt="" /><small>SÓLLER ARA · ${esc(categoryNames[post.category] || "Actualidad")}</small><h4>${esc(post.title)}</h4><p>Fuente: ${esc(post.source || "Fuente original")}</p></div><p>${esc(text)}\n\n#Sóller #SollerAra</p></article>` : ""}
+      ${selected.includes("instagram") ? `<article class="network-preview instagram"><strong>Instagram · tarjeta propia</strong>${cardPreview(post)}<p>${esc(text)}\n\n#Sóller #SollerAra</p></article>` : ""}
     </div><p class="hint">Vista previa de la siguiente candidata según la configuración mostrada. Revisarla no publica ni reserva la noticia.</p>`;
   }
 
