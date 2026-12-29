@@ -1,12 +1,12 @@
 {
   "version": 1,
   "month": "2026-12",
-  "requests_this_month": 2020,
-  "credits": 0.9995561816666707,
-  "refilled_at": "2026-12-29T22:00:39.411665+00:00",
+  "requests_this_month": 2024,
+  "credits": 0.005136483333337161,
+  "refilled_at": "2026-12-29T23:00:46.108027+00:00",
   "queries": {
     "Sóller": {
-      "checked_at": "2026-12-29T21:01:01.178628+00:00",
+      "checked_at": "2026-12-29T23:00:46.108027+00:00",
       "results": [
         {
           "title": "Rescatan a un pescador en Sóller tras sufrir una caída y fracturarse un tobillo",
@@ -437,7 +437,7 @@
       ]
     },
     "Port de Sóller": {
-      "checked_at": "2026-12-29T21:01:01.178628+00:00",
+      "checked_at": "2026-12-29T23:00:46.108027+00:00",
       "results": [
         {
           "title": "Dónde celebrar la Nochevieja en Mallorca: fiestas, conciertos y verbenas en los pueblos para recibir 2027",
@@ -567,7 +567,7 @@
       ]
     },
     "Biniaraix": {
-      "checked_at": "2026-12-29T21:01:01.178628+00:00",
+      "checked_at": "2026-12-29T23:00:46.108027+00:00",
       "results": []
     },
     "Deià": {
@@ -654,7 +654,7 @@
       ]
     },
     "Deia": {
-      "checked_at": "2026-12-29T20:00:40.094304+00:00",
+      "checked_at": "2026-12-29T23:00:46.108027+00:00",
       "results": [
         {
           "title": "Concepció Oliver, Conxa: Adéu a la dona que va fer créixer i brillar les joves veus de Mallorca",
