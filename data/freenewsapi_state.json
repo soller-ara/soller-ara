@@ -1,9 +1,9 @@
 {
   "version": 1,
   "month": "2026-12",
-  "requests_this_month": 1997,
-  "credits": 0.4009385225000037,
-  "refilled_at": "2026-12-29T14:08:41.070474+00:00",
+  "requests_this_month": 2000,
+  "credits": 0.001750865000003543,
+  "refilled_at": "2026-12-29T15:00:42.045285+00:00",
   "queries": {
     "Sóller": {
       "checked_at": "2026-12-29T14:08:41.070474+00:00",
@@ -431,8 +431,14 @@
       ]
     },
     "Port de Sóller": {
-      "checked_at": "2026-12-29T13:00:57.452239+00:00",
+      "checked_at": "2026-12-29T15:00:42.045285+00:00",
       "results": [
+        {
+          "title": "Dónde celebrar la Nochevieja en Mallorca: fiestas, conciertos y verbenas en los pueblos para recibir 2027",
+          "url": "https://www.diariodemallorca.es/part-forana/2026/12/28/celebrar-nochevieja-mallorca-fiestas-conciertos-pueblos-dvl-137879279.html",
+          "published_at": "2026-12-28T13:44:43Z",
+          "lang": "es"
+        },
         {
           "title": "Calendario laboral de Mallorca 2027: todos los festivos y puentes del año, pueblo por pueblo",
           "url": "https://www.diariodemallorca.es/mallorca/2026/12/28/calendario-laboral-mallorca-2027-festivos-pueblos-dvl-137868502.html",
@@ -555,7 +561,7 @@
       ]
     },
     "Biniaraix": {
-      "checked_at": "2026-12-29T13:00:57.452239+00:00",
+      "checked_at": "2026-12-29T15:00:42.045285+00:00",
       "results": []
     },
     "Deià": {
@@ -642,7 +648,7 @@
       ]
     },
     "Deia": {
-      "checked_at": "2026-12-29T13:00:57.452239+00:00",
+      "checked_at": "2026-12-29T15:00:42.045285+00:00",
       "results": [
         {
           "title": "Concepció Oliver, Conxa: Adéu a la dona que va fer créixer i brillar les joves veus de Mallorca",
