@@ -17805,23 +17805,6 @@
     {
       "post_id": "196944100ae00b781b3c",
       "platform": "instagram",
-      "status": "publishing",
-      "remote_id": "",
-      "remote_url": "",
-      "title": "Mor Masaya Nishimoto, el pintor japonès que va convertir Sóller en el paisatge de la seva vida",
-      "post_url": "https://www.elsoller.cat/soller/local/2026/12/01/354887/mor-masaya-nishimoto-pintor-japones-convertir-soller-paisatge-seva-vida.html",
-      "source": "Setmanari Sóller",
-      "source_id": "setmanari-soller",
-      "mode": "automatic_collected",
-      "recorded_at": "2026-12-01T17:07:10.622035+00:00",
-      "error": "",
-      "retry_requested": true,
-      "container_id": "18129418612905740",
-      "stage": "media_publish"
-    },
-    {
-      "post_id": "196944100ae00b781b3c",
-      "platform": "instagram",
       "status": "success",
       "remote_id": "17929809537201738",
       "remote_url": "https://www.instagram.com/p/Dgaenb3DY8L/",
@@ -32339,6 +32322,20 @@
       "mode": "automatic_collected",
       "recorded_at": "2026-12-29T17:08:33.856422+00:00",
       "error": ""
+    },
+    {
+      "post_id": "watch-ig-39241bd6ae49c681fef7",
+      "platform": "facebook",
+      "status": "review_required",
+      "remote_id": "",
+      "remote_url": "",
+      "title": "Publicación de Ajuntament de Sóller Instagram",
+      "post_url": "https://www.instagram.com/p/DhijoR0A2du/",
+      "source": "Ajuntament de Sóller Instagram",
+      "source_id": "watched-instagram-ajuntament_de_soller",
+      "mode": "automatic_collected",
+      "recorded_at": "2026-12-29T18:07:17.732419+00:00",
+      "error": "No se pudo consultar la vista previa en Meta (RuntimeError) [code=10, subcode=None]."
     }
   ],
   "cooldowns": {
