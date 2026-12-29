@@ -1,38 +1,19 @@
 {
   "version": 1,
   "enabled": true,
-  "generated_at": "2026-12-29T10:06:47.997420+00:00",
+  "generated_at": "2026-12-29T11:07:27.938209+00:00",
   "entries": [
     {
-      "post_id": "watch-ig-6a05270e5bbe0af4f5d8",
-      "title": "Publicación de Club Basquest Juventut Mariana",
-      "summary": "La publicación trata de una competición. Referencias: Partit, nostres, Infantil, Femení.",
-      "source": "Club Basquest Juventut Mariana",
-      "source_id": "watched-instagram-joventutmariana",
-      "source_type": "social",
-      "category": "sports",
-      "language": "es",
-      "published_at": "2026-12-29T08:32:54+00:00",
-      "original_url": "https://www.instagram.com/p/DhhqB9ElbPE/",
-      "content_policy": "generated_social_summary",
-      "rights_status": "platform_embed",
-      "platforms": [
-        "facebook"
-      ],
-      "image_url": "",
-      "watch_instagram": true
-    },
-    {
-      "post_id": "watch-ig-c317c5c5dc3b6e52695a",
+      "post_id": "watch-ig-8658bea8d35ee100341e",
       "title": "Publicación de Ajuntament de Sóller Instagram",
-      "summary": "La publicación trata de un taller. Hora mencionada: 11.00.",
+      "summary": "La publicación trata de la circulación o el aparcamiento. Referencias: campanya, Coratge, continua, repartint.",
       "source": "Ajuntament de Sóller Instagram",
       "source_id": "watched-instagram-ajuntament_de_soller",
       "source_type": "social",
-      "category": "agenda",
+      "category": "news",
       "language": "es",
-      "published_at": "2026-12-29T07:50:25+00:00",
-      "original_url": "https://www.instagram.com/p/DhhlGbsA-Rq/",
+      "published_at": "2026-12-29T09:40:26+00:00",
+      "original_url": "https://www.instagram.com/p/DhhxiRXg8Fe/",
       "content_policy": "generated_social_summary",
       "rights_status": "platform_embed",
       "platforms": [
@@ -42,23 +23,61 @@
       "watch_instagram": true
     },
     {
-      "post_id": "8257e82ca2a36bfb1328",
-      "title": "25.000 € de subvenció per al transport d’aigua en època de sequera",
+      "post_id": "watch-ig-9877e618b0d50b9bb163",
+      "title": "Publicación de ASCP Can Dulce",
+      "summary": "La publicación menciona: Encara, tens, llibre, Sóller, Inèdit. Hora mencionada: 11.30.",
+      "source": "ASCP Can Dulce",
+      "source_id": "watched-instagram-ascpcandulce",
+      "source_type": "social",
+      "category": "news",
+      "language": "es",
+      "published_at": "2026-12-29T09:22:26+00:00",
+      "original_url": "https://www.instagram.com/p/DhhvsYTPpT_/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "platforms": [
+        "facebook"
+      ],
+      "image_url": "",
+      "watch_instagram": true
+    },
+    {
+      "post_id": "watch-ig-4113336bfe0666dfaa4c",
+      "title": "Publicación de Tren de Sóller",
+      "summary": "La publicación menciona: Half, hour, orange, groves, both.",
+      "source": "Tren de Sóller",
+      "source_id": "watched-instagram-trendesoller",
+      "source_type": "social",
+      "category": "news",
+      "language": "es",
+      "published_at": "2026-12-29T09:00:23+00:00",
+      "original_url": "https://www.instagram.com/p/DhhtLFwM5K1/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "platforms": [
+        "facebook"
+      ],
+      "image_url": "",
+      "watch_instagram": true
+    },
+    {
+      "post_id": "625243ab7740ad021bd5",
+      "title": "L’Ajuntament de Deià licita la gestió de l’Escoleta Municipal de 0 a 3 anys per als pròxims 5 anys",
       "summary": "",
       "source": "Ajuntament de Deià",
       "source_id": "ajuntament-deia-noticies",
       "source_type": "official",
       "category": "services",
       "language": "ca",
-      "published_at": "2026-12-29T07:33:14+00:00",
-      "original_url": "https://ajdeia.net/ca/noticies/25000-eu-de-subvencio-al-transport-daigua-en-epoca-de-sequera",
+      "published_at": "2026-12-29T07:32:18+00:00",
+      "original_url": "https://ajdeia.net/ca/noticies/lajuntament-de-deia-licita-la-gestio-de-lescoleta-municipal-de-0-3-anys-als-proxims-5-anys",
       "content_policy": "headline_date_link_only",
       "rights_status": "official_public_source",
       "platforms": [
         "facebook",
         "instagram"
       ],
-      "image_url": "https://soller-ara.github.io/soller-ara/assets/generated/social/8257e82ca2a36bfb1328.jpg"
+      "image_url": "https://soller-ara.github.io/soller-ara/assets/generated/social/625243ab7740ad021bd5.jpg"
     }
   ]
 }
