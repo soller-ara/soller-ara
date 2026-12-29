@@ -1,13 +1,19 @@
 {
   "version": 1,
   "month": "2026-12",
-  "requests_this_month": 1979,
-  "credits": 3.5975000004295765e-05,
-  "refilled_at": "2026-12-29T08:00:39.987417+00:00",
+  "requests_this_month": 1982,
+  "credits": 0.0002605591666711149,
+  "refilled_at": "2026-12-29T09:00:40.256918+00:00",
   "queries": {
     "Sóller": {
-      "checked_at": "2026-12-29T07:00:48.944870+00:00",
+      "checked_at": "2026-12-29T09:00:40.256918+00:00",
       "results": [
+        {
+          "title": "Calendario laboral de Mallorca 2027: todos los festivos y puentes del año, pueblo por pueblo",
+          "url": "https://www.diariodemallorca.es/mallorca/2026/12/28/calendario-laboral-mallorca-2027-festivos-pueblos-dvl-137868502.html",
+          "published_at": "2026-12-28T08:33:12Z",
+          "lang": "es"
+        },
         {
           "title": "Sóller empieza a vaciar el antiguo Hospital para convertirlo en trece viviendas protegidas",
           "url": "https://www.diariodemallorca.es/part-forana/2026/12/28/soller-empieza-vaciar-antiguo-hospital-137854962.html",
@@ -419,8 +425,14 @@
       ]
     },
     "Port de Sóller": {
-      "checked_at": "2026-12-29T07:00:48.944870+00:00",
+      "checked_at": "2026-12-29T09:00:40.256918+00:00",
       "results": [
+        {
+          "title": "Calendario laboral de Mallorca 2027: todos los festivos y puentes del año, pueblo por pueblo",
+          "url": "https://www.diariodemallorca.es/mallorca/2026/12/28/calendario-laboral-mallorca-2027-festivos-pueblos-dvl-137868502.html",
+          "published_at": "2026-12-28T08:33:12Z",
+          "lang": "es"
+        },
         {
           "title": "Francisco Bailón, el mallorquín que ha ganado el premio mundial de fotografía meteorológica: “Ya he hecho historia”",
           "url": "https://www.diariodemallorca.es/cultura/2026/12/27/francisco-bailon-mallorquin-ganado-premio-137244695.html",
@@ -525,7 +537,7 @@
       ]
     },
     "Biniaraix": {
-      "checked_at": "2026-12-29T07:00:48.944870+00:00",
+      "checked_at": "2026-12-29T09:00:40.256918+00:00",
       "results": []
     },
     "Deià": {
