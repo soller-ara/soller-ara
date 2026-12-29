@@ -1,12 +1,12 @@
 {
   "version": 1,
   "month": "2026-12",
-  "requests_this_month": 1990,
-  "credits": 1.000312617500004,
-  "refilled_at": "2026-12-29T12:00:40.319388+00:00",
+  "requests_this_month": 1994,
+  "credits": 0.014589993333337326,
+  "refilled_at": "2026-12-29T13:00:57.452239+00:00",
   "queries": {
     "Sóller": {
-      "checked_at": "2026-12-29T11:00:43.660045+00:00",
+      "checked_at": "2026-12-29T13:00:57.452239+00:00",
       "results": [
         {
           "title": "Calendario laboral de Mallorca 2027: todos los festivos y puentes del año, pueblo por pueblo",
@@ -425,7 +425,7 @@
       ]
     },
     "Port de Sóller": {
-      "checked_at": "2026-12-29T11:00:43.660045+00:00",
+      "checked_at": "2026-12-29T13:00:57.452239+00:00",
       "results": [
         {
           "title": "Calendario laboral de Mallorca 2027: todos los festivos y puentes del año, pueblo por pueblo",
@@ -549,7 +549,7 @@
       ]
     },
     "Biniaraix": {
-      "checked_at": "2026-12-29T11:00:43.660045+00:00",
+      "checked_at": "2026-12-29T13:00:57.452239+00:00",
       "results": []
     },
     "Deià": {
@@ -630,7 +630,7 @@
       ]
     },
     "Deia": {
-      "checked_at": "2026-12-29T11:00:43.660045+00:00",
+      "checked_at": "2026-12-29T13:00:57.452239+00:00",
       "results": [
         {
           "title": "Concepció Oliver, Conxa: Adéu a la dona que va fer créixer i brillar les joves veus de Mallorca",

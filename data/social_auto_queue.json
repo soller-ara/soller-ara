@@ -1,26 +1,45 @@
 {
   "version": 1,
   "enabled": true,
-  "generated_at": "2026-12-29T12:06:53.912403+00:00",
+  "generated_at": "2026-12-29T13:07:55.298946+00:00",
   "entries": [
     {
-      "post_id": "92bceef08f3891c5b201",
-      "title": "RESTAURACIÓ D'UN MARGE AL RECÓ",
+      "post_id": "245d0a7bcda9b5bb31fb",
+      "title": "Copa d’Espanya Cadet Femení - 10 a 12 - San Pablo",
+      "summary": "Vídeo publicat per Club Vòlei Sóller · YouTube.",
+      "source": "Club Vòlei Sóller · YouTube",
+      "source_id": "youtube-club-volei-soller",
+      "source_type": "social",
+      "category": "sports",
+      "language": "ca",
+      "published_at": "2026-12-29T12:09:05+00:00",
+      "original_url": "https://www.youtube.com/watch?v=ccBjs9gvdeE",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "platforms": [
+        "facebook",
+        "instagram"
+      ],
+      "image_url": "https://soller-ara.github.io/soller-ara/assets/generated/social/245d0a7bcda9b5bb31fb.jpg"
+    },
+    {
+      "post_id": "142a6bcd1e18dae3d3d3",
+      "title": "CANVI EN EL CALENDARI DE RECOLLIDA DEL REBUIG",
       "summary": "",
       "source": "Ajuntament de Deià",
       "source_id": "ajuntament-deia-noticies",
       "source_type": "official",
-      "category": "commerce",
+      "category": "services",
       "language": "ca",
-      "published_at": "2026-12-29T07:31:00+00:00",
-      "original_url": "https://ajdeia.net/ca/noticies/restauracio-dun-marge-al-reco",
+      "published_at": "2026-12-29T07:28:36+00:00",
+      "original_url": "https://ajdeia.net/ca/noticies/canvi-en-el-calendari-de-recollida-del-rebuig",
       "content_policy": "headline_date_link_only",
       "rights_status": "official_public_source",
       "platforms": [
         "facebook",
         "instagram"
       ],
-      "image_url": "https://soller-ara.github.io/soller-ara/assets/generated/social/92bceef08f3891c5b201.jpg"
+      "image_url": "https://soller-ara.github.io/soller-ara/assets/generated/social/142a6bcd1e18dae3d3d3.jpg"
     }
   ]
 }
