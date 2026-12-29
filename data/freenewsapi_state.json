@@ -1,12 +1,12 @@
 {
   "version": 1,
   "month": "2026-12",
-  "requests_this_month": 1957,
-  "credits": 0.8866313525000042,
-  "refilled_at": "2026-12-29T00:58:23.901870+00:00",
+  "requests_this_month": 1958,
+  "credits": 0.25595063166667087,
+  "refilled_at": "2026-12-29T01:05:47.085005+00:00",
   "queries": {
     "Sóller": {
-      "checked_at": "2026-12-29T00:00:50.447311+00:00",
+      "checked_at": "2026-12-29T01:05:47.085005+00:00",
       "results": [
         {
           "title": "El nuevo emisario submarino de la depuradora de Sóller costará 4,8 millones de euros",
