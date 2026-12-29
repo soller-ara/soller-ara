@@ -1,9 +1,9 @@
 {
   "version": 1,
   "month": "2026-12",
-  "requests_this_month": 1976,
-  "credits": 0.007500519166671271,
-  "refilled_at": "2026-12-29T07:00:48.944870+00:00",
+  "requests_this_month": 1979,
+  "credits": 3.5975000004295765e-05,
+  "refilled_at": "2026-12-29T08:00:39.987417+00:00",
   "queries": {
     "Sóller": {
       "checked_at": "2026-12-29T07:00:48.944870+00:00",
@@ -490,7 +490,7 @@
       ]
     },
     "Fornalutx": {
-      "checked_at": "2026-12-29T06:00:46.911182+00:00",
+      "checked_at": "2026-12-29T08:00:39.987417+00:00",
       "results": [
         {
           "title": "El nuevo emisario submarino de la depuradora de Sóller costará 4,8 millones de euros",
@@ -529,7 +529,7 @@
       "results": []
     },
     "Deià": {
-      "checked_at": "2026-12-29T06:00:46.911182+00:00",
+      "checked_at": "2026-12-29T08:00:39.987417+00:00",
       "results": [
         {
           "title": "Seis de cada diez habitantes de Mallorca viven ya en municipios donde los nacidos en Baleares son minoría",
@@ -600,7 +600,7 @@
       ]
     },
     "Deia": {
-      "checked_at": "2026-12-29T06:00:46.911182+00:00",
+      "checked_at": "2026-12-29T08:00:39.987417+00:00",
       "results": [
         {
           "title": "Concepció Oliver, Conxa: Adéu a la dona que va fer créixer i brillar les joves veus de Mallorca",

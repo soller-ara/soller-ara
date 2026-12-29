@@ -1,6 +1,64 @@
 {
   "version": 1,
   "enabled": true,
-  "generated_at": null,
-  "entries": []
+  "generated_at": "2026-12-29T08:06:27.089096+00:00",
+  "entries": [
+    {
+      "post_id": "6866d9b1309b36eee3de",
+      "title": "Millora de l’espai públic a Can Boi",
+      "summary": "",
+      "source": "Ajuntament de Deià",
+      "source_id": "ajuntament-deia-noticies",
+      "source_type": "official",
+      "category": "services",
+      "language": "ca",
+      "published_at": "2026-12-29T07:36:35+00:00",
+      "original_url": "https://ajdeia.net/ca/noticies/millora-de-lespai-public-can-boi",
+      "content_policy": "headline_date_link_only",
+      "rights_status": "official_public_source",
+      "platforms": [
+        "facebook",
+        "instagram"
+      ],
+      "image_url": "https://soller-ara.github.io/soller-ara/assets/generated/social/6866d9b1309b36eee3de.jpg"
+    },
+    {
+      "post_id": "7869ff5849634316d3b3",
+      "title": "Ajuntament de Sóller · Aprovació definitiva de la modificació de l'Ordenança Fiscal reguladora de la Taxa per a l'aprofitament especial del domini públic per a filmacions i rodatges. Expedient 2925/2026",
+      "summary": "",
+      "source": "BOIB · Sóller i entorn",
+      "source_id": "boib-soller",
+      "source_type": "official",
+      "category": "news",
+      "language": "ca",
+      "published_at": "2026-12-29T07:30:00+00:00",
+      "original_url": "https://www.caib.es/eboibfront/ca/2026/12380/723993/aprovacio-definitiva-de-la-modificacio-de-l-ordena",
+      "content_policy": "headline_date_link_only",
+      "rights_status": "link_only_no_media_license",
+      "platforms": [
+        "facebook",
+        "instagram"
+      ],
+      "image_url": "https://soller-ara.github.io/soller-ara/assets/generated/social/7869ff5849634316d3b3.jpg"
+    },
+    {
+      "post_id": "993cd0006cc96f873bf1",
+      "title": "Copa Espanya Cadet Femení A - 7 a 12 - DSV CV Sant Cugat",
+      "summary": "Vídeo publicat per Club Vòlei Sóller · YouTube.",
+      "source": "Club Vòlei Sóller · YouTube",
+      "source_id": "youtube-club-volei-soller",
+      "source_type": "social",
+      "category": "sports",
+      "language": "ca",
+      "published_at": "2026-12-29T07:18:30+00:00",
+      "original_url": "https://www.youtube.com/watch?v=VdBaO2b16OI",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "platforms": [
+        "facebook",
+        "instagram"
+      ],
+      "image_url": "https://soller-ara.github.io/soller-ara/assets/generated/social/993cd0006cc96f873bf1.jpg"
+    }
+  ]
 }

@@ -12,7 +12,7 @@
       "count": 10,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2026-12-29T07:11:44.791593+00:00"
+      "checked_at": "2026-12-29T08:06:26.861603+00:00"
     },
     {
       "source_id": "sa-veu-soller",
@@ -23,7 +23,7 @@
       "count": 12,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2026-12-29T07:11:44.791593+00:00"
+      "checked_at": "2026-12-29T08:06:26.861603+00:00"
     },
     {
       "source_id": "setmanari-soller",
@@ -34,7 +34,7 @@
       "count": 20,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2026-12-29T07:11:44.791593+00:00"
+      "checked_at": "2026-12-29T08:06:26.861603+00:00"
     },
     {
       "source_id": "soller-2010",
@@ -45,7 +45,7 @@
       "count": 1,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2026-12-29T07:11:44.791593+00:00"
+      "checked_at": "2026-12-29T08:06:26.861603+00:00"
     },
     {
       "source_id": "aemet-avisos-mallorca",
@@ -56,29 +56,29 @@
       "count": 108,
       "archived_count": 108,
       "error": null,
-      "checked_at": "2026-12-29T07:11:44.791593+00:00"
+      "checked_at": "2026-12-29T08:06:26.861603+00:00"
     },
     {
       "source_id": "youtube-ajuntament-soller",
       "name": "Ajuntament de Sóller · YouTube",
       "source_type": "social",
       "method": "youtube_channel",
-      "ok": false,
+      "ok": true,
       "count": 3,
-      "retained_count": 3,
-      "error": "HTTP Error 503: Service Unavailable",
-      "checked_at": "2026-12-29T07:11:44.791593+00:00"
+      "archived_count": 0,
+      "error": null,
+      "checked_at": "2026-12-29T08:06:26.861603+00:00"
     },
     {
       "source_id": "youtube-ib3-noticies-soller",
       "name": "IB3 Notícies · YouTube",
       "source_type": "social",
       "method": "youtube_channel",
-      "ok": false,
+      "ok": true,
       "count": 0,
-      "retained_count": 0,
-      "error": "HTTP Error 503: Service Unavailable",
-      "checked_at": "2026-12-29T07:11:44.791593+00:00"
+      "archived_count": 0,
+      "error": null,
+      "checked_at": "2026-12-29T08:06:26.861603+00:00"
     },
     {
       "source_id": "goib-noticies-soller",
@@ -89,7 +89,7 @@
       "count": 3,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2026-12-29T07:11:44.791593+00:00"
+      "checked_at": "2026-12-29T08:06:26.861603+00:00"
     },
     {
       "source_id": "ib3-noticies-soller",
@@ -100,7 +100,7 @@
       "count": 6,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2026-12-29T07:11:44.791593+00:00"
+      "checked_at": "2026-12-29T08:06:26.861603+00:00"
     },
     {
       "source_id": "dbalears-soller",
@@ -111,7 +111,7 @@
       "count": 0,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2026-12-29T07:11:44.791593+00:00"
+      "checked_at": "2026-12-29T08:06:26.861603+00:00"
     },
     {
       "source_id": "diario-mallorca-soller",
@@ -122,11 +122,11 @@
       "count": 18,
       "archived_count": 0,
       "error": null,
-      "api_oldest_query_checked_at": "2026-12-29T06:00:46.911182+00:00",
-      "api_latest_query_checked_at": "2026-12-29T07:00:48.944870+00:00",
-      "api_requests_this_month": 1976,
+      "api_oldest_query_checked_at": "2026-12-29T07:00:48.944870+00:00",
+      "api_latest_query_checked_at": "2026-12-29T08:00:39.987417+00:00",
+      "api_requests_this_month": 1979,
       "api_monthly_limit": 2700,
-      "checked_at": "2026-12-29T07:11:44.791593+00:00"
+      "checked_at": "2026-12-29T08:06:26.861603+00:00"
     },
     {
       "source_id": "ultima-hora-soller",
@@ -137,7 +137,7 @@
       "count": 21,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2026-12-29T07:11:44.791593+00:00"
+      "checked_at": "2026-12-29T08:06:26.861603+00:00"
     },
     {
       "source_id": "mallorca-directo-soller",
@@ -148,7 +148,7 @@
       "count": 0,
       "retained_count": 0,
       "error": "HTTP 410 Gone: la font ha retirat aquesta pàgina; pendent d'un canal alternatiu verificat.",
-      "checked_at": "2026-12-29T07:11:44.791593+00:00"
+      "checked_at": "2026-12-29T08:06:26.861603+00:00"
     },
     {
       "source_id": "tib-avisos-soller",
@@ -159,7 +159,7 @@
       "count": 0,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2026-12-29T07:11:44.791593+00:00"
+      "checked_at": "2026-12-29T08:06:26.861603+00:00"
     },
     {
       "source_id": "consell-mallorca-soller",
@@ -170,7 +170,7 @@
       "count": 2,
       "retained_count": 2,
       "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1035)>",
-      "checked_at": "2026-12-29T07:11:44.791593+00:00"
+      "checked_at": "2026-12-29T08:06:26.861603+00:00"
     },
     {
       "source_id": "youtube-can-prunera",
@@ -181,7 +181,7 @@
       "count": 4,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2026-12-29T07:11:44.791593+00:00"
+      "checked_at": "2026-12-29T08:06:26.861603+00:00"
     },
     {
       "source_id": "youtube-aires-sollerics",
@@ -192,40 +192,40 @@
       "count": 0,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2026-12-29T07:11:44.791593+00:00"
+      "checked_at": "2026-12-29T08:06:26.861603+00:00"
     },
     {
       "source_id": "youtube-xeremiers-soller",
       "name": "Xeremiers de Sóller · YouTube",
       "source_type": "social",
       "method": "youtube_channel",
-      "ok": false,
+      "ok": true,
       "count": 1,
-      "retained_count": 1,
-      "error": "HTTP Error 503: Service Unavailable",
-      "checked_at": "2026-12-29T07:11:44.791593+00:00"
+      "archived_count": 0,
+      "error": null,
+      "checked_at": "2026-12-29T08:06:26.861603+00:00"
     },
     {
       "source_id": "youtube-club-volei-soller",
       "name": "Club Vòlei Sóller · YouTube",
       "source_type": "social",
       "method": "youtube_channel",
-      "ok": false,
-      "count": 9,
-      "retained_count": 9,
-      "error": "HTTP Error 503: Service Unavailable",
-      "checked_at": "2026-12-29T07:11:44.791593+00:00"
+      "ok": true,
+      "count": 11,
+      "archived_count": 0,
+      "error": null,
+      "checked_at": "2026-12-29T08:06:26.861603+00:00"
     },
     {
       "source_id": "youtube-ballades-mallorca-soller",
       "name": "Ballades A Mallorca · YouTube",
       "source_type": "social",
       "method": "youtube_channel",
-      "ok": false,
+      "ok": true,
       "count": 0,
-      "retained_count": 0,
-      "error": "HTTP Error 503: Service Unavailable",
-      "checked_at": "2026-12-29T07:11:44.791593+00:00"
+      "archived_count": 0,
+      "error": null,
+      "checked_at": "2026-12-29T08:06:26.861603+00:00"
     },
     {
       "source_id": "youtube-tramuntana-xxi",
@@ -236,51 +236,51 @@
       "count": 0,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2026-12-29T07:11:44.791593+00:00"
+      "checked_at": "2026-12-29T08:06:26.861603+00:00"
     },
     {
       "source_id": "youtube-gob-mallorca-soller",
       "name": "GOB Mallorca · YouTube",
       "source_type": "social",
       "method": "youtube_channel",
-      "ok": false,
+      "ok": true,
       "count": 0,
-      "retained_count": 0,
-      "error": "HTTP Error 503: Service Unavailable",
-      "checked_at": "2026-12-29T07:11:44.791593+00:00"
+      "archived_count": 0,
+      "error": null,
+      "checked_at": "2026-12-29T08:06:26.861603+00:00"
     },
     {
       "source_id": "youtube-museu-maritim-soller",
       "name": "Museu Marítim de Mallorca · YouTube",
       "source_type": "social",
       "method": "youtube_channel",
-      "ok": false,
+      "ok": true,
       "count": 0,
-      "retained_count": 0,
-      "error": "HTTP Error 503: Service Unavailable",
-      "checked_at": "2026-12-29T07:11:44.791593+00:00"
+      "archived_count": 0,
+      "error": null,
+      "checked_at": "2026-12-29T08:06:26.861603+00:00"
     },
     {
       "source_id": "youtube-serra-tramuntana",
       "name": "Serra de Tramuntana Patrimoni Mundial · YouTube",
       "source_type": "social",
       "method": "youtube_channel",
-      "ok": false,
+      "ok": true,
       "count": 1,
-      "retained_count": 1,
-      "error": "HTTP Error 503: Service Unavailable",
-      "checked_at": "2026-12-29T07:11:44.791593+00:00"
+      "archived_count": 0,
+      "error": null,
+      "checked_at": "2026-12-29T08:06:26.861603+00:00"
     },
     {
       "source_id": "youtube-consell-mallorca-soller",
       "name": "Consell de Mallorca · YouTube",
       "source_type": "social",
       "method": "youtube_channel",
-      "ok": false,
+      "ok": true,
       "count": 0,
-      "retained_count": 0,
-      "error": "HTTP Error 503: Service Unavailable",
-      "checked_at": "2026-12-29T07:11:44.791593+00:00"
+      "archived_count": 0,
+      "error": null,
+      "checked_at": "2026-12-29T08:06:26.861603+00:00"
     },
     {
       "source_id": "mucbo-noticies",
@@ -291,7 +291,7 @@
       "count": 10,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2026-12-29T07:11:44.791593+00:00"
+      "checked_at": "2026-12-29T08:06:26.861603+00:00"
     },
     {
       "source_id": "can-prunera-noticies",
@@ -302,7 +302,7 @@
       "count": 3,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2026-12-29T07:11:44.791593+00:00"
+      "checked_at": "2026-12-29T08:06:26.861603+00:00"
     },
     {
       "source_id": "cronica-balear-soller",
@@ -313,11 +313,11 @@
       "count": 0,
       "archived_count": 0,
       "error": null,
-      "api_oldest_query_checked_at": "2026-12-29T06:00:46.911182+00:00",
-      "api_latest_query_checked_at": "2026-12-29T07:00:48.944870+00:00",
-      "api_requests_this_month": 1976,
+      "api_oldest_query_checked_at": "2026-12-29T07:00:48.944870+00:00",
+      "api_latest_query_checked_at": "2026-12-29T08:00:39.987417+00:00",
+      "api_requests_this_month": 1979,
       "api_monthly_limit": 2700,
-      "checked_at": "2026-12-29T07:11:44.791593+00:00"
+      "checked_at": "2026-12-29T08:06:26.861603+00:00"
     },
     {
       "source_id": "ara-balears-soller",
@@ -328,7 +328,7 @@
       "count": 1,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2026-12-29T07:11:44.791593+00:00"
+      "checked_at": "2026-12-29T08:06:26.861603+00:00"
     },
     {
       "source_id": "fora-vila-soller",
@@ -339,7 +339,7 @@
       "count": 1,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2026-12-29T07:11:44.791593+00:00"
+      "checked_at": "2026-12-29T08:06:26.861603+00:00"
     },
     {
       "source_id": "tren-soller-noticies",
@@ -350,7 +350,7 @@
       "count": 0,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2026-12-29T07:11:44.791593+00:00"
+      "checked_at": "2026-12-29T08:06:26.861603+00:00"
     },
     {
       "source_id": "ajuntament-fornalutx-noticies",
@@ -361,7 +361,7 @@
       "count": 5,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2026-12-29T07:11:44.791593+00:00"
+      "checked_at": "2026-12-29T08:06:26.861603+00:00"
     },
     {
       "source_id": "futbol-balear-cf-soller",
@@ -372,7 +372,7 @@
       "count": 0,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2026-12-29T07:11:44.791593+00:00"
+      "checked_at": "2026-12-29T08:06:26.861603+00:00"
     },
     {
       "source_id": "mancomunitat-tramuntana-soller",
@@ -383,18 +383,18 @@
       "count": 0,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2026-12-29T07:11:44.791593+00:00"
+      "checked_at": "2026-12-29T08:06:26.861603+00:00"
     },
     {
       "source_id": "youtube-sus-mallorca-soller",
       "name": "SUS Mallorca · YouTube",
       "source_type": "social",
       "method": "youtube_channel",
-      "ok": false,
+      "ok": true,
       "count": 0,
-      "retained_count": 0,
-      "error": "HTTP Error 503: Service Unavailable",
-      "checked_at": "2026-12-29T07:11:44.791593+00:00"
+      "archived_count": 0,
+      "error": null,
+      "checked_at": "2026-12-29T08:06:26.861603+00:00"
     },
     {
       "source_id": "partido-popular-soller",
@@ -405,7 +405,7 @@
       "count": 0,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2026-12-29T07:11:44.791593+00:00"
+      "checked_at": "2026-12-29T08:06:26.861603+00:00"
     },
     {
       "source_id": "ports-ib-port-soller",
@@ -416,7 +416,7 @@
       "count": 0,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2026-12-29T07:11:44.791593+00:00"
+      "checked_at": "2026-12-29T08:06:26.861603+00:00"
     },
     {
       "source_id": "mes-per-soller",
@@ -427,7 +427,7 @@
       "count": 6,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2026-12-29T07:11:44.791593+00:00"
+      "checked_at": "2026-12-29T08:06:26.861603+00:00"
     },
     {
       "source_id": "psib-psoe-soller",
@@ -438,18 +438,18 @@
       "count": 0,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2026-12-29T07:11:44.791593+00:00"
+      "checked_at": "2026-12-29T08:06:26.861603+00:00"
     },
     {
       "source_id": "uep-mallorca-soller",
       "name": "UEP! Mallorca · Sóller i Fornalutx",
       "source_type": "media",
       "method": "rss",
-      "ok": false,
+      "ok": true,
       "count": 1,
-      "retained_count": 1,
-      "error": "<urlopen error timed out>",
-      "checked_at": "2026-12-29T07:11:44.791593+00:00"
+      "archived_count": 0,
+      "error": null,
+      "checked_at": "2026-12-29T08:06:26.861603+00:00"
     },
     {
       "source_id": "ies-guillem-colom-casasnoves",
@@ -460,7 +460,7 @@
       "count": 0,
       "retained_count": 0,
       "error": "<urlopen error timed out>",
-      "checked_at": "2026-12-29T07:11:44.791593+00:00"
+      "checked_at": "2026-12-29T08:06:26.861603+00:00"
     },
     {
       "source_id": "ajuntament-deia-noticies",
@@ -468,10 +468,10 @@
       "source_type": "official",
       "method": "rss",
       "ok": true,
-      "count": 9,
+      "count": 10,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2026-12-29T07:11:44.791593+00:00"
+      "checked_at": "2026-12-29T08:06:26.861603+00:00"
     },
     {
       "source_id": "mallorcadiario-soller",
@@ -482,7 +482,7 @@
       "count": 0,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2026-12-29T07:11:44.791593+00:00"
+      "checked_at": "2026-12-29T08:06:26.861603+00:00"
     },
     {
       "source_id": "fibwi-diario-soller",
@@ -493,18 +493,18 @@
       "count": 0,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2026-12-29T07:11:44.791593+00:00"
+      "checked_at": "2026-12-29T08:06:26.861603+00:00"
     },
     {
       "source_id": "youtube-fibwi-diario-soller",
       "name": "Fibwi Diario · YouTube",
       "source_type": "social",
       "method": "youtube_channel",
-      "ok": false,
+      "ok": true,
       "count": 0,
-      "retained_count": 0,
-      "error": "HTTP Error 503: Service Unavailable",
-      "checked_at": "2026-12-29T07:11:44.791593+00:00"
+      "archived_count": 0,
+      "error": null,
+      "checked_at": "2026-12-29T08:06:26.861603+00:00"
     },
     {
       "source_id": "gob-mallorca-noticies",
@@ -515,7 +515,7 @@
       "count": 0,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2026-12-29T07:11:44.791593+00:00"
+      "checked_at": "2026-12-29T08:06:26.861603+00:00"
     },
     {
       "source_id": "eldiario-balears-soller",
@@ -526,7 +526,7 @@
       "count": 0,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2026-12-29T07:11:44.791593+00:00"
+      "checked_at": "2026-12-29T08:06:26.861603+00:00"
     },
     {
       "source_id": "majorca-daily-bulletin-soller",
@@ -537,7 +537,7 @@
       "count": 8,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2026-12-29T07:11:44.791593+00:00"
+      "checked_at": "2026-12-29T08:06:26.861603+00:00"
     },
     {
       "source_id": "ceip-es-puig-soller",
@@ -548,7 +548,7 @@
       "count": 0,
       "retained_count": 0,
       "error": "<urlopen error timed out>",
-      "checked_at": "2026-12-29T07:11:44.791593+00:00"
+      "checked_at": "2026-12-29T08:06:26.861603+00:00"
     },
     {
       "source_id": "sagrats-cors-soller",
@@ -559,7 +559,7 @@
       "count": 4,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2026-12-29T07:11:44.791593+00:00"
+      "checked_at": "2026-12-29T08:06:26.861603+00:00"
     },
     {
       "source_id": "europa-press-balears-soller",
@@ -570,7 +570,7 @@
       "count": 0,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2026-12-29T07:11:44.791593+00:00"
+      "checked_at": "2026-12-29T08:06:26.861603+00:00"
     },
     {
       "source_id": "mallorca-confidencial-soller",
@@ -581,7 +581,7 @@
       "count": 0,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2026-12-29T07:11:44.791593+00:00"
+      "checked_at": "2026-12-29T08:06:26.861603+00:00"
     },
     {
       "source_id": "mallorca-global-mag-soller",
@@ -592,7 +592,7 @@
       "count": 1,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2026-12-29T07:11:44.791593+00:00"
+      "checked_at": "2026-12-29T08:06:26.861603+00:00"
     },
     {
       "source_id": "esport-balear-soller",
@@ -603,7 +603,7 @@
       "count": 2,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2026-12-29T07:11:44.791593+00:00"
+      "checked_at": "2026-12-29T08:06:26.861603+00:00"
     },
     {
       "source_id": "ajuntament-deia-agenda",
@@ -614,7 +614,7 @@
       "count": 4,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2026-12-29T07:11:44.791593+00:00"
+      "checked_at": "2026-12-29T08:06:26.861603+00:00"
     },
     {
       "source_id": "mallorca-caprice-soller",
@@ -625,7 +625,7 @@
       "count": 0,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2026-12-29T07:11:44.791593+00:00"
+      "checked_at": "2026-12-29T08:06:26.861603+00:00"
     },
     {
       "source_id": "soller-en-mallorca-noticies",
@@ -636,18 +636,18 @@
       "count": 33,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2026-12-29T07:11:44.791593+00:00"
+      "checked_at": "2026-12-29T08:06:26.861603+00:00"
     },
     {
       "source_id": "ocio-mallorca-soller",
       "name": "Ocio Mallorca · Sóller",
       "source_type": "media",
       "method": "rss",
-      "ok": false,
+      "ok": true,
       "count": 1,
-      "retained_count": 1,
-      "error": "<urlopen error timed out>",
-      "checked_at": "2026-12-29T07:11:44.791593+00:00"
+      "archived_count": 0,
+      "error": null,
+      "checked_at": "2026-12-29T08:06:26.861603+00:00"
     },
     {
       "source_id": "cooperativa-agricola-soller",
@@ -658,7 +658,7 @@
       "count": 1,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2026-12-29T07:11:44.791593+00:00"
+      "checked_at": "2026-12-29T08:06:26.861603+00:00"
     },
     {
       "source_id": "esport-solleric",
@@ -669,29 +669,29 @@
       "count": 1,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2026-12-29T07:11:44.791593+00:00"
+      "checked_at": "2026-12-29T08:06:26.861603+00:00"
     },
     {
       "source_id": "canal4-diario-zona-soller",
       "name": "Canal 4 Diario · Sóller y alrededores",
       "source_type": "media",
       "method": "rss",
-      "ok": false,
+      "ok": true,
       "count": 11,
-      "retained_count": 11,
-      "error": "not well-formed (invalid token): line 1, column 144",
-      "checked_at": "2026-12-29T07:11:44.791593+00:00"
+      "archived_count": 0,
+      "error": null,
+      "checked_at": "2026-12-29T08:06:26.861603+00:00"
     },
     {
       "source_id": "youtube-mallorca-by-utmb",
       "name": "Mallorca by UTMB · YouTube",
       "source_type": "social",
       "method": "youtube_channel",
-      "ok": false,
+      "ok": true,
       "count": 7,
-      "retained_count": 7,
-      "error": "HTTP Error 503: Service Unavailable",
-      "checked_at": "2026-12-29T07:11:44.791593+00:00"
+      "archived_count": 0,
+      "error": null,
+      "checked_at": "2026-12-29T08:06:26.861603+00:00"
     },
     {
       "source_id": "ajuntament-soller-agenda",
@@ -702,7 +702,7 @@
       "count": 10,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2026-12-29T07:11:44.791593+00:00"
+      "checked_at": "2026-12-29T08:06:26.861603+00:00"
     },
     {
       "source_id": "mallorca-magazin-soller",
@@ -713,7 +713,7 @@
       "count": 3,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2026-12-29T07:11:44.791593+00:00"
+      "checked_at": "2026-12-29T08:06:26.861603+00:00"
     },
     {
       "source_id": "boib-soller",
@@ -721,15 +721,15 @@
       "source_type": "official",
       "method": "boib",
       "ok": true,
-      "count": 2,
+      "count": 3,
       "archived_count": 0,
       "error": null,
       "checked_issues": [
-        "https://www.caib.es/eboibfront/ca/2026/12377",
         "https://www.caib.es/eboibfront/ca/2026/12378",
-        "https://www.caib.es/eboibfront/ca/2026/12379"
+        "https://www.caib.es/eboibfront/ca/2026/12379",
+        "https://www.caib.es/eboibfront/ca/2026/12380"
       ],
-      "checked_at": "2026-12-29T07:11:44.791593+00:00"
+      "checked_at": "2026-12-29T08:06:26.861603+00:00"
     },
     {
       "source_id": "consorci-serra-tramuntana-noticies",
@@ -740,7 +740,7 @@
       "count": 0,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2026-12-29T07:11:44.791593+00:00"
+      "checked_at": "2026-12-29T08:06:26.861603+00:00"
     },
     {
       "source_id": "diario-marratxi-soller",
@@ -751,7 +751,7 @@
       "count": 1,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2026-12-29T07:11:44.791593+00:00"
+      "checked_at": "2026-12-29T08:06:26.861603+00:00"
     },
     {
       "source_id": "soller-ara",
@@ -761,21 +761,13 @@
       "ok": true,
       "count": 194,
       "error": null,
-      "checked_at": "2026-12-29T07:11:44.791593+00:00"
+      "checked_at": "2026-12-29T08:06:26.861603+00:00"
     }
   ],
   "social_integration_status": [],
-  "post_count": 988,
+  "post_count": 992,
   "related_pair_count": 489,
   "errors": [
-    {
-      "source_id": "youtube-ajuntament-soller",
-      "error": "HTTP Error 503: Service Unavailable"
-    },
-    {
-      "source_id": "youtube-ib3-noticies-soller",
-      "error": "HTTP Error 503: Service Unavailable"
-    },
     {
       "source_id": "mallorca-directo-soller",
       "error": "HTTP 410 Gone: la font ha retirat aquesta pàgina; pendent d'un canal alternatiu verificat."
@@ -785,67 +777,216 @@
       "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1035)>"
     },
     {
-      "source_id": "youtube-xeremiers-soller",
-      "error": "HTTP Error 503: Service Unavailable"
-    },
-    {
-      "source_id": "youtube-club-volei-soller",
-      "error": "HTTP Error 503: Service Unavailable"
-    },
-    {
-      "source_id": "youtube-ballades-mallorca-soller",
-      "error": "HTTP Error 503: Service Unavailable"
-    },
-    {
-      "source_id": "youtube-gob-mallorca-soller",
-      "error": "HTTP Error 503: Service Unavailable"
-    },
-    {
-      "source_id": "youtube-museu-maritim-soller",
-      "error": "HTTP Error 503: Service Unavailable"
-    },
-    {
-      "source_id": "youtube-serra-tramuntana",
-      "error": "HTTP Error 503: Service Unavailable"
-    },
-    {
-      "source_id": "youtube-consell-mallorca-soller",
-      "error": "HTTP Error 503: Service Unavailable"
-    },
-    {
-      "source_id": "youtube-sus-mallorca-soller",
-      "error": "HTTP Error 503: Service Unavailable"
-    },
-    {
-      "source_id": "uep-mallorca-soller",
-      "error": "<urlopen error timed out>"
-    },
-    {
       "source_id": "ies-guillem-colom-casasnoves",
       "error": "<urlopen error timed out>"
     },
     {
-      "source_id": "youtube-fibwi-diario-soller",
-      "error": "HTTP Error 503: Service Unavailable"
-    },
-    {
       "source_id": "ceip-es-puig-soller",
       "error": "<urlopen error timed out>"
-    },
-    {
-      "source_id": "ocio-mallorca-soller",
-      "error": "<urlopen error timed out>"
-    },
-    {
-      "source_id": "canal4-diario-zona-soller",
-      "error": "not well-formed (invalid token): line 1, column 144"
-    },
-    {
-      "source_id": "youtube-mallorca-by-utmb",
-      "error": "HTTP Error 503: Service Unavailable"
     }
   ],
   "posts": [
+    {
+      "id": "6866d9b1309b36eee3de",
+      "category": "services",
+      "source_id": "ajuntament-deia-noticies",
+      "source": "Ajuntament de Deià",
+      "source_type": "official",
+      "language": "ca",
+      "locality": "Deià / Serra de Tramuntana",
+      "published_at": "2026-12-29T07:36:35+00:00",
+      "title": "Millora de l’espai públic a Can Boi",
+      "summary": "",
+      "url": "https://ajdeia.net/ca/noticies/millora-de-lespai-public-can-boi",
+      "platform": null,
+      "account": null,
+      "media_type": null,
+      "content_policy": "headline_date_link_only",
+      "rights_status": "official_public_source",
+      "image_allowed": false,
+      "related_sources": []
+    },
+    {
+      "id": "82a8dc63030acf477465",
+      "category": "news",
+      "source_id": "ajuntament-deia-noticies",
+      "source": "Ajuntament de Deià",
+      "source_type": "official",
+      "language": "ca",
+      "locality": "Deià / Serra de Tramuntana",
+      "published_at": "2026-12-29T07:34:09+00:00",
+      "title": "Biblioteca municipal tancada",
+      "summary": "",
+      "url": "https://ajdeia.net/ca/noticies/biblioteca-municipal-tancada",
+      "platform": null,
+      "account": null,
+      "media_type": null,
+      "content_policy": "headline_date_link_only",
+      "rights_status": "official_public_source",
+      "image_allowed": false,
+      "related_sources": []
+    },
+    {
+      "id": "8257e82ca2a36bfb1328",
+      "category": "services",
+      "source_id": "ajuntament-deia-noticies",
+      "source": "Ajuntament de Deià",
+      "source_type": "official",
+      "language": "ca",
+      "locality": "Deià / Serra de Tramuntana",
+      "published_at": "2026-12-29T07:33:14+00:00",
+      "title": "25.000 € de subvenció per al transport d’aigua en època de sequera",
+      "summary": "",
+      "url": "https://ajdeia.net/ca/noticies/25000-eu-de-subvencio-al-transport-daigua-en-epoca-de-sequera",
+      "platform": null,
+      "account": null,
+      "media_type": null,
+      "content_policy": "headline_date_link_only",
+      "rights_status": "official_public_source",
+      "image_allowed": false,
+      "related_sources": []
+    },
+    {
+      "id": "625243ab7740ad021bd5",
+      "category": "services",
+      "source_id": "ajuntament-deia-noticies",
+      "source": "Ajuntament de Deià",
+      "source_type": "official",
+      "language": "ca",
+      "locality": "Deià / Serra de Tramuntana",
+      "published_at": "2026-12-29T07:32:18+00:00",
+      "title": "L’Ajuntament de Deià licita la gestió de l’Escoleta Municipal de 0 a 3 anys per als pròxims 5 anys",
+      "summary": "",
+      "url": "https://ajdeia.net/ca/noticies/lajuntament-de-deia-licita-la-gestio-de-lescoleta-municipal-de-0-3-anys-als-proxims-5-anys",
+      "platform": null,
+      "account": null,
+      "media_type": null,
+      "content_policy": "headline_date_link_only",
+      "rights_status": "official_public_source",
+      "image_allowed": false,
+      "related_sources": []
+    },
+    {
+      "id": "92bceef08f3891c5b201",
+      "category": "commerce",
+      "source_id": "ajuntament-deia-noticies",
+      "source": "Ajuntament de Deià",
+      "source_type": "official",
+      "language": "ca",
+      "locality": "Deià / Serra de Tramuntana",
+      "published_at": "2026-12-29T07:31:00+00:00",
+      "title": "RESTAURACIÓ D'UN MARGE AL RECÓ",
+      "summary": "",
+      "url": "https://ajdeia.net/ca/noticies/restauracio-dun-marge-al-reco",
+      "platform": null,
+      "account": null,
+      "media_type": null,
+      "content_policy": "headline_date_link_only",
+      "rights_status": "official_public_source",
+      "image_allowed": false,
+      "related_sources": []
+    },
+    {
+      "id": "7869ff5849634316d3b3",
+      "category": "news",
+      "source_id": "boib-soller",
+      "source": "BOIB · Sóller i entorn",
+      "source_type": "official",
+      "language": "ca",
+      "locality": "Sóller / Port de Sóller / Fornalutx / Deià",
+      "published_at": "2026-12-29T07:30:00+00:00",
+      "title": "Ajuntament de Sóller · Aprovació definitiva de la modificació de l'Ordenança Fiscal reguladora de la Taxa per a l'aprofitament especial del domini públic per a filmacions i rodatges. Expedient 2925/2026",
+      "summary": "",
+      "url": "https://www.caib.es/eboibfront/ca/2026/12380/723993/aprovacio-definitiva-de-la-modificacio-de-l-ordena",
+      "platform": null,
+      "account": null,
+      "media_type": null,
+      "content_policy": "headline_date_link_only",
+      "rights_status": "link_only_no_media_license",
+      "image_allowed": false,
+      "badge_label": "BOIB",
+      "related_sources": []
+    },
+    {
+      "id": "142a6bcd1e18dae3d3d3",
+      "category": "services",
+      "source_id": "ajuntament-deia-noticies",
+      "source": "Ajuntament de Deià",
+      "source_type": "official",
+      "language": "ca",
+      "locality": "Deià / Serra de Tramuntana",
+      "published_at": "2026-12-29T07:28:36+00:00",
+      "title": "CANVI EN EL CALENDARI DE RECOLLIDA DEL REBUIG",
+      "summary": "",
+      "url": "https://ajdeia.net/ca/noticies/canvi-en-el-calendari-de-recollida-del-rebuig",
+      "platform": null,
+      "account": null,
+      "media_type": null,
+      "content_policy": "headline_date_link_only",
+      "rights_status": "official_public_source",
+      "image_allowed": false,
+      "related_sources": []
+    },
+    {
+      "id": "993cd0006cc96f873bf1",
+      "category": "sports",
+      "source_id": "youtube-club-volei-soller",
+      "source": "Club Vòlei Sóller · YouTube",
+      "source_type": "social",
+      "language": "ca",
+      "locality": "Sóller",
+      "published_at": "2026-12-29T07:18:30+00:00",
+      "title": "Copa Espanya Cadet Femení A - 7 a 12 - DSV CV Sant Cugat",
+      "summary": "Vídeo publicat per Club Vòlei Sóller · YouTube.",
+      "url": "https://www.youtube.com/watch?v=VdBaO2b16OI",
+      "platform": "YouTube",
+      "account": "@CVSoller",
+      "media_type": "video",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "image_allowed": false,
+      "related_sources": []
+    },
+    {
+      "id": "6c403c92ceba00539e27",
+      "category": "sports",
+      "source_id": "youtube-club-volei-soller",
+      "source": "Club Vòlei Sóller · YouTube",
+      "source_type": "social",
+      "language": "ca",
+      "locality": "Sóller",
+      "published_at": "2026-12-29T07:06:41+00:00",
+      "title": "CVS Salsa Picante Martínez - CV Al-Kazar. Copa de España '26. Cadete Femenino D. Grupo 7-12",
+      "summary": "Vídeo publicat per Club Vòlei Sóller · YouTube.",
+      "url": "https://www.youtube.com/watch?v=rITXFeSs99E",
+      "platform": "YouTube",
+      "account": "@CVSoller",
+      "media_type": "video",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "image_allowed": false,
+      "related_sources": []
+    },
+    {
+      "id": "7605a8a95fceeba13d85",
+      "category": "sports",
+      "source_id": "youtube-club-volei-soller",
+      "source": "Club Vòlei Sóller · YouTube",
+      "source_type": "social",
+      "language": "ca",
+      "locality": "Sóller",
+      "published_at": "2026-12-29T05:28:15+00:00",
+      "title": "CVS Salsa Picante Martínez - Manzanares Voley",
+      "summary": "Vídeo publicat per Club Vòlei Sóller · YouTube.",
+      "url": "https://www.youtube.com/watch?v=-n95xT9hYMw",
+      "platform": "YouTube",
+      "account": "@CVSoller",
+      "media_type": "video",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "image_allowed": false,
+      "related_sources": []
+    },
     {
       "id": "ca642a5b60e4f192c707",
       "category": "news",
@@ -1042,26 +1183,6 @@
       "watch_instagram": true,
       "instagram_caption": "🧶✨ Entre fils que s’entrellacen i mans que creen, també es teixeixen records de Nadal. Demà dimarts ens trobam a…",
       "watch_active": true,
-      "related_sources": []
-    },
-    {
-      "id": "7605a8a95fceeba13d85",
-      "category": "sports",
-      "source_id": "youtube-club-volei-soller",
-      "source": "Club Vòlei Sóller · YouTube",
-      "source_type": "social",
-      "language": "ca",
-      "locality": "Sóller",
-      "published_at": "2026-12-28T16:16:42+00:00",
-      "title": "CVS Salsa Picante Martínez - Manzanares Voley",
-      "summary": "Vídeo publicat per Club Vòlei Sóller · YouTube.",
-      "url": "https://www.youtube.com/watch?v=-n95xT9hYMw",
-      "platform": "YouTube",
-      "account": "@CVSoller",
-      "media_type": "video",
-      "content_policy": "generated_social_summary",
-      "rights_status": "platform_embed",
-      "image_allowed": false,
       "related_sources": []
     },
     {
@@ -24138,26 +24259,6 @@
       "related_sources": []
     },
     {
-      "id": "27c941fe51da832d5f1e",
-      "category": "services",
-      "source_id": "ajuntament-deia-noticies",
-      "source": "Ajuntament de Deià",
-      "source_type": "official",
-      "language": "ca",
-      "locality": "Deià / Serra de Tramuntana",
-      "published_at": "2026-11-26T08:48:07+00:00",
-      "title": "Neteja de vegetació al torrent des Racó",
-      "summary": "",
-      "url": "https://ajdeia.net/ca/noticies/neteja-de-vegetacio-al-torrent-des-raco",
-      "platform": null,
-      "account": null,
-      "media_type": null,
-      "content_policy": "headline_date_link_only",
-      "rights_status": "official_public_source",
-      "image_allowed": false,
-      "related_sources": []
-    },
-    {
       "id": "a1fc9664f5aaf4fc3493",
       "category": "agenda",
       "source_id": "ajuntament-deia-noticies",
@@ -25620,66 +25721,6 @@
       "related_sources": []
     },
     {
-      "id": "d6f23b66807aee6746e2",
-      "category": "news",
-      "source_id": "ajuntament-deia-noticies",
-      "source": "Ajuntament de Deià",
-      "source_type": "official",
-      "language": "ca",
-      "locality": "Deià / Serra de Tramuntana",
-      "published_at": "2026-11-13T12:28:44+00:00",
-      "title": "L’Ajuntament de Deià desenvolupa el programa «SOIB Oportunitats d’ocupació per a Persones Joves Qualificades en Entitats Locals 2026 – 2027»",
-      "summary": "",
-      "url": "https://ajdeia.net/ca/noticies/lajuntament-de-deia-desenvolupa-el-programa-soib-oportunitats-docupacio-persones-joves",
-      "platform": null,
-      "account": null,
-      "media_type": null,
-      "content_policy": "headline_date_link_only",
-      "rights_status": "official_public_source",
-      "image_allowed": false,
-      "related_sources": []
-    },
-    {
-      "id": "d3828459e2fab3c74f8e",
-      "category": "news",
-      "source_id": "ajuntament-deia-noticies",
-      "source": "Ajuntament de Deià",
-      "source_type": "official",
-      "language": "ca",
-      "locality": "Deià / Serra de Tramuntana",
-      "published_at": "2026-11-13T12:25:02+00:00",
-      "title": "CALENDARI 2027",
-      "summary": "",
-      "url": "https://ajdeia.net/ca/noticies/calendari-2027",
-      "platform": null,
-      "account": null,
-      "media_type": null,
-      "content_policy": "headline_date_link_only",
-      "rights_status": "official_public_source",
-      "image_allowed": false,
-      "related_sources": []
-    },
-    {
-      "id": "9a9365d2cb5c2100f867",
-      "category": "services",
-      "source_id": "ajuntament-deia-noticies",
-      "source": "Ajuntament de Deià",
-      "source_type": "official",
-      "language": "ca",
-      "locality": "Deià / Serra de Tramuntana",
-      "published_at": "2026-11-13T12:11:18+00:00",
-      "title": "Nou camió elèctric a l’Ajuntament de Deià",
-      "summary": "",
-      "url": "https://ajdeia.net/ca/noticies/nou-camio-electric-lajuntament-de-deia",
-      "platform": null,
-      "account": null,
-      "media_type": null,
-      "content_policy": "headline_date_link_only",
-      "rights_status": "official_public_source",
-      "image_allowed": false,
-      "related_sources": []
-    },
-    {
       "id": "soller-ara-0693ed5d1579d52f",
       "category": "alerts",
       "source_id": "manual-13e44f9445ef",
@@ -26290,26 +26331,6 @@
       "media_type": null,
       "content_policy": "short_factual_excerpt",
       "rights_status": "public_source_reviewed",
-      "image_allowed": false,
-      "related_sources": []
-    },
-    {
-      "id": "19c4cf061d3e47525d9b",
-      "category": "news",
-      "source_id": "ajuntament-deia-noticies",
-      "source": "Ajuntament de Deià",
-      "source_type": "official",
-      "language": "ca",
-      "locality": "Deià / Serra de Tramuntana",
-      "published_at": "2026-11-09T11:45:41+00:00",
-      "title": "Programa SOIB Impulsa'T 2026-2027 de l'Ajuntament de Deià",
-      "summary": "",
-      "url": "https://ajdeia.net/ca/noticies/programa-soib-impulsat-2026-2027-de-lajuntament-de-deia",
-      "platform": null,
-      "account": null,
-      "media_type": null,
-      "content_policy": "headline_date_link_only",
-      "rights_status": "official_public_source",
       "image_allowed": false,
       "related_sources": []
     },
@@ -30142,7 +30163,7 @@
       "related_sources": []
     }
   ],
-  "sources_checked_at": "2026-12-29T07:11:44.791593+00:00",
-  "fetched_at": "2026-12-29T07:11:44.791593+00:00",
-  "watch_scheduled_at": "2026-12-29T07:11:37.664335+00:00"
+  "sources_checked_at": "2026-12-29T08:06:26.861603+00:00",
+  "fetched_at": "2026-12-29T08:06:26.861603+00:00",
+  "watch_scheduled_at": "2026-12-29T08:06:15.773982+00:00"
 }
