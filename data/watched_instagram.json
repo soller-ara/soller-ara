@@ -9266,6 +9266,48 @@
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "💫🧵Un fil, una idea i algú devora amb qui compartir-la. Aquest matí hem compartit el taller de trapillo a plaça…"
+    },
+    {
+      "id": "watch-ig-1856159386d292e8f94b",
+      "source_id": "watched-instagram-ajuntament_de_soller",
+      "source": "Ajuntament de Sóller Instagram",
+      "source_type": "social",
+      "platform": "Instagram",
+      "account": "@ajuntament_de_soller",
+      "language": "es",
+      "category": "agenda",
+      "locality": "Sóller",
+      "published_at": "2026-12-29T16:54:22+00:00",
+      "collected_at": "2026-12-29T18:06:39.372837+00:00",
+      "title": "Publicación de Ajuntament de Sóller Instagram",
+      "summary": "La publicación trata de un taller. Hora mencionada: 10.00.",
+      "url": "https://www.instagram.com/p/DhijawyAPr5/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "image_allowed": false,
+      "watch_instagram": true,
+      "instagram_caption": "🎲✨ Una partida que s’allarga, unes mans que donen forma a una idea i una tassa calenta entre conversa i…"
+    },
+    {
+      "id": "watch-ig-39241bd6ae49c681fef7",
+      "source_id": "watched-instagram-ajuntament_de_soller",
+      "source": "Ajuntament de Sóller Instagram",
+      "source_type": "social",
+      "platform": "Instagram",
+      "account": "@ajuntament_de_soller",
+      "language": "es",
+      "category": "agenda",
+      "locality": "Sóller",
+      "published_at": "2026-12-29T16:58:02+00:00",
+      "collected_at": "2026-12-29T18:06:39.372837+00:00",
+      "title": "Publicación de Ajuntament de Sóller Instagram",
+      "summary": "La publicación trata de un taller. Hora mencionada: 10.00.",
+      "url": "https://www.instagram.com/p/DhijoR0A2du/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "image_allowed": false,
+      "watch_instagram": true,
+      "instagram_caption": "🎲✨ Mans que creen, jocs que ens ajunten. Un bon record de Nadal. Vos recordam que demà «Patis oberts a…"
     }
   ],
   "seen": [
@@ -9725,7 +9767,9 @@
     "DhhtLFwM5K1",
     "DhhvsYTPpT_",
     "DhhxiRXg8Fe",
-    "DhiWnGmg-6D"
+    "DhiWnGmg-6D",
+    "DhijawyAPr5",
+    "DhijoR0A2du"
   ],
   "started_at": "2026-12-03T16:56:48.333107+00:00"
 }

@@ -1,13 +1,19 @@
 {
   "version": 1,
   "month": "2026-12",
-  "requests_this_month": 2006,
-  "credits": 0.003716910833337028,
-  "refilled_at": "2026-12-29T17:00:44.404540+00:00",
+  "requests_this_month": 2009,
+  "credits": 0.002654621666670298,
+  "refilled_at": "2026-12-29T18:00:43.129793+00:00",
   "queries": {
     "Sóller": {
-      "checked_at": "2026-12-29T16:00:44.497938+00:00",
+      "checked_at": "2026-12-29T18:00:43.129793+00:00",
       "results": [
+        {
+          "title": "Rescatan a un pescador en Sóller tras sufrir una caída y fracturarse un tobillo",
+          "url": "https://www.diariodemallorca.es/sucesos/sucesos-mallorca/2026/12/28/rescatan-pescador-soller-sufrir-caida-137885155.html",
+          "published_at": "2026-12-28T17:11:43Z",
+          "lang": "es"
+        },
         {
           "title": "Dónde celebrar la Nochevieja en Mallorca: fiestas, conciertos y verbenas en los pueblos para recibir 2027",
           "url": "https://www.diariodemallorca.es/part-forana/2026/12/28/celebrar-nochevieja-mallorca-fiestas-conciertos-pueblos-dvl-137879279.html",
@@ -514,7 +520,7 @@
       ]
     },
     "Fornalutx": {
-      "checked_at": "2026-12-29T16:00:44.497938+00:00",
+      "checked_at": "2026-12-29T18:00:43.129793+00:00",
       "results": [
         {
           "title": "Los pueblos de Mallorca que tendrán hasta seis días seguidos de fiesta en 2027 sin pedir vacaciones",
@@ -565,7 +571,7 @@
       "results": []
     },
     "Deià": {
-      "checked_at": "2026-12-29T16:00:44.497938+00:00",
+      "checked_at": "2026-12-29T18:00:43.129793+00:00",
       "results": [
         {
           "title": "Dónde celebrar la Nochevieja en Mallorca: fiestas, conciertos y verbenas en los pueblos para recibir 2027",
