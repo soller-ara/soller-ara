@@ -1,12 +1,12 @@
 {
   "version": 1,
   "month": "2026-12",
-  "requests_this_month": 1951,
-  "credits": 0.9989743058333374,
-  "refilled_at": "2026-12-28T23:00:38.713414+00:00",
+  "requests_this_month": 1955,
+  "credits": 0.008752553333337687,
+  "refilled_at": "2026-12-29T00:00:50.447311+00:00",
   "queries": {
     "Sóller": {
-      "checked_at": "2026-12-28T22:00:43.396276+00:00",
+      "checked_at": "2026-12-29T00:00:50.447311+00:00",
       "results": [
         {
           "title": "El nuevo emisario submarino de la depuradora de Sóller costará 4,8 millones de euros",
@@ -407,7 +407,7 @@
       ]
     },
     "Port de Sóller": {
-      "checked_at": "2026-12-28T22:00:43.396276+00:00",
+      "checked_at": "2026-12-29T00:00:50.447311+00:00",
       "results": [
         {
           "title": "Francisco Bailón, el mallorquín que ha ganado el premio mundial de fotografía meteorológica: “Ya he hecho historia”",
@@ -478,7 +478,7 @@
       ]
     },
     "Fornalutx": {
-      "checked_at": "2026-12-28T22:00:43.396276+00:00",
+      "checked_at": "2026-12-29T00:00:50.447311+00:00",
       "results": [
         {
           "title": "El nuevo emisario submarino de la depuradora de Sóller costará 4,8 millones de euros",
@@ -588,7 +588,7 @@
       ]
     },
     "Deia": {
-      "checked_at": "2026-12-28T22:00:43.396276+00:00",
+      "checked_at": "2026-12-29T00:00:50.447311+00:00",
       "results": [
         {
           "title": "Concepció Oliver, Conxa: Adéu a la dona que va fer créixer i brillar les joves veus de Mallorca",
