@@ -1,13 +1,25 @@
 {
   "version": 1,
   "month": "2026-12",
-  "requests_this_month": 1967,
-  "credits": 0.018908310833338327,
-  "refilled_at": "2026-12-29T04:01:02.634220+00:00",
+  "requests_this_month": 1969,
+  "credits": 0.9996563850000051,
+  "refilled_at": "2026-12-29T05:00:39.531909+00:00",
   "queries": {
     "Sóller": {
-      "checked_at": "2026-12-29T03:00:41.826947+00:00",
+      "checked_at": "2026-12-29T05:00:39.531909+00:00",
       "results": [
+        {
+          "title": "Sóller empieza a vaciar el antiguo Hospital para convertirlo en trece viviendas protegidas",
+          "url": "https://www.diariodemallorca.es/part-forana/2026/12/28/soller-empieza-vaciar-antiguo-hospital-137854962.html",
+          "published_at": "2026-12-28T05:01:15Z",
+          "lang": "es"
+        },
+        {
+          "title": "Sóller pone foco en las viviendas vacías para combatir la crisis habitacional creando un censo",
+          "url": "https://www.diariodemallorca.es/part-forana/2026/12/28/soller-pone-foco-viviendas-vacias-137852757.html",
+          "published_at": "2026-12-28T05:01:12Z",
+          "lang": "es"
+        },
         {
           "title": "El nuevo emisario submarino de la depuradora de Sóller costará 4,8 millones de euros",
           "url": "https://www.diariodemallorca.es/part-forana/2026/12/27/nuevo-emisario-submarino-depuradora-soller-137853103.html",
@@ -513,7 +525,7 @@
       ]
     },
     "Biniaraix": {
-      "checked_at": "2026-12-29T03:00:41.826947+00:00",
+      "checked_at": "2026-12-29T05:00:39.531909+00:00",
       "results": []
     },
     "Deià": {

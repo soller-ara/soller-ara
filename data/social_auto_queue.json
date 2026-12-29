@@ -1,26 +1,6 @@
 {
   "version": 1,
   "enabled": true,
-  "generated_at": "2026-12-29T04:09:10.629112+00:00",
-  "entries": [
-    {
-      "post_id": "ca642a5b60e4f192c707",
-      "title": "Sóller encarece el recibo de la basura con desigualdad de tarifas entre vecinos",
-      "summary": "",
-      "source": "Última Hora",
-      "source_id": "ultima-hora-soller",
-      "source_type": "media",
-      "category": "news",
-      "language": "es",
-      "published_at": "2026-12-29T04:48:01+01:00",
-      "original_url": "https://www.ultimahora.es/noticias/part-forana/2026/12/29/2778379/soller-encarece-recibo-basura-desigualdad-tarifas-entre-vecinos.html",
-      "content_policy": "headline_date_link_only",
-      "rights_status": "permission_pending",
-      "platforms": [
-        "facebook",
-        "instagram"
-      ],
-      "image_url": "https://soller-ara.github.io/soller-ara/assets/generated/social/ca642a5b60e4f192c707.jpg"
-    }
-  ]
+  "generated_at": null,
+  "entries": []
 }
