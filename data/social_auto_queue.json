@@ -1,6 +1,26 @@
 {
   "version": 1,
   "enabled": true,
-  "generated_at": null,
-  "entries": []
+  "generated_at": "2026-12-30T08:07:00.427115+00:00",
+  "entries": [
+    {
+      "post_id": "47e1e33d8b64c645c3ad",
+      "title": "CVS Salsa Picante Martínez - Voley Alcores",
+      "summary": "Vídeo publicat per Club Vòlei Sóller · YouTube.",
+      "source": "Club Vòlei Sóller · YouTube",
+      "source_id": "youtube-club-volei-soller",
+      "source_type": "social",
+      "category": "sports",
+      "language": "ca",
+      "published_at": "2026-12-30T07:18:00+00:00",
+      "original_url": "https://www.youtube.com/watch?v=JFXnHaAu9XA",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "platforms": [
+        "facebook",
+        "instagram"
+      ],
+      "image_url": "https://soller-ara.github.io/soller-ara/assets/generated/social/47e1e33d8b64c645c3ad.jpg"
+    }
+  ]
 }

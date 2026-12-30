@@ -1,9 +1,9 @@
 {
   "version": 1,
   "month": "2026-12",
-  "requests_this_month": 2048,
-  "credits": 5.981083333850279e-05,
-  "refilled_at": "2026-12-30T07:00:40.016020+00:00",
+  "requests_this_month": 2050,
+  "credits": 0.9993513308333384,
+  "refilled_at": "2026-12-30T08:00:39.165844+00:00",
   "queries": {
     "Sóller": {
       "checked_at": "2026-12-30T07:00:40.016020+00:00",
@@ -526,7 +526,7 @@
       ]
     },
     "Fornalutx": {
-      "checked_at": "2026-12-30T06:00:41.367445+00:00",
+      "checked_at": "2026-12-30T08:00:39.165844+00:00",
       "results": [
         {
           "title": "Los pueblos de Mallorca que tendrán hasta seis días seguidos de fiesta en 2027 sin pedir vacaciones",
@@ -660,7 +660,7 @@
       ]
     },
     "Deia": {
-      "checked_at": "2026-12-30T06:00:41.367445+00:00",
+      "checked_at": "2026-12-30T08:00:39.165844+00:00",
       "results": [
         {
           "title": "Maragall, el record seré",
