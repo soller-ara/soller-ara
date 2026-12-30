@@ -2,6 +2,16 @@
   "version": 1,
   "entries": [
     {
+      "id": "b80e175c85aecb22",
+      "timestamp": "2026-12-30T17:39:42.987343+00:00",
+      "action": "publish",
+      "area": "publications",
+      "target_id": "soller-ara-feb924de0ed38b32",
+      "title": "Demà, Cap d'Any a Sóller",
+      "detail": "Publicación propia creada desde Administración",
+      "status": "success"
+    },
+    {
       "id": "c01ae57bab4fe07e",
       "timestamp": "2026-12-29T15:40:52.138392+00:00",
       "action": "publish",
@@ -2488,16 +2498,6 @@
       "area": "publications",
       "target_id": "soller-ara-c1d97d0c8ccd8278",
       "title": "Oferta de feina a Deià",
-      "detail": "Publicación propia creada desde Administración",
-      "status": "success"
-    },
-    {
-      "id": "8a2034325b6a5428",
-      "timestamp": "2026-10-02T12:45:35.408527+00:00",
-      "action": "publish",
-      "area": "publications",
-      "target_id": "soller-ara-d8b5c98dc2827f87",
-      "title": "Oferta de feina. Som joves.",
       "detail": "Publicación propia creada desde Administración",
       "status": "success"
     }
