@@ -1,26 +1,26 @@
 {
   "version": 1,
   "enabled": true,
-  "generated_at": "2026-12-30T08:07:00.427115+00:00",
+  "generated_at": "2026-12-30T09:07:31.505547+00:00",
   "entries": [
     {
-      "post_id": "47e1e33d8b64c645c3ad",
-      "title": "CVS Salsa Picante Martínez - Voley Alcores",
-      "summary": "Vídeo publicat per Club Vòlei Sóller · YouTube.",
-      "source": "Club Vòlei Sóller · YouTube",
-      "source_id": "youtube-club-volei-soller",
+      "post_id": "watch-ig-f7cff3c9d9eb2e75a303",
+      "title": "Publicación de Corriola Teatre",
+      "summary": "La publicación menciona: altre, any, se'n, Ens, acomiadem.",
+      "source": "Corriola Teatre",
+      "source_id": "watched-instagram-corriolateatresoller",
       "source_type": "social",
-      "category": "sports",
-      "language": "ca",
-      "published_at": "2026-12-30T07:18:00+00:00",
-      "original_url": "https://www.youtube.com/watch?v=JFXnHaAu9XA",
+      "category": "news",
+      "language": "es",
+      "published_at": "2026-12-30T07:40:01+00:00",
+      "original_url": "https://www.instagram.com/p/DhkIxIIyIhG/",
       "content_policy": "generated_social_summary",
       "rights_status": "platform_embed",
       "platforms": [
-        "facebook",
-        "instagram"
+        "facebook"
       ],
-      "image_url": "https://soller-ara.github.io/soller-ara/assets/generated/social/47e1e33d8b64c645c3ad.jpg"
+      "image_url": "",
+      "watch_instagram": true
     }
   ]
 }
