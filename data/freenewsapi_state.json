@@ -1,9 +1,9 @@
 {
   "version": 1,
   "month": "2026-12",
-  "requests_this_month": 2042,
-  "credits": 0.007684384166671165,
-  "refilled_at": "2026-12-30T05:00:49.165508+00:00",
+  "requests_this_month": 2044,
+  "credits": 1.0011859983333378,
+  "refilled_at": "2026-12-30T06:00:41.367445+00:00",
   "queries": {
     "Sóller": {
       "checked_at": "2026-12-30T05:00:49.165508+00:00",
@@ -526,7 +526,7 @@
       ]
     },
     "Fornalutx": {
-      "checked_at": "2026-12-30T04:00:42.885163+00:00",
+      "checked_at": "2026-12-30T06:00:41.367445+00:00",
       "results": [
         {
           "title": "Los pueblos de Mallorca que tendrán hasta seis días seguidos de fiesta en 2027 sin pedir vacaciones",
@@ -660,8 +660,14 @@
       ]
     },
     "Deia": {
-      "checked_at": "2026-12-30T04:00:42.885163+00:00",
+      "checked_at": "2026-12-30T06:00:41.367445+00:00",
       "results": [
+        {
+          "title": "Maragall, el record seré",
+          "url": "https://www.diariodemallorca.es/opinion/2026/12/29/maragall-record-sere-137876051.html",
+          "published_at": "2026-12-29T05:00:11Z",
+          "lang": "es"
+        },
         {
           "title": "Concepció Oliver, Conxa: Adéu a la dona que va fer créixer i brillar les joves veus de Mallorca",
           "url": "https://www.diariodemallorca.es/cultura/2026/12/27/concepcio-oliver-conxa-adeu-dona-137860147.html",
