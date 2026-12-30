@@ -1,12 +1,12 @@
 {
   "version": 1,
   "month": "2026-12",
-  "requests_this_month": 2083,
-  "credits": 0.9974816266666711,
-  "refilled_at": "2026-12-30T19:00:36.922199+00:00",
+  "requests_this_month": 2087,
+  "credits": 0.00015094916667202085,
+  "refilled_at": "2026-12-30T20:00:40.125386+00:00",
   "queries": {
     "Sóller": {
-      "checked_at": "2026-12-30T18:00:40.302883+00:00",
+      "checked_at": "2026-12-30T20:00:40.125386+00:00",
       "results": [
         {
           "title": "El PP pide al Parlament priorizar a quienes lleven hasta 18 años de residencia legal en Balares en el acceso a una vivienda del Ibavi",
@@ -550,7 +550,7 @@
       ]
     },
     "Fornalutx": {
-      "checked_at": "2026-12-30T18:00:40.302883+00:00",
+      "checked_at": "2026-12-30T20:00:40.125386+00:00",
       "results": [
         {
           "title": "Los pueblos de Mallorca que tendrán hasta seis días seguidos de fiesta en 2027 sin pedir vacaciones",
@@ -601,7 +601,7 @@
       "results": []
     },
     "Deià": {
-      "checked_at": "2026-12-30T17:00:44.664204+00:00",
+      "checked_at": "2026-12-30T20:00:40.125386+00:00",
       "results": [
         {
           "title": "La música de Mallorca sonará en Albania de la mano de Riu Dolç Brass",
@@ -690,7 +690,7 @@
       ]
     },
     "Deia": {
-      "checked_at": "2026-12-30T18:00:40.302883+00:00",
+      "checked_at": "2026-12-30T20:00:40.125386+00:00",
       "results": [
         {
           "title": "Maragall, el record seré",

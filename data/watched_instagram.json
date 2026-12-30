@@ -9539,6 +9539,27 @@
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "I és aquí on volem posar el focus: volem recuperar casa nostra i recuperar el dret a viure bé a…"
+    },
+    {
+      "id": "watch-ig-f55e75c88b81bdbd858c",
+      "source_id": "watched-instagram-ajuntament_de_soller",
+      "source": "Ajuntament de Sóller Instagram",
+      "source_type": "social",
+      "platform": "Instagram",
+      "account": "@ajuntament_de_soller",
+      "language": "es",
+      "category": "news",
+      "locality": "Sóller",
+      "published_at": "2026-12-30T18:12:33+00:00",
+      "collected_at": "2026-12-30T20:06:48.323356+00:00",
+      "title": "Publicación de Ajuntament de Sóller Instagram",
+      "summary": "La publicación menciona: dies, guarden, poc, tot, rialles. Hora mencionada: 11.00 h.",
+      "url": "https://www.instagram.com/p/DhlRKPfj5lY/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "image_allowed": false,
+      "watch_instagram": true,
+      "instagram_caption": "🥳✨ Hi ha dies que guarden un poc de tot: les rialles d’una cursa, la il·lusió dels més petits i…"
     }
   ],
   "seen": [
@@ -10011,7 +10032,8 @@
     "DhlEbDBAFHh",
     "DhlFCVPAHBQ",
     "DhlHr9IgNMY",
-    "DhlQCTGKLpv"
+    "DhlQCTGKLpv",
+    "DhlRKPfj5lY"
   ],
   "started_at": "2026-12-03T16:56:48.333107+00:00"
 }
