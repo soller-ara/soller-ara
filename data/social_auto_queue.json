@@ -1,26 +1,6 @@
 {
   "version": 1,
   "enabled": true,
-  "generated_at": "2026-12-30T20:06:56.656200+00:00",
-  "entries": [
-    {
-      "post_id": "watch-ig-f55e75c88b81bdbd858c",
-      "title": "Publicación de Ajuntament de Sóller Instagram",
-      "summary": "La publicación menciona: dies, guarden, poc, tot, rialles. Hora mencionada: 11.00 h.",
-      "source": "Ajuntament de Sóller Instagram",
-      "source_id": "watched-instagram-ajuntament_de_soller",
-      "source_type": "social",
-      "category": "news",
-      "language": "es",
-      "published_at": "2026-12-30T18:12:33+00:00",
-      "original_url": "https://www.instagram.com/p/DhlRKPfj5lY/",
-      "content_policy": "generated_social_summary",
-      "rights_status": "platform_embed",
-      "platforms": [
-        "facebook"
-      ],
-      "image_url": "",
-      "watch_instagram": true
-    }
-  ]
+  "generated_at": null,
+  "entries": []
 }

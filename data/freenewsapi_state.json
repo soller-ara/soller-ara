@@ -1,12 +1,12 @@
 {
   "version": 1,
   "month": "2026-12",
-  "requests_this_month": 2087,
-  "credits": 0.00015094916667202085,
-  "refilled_at": "2026-12-30T20:00:40.125386+00:00",
+  "requests_this_month": 2090,
+  "credits": 0.0049547208333389214,
+  "refilled_at": "2026-12-30T21:00:45.889912+00:00",
   "queries": {
     "Sóller": {
-      "checked_at": "2026-12-30T20:00:40.125386+00:00",
+      "checked_at": "2026-12-30T21:00:45.889912+00:00",
       "results": [
         {
           "title": "El PP pide al Parlament priorizar a quienes lleven hasta 18 años de residencia legal en Balares en el acceso a una vivienda del Ibavi",
@@ -461,7 +461,7 @@
       ]
     },
     "Port de Sóller": {
-      "checked_at": "2026-12-30T19:00:36.922199+00:00",
+      "checked_at": "2026-12-30T21:00:45.889912+00:00",
       "results": [
         {
           "title": "El PP pide al Parlament priorizar a quienes lleven hasta 18 años de residencia legal en Balares en el acceso a una vivienda del Ibavi",
@@ -597,7 +597,7 @@
       ]
     },
     "Biniaraix": {
-      "checked_at": "2026-12-30T19:00:36.922199+00:00",
+      "checked_at": "2026-12-30T21:00:45.889912+00:00",
       "results": []
     },
     "Deià": {
