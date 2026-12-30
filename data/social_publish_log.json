@@ -18029,23 +18029,6 @@
     {
       "post_id": "c19d4d8a1db0ab5514a0",
       "platform": "instagram",
-      "status": "publishing",
-      "remote_id": "",
-      "remote_url": "",
-      "title": "JOVES AMB LA NATURA: Taller de dibuix naturalista a color",
-      "post_url": "https://mucbo.org/joves-amb-la-natura-taller-de-dibuix-naturalista-a-color/",
-      "source": "MUCBO · Jardí Botànic i Museu de Ciències Naturals",
-      "source_id": "mucbo-noticies",
-      "mode": "automatic_collected",
-      "recorded_at": "2026-12-03T08:22:49.222194+00:00",
-      "error": "",
-      "retry_requested": true,
-      "container_id": "18129678595905740",
-      "stage": "media_publish"
-    },
-    {
-      "post_id": "c19d4d8a1db0ab5514a0",
-      "platform": "instagram",
       "status": "success",
       "remote_id": "18102046640444617",
       "remote_url": "https://www.instagram.com/p/DgesM1TDSlj/",
@@ -32553,6 +32536,20 @@
       "source_id": "watched-instagram-joventutmariana",
       "mode": "automatic_collected",
       "recorded_at": "2026-12-30T15:06:50.729417+00:00",
+      "error": "No se pudo consultar la vista previa en Meta (RuntimeError) [code=10, subcode=None]."
+    },
+    {
+      "post_id": "watch-ig-ff906a5e3b2cee46f723",
+      "platform": "facebook",
+      "status": "review_required",
+      "remote_id": "",
+      "remote_url": "",
+      "title": "Publicación de Ajuntament de Sóller Instagram",
+      "post_url": "https://www.instagram.com/p/DhlFCVPAHBQ/",
+      "source": "Ajuntament de Sóller Instagram",
+      "source_id": "watched-instagram-ajuntament_de_soller",
+      "mode": "automatic_collected",
+      "recorded_at": "2026-12-30T17:07:59.325051+00:00",
       "error": "No se pudo consultar la vista previa en Meta (RuntimeError) [code=10, subcode=None]."
     }
   ],
