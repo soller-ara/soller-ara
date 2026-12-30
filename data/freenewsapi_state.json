@@ -1,9 +1,9 @@
 {
   "version": 1,
   "month": "2026-12",
-  "requests_this_month": 2027,
-  "credits": 0.010632790000003833,
-  "refilled_at": "2026-12-30T00:00:52.703595+00:00",
+  "requests_this_month": 2029,
+  "credits": 0.9985307091666704,
+  "refilled_at": "2026-12-30T01:00:38.181098+00:00",
   "queries": {
     "Sóller": {
       "checked_at": "2026-12-30T00:00:52.703595+00:00",
@@ -437,7 +437,7 @@
       ]
     },
     "Port de Sóller": {
-      "checked_at": "2026-12-29T23:00:46.108027+00:00",
+      "checked_at": "2026-12-30T01:00:38.181098+00:00",
       "results": [
         {
           "title": "Dónde celebrar la Nochevieja en Mallorca: fiestas, conciertos y verbenas en los pueblos para recibir 2027",
@@ -567,7 +567,7 @@
       ]
     },
     "Biniaraix": {
-      "checked_at": "2026-12-29T23:00:46.108027+00:00",
+      "checked_at": "2026-12-30T01:00:38.181098+00:00",
       "results": []
     },
     "Deià": {
