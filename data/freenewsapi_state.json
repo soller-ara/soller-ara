@@ -1,9 +1,9 @@
 {
   "version": 1,
   "month": "2026-12",
-  "requests_this_month": 2090,
-  "credits": 0.0049547208333389214,
-  "refilled_at": "2026-12-30T21:00:45.889912+00:00",
+  "requests_this_month": 2092,
+  "credits": 0.9993961266666722,
+  "refilled_at": "2026-12-30T22:00:39.219599+00:00",
   "queries": {
     "Sóller": {
       "checked_at": "2026-12-30T21:00:45.889912+00:00",
@@ -550,7 +550,7 @@
       ]
     },
     "Fornalutx": {
-      "checked_at": "2026-12-30T20:00:40.125386+00:00",
+      "checked_at": "2026-12-30T22:00:39.219599+00:00",
       "results": [
         {
           "title": "Los pueblos de Mallorca que tendrán hasta seis días seguidos de fiesta en 2027 sin pedir vacaciones",
@@ -601,7 +601,7 @@
       "results": []
     },
     "Deià": {
-      "checked_at": "2026-12-30T20:00:40.125386+00:00",
+      "checked_at": "2026-12-30T22:00:39.219599+00:00",
       "results": [
         {
           "title": "La música de Mallorca sonará en Albania de la mano de Riu Dolç Brass",
