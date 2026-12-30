@@ -1,26 +1,26 @@
 {
   "version": 1,
   "enabled": true,
-  "generated_at": "2026-12-30T12:09:33.586869+00:00",
+  "generated_at": "2026-12-30T13:07:22.326595+00:00",
   "entries": [
     {
-      "post_id": "905ac3e493414f0bcdda",
-      "title": "Una onada de robatoris genera preocupació entre els sollerics",
+      "post_id": "c1faf69dca0f7ccbf72f",
+      "title": "Les cremes als horts continuen provocant queixes pels niguls de fum que cobreixen Sóller",
       "summary": "",
       "source": "Sa Veu de Sóller",
       "source_id": "sa-veu-soller",
       "source_type": "media",
       "category": "news",
       "language": "ca",
-      "published_at": "2026-12-30T11:14:35+00:00",
-      "original_url": "https://saveu.cat/noticies/una-onada-de-robatoris-genera-preocupacio-entre-els-sollerics/",
+      "published_at": "2026-12-30T11:11:52+00:00",
+      "original_url": "https://saveu.cat/noticies/les-cremes-als-horts-continuen-provocant-queixes-pels-niguls-de-fum-que-cobreixen-soller/",
       "content_policy": "headline_date_link_only",
       "rights_status": "permission_pending",
       "platforms": [
         "facebook",
         "instagram"
       ],
-      "image_url": "https://soller-ara.github.io/soller-ara/assets/generated/social/905ac3e493414f0bcdda.jpg"
+      "image_url": "https://soller-ara.github.io/soller-ara/assets/generated/social/c1faf69dca0f7ccbf72f.jpg"
     }
   ]
 }
