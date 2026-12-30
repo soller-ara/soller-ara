@@ -1,6 +1,26 @@
 {
   "version": 1,
   "enabled": true,
-  "generated_at": null,
-  "entries": []
+  "generated_at": "2026-12-30T17:07:29.041207+00:00",
+  "entries": [
+    {
+      "post_id": "watch-ig-ff906a5e3b2cee46f723",
+      "title": "Publicación de Ajuntament de Sóller Instagram",
+      "summary": "La publicación menciona: Passejar, pels, carrers, Sóller, aquestes.",
+      "source": "Ajuntament de Sóller Instagram",
+      "source_id": "watched-instagram-ajuntament_de_soller",
+      "source_type": "social",
+      "category": "services",
+      "language": "es",
+      "published_at": "2026-12-30T16:26:37+00:00",
+      "original_url": "https://www.instagram.com/p/DhlFCVPAHBQ/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "platforms": [
+        "facebook"
+      ],
+      "image_url": "",
+      "watch_instagram": true
+    }
+  ]
 }

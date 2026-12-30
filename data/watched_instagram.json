@@ -9455,6 +9455,48 @@
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "Per què ha pujat la taxa del fems? 🗑️ Aquesta és la pregunta que ens fa molta gent. Ho expliquem…"
+    },
+    {
+      "id": "watch-ig-22011b0852dd98292402",
+      "source_id": "watched-instagram-ajuntament_de_soller",
+      "source": "Ajuntament de Sóller Instagram",
+      "source_type": "social",
+      "platform": "Instagram",
+      "account": "@ajuntament_de_soller",
+      "language": "es",
+      "category": "agenda",
+      "locality": "Sóller",
+      "published_at": "2026-12-30T16:21:15+00:00",
+      "collected_at": "2026-12-30T17:07:17.995759+00:00",
+      "title": "Publicación de Ajuntament de Sóller Instagram",
+      "summary": "La publicación trata de un taller. Referencias: Damunt, taula, colors, van.",
+      "url": "https://www.instagram.com/p/DhlEbDBAFHh/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "image_allowed": false,
+      "watch_instagram": true,
+      "instagram_caption": "🎨✨ Damunt la taula, els colors van passant de mà en mà. Damunt els fulls, cada infant hi deixa alguna…"
+    },
+    {
+      "id": "watch-ig-ff906a5e3b2cee46f723",
+      "source_id": "watched-instagram-ajuntament_de_soller",
+      "source": "Ajuntament de Sóller Instagram",
+      "source_type": "social",
+      "platform": "Instagram",
+      "account": "@ajuntament_de_soller",
+      "language": "es",
+      "category": "services",
+      "locality": "Sóller",
+      "published_at": "2026-12-30T16:26:37+00:00",
+      "collected_at": "2026-12-30T17:07:17.995759+00:00",
+      "title": "Publicación de Ajuntament de Sóller Instagram",
+      "summary": "La publicación menciona: Passejar, pels, carrers, Sóller, aquestes.",
+      "url": "https://www.instagram.com/p/DhlFCVPAHBQ/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "image_allowed": false,
+      "watch_instagram": true,
+      "instagram_caption": "Passejar pels carrers de Sóller en aquestes dates és descobrir Nadal en molts de petits racons. Els nostres comerços hi…"
     }
   ],
   "seen": [
@@ -9923,7 +9965,9 @@
     "DhkIxIIyIhG",
     "DhkR8PLtNoP",
     "DhkXNeSvvg2",
-    "Dhkw13fFRU9"
+    "Dhkw13fFRU9",
+    "DhlEbDBAFHh",
+    "DhlFCVPAHBQ"
   ],
   "started_at": "2026-12-03T16:56:48.333107+00:00"
 }

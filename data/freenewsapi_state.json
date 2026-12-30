@@ -1,9 +1,9 @@
 {
   "version": 1,
   "month": "2026-12",
-  "requests_this_month": 2075,
-  "credits": 0.0035693158333378605,
-  "refilled_at": "2026-12-30T16:00:44.227426+00:00",
+  "requests_this_month": 2078,
+  "credits": 0.0039332975000045955,
+  "refilled_at": "2026-12-30T17:00:44.664204+00:00",
   "queries": {
     "Sóller": {
       "checked_at": "2026-12-30T16:00:44.227426+00:00",
@@ -461,8 +461,14 @@
       ]
     },
     "Port de Sóller": {
-      "checked_at": "2026-12-30T15:00:41.633048+00:00",
+      "checked_at": "2026-12-30T17:00:44.664204+00:00",
       "results": [
+        {
+          "title": "El PP pide al Parlament priorizar a quienes lleven hasta 18 años de residencia legal en Balares en el acceso a una vivienda del Ibavi",
+          "url": "https://www.diariodemallorca.es/mallorca/2026/12/29/pp-pide-parlament-priorizar-lleven-137910992.html",
+          "published_at": "2026-12-29T15:30:28Z",
+          "lang": "es"
+        },
         {
           "title": "Dónde celebrar la Nochevieja en Mallorca: fiestas, conciertos y verbenas en los pueblos para recibir 2027",
           "url": "https://www.diariodemallorca.es/part-forana/2026/12/28/celebrar-nochevieja-mallorca-fiestas-conciertos-pueblos-dvl-137879279.html",
@@ -591,11 +597,11 @@
       ]
     },
     "Biniaraix": {
-      "checked_at": "2026-12-30T15:00:41.633048+00:00",
+      "checked_at": "2026-12-30T17:00:44.664204+00:00",
       "results": []
     },
     "Deià": {
-      "checked_at": "2026-12-30T15:00:41.633048+00:00",
+      "checked_at": "2026-12-30T17:00:44.664204+00:00",
       "results": [
         {
           "title": "La música de Mallorca sonará en Albania de la mano de Riu Dolç Brass",
