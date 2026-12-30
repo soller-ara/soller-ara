@@ -1,45 +1,26 @@
 {
   "version": 1,
   "enabled": true,
-  "generated_at": "2026-12-30T11:55:20.710863+00:00",
+  "generated_at": "2026-12-30T12:09:33.586869+00:00",
   "entries": [
     {
-      "post_id": "f106824ea9e7369fefd9",
-      "title": "Copa d’Espanya Cadet Femení A - 9-10 - CV Vall d’Hebrón",
-      "summary": "Vídeo publicat per Club Vòlei Sóller · YouTube.",
-      "source": "Club Vòlei Sóller · YouTube",
-      "source_id": "youtube-club-volei-soller",
-      "source_type": "social",
-      "category": "sports",
-      "language": "ca",
-      "published_at": "2026-12-30T11:41:02+00:00",
-      "original_url": "https://www.youtube.com/watch?v=-7fZtSV1GGg",
-      "content_policy": "generated_social_summary",
-      "rights_status": "platform_embed",
-      "platforms": [
-        "facebook",
-        "instagram"
-      ],
-      "image_url": "https://soller-ara.github.io/soller-ara/assets/generated/social/f106824ea9e7369fefd9.jpg"
-    },
-    {
-      "post_id": "1495529ffe6025268de6",
-      "title": "Sóller tanca l’any amb el preu de l’habitatge un 2’7% més car",
+      "post_id": "905ac3e493414f0bcdda",
+      "title": "Una onada de robatoris genera preocupació entre els sollerics",
       "summary": "",
       "source": "Sa Veu de Sóller",
       "source_id": "sa-veu-soller",
       "source_type": "media",
       "category": "news",
       "language": "ca",
-      "published_at": "2026-12-30T11:18:53+00:00",
-      "original_url": "https://saveu.cat/noticies/soller-tanca-lany-amb-el-preu-de-lhabitatge-un-27-mes-car/",
+      "published_at": "2026-12-30T11:14:35+00:00",
+      "original_url": "https://saveu.cat/noticies/una-onada-de-robatoris-genera-preocupacio-entre-els-sollerics/",
       "content_policy": "headline_date_link_only",
       "rights_status": "permission_pending",
       "platforms": [
         "facebook",
         "instagram"
       ],
-      "image_url": "https://soller-ara.github.io/soller-ara/assets/generated/social/1495529ffe6025268de6.jpg"
+      "image_url": "https://soller-ara.github.io/soller-ara/assets/generated/social/905ac3e493414f0bcdda.jpg"
     }
   ]
 }

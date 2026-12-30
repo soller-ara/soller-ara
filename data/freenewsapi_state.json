@@ -1,13 +1,19 @@
 {
   "version": 1,
   "month": "2026-12",
-  "requests_this_month": 2062,
-  "credits": 0.24191302666667092,
-  "refilled_at": "2026-12-30T11:45:30.239879+00:00",
+  "requests_this_month": 2063,
+  "credits": 0.01404487666667098,
+  "refilled_at": "2026-12-30T12:00:56.798099+00:00",
   "queries": {
     "Sóller": {
-      "checked_at": "2026-12-30T11:00:41.043072+00:00",
+      "checked_at": "2026-12-30T12:00:56.798099+00:00",
       "results": [
+        {
+          "title": "Así es la araña lobo que preocupa a los vecinos de un barrio de Palma: ¿es peligrosa para las personas?",
+          "url": "https://www.diariodemallorca.es/palma/2026/12/29/arana-lobo-preocupa-vecinos-barrio-palma-dvl-137902368.html",
+          "published_at": "2026-12-29T11:49:19Z",
+          "lang": "es"
+        },
         {
           "title": "El PP aprueba en solitario en Sóller una subida del 18% de la tasa de basuras",
           "url": "https://www.diariodemallorca.es/part-forana/2026/12/29/pp-aprueba-solitario-soller-subida-137883195.html",
