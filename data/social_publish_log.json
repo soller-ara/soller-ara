@@ -32389,6 +32389,20 @@
       "mode": "automatic_collected",
       "recorded_at": "2026-12-30T08:07:56.490932+00:00",
       "error": ""
+    },
+    {
+      "post_id": "watch-ig-f7cff3c9d9eb2e75a303",
+      "platform": "facebook",
+      "status": "review_required",
+      "remote_id": "",
+      "remote_url": "",
+      "title": "Publicación de Corriola Teatre",
+      "post_url": "https://www.instagram.com/p/DhkIxIIyIhG/",
+      "source": "Corriola Teatre",
+      "source_id": "watched-instagram-corriolateatresoller",
+      "mode": "automatic_collected",
+      "recorded_at": "2026-12-30T09:08:00.980996+00:00",
+      "error": "No se pudo consultar la vista previa en Meta (RuntimeError) [code=10, subcode=None]."
     }
   ],
   "cooldowns": {
