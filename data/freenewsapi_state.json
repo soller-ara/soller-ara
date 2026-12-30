@@ -1,13 +1,19 @@
 {
   "version": 1,
   "month": "2026-12",
-  "requests_this_month": 2072,
-  "credits": 0.0014073341666711592,
-  "refilled_at": "2026-12-30T15:00:41.633048+00:00",
+  "requests_this_month": 2075,
+  "credits": 0.0035693158333378605,
+  "refilled_at": "2026-12-30T16:00:44.227426+00:00",
   "queries": {
     "Sóller": {
-      "checked_at": "2026-12-30T14:00:42.365891+00:00",
+      "checked_at": "2026-12-30T16:00:44.227426+00:00",
       "results": [
+        {
+          "title": "El PP pide al Parlament priorizar a quienes lleven hasta 18 años de residencia legal en Balares en el acceso a una vivienda del Ibavi",
+          "url": "https://www.diariodemallorca.es/mallorca/2026/12/29/pp-pide-parlament-priorizar-lleven-137910992.html",
+          "published_at": "2026-12-29T15:30:28Z",
+          "lang": "es"
+        },
         {
           "title": "La música de Mallorca sonará en Albania de la mano de Riu Dolç Brass",
           "url": "https://www.diariodemallorca.es/cultura/2026/12/29/musica-mallorca-riu-dolc-brass-137905536.html",
@@ -538,7 +544,7 @@
       ]
     },
     "Fornalutx": {
-      "checked_at": "2026-12-30T14:00:42.365891+00:00",
+      "checked_at": "2026-12-30T16:00:44.227426+00:00",
       "results": [
         {
           "title": "Los pueblos de Mallorca que tendrán hasta seis días seguidos de fiesta en 2027 sin pedir vacaciones",
@@ -678,7 +684,7 @@
       ]
     },
     "Deia": {
-      "checked_at": "2026-12-30T14:00:42.365891+00:00",
+      "checked_at": "2026-12-30T16:00:44.227426+00:00",
       "results": [
         {
           "title": "Maragall, el record seré",
