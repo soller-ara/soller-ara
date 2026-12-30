@@ -1,12 +1,12 @@
 {
   "version": 1,
   "month": "2026-12",
-  "requests_this_month": 2032,
-  "credits": 0.9983173025000038,
-  "refilled_at": "2026-12-30T02:00:37.925010+00:00",
+  "requests_this_month": 2036,
+  "credits": 0.01691326000000437,
+  "refilled_at": "2026-12-30T03:01:00.240159+00:00",
   "queries": {
     "Sóller": {
-      "checked_at": "2026-12-30T02:00:37.925010+00:00",
+      "checked_at": "2026-12-30T03:01:00.240159+00:00",
       "results": [
         {
           "title": "Rescatan a un pescador en Sóller tras sufrir una caída y fracturarse un tobillo",
@@ -437,7 +437,7 @@
       ]
     },
     "Port de Sóller": {
-      "checked_at": "2026-12-30T01:00:38.181098+00:00",
+      "checked_at": "2026-12-30T03:01:00.240159+00:00",
       "results": [
         {
           "title": "Dónde celebrar la Nochevieja en Mallorca: fiestas, conciertos y verbenas en los pueblos para recibir 2027",
@@ -567,11 +567,11 @@
       ]
     },
     "Biniaraix": {
-      "checked_at": "2026-12-30T01:00:38.181098+00:00",
+      "checked_at": "2026-12-30T03:01:00.240159+00:00",
       "results": []
     },
     "Deià": {
-      "checked_at": "2026-12-30T00:00:52.703595+00:00",
+      "checked_at": "2026-12-30T03:01:00.240159+00:00",
       "results": [
         {
           "title": "Dónde celebrar la Nochevieja en Mallorca: fiestas, conciertos y verbenas en los pueblos para recibir 2027",
