@@ -1,9 +1,9 @@
 {
   "version": 1,
   "month": "2026-12",
-  "requests_this_month": 2069,
-  "credits": 0.002018036666671108,
-  "refilled_at": "2026-12-30T14:00:42.365891+00:00",
+  "requests_this_month": 2072,
+  "credits": 0.0014073341666711592,
+  "refilled_at": "2026-12-30T15:00:41.633048+00:00",
   "queries": {
     "Sóller": {
       "checked_at": "2026-12-30T14:00:42.365891+00:00",
@@ -455,7 +455,7 @@
       ]
     },
     "Port de Sóller": {
-      "checked_at": "2026-12-30T13:00:40.877049+00:00",
+      "checked_at": "2026-12-30T15:00:41.633048+00:00",
       "results": [
         {
           "title": "Dónde celebrar la Nochevieja en Mallorca: fiestas, conciertos y verbenas en los pueblos para recibir 2027",
@@ -585,11 +585,11 @@
       ]
     },
     "Biniaraix": {
-      "checked_at": "2026-12-30T13:00:40.877049+00:00",
+      "checked_at": "2026-12-30T15:00:41.633048+00:00",
       "results": []
     },
     "Deià": {
-      "checked_at": "2026-12-30T13:00:40.877049+00:00",
+      "checked_at": "2026-12-30T15:00:41.633048+00:00",
       "results": [
         {
           "title": "La música de Mallorca sonará en Albania de la mano de Riu Dolç Brass",

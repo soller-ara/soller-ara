@@ -9413,6 +9413,48 @@
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "🎲✨ Una partida que s’allarga, unes mans que donen forma a una idea i una tassa calenta entre conversa i…"
+    },
+    {
+      "id": "watch-ig-727e3f45788b7d806c3a",
+      "source_id": "watched-instagram-joventutmariana",
+      "source": "Club Basquest Juventut Mariana",
+      "source_type": "social",
+      "platform": "Instagram",
+      "account": "@joventutmariana",
+      "language": "es",
+      "category": "news",
+      "locality": "Sóller",
+      "published_at": "2026-12-30T13:30:09+00:00",
+      "collected_at": "2026-12-30T15:06:12.478277+00:00",
+      "title": "Publicación de Club Basquest Juventut Mariana",
+      "summary": "La publicación menciona: Jornades, tecnificació, joventutmariana, nostres, jugadors.",
+      "url": "https://www.instagram.com/p/Dhkw13fFRU9/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "image_allowed": false,
+      "watch_instagram": true,
+      "instagram_caption": "Jornades de tecnificació del joventutmariana 🏀🔥! Els nostres jugadors i jugadores han aprofitat les festes de Nadal per seguir…"
+    },
+    {
+      "id": "watch-ig-64ab9bff9b04b9e0392f",
+      "source_id": "watched-instagram-ppdesoller",
+      "source": "PP Sóller Instagram",
+      "source_type": "social",
+      "platform": "Instagram",
+      "account": "@ppdesoller",
+      "language": "es",
+      "category": "news",
+      "locality": "Sóller",
+      "published_at": "2026-12-30T14:02:34+00:00",
+      "collected_at": "2026-12-30T15:06:12.478277+00:00",
+      "title": "Publicación de PP Sóller Instagram",
+      "summary": "La publicación menciona: què, pujat, taxa, fems, pregunta.",
+      "url": "https://www.instagram.com/reel/Dhk0ZFeI2Uf/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "image_allowed": false,
+      "watch_instagram": true,
+      "instagram_caption": "Per què ha pujat la taxa del fems? 🗑️ Aquesta és la pregunta que ens fa molta gent. Ho expliquem…"
     }
   ],
   "seen": [
@@ -9877,9 +9919,11 @@
     "DhijoR0A2du",
     "DhiwQstI3GX",
     "DhizGFkPP8E",
+    "Dhk0ZFeI2Uf",
     "DhkIxIIyIhG",
     "DhkR8PLtNoP",
-    "DhkXNeSvvg2"
+    "DhkXNeSvvg2",
+    "Dhkw13fFRU9"
   ],
   "started_at": "2026-12-03T16:56:48.333107+00:00"
 }
