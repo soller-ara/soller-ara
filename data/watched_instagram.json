@@ -9371,6 +9371,48 @@
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "Un altre any que se'n va... 🍂🌱 Ens acomiadem del 2026 com un final d'una gran obra teatral. Diem adéu…"
+    },
+    {
+      "id": "watch-ig-a7669c28681452e20849",
+      "source_id": "watched-instagram-trendesoller",
+      "source": "Tren de Sóller",
+      "source_type": "social",
+      "platform": "Instagram",
+      "account": "@trendesoller",
+      "language": "es",
+      "category": "services",
+      "locality": "Sóller",
+      "published_at": "2026-12-30T09:00:09+00:00",
+      "collected_at": "2026-12-30T10:06:13.476544+00:00",
+      "title": "Publicación de Tren de Sóller",
+      "summary": "La publicación trata de el transporte. Referencias: Acomiadam, recordant, tot, viscut.",
+      "url": "https://www.instagram.com/p/DhkR8PLtNoP/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "image_allowed": false,
+      "watch_instagram": true,
+      "instagram_caption": "Acomiadam el 2026 recordant tot el que hem viscut: hores de camí entre Palma i Sóller, tretze túnels, ponts de…"
+    },
+    {
+      "id": "watch-ig-0d9e6e32bbab0b615438",
+      "source_id": "watched-instagram-ajuntament_de_soller",
+      "source": "Ajuntament de Sóller Instagram",
+      "source_type": "social",
+      "platform": "Instagram",
+      "account": "@ajuntament_de_soller",
+      "language": "es",
+      "category": "agenda",
+      "locality": "Sóller",
+      "published_at": "2026-12-30T09:46:36+00:00",
+      "collected_at": "2026-12-30T10:06:13.476544+00:00",
+      "title": "Publicación de Ajuntament de Sóller Instagram",
+      "summary": "La publicación trata de un taller. Hora mencionada: 10.00.",
+      "url": "https://www.instagram.com/p/DhkXNeSvvg2/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "image_allowed": false,
+      "watch_instagram": true,
+      "instagram_caption": "🎲✨ Una partida que s’allarga, unes mans que donen forma a una idea i una tassa calenta entre conversa i…"
     }
   ],
   "seen": [
@@ -9835,7 +9877,9 @@
     "DhijoR0A2du",
     "DhiwQstI3GX",
     "DhizGFkPP8E",
-    "DhkIxIIyIhG"
+    "DhkIxIIyIhG",
+    "DhkR8PLtNoP",
+    "DhkXNeSvvg2"
   ],
   "started_at": "2026-12-03T16:56:48.333107+00:00"
 }
