@@ -1,12 +1,12 @@
 {
   "version": 1,
   "month": "2026-12",
-  "requests_this_month": 2092,
-  "credits": 0.9993961266666722,
-  "refilled_at": "2026-12-30T22:00:39.219599+00:00",
+  "requests_this_month": 2096,
+  "credits": 0.0012700025000054183,
+  "refilled_at": "2026-12-30T23:00:41.468250+00:00",
   "queries": {
     "Sóller": {
-      "checked_at": "2026-12-30T21:00:45.889912+00:00",
+      "checked_at": "2026-12-30T23:00:41.468250+00:00",
       "results": [
         {
           "title": "El PP pide al Parlament priorizar a quienes lleven hasta 18 años de residencia legal en Balares en el acceso a una vivienda del Ibavi",
@@ -461,7 +461,7 @@
       ]
     },
     "Port de Sóller": {
-      "checked_at": "2026-12-30T21:00:45.889912+00:00",
+      "checked_at": "2026-12-30T23:00:41.468250+00:00",
       "results": [
         {
           "title": "El PP pide al Parlament priorizar a quienes lleven hasta 18 años de residencia legal en Balares en el acceso a una vivienda del Ibavi",
@@ -597,7 +597,7 @@
       ]
     },
     "Biniaraix": {
-      "checked_at": "2026-12-30T21:00:45.889912+00:00",
+      "checked_at": "2026-12-30T23:00:41.468250+00:00",
       "results": []
     },
     "Deià": {
@@ -690,7 +690,7 @@
       ]
     },
     "Deia": {
-      "checked_at": "2026-12-30T20:00:40.125386+00:00",
+      "checked_at": "2026-12-30T23:00:41.468250+00:00",
       "results": [
         {
           "title": "Maragall, el record seré",
