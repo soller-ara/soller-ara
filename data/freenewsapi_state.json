@@ -1,13 +1,19 @@
 {
   "version": 1,
   "month": "2026-12",
-  "requests_this_month": 2066,
-  "credits": 0.000777335000004431,
-  "refilled_at": "2026-12-30T13:00:40.877049+00:00",
+  "requests_this_month": 2069,
+  "credits": 0.002018036666671108,
+  "refilled_at": "2026-12-30T14:00:42.365891+00:00",
   "queries": {
     "Sóller": {
-      "checked_at": "2026-12-30T12:00:56.798099+00:00",
+      "checked_at": "2026-12-30T14:00:42.365891+00:00",
       "results": [
+        {
+          "title": "La música de Mallorca sonará en Albania de la mano de Riu Dolç Brass",
+          "url": "https://www.diariodemallorca.es/cultura/2026/12/29/musica-mallorca-riu-dolc-brass-137905536.html",
+          "published_at": "2026-12-29T12:40:49Z",
+          "lang": "es"
+        },
         {
           "title": "Así es la araña lobo que preocupa a los vecinos de un barrio de Palma: ¿es peligrosa para las personas?",
           "url": "https://www.diariodemallorca.es/palma/2026/12/29/arana-lobo-preocupa-vecinos-barrio-palma-dvl-137902368.html",
@@ -532,7 +538,7 @@
       ]
     },
     "Fornalutx": {
-      "checked_at": "2026-12-30T11:45:30.239879+00:00",
+      "checked_at": "2026-12-30T14:00:42.365891+00:00",
       "results": [
         {
           "title": "Los pueblos de Mallorca que tendrán hasta seis días seguidos de fiesta en 2027 sin pedir vacaciones",
@@ -672,7 +678,7 @@
       ]
     },
     "Deia": {
-      "checked_at": "2026-12-30T11:45:30.239879+00:00",
+      "checked_at": "2026-12-30T14:00:42.365891+00:00",
       "results": [
         {
           "title": "Maragall, el record seré",
