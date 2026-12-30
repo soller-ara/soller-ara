@@ -1,12 +1,12 @@
 {
   "version": 1,
   "month": "2026-12",
-  "requests_this_month": 2056,
-  "credits": 0.9996271941666719,
-  "refilled_at": "2026-12-30T10:00:39.496880+00:00",
+  "requests_this_month": 2060,
+  "credits": 0.0009156875000044806,
+  "refilled_at": "2026-12-30T11:00:41.043072+00:00",
   "queries": {
     "Sóller": {
-      "checked_at": "2026-12-30T09:00:44.901159+00:00",
+      "checked_at": "2026-12-30T11:00:41.043072+00:00",
       "results": [
         {
           "title": "El PP aprueba en solitario en Sóller una subida del 18% de la tasa de basuras",
@@ -443,7 +443,7 @@
       ]
     },
     "Port de Sóller": {
-      "checked_at": "2026-12-30T09:00:44.901159+00:00",
+      "checked_at": "2026-12-30T11:00:41.043072+00:00",
       "results": [
         {
           "title": "Dónde celebrar la Nochevieja en Mallorca: fiestas, conciertos y verbenas en los pueblos para recibir 2027",
@@ -573,11 +573,11 @@
       ]
     },
     "Biniaraix": {
-      "checked_at": "2026-12-30T09:00:44.901159+00:00",
+      "checked_at": "2026-12-30T11:00:41.043072+00:00",
       "results": []
     },
     "Deià": {
-      "checked_at": "2026-12-30T09:00:44.901159+00:00",
+      "checked_at": "2026-12-30T11:00:41.043072+00:00",
       "results": [
         {
           "title": "Dónde celebrar la Nochevieja en Mallorca: fiestas, conciertos y verbenas en los pueblos para recibir 2027",
