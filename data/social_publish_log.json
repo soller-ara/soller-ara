@@ -18085,23 +18085,6 @@
     {
       "post_id": "0d0a6599a98fe3d69f5b",
       "platform": "instagram",
-      "status": "publishing",
-      "remote_id": "",
-      "remote_url": "",
-      "title": "Taller de l’hort a la cuina: Colflori",
-      "post_url": "https://mucbo.org/taller-de-lhort-a-la-cuina-colflori/",
-      "source": "MUCBO · Jardí Botànic i Museu de Ciències Naturals",
-      "source_id": "mucbo-noticies",
-      "mode": "automatic_collected",
-      "recorded_at": "2026-12-03T10:52:07.420796+00:00",
-      "error": "",
-      "retry_requested": true,
-      "container_id": "18129693595905740",
-      "stage": "media_publish"
-    },
-    {
-      "post_id": "0d0a6599a98fe3d69f5b",
-      "platform": "instagram",
       "status": "success",
       "remote_id": "18134858903491625",
       "remote_url": "https://www.instagram.com/p/Dge9SWrDT4j/",
@@ -32592,6 +32575,34 @@
       "source_id": "watched-instagram-ajuntament_de_soller",
       "mode": "automatic_collected",
       "recorded_at": "2026-12-30T18:08:15.458465+00:00",
+      "error": "No se pudo consultar la vista previa en Meta (RuntimeError) [code=10, subcode=None]."
+    },
+    {
+      "post_id": "watch-ig-4c067e5d9948629d2286",
+      "platform": "facebook",
+      "status": "review_required",
+      "remote_id": "",
+      "remote_url": "",
+      "title": "Publicación de Mes per Sóller Instagram",
+      "post_url": "https://www.instagram.com/p/DhlQCTGKLpv/",
+      "source": "Mes per Sóller Instagram",
+      "source_id": "watched-instagram-mespersoller",
+      "mode": "automatic_collected",
+      "recorded_at": "2026-12-30T19:07:06.478216+00:00",
+      "error": "No se pudo consultar la vista previa en Meta (RuntimeError) [code=10, subcode=None]."
+    },
+    {
+      "post_id": "watch-ig-9710ed40a84a115ee2c3",
+      "platform": "facebook",
+      "status": "review_required",
+      "remote_id": "",
+      "remote_url": "",
+      "title": "Publicación de Ajuntament de Sóller Instagram",
+      "post_url": "https://www.instagram.com/p/DhlHr9IgNMY/",
+      "source": "Ajuntament de Sóller Instagram",
+      "source_id": "watched-instagram-ajuntament_de_soller",
+      "mode": "automatic_collected",
+      "recorded_at": "2026-12-30T19:07:06.649943+00:00",
       "error": "No se pudo consultar la vista previa en Meta (RuntimeError) [code=10, subcode=None]."
     }
   ],
