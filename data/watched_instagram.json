@@ -9748,6 +9748,27 @@
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "🏃🎉 Si l’any s’ha d’acabar, que ens trobi amb les sabates en marxa i ganes de passar-ho bé! Aquest matí…"
+    },
+    {
+      "id": "watch-ig-181292626d9a8a40e23b",
+      "source_id": "watched-instagram-ajuntament_de_soller",
+      "source": "Ajuntament de Sóller Instagram",
+      "source_type": "social",
+      "platform": "Instagram",
+      "account": "@ajuntament_de_soller",
+      "language": "es",
+      "category": "news",
+      "locality": "Sóller",
+      "published_at": "2026-12-31T14:24:41+00:00",
+      "collected_at": "2026-12-31T15:06:47.977481+00:00",
+      "title": "Publicación de Ajuntament de Sóller Instagram",
+      "summary": "La publicación menciona: Qui, dit, s’ha, d’esperar, fins.",
+      "url": "https://www.instagram.com/reel/DhnbeElgvFA/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "image_allowed": false,
+      "watch_instagram": true,
+      "instagram_caption": "🍬✨ Qui ha dit que s’ha d’esperar fins a mitjanit per celebrar el cap d’any? Els més petits han fet…"
     }
   ],
   "seen": [
@@ -10230,7 +10251,8 @@
     "DhmwrHXAwi0",
     "DhmyUfwKV5D",
     "DhnGkgxoNhZ",
-    "DhnTzGFgLq1"
+    "DhnTzGFgLq1",
+    "DhnbeElgvFA"
   ],
   "started_at": "2026-12-03T16:56:48.333107+00:00"
 }
