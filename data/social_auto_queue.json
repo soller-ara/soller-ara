@@ -1,26 +1,6 @@
 {
   "version": 1,
   "enabled": true,
-  "generated_at": "2026-12-31T01:12:08.141482+00:00",
-  "entries": [
-    {
-      "post_id": "watch-ig-a02ce8c7b698ff8c3216",
-      "title": "Publicación de Visit Sóller",
-      "summary": "La publicación menciona: Nuevo, año, Nuevos, recuerdos, misma.",
-      "source": "Visit Sóller",
-      "source_id": "watched-instagram-visit_soller",
-      "source_type": "social",
-      "category": "news",
-      "language": "es",
-      "published_at": "2026-12-31T00:00:06+00:00",
-      "original_url": "https://www.instagram.com/reel/Dhl4-yVvuoO/",
-      "content_policy": "generated_social_summary",
-      "rights_status": "platform_embed",
-      "platforms": [
-        "facebook"
-      ],
-      "image_url": "",
-      "watch_instagram": true
-    }
-  ]
+  "generated_at": null,
+  "entries": []
 }

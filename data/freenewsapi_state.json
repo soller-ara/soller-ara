@@ -1,12 +1,12 @@
 {
   "version": 1,
   "month": "2026-12",
-  "requests_this_month": 2102,
-  "credits": 0.2934883616666717,
-  "refilled_at": "2026-12-31T01:06:32.130281+00:00",
+  "requests_this_month": 2104,
+  "credits": 0.9988146700000047,
+  "refilled_at": "2026-12-31T02:00:38.521851+00:00",
   "queries": {
     "Sóller": {
-      "checked_at": "2026-12-31T00:00:42.054144+00:00",
+      "checked_at": "2026-12-31T02:00:38.521851+00:00",
       "results": [
         {
           "title": "El PP pide al Parlament priorizar a quienes lleven hasta 18 años de residencia legal en Balares en el acceso a una vivienda del Ibavi",
@@ -550,7 +550,7 @@
       ]
     },
     "Fornalutx": {
-      "checked_at": "2026-12-31T00:00:42.054144+00:00",
+      "checked_at": "2026-12-31T02:00:38.521851+00:00",
       "results": [
         {
           "title": "Los pueblos de Mallorca que tendrán hasta seis días seguidos de fiesta en 2027 sin pedir vacaciones",
