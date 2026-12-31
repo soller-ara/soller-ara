@@ -1,9 +1,9 @@
 {
   "version": 1,
   "month": "2026-12",
-  "requests_this_month": 2122,
-  "credits": 0.6056973441666718,
-  "refilled_at": "2026-12-31T07:52:46.781060+00:00",
+  "requests_this_month": 2123,
+  "credits": 0.014042730833338402,
+  "refilled_at": "2026-12-31T08:00:56.795524+00:00",
   "queries": {
     "Sóller": {
       "checked_at": "2026-12-31T07:52:46.781060+00:00",
@@ -556,7 +556,7 @@
       ]
     },
     "Fornalutx": {
-      "checked_at": "2026-12-31T07:00:39.454464+00:00",
+      "checked_at": "2026-12-31T08:00:56.795524+00:00",
       "results": [
         {
           "title": "Los pueblos de Mallorca que tendrán hasta seis días seguidos de fiesta en 2027 sin pedir vacaciones",
