@@ -9727,6 +9727,27 @@
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "Des de restauraciosoller vos desitjam un feliç 2027🎄🥂! Que aquest nou any estigui ple de salut, noves experiències gastronòmiques…"
+    },
+    {
+      "id": "watch-ig-e7f876f0a11a7ef98a77",
+      "source_id": "watched-instagram-ajuntament_de_soller",
+      "source": "Ajuntament de Sóller Instagram",
+      "source_type": "social",
+      "platform": "Instagram",
+      "account": "@ajuntament_de_soller",
+      "language": "es",
+      "category": "news",
+      "locality": "Sóller",
+      "published_at": "2026-12-31T13:20:58+00:00",
+      "collected_at": "2026-12-31T14:10:50.642384+00:00",
+      "title": "Publicación de Ajuntament de Sóller Instagram",
+      "summary": "La publicación menciona: l’any, s’ha, d’acabar, ens, trobi.",
+      "url": "https://www.instagram.com/reel/DhnTzGFgLq1/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "image_allowed": false,
+      "watch_instagram": true,
+      "instagram_caption": "🏃🎉 Si l’any s’ha d’acabar, que ens trobi amb les sabates en marxa i ganes de passar-ho bé! Aquest matí…"
     }
   ],
   "seen": [
@@ -10208,7 +10229,8 @@
     "Dhm5pzOBzcq",
     "DhmwrHXAwi0",
     "DhmyUfwKV5D",
-    "DhnGkgxoNhZ"
+    "DhnGkgxoNhZ",
+    "DhnTzGFgLq1"
   ],
   "started_at": "2026-12-03T16:56:48.333107+00:00"
 }
