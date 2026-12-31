@@ -1,13 +1,19 @@
 {
   "version": 1,
   "month": "2026-12",
-  "requests_this_month": 2114,
-  "credits": 0.007427464166671172,
-  "refilled_at": "2026-12-31T05:00:48.857204+00:00",
+  "requests_this_month": 2116,
+  "credits": 0.9983955258333381,
+  "refilled_at": "2026-12-31T06:00:38.018878+00:00",
   "queries": {
     "Sóller": {
-      "checked_at": "2026-12-31T04:01:00.026132+00:00",
+      "checked_at": "2026-12-31T06:00:38.018878+00:00",
       "results": [
+        {
+          "title": "La Gran Tómbola del Comerç de PIMECO cierra la edición de este año cuadruplicando premios",
+          "url": "https://www.diariodemallorca.es/mallorca/2026/12/30/gran-tombola-comerc-pimeco-cierra-cuadruplicando-premios-bc-137906651.html",
+          "published_at": "2026-12-30T05:00:00Z",
+          "lang": "es"
+        },
         {
           "title": "El PP pide al Parlament priorizar a quienes lleven hasta 18 años de residencia legal en Balares en el acceso a una vivienda del Ibavi",
           "url": "https://www.diariodemallorca.es/mallorca/2026/12/29/pp-pide-parlament-priorizar-lleven-137910992.html",
@@ -461,7 +467,7 @@
       ]
     },
     "Port de Sóller": {
-      "checked_at": "2026-12-31T04:01:00.026132+00:00",
+      "checked_at": "2026-12-31T06:00:38.018878+00:00",
       "results": [
         {
           "title": "El PP pide al Parlament priorizar a quienes lleven hasta 18 años de residencia legal en Balares en el acceso a una vivienda del Ibavi",
