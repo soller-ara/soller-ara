@@ -1,9 +1,9 @@
 {
   "version": 1,
   "month": "2026-12",
-  "requests_this_month": 2123,
-  "credits": 0.014042730833338402,
-  "refilled_at": "2026-12-31T08:00:56.795524+00:00",
+  "requests_this_month": 2125,
+  "credits": 0.996885020000005,
+  "refilled_at": "2026-12-31T09:00:36.206271+00:00",
   "queries": {
     "Sóller": {
       "checked_at": "2026-12-31T07:52:46.781060+00:00",
@@ -603,11 +603,11 @@
       ]
     },
     "Biniaraix": {
-      "checked_at": "2026-12-31T07:00:39.454464+00:00",
+      "checked_at": "2026-12-31T09:00:36.206271+00:00",
       "results": []
     },
     "Deià": {
-      "checked_at": "2026-12-31T07:00:39.454464+00:00",
+      "checked_at": "2026-12-31T09:00:36.206271+00:00",
       "results": [
         {
           "title": "El Pla teme una grave crisis hídrica en 2027 tras gastar 600.000 euros en camiones cisterna",
