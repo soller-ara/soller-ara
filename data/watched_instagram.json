@@ -9560,6 +9560,27 @@
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "🥳✨ Hi ha dies que guarden un poc de tot: les rialles d’una cursa, la il·lusió dels més petits i…"
+    },
+    {
+      "id": "watch-ig-a02ce8c7b698ff8c3216",
+      "source_id": "watched-instagram-visit_soller",
+      "source": "Visit Sóller",
+      "source_type": "social",
+      "platform": "Instagram",
+      "account": "@visit_soller",
+      "language": "es",
+      "category": "news",
+      "locality": "Sóller",
+      "published_at": "2026-12-31T00:00:06+00:00",
+      "collected_at": "2026-12-31T01:11:56.036058+00:00",
+      "title": "Publicación de Visit Sóller",
+      "summary": "La publicación menciona: Nuevo, año, Nuevos, recuerdos, misma.",
+      "url": "https://www.instagram.com/reel/Dhl4-yVvuoO/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "image_allowed": false,
+      "watch_instagram": true,
+      "instagram_caption": "Nuevo año. Nuevos recuerdos. La misma magia mediterránea. 🌅✨ Algunos atardeceres se quedan contigo mucho después de que termine el…"
     }
   ],
   "seen": [
@@ -10029,6 +10050,7 @@
     "DhkR8PLtNoP",
     "DhkXNeSvvg2",
     "Dhkw13fFRU9",
+    "Dhl4-yVvuoO",
     "DhlEbDBAFHh",
     "DhlFCVPAHBQ",
     "DhlHr9IgNMY",

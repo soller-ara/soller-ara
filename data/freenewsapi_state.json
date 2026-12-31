@@ -1,9 +1,9 @@
 {
   "version": 1,
   "month": "2026-12",
-  "requests_this_month": 2101,
-  "credits": 0.9220941841666717,
-  "refilled_at": "2026-12-31T00:59:06.457268+00:00",
+  "requests_this_month": 2102,
+  "credits": 0.2934883616666717,
+  "refilled_at": "2026-12-31T01:06:32.130281+00:00",
   "queries": {
     "Sóller": {
       "checked_at": "2026-12-31T00:00:42.054144+00:00",
@@ -690,7 +690,7 @@
       ]
     },
     "Deia": {
-      "checked_at": "2026-12-30T23:00:41.468250+00:00",
+      "checked_at": "2026-12-31T01:06:32.130281+00:00",
       "results": [
         {
           "title": "Maragall, el record seré",
