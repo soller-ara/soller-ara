@@ -1,13 +1,19 @@
 {
   "version": 1,
   "month": "2026-12",
-  "requests_this_month": 2128,
-  "credits": 0.9963578250000049,
-  "refilled_at": "2026-12-31T10:00:35.573637+00:00",
+  "requests_this_month": 2132,
+  "credits": 0.00031514416667199896,
+  "refilled_at": "2026-12-31T11:00:40.322420+00:00",
   "queries": {
     "Sóller": {
-      "checked_at": "2026-12-31T10:00:35.573637+00:00",
+      "checked_at": "2026-12-31T11:00:40.322420+00:00",
       "results": [
+        {
+          "title": "Eclipse total de Sol: El día que Mallorca esquivó el desastre",
+          "url": "https://www.diariodemallorca.es/mallorca/2026/12/30/eclipse-total-sol-dia-mallorca-137566360.html",
+          "published_at": "2026-12-30T11:00:16Z",
+          "lang": "es"
+        },
         {
           "title": "La Gran Tómbola del Comerç de PIMECO cierra la edición de este año cuadruplicando premios",
           "url": "https://www.diariodemallorca.es/mallorca/2026/12/30/gran-tombola-comerc-pimeco-cierra-cuadruplicando-premios-bc-137906651.html",
@@ -556,7 +562,7 @@
       ]
     },
     "Fornalutx": {
-      "checked_at": "2026-12-31T08:00:56.795524+00:00",
+      "checked_at": "2026-12-31T11:00:40.322420+00:00",
       "results": [
         {
           "title": "Los pueblos de Mallorca que tendrán hasta seis días seguidos de fiesta en 2027 sin pedir vacaciones",
@@ -603,11 +609,11 @@
       ]
     },
     "Biniaraix": {
-      "checked_at": "2026-12-31T09:00:36.206271+00:00",
+      "checked_at": "2026-12-31T11:00:40.322420+00:00",
       "results": []
     },
     "Deià": {
-      "checked_at": "2026-12-31T09:00:36.206271+00:00",
+      "checked_at": "2026-12-31T11:00:40.322420+00:00",
       "results": [
         {
           "title": "El Pla teme una grave crisis hídrica en 2027 tras gastar 600.000 euros en camiones cisterna",

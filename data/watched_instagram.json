@@ -9685,6 +9685,27 @@
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "Último día del año. Gracias a todos los que habéis subido a nuestros vagones de madera y a nuestro tranvía…"
+    },
+    {
+      "id": "watch-ig-b826b850e0b8fa096ae3",
+      "source_id": "watched-instagram-mespersoller",
+      "source": "Mes per Sóller Instagram",
+      "source_type": "social",
+      "platform": "Instagram",
+      "account": "@mespersoller",
+      "language": "es",
+      "category": "news",
+      "locality": "Sóller",
+      "published_at": "2026-12-31T09:25:44+00:00",
+      "collected_at": "2026-12-31T11:07:28.783837+00:00",
+      "title": "Publicación de Mes per Sóller Instagram",
+      "summary": "La publicación menciona: nostra, Diada, recorda, fet, bèl·lic.",
+      "url": "https://www.instagram.com/p/Dhm5pzOBzcq/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "image_allowed": false,
+      "watch_instagram": true,
+      "instagram_caption": "\"La nostra Diada recorda un fet bèl·lic. El 31 de desembre de 1229 va caure Madina Mayurqa, i un poble…"
     }
   ],
   "seen": [
@@ -10163,6 +10184,7 @@
     "Dhm0OksBbgI",
     "Dhm2SsVlVY8",
     "Dhm2wzcJQH7",
+    "Dhm5pzOBzcq",
     "DhmwrHXAwi0",
     "DhmyUfwKV5D"
   ],
