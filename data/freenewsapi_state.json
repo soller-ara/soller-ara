@@ -1,12 +1,12 @@
 {
   "version": 1,
   "month": "2026-12",
-  "requests_this_month": 2161,
-  "credits": 0.9997206033333401,
-  "refilled_at": "2026-12-31T21:00:39.608971+00:00",
+  "requests_this_month": 2164,
+  "credits": 0.9970436108333405,
+  "refilled_at": "2026-12-31T22:00:36.396580+00:00",
   "queries": {
     "Sóller": {
-      "checked_at": "2026-12-31T20:00:41.754892+00:00",
+      "checked_at": "2026-12-31T22:00:36.396580+00:00",
       "results": [
         {
           "title": "Las Sant Silvestre de Mallorca: dónde y a qué hora se corre este 31 de diciembre",
@@ -479,7 +479,7 @@
       ]
     },
     "Port de Sóller": {
-      "checked_at": "2026-12-31T20:00:41.754892+00:00",
+      "checked_at": "2026-12-31T22:00:36.396580+00:00",
       "results": [
         {
           "title": "Las Sant Silvestre de Mallorca: dónde y a qué hora se corre este 31 de diciembre",
@@ -631,7 +631,7 @@
       "results": []
     },
     "Deià": {
-      "checked_at": "2026-12-31T20:00:41.754892+00:00",
+      "checked_at": "2026-12-31T22:00:36.396580+00:00",
       "results": [
         {
           "title": "El Pla teme una grave crisis hídrica en 2027 tras gastar 600.000 euros en camiones cisterna",
