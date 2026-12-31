@@ -18265,34 +18265,6 @@
       "error": ""
     },
     {
-      "post_id": "watch-ig-e522e094db50356ef49d",
-      "platform": "facebook",
-      "status": "review_required",
-      "remote_id": "",
-      "remote_url": "",
-      "title": "Publicación de Ajuntament de Sóller Instagram",
-      "post_url": "https://www.instagram.com/p/Dgf-aEnkThj/",
-      "source": "Ajuntament de Sóller Instagram",
-      "source_id": "watched-instagram-ajuntament_de_soller",
-      "mode": "automatic_collected",
-      "recorded_at": "2026-12-04T01:08:19.067711+00:00",
-      "error": "Facebook no ha confirmado una vista previa con imagen. Consulta el enlace original."
-    },
-    {
-      "post_id": "watch-ig-0ebd356858b7d92bb1ab",
-      "platform": "facebook",
-      "status": "review_required",
-      "remote_id": "",
-      "remote_url": "",
-      "title": "Publicación de Ajuntament de Sóller Instagram",
-      "post_url": "https://www.instagram.com/reel/Dgf9j-YxEWT/",
-      "source": "Ajuntament de Sóller Instagram",
-      "source_id": "watched-instagram-ajuntament_de_soller",
-      "mode": "automatic_collected",
-      "recorded_at": "2026-12-04T02:07:38.326694+00:00",
-      "error": "Facebook no ha confirmado una vista previa con imagen. Consulta el enlace original."
-    },
-    {
       "post_id": "a99265bdccc93120d901",
       "platform": "facebook",
       "status": "success",
@@ -32780,6 +32752,51 @@
       "mode": "automatic_collected",
       "recorded_at": "2026-12-31T15:07:25.847357+00:00",
       "error": "No se pudo consultar la vista previa en Meta (RuntimeError) [code=10, subcode=None]."
+    },
+    {
+      "post_id": "d41823186f9733bbab4a",
+      "platform": "facebook",
+      "status": "success",
+      "remote_id": "1384755221378998_122145527247467310",
+      "remote_url": "https://www.facebook.com/1384755221378998_122145527247467310",
+      "title": "Aviso. Nivel amarillo. Costeros. Sierra Tramontana",
+      "post_url": "https://www.aemet.es/documentos_d/eltiempo/prediccion/avisos/cap/Z_CAP_C_LEMM_20261231180013_AFAZ645401COCO0223.xml",
+      "source": "AEMET · Serra de Tramuntana",
+      "source_id": "aemet-avisos-mallorca",
+      "mode": "automatic_collected",
+      "recorded_at": "2026-12-31T19:07:13.125960+00:00",
+      "error": ""
+    },
+    {
+      "post_id": "d41823186f9733bbab4a",
+      "platform": "instagram",
+      "status": "publishing",
+      "remote_id": "",
+      "remote_url": "",
+      "title": "Aviso. Nivel amarillo. Costeros. Sierra Tramontana",
+      "post_url": "https://www.aemet.es/documentos_d/eltiempo/prediccion/avisos/cap/Z_CAP_C_LEMM_20261231180013_AFAZ645401COCO0223.xml",
+      "source": "AEMET · Serra de Tramuntana",
+      "source_id": "aemet-avisos-mallorca",
+      "mode": "automatic_collected",
+      "recorded_at": "2026-12-31T19:07:23.002209+00:00",
+      "error": "",
+      "retry_requested": true,
+      "container_id": "18134883580905740",
+      "stage": "media_publish"
+    },
+    {
+      "post_id": "d41823186f9733bbab4a",
+      "platform": "instagram",
+      "status": "success",
+      "remote_id": "18173076478491927",
+      "remote_url": "https://www.instagram.com/p/Dhn8OOPEmwt/",
+      "title": "Aviso. Nivel amarillo. Costeros. Sierra Tramontana",
+      "post_url": "https://www.aemet.es/documentos_d/eltiempo/prediccion/avisos/cap/Z_CAP_C_LEMM_20261231180013_AFAZ645401COCO0223.xml",
+      "source": "AEMET · Serra de Tramuntana",
+      "source_id": "aemet-avisos-mallorca",
+      "mode": "automatic_collected",
+      "recorded_at": "2026-12-31T19:07:27.147418+00:00",
+      "error": ""
     }
   ],
   "cooldowns": {
