@@ -9706,6 +9706,27 @@
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "\"La nostra Diada recorda un fet bèl·lic. El 31 de desembre de 1229 va caure Madina Mayurqa, i un poble…"
+    },
+    {
+      "id": "watch-ig-c57212f6a328ab959f96",
+      "source_id": "watched-instagram-restauraciosoller",
+      "source": "Restauració Sóller",
+      "source_type": "social",
+      "platform": "Instagram",
+      "account": "@restauraciosoller",
+      "language": "es",
+      "category": "commerce",
+      "locality": "Sóller",
+      "published_at": "2026-12-31T11:18:49+00:00",
+      "collected_at": "2026-12-31T12:06:30.874721+00:00",
+      "title": "Publicación de Restauració Sóller",
+      "summary": "La publicación menciona: restauraciosoller, vos, desitjam, feliç, nou.",
+      "url": "https://www.instagram.com/p/DhnGkgxoNhZ/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "image_allowed": false,
+      "watch_instagram": true,
+      "instagram_caption": "Des de restauraciosoller vos desitjam un feliç 2027🎄🥂! Que aquest nou any estigui ple de salut, noves experiències gastronòmiques…"
     }
   ],
   "seen": [
@@ -10186,7 +10207,8 @@
     "Dhm2wzcJQH7",
     "Dhm5pzOBzcq",
     "DhmwrHXAwi0",
-    "DhmyUfwKV5D"
+    "DhmyUfwKV5D",
+    "DhnGkgxoNhZ"
   ],
   "started_at": "2026-12-03T16:56:48.333107+00:00"
 }

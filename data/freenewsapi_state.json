@@ -1,9 +1,9 @@
 {
   "version": 1,
   "month": "2026-12",
-  "requests_this_month": 2132,
-  "credits": 0.00031514416667199896,
-  "refilled_at": "2026-12-31T11:00:40.322420+00:00",
+  "requests_this_month": 2134,
+  "credits": 0.9987768625000055,
+  "refilled_at": "2026-12-31T12:00:38.476482+00:00",
   "queries": {
     "Sóller": {
       "checked_at": "2026-12-31T11:00:40.322420+00:00",
@@ -473,8 +473,14 @@
       ]
     },
     "Port de Sóller": {
-      "checked_at": "2026-12-31T10:00:35.573637+00:00",
+      "checked_at": "2026-12-31T12:00:38.476482+00:00",
       "results": [
+        {
+          "title": "Eclipse total de Sol: El día que Mallorca esquivó el desastre",
+          "url": "https://www.diariodemallorca.es/mallorca/2026/12/30/eclipse-total-sol-dia-mallorca-137566360.html",
+          "published_at": "2026-12-30T11:00:16Z",
+          "lang": "es"
+        },
         {
           "title": "El PP pide al Parlament priorizar a quienes lleven hasta 18 años de residencia legal en Balares en el acceso a una vivienda del Ibavi",
           "url": "https://www.diariodemallorca.es/mallorca/2026/12/29/pp-pide-parlament-priorizar-lleven-137910992.html",
@@ -708,7 +714,7 @@
       ]
     },
     "Deia": {
-      "checked_at": "2026-12-31T10:00:35.573637+00:00",
+      "checked_at": "2026-12-31T12:00:38.476482+00:00",
       "results": [
         {
           "title": "Maragall, el record seré",
