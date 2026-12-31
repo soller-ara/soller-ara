@@ -1,9 +1,9 @@
 {
   "version": 1,
   "month": "2026-12",
-  "requests_this_month": 2111,
-  "credits": 0.01673490416667134,
-  "refilled_at": "2026-12-31T04:01:00.026132+00:00",
+  "requests_this_month": 2114,
+  "credits": 0.007427464166671172,
+  "refilled_at": "2026-12-31T05:00:48.857204+00:00",
   "queries": {
     "Sóller": {
       "checked_at": "2026-12-31T04:01:00.026132+00:00",
@@ -597,12 +597,18 @@
       ]
     },
     "Biniaraix": {
-      "checked_at": "2026-12-31T03:00:42.637151+00:00",
+      "checked_at": "2026-12-31T05:00:48.857204+00:00",
       "results": []
     },
     "Deià": {
-      "checked_at": "2026-12-31T03:00:42.637151+00:00",
+      "checked_at": "2026-12-31T05:00:48.857204+00:00",
       "results": [
+        {
+          "title": "El Pla teme una grave crisis hídrica en 2027 tras gastar 600.000 euros en camiones cisterna",
+          "url": "https://www.diariodemallorca.es/part-forana/2026/12/30/pla-teme-grave-crisis-hidrica-137913196.html",
+          "published_at": "2026-12-30T05:00:38Z",
+          "lang": "es"
+        },
         {
           "title": "La música de Mallorca sonará en Albania de la mano de Riu Dolç Brass",
           "url": "https://www.diariodemallorca.es/cultura/2026/12/29/musica-mallorca-riu-dolc-brass-137905536.html",
@@ -690,7 +696,7 @@
       ]
     },
     "Deia": {
-      "checked_at": "2026-12-31T03:00:42.637151+00:00",
+      "checked_at": "2026-12-31T05:00:48.857204+00:00",
       "results": [
         {
           "title": "Maragall, el record seré",
