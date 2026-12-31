@@ -32646,6 +32646,20 @@
       "mode": "automatic_collected",
       "recorded_at": "2026-12-30T23:08:17.265017+00:00",
       "error": ""
+    },
+    {
+      "post_id": "watch-ig-a02ce8c7b698ff8c3216",
+      "platform": "facebook",
+      "status": "review_required",
+      "remote_id": "",
+      "remote_url": "",
+      "title": "Publicación de Visit Sóller",
+      "post_url": "https://www.instagram.com/reel/Dhl4-yVvuoO/",
+      "source": "Visit Sóller",
+      "source_id": "watched-instagram-visit_soller",
+      "mode": "automatic_collected",
+      "recorded_at": "2026-12-31T01:12:34.658235+00:00",
+      "error": "No se pudo consultar la vista previa en Meta (RuntimeError) [code=10, subcode=None]."
     }
   ],
   "cooldowns": {
