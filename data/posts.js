@@ -765,7 +765,7 @@ window.SOLLER_ARA_DATA = {
     }
   ],
   "social_integration_status": [],
-  "post_count": 1019,
+  "post_count": 1020,
   "related_pair_count": 499,
   "errors": [
     {
@@ -786,6 +786,26 @@ window.SOLLER_ARA_DATA = {
     }
   ],
   "posts": [
+    {
+      "id": "soller-ara-579b8b281395a82d",
+      "category": "agenda",
+      "source_id": "soller-ara",
+      "source": "Sóller Ara",
+      "source_type": "own",
+      "language": "ca",
+      "locality": "Sóller",
+      "published_at": "2026-12-31T11:18:12.431698+00:00",
+      "show_in_now": true,
+      "content_type": "own",
+      "title": "Què passa avui a Sóller? 🔔 Dijous 31 de desembre · Cap d'Any!",
+      "summary": "Què passa avui a Sóller? 🔔 Dijous 31 de desembre · Cap d'Any!\n\n🌤️ TEMPS: avui, cel serè, de 10 a 17 °C, sense pluja, amb vent de mestral. Nit de Cap d'Any serena. Divendres 1, sol i niguls, de 12 a 16 °C. Dissabte 2, ennigulat, de 10 a 16 °C, xàfecs de vespre i avís groc d'AEMET per fenòmens costaners de 10:00 a 20:00. Diumenge 3, xàfecs al matí, de 8 a 13 °C.\n\n🎉 AVUI, CAP D'ANY:\n• 11:00 Sant Silvestre, amb xocolatada i castanyada, a sa Llotja.\n• 12:00 Campanades dolces per als infants, amb Mel i Sucre, a sa Llotja.\n• 23:30 Campanades a la plaça de la Constitució, amb One Man, Valnou i Miki Buades DJ.\n🚋 TramNit gratuït: sortides des de Sóller cada hora, de 21:30 a 6:30, i tornada de 22:00 a 7:00. El tren Palma–Sóller continua aturat.\n\n✨ DIVENDRES 1: al programa consultat no hi consta cap acte. Si en sabeu cap, digueu-ho als comentaris.\n\n🏠 ACTUALITAT: Sóller tanca l'any amb l'habitatge un 2,7 % més car, segons Sa Veu de Sóller.\n\n📅 CAP DE SETMANA:\n• Dissabte 2, 18:00: Tardeo de Reis a la plaça, amb Clandestino, Jo que se, Biel Castell, Antto Cabanellas i Biel Martorell. A l'aire lliure, amb avís costaner i xàfecs de vespre: confirmau-ho abans de sortir.\n• Diumenge 3, 11:00: ballada popular amb Aires Sollerics, a la plaça.\n• Diumenge 3, 17:00–19:00: cartes als patges reials, ludoteca, tallers, xocolatada i castanyada, a la plaça.\n• Diumenge 3, 19:00: concert de Nadal de la Banda de Música, a Sant Bartomeu.\nDiumenge al matí pot ploure: confirmau els actes a l'aire lliure. Cap indica inscripció prèvia.\n\nBon any nou! 💛\nMés informació: https://soller-ara.github.io/soller-ara/\n\nImatge: Xispa · equip Sóller Ara (il·lustració)\nFonts: AEMET, weather.com, Ajuntament de Sóller, MallorcaGuide, The Calendar Mallorca, Mallorca Majorca, Tren de Sóller i Sa Veu de Sóller.\n\n#Sóller #SollerAra #CapDAny #Mallorca #Tramuntana",
+      "url": "https://soller-ara.github.io/soller-ara/noticies/soller-ara-579b8b281395a82d.html",
+      "content_policy": "owned_content",
+      "rights_status": "owned",
+      "image_allowed": true,
+      "media_url": "https://soller-ara.github.io/soller-ara/assets/generated/soller-ara-579b8b281395a82d.jpg",
+      "media_type": "image"
+    },
     {
       "id": "5550aee7b9f413bde6c7",
       "category": "alerts",
@@ -30967,6 +30987,6 @@ window.SOLLER_ARA_DATA = {
     }
   ],
   "sources_checked_at": "2026-12-31T11:07:37.075829+00:00",
-  "fetched_at": "2026-12-31T11:07:37.075829+00:00",
+  "fetched_at": "2026-12-31T11:18:12.521894+00:00",
   "watch_scheduled_at": "2026-12-31T11:07:28.806362+00:00"
 };

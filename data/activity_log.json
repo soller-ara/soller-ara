@@ -2,6 +2,16 @@
   "version": 1,
   "entries": [
     {
+      "id": "6a2650c6eb82c018",
+      "timestamp": "2026-12-31T11:18:12.600356+00:00",
+      "action": "publish",
+      "area": "publications",
+      "target_id": "soller-ara-579b8b281395a82d",
+      "title": "Què passa avui a Sóller? 🔔 Dijous 31 de desembre · Cap d'Any!",
+      "detail": "Publicación propia creada desde Administración",
+      "status": "success"
+    },
+    {
       "id": "d90f9e1302fb063e",
       "timestamp": "2026-12-31T10:16:11.697237+00:00",
       "action": "publish",
@@ -2489,16 +2499,6 @@
       "target_id": "soller-ara-4e009d3424ac1d9c",
       "title": "Tancament Carretera del Puig Major.",
       "detail": "Publicación propia creada desde Administración",
-      "status": "success"
-    },
-    {
-      "id": "9e5cdf2140d14430",
-      "timestamp": "2026-10-02T12:48:05.744975+00:00",
-      "action": "edit",
-      "area": "publications",
-      "target_id": "soller-ara-d8b5c98dc2827f87",
-      "title": "Oferta de feina. Som joves.",
-      "detail": "Publicación propia editada desde Administración",
       "status": "success"
     }
   ]
