@@ -1,38 +1,95 @@
 {
   "version": 1,
   "enabled": true,
-  "generated_at": "2026-12-31T09:06:52.259149+00:00",
+  "generated_at": "2026-12-31T10:06:47.961430+00:00",
   "entries": [
     {
-      "post_id": "f2b14b7b376bc1d90d44",
-      "title": "«En uns dies debutaré al ral·li Dakar com a fotògraf, un somni que tenia de fa estona»",
+      "post_id": "9d285f783d87c9f2dc0c",
+      "title": "Els taxis tornaran a la plaça de Sa Torre amb una nova parada",
       "summary": "",
       "source": "Sa Veu de Sóller",
       "source_id": "sa-veu-soller",
       "source_type": "media",
-      "category": "news",
+      "category": "services",
       "language": "ca",
-      "published_at": "2026-12-31T08:51:20+00:00",
-      "original_url": "https://saveu.cat/entrevistes/en-uns-dies-debutare-al-ralli-dakar-com-a-fotograf-un-somni-que-tenia-de-fa-estona/",
+      "published_at": "2026-12-31T09:30:00+00:00",
+      "original_url": "https://saveu.cat/noticies/els-taxis-tornaran-a-la-placa-de-sa-torre-amb-una-nova-parada/",
       "content_policy": "headline_date_link_only",
       "rights_status": "permission_pending",
       "platforms": [
         "facebook",
         "instagram"
       ],
-      "image_url": "https://soller-ara.github.io/soller-ara/assets/generated/social/f2b14b7b376bc1d90d44.jpg"
+      "image_url": "https://soller-ara.github.io/soller-ara/assets/generated/social/9d285f783d87c9f2dc0c.jpg"
     },
     {
-      "post_id": "watch-ig-4d69638d99ab7bb8823e",
-      "title": "Publicación de Mes per Sóller Instagram",
-      "summary": "La publicación menciona: desembre, celebram, qui, som, reivindicam.",
-      "source": "Mes per Sóller Instagram",
-      "source_id": "watched-instagram-mespersoller",
+      "post_id": "watch-ig-fa83594649d5f49495d3",
+      "title": "Publicación de Tren de Sóller",
+      "summary": "La publicación trata de el transporte. Referencias: Último, día, año, Gracias.",
+      "source": "Tren de Sóller",
+      "source_id": "watched-instagram-trendesoller",
+      "source_type": "social",
+      "category": "services",
+      "language": "es",
+      "published_at": "2026-12-31T09:00:23+00:00",
+      "original_url": "https://www.instagram.com/p/Dhm2wzcJQH7/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "platforms": [
+        "facebook"
+      ],
+      "image_url": "",
+      "watch_instagram": true
+    },
+    {
+      "post_id": "watch-ig-9ddb6d378ca8c70db24d",
+      "title": "Publicación de Club Basquest Juventut Mariana",
+      "summary": "La publicación menciona: pla, perfecte, acabar, l’any, millor.",
+      "source": "Club Basquest Juventut Mariana",
+      "source_id": "watched-instagram-joventutmariana",
       "source_type": "social",
       "category": "news",
       "language": "es",
-      "published_at": "2026-12-31T08:38:16+00:00",
-      "original_url": "https://www.instagram.com/p/Dhm0OksBbgI/",
+      "published_at": "2026-12-31T08:56:15+00:00",
+      "original_url": "https://www.instagram.com/p/Dhm2SsVlVY8/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "platforms": [
+        "facebook"
+      ],
+      "image_url": "",
+      "watch_instagram": true
+    },
+    {
+      "post_id": "watch-ig-db012eb411c136c4b6ef",
+      "title": "Publicación de Aj Fornalutx Instagram",
+      "summary": "Publicación sin descripción de la fuente.",
+      "source": "Aj Fornalutx Instagram",
+      "source_id": "watched-instagram-ajuntamentdefornalutx",
+      "source_type": "social",
+      "category": "news",
+      "language": "es",
+      "published_at": "2026-12-31T08:21:49+00:00",
+      "original_url": "https://www.instagram.com/p/DhmyUfwKV5D/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "platforms": [
+        "facebook"
+      ],
+      "image_url": "",
+      "watch_instagram": true
+    },
+    {
+      "post_id": "watch-ig-b70e8604a97acefdf681",
+      "title": "Publicación de Ajuntament de Sóller Instagram",
+      "summary": "La publicación menciona: dies, guarden, poc, tot, rialles. Hora mencionada: 11.00 h.",
+      "source": "Ajuntament de Sóller Instagram",
+      "source_id": "watched-instagram-ajuntament_de_soller",
+      "source_type": "social",
+      "category": "news",
+      "language": "es",
+      "published_at": "2026-12-31T08:08:13+00:00",
+      "original_url": "https://www.instagram.com/p/DhmwrHXAwi0/",
       "content_policy": "generated_social_summary",
       "rights_status": "platform_embed",
       "platforms": [

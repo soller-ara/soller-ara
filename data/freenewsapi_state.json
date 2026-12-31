@@ -1,12 +1,12 @@
 {
   "version": 1,
   "month": "2026-12",
-  "requests_this_month": 2125,
-  "credits": 0.996885020000005,
-  "refilled_at": "2026-12-31T09:00:36.206271+00:00",
+  "requests_this_month": 2128,
+  "credits": 0.9963578250000049,
+  "refilled_at": "2026-12-31T10:00:35.573637+00:00",
   "queries": {
     "Sóller": {
-      "checked_at": "2026-12-31T07:52:46.781060+00:00",
+      "checked_at": "2026-12-31T10:00:35.573637+00:00",
       "results": [
         {
           "title": "La Gran Tómbola del Comerç de PIMECO cierra la edición de este año cuadruplicando premios",
@@ -467,7 +467,7 @@
       ]
     },
     "Port de Sóller": {
-      "checked_at": "2026-12-31T07:52:46.781060+00:00",
+      "checked_at": "2026-12-31T10:00:35.573637+00:00",
       "results": [
         {
           "title": "El PP pide al Parlament priorizar a quienes lleven hasta 18 años de residencia legal en Balares en el acceso a una vivienda del Ibavi",
@@ -702,7 +702,7 @@
       ]
     },
     "Deia": {
-      "checked_at": "2026-12-31T07:52:46.781060+00:00",
+      "checked_at": "2026-12-31T10:00:35.573637+00:00",
       "results": [
         {
           "title": "Maragall, el record seré",
