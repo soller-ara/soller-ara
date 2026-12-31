@@ -1,29 +1,26 @@
 {
   "version": 1,
   "enabled": true,
-  "generated_at": "2026-12-31T19:06:41.518631+00:00",
+  "generated_at": "2026-12-31T20:07:20.235873+00:00",
   "entries": [
     {
-      "post_id": "d41823186f9733bbab4a",
-      "title": "Aviso. Nivel amarillo. Costeros. Sierra Tramontana",
-      "summary": "Aviso de costeros de nivel amarillo de 10:00 02-01-2027 CET (UTC+1) a 23:59 02-01-2027 CET (UTC+1).",
-      "source": "AEMET · Serra de Tramuntana",
-      "source_id": "aemet-avisos-mallorca",
-      "source_type": "official",
-      "category": "alerts",
+      "post_id": "watch-ig-af147abd9851c8a23e34",
+      "title": "Publicación de Ajuntament de Sóller Instagram",
+      "summary": "La publicación menciona: any, s’acaba, ens, deixa, moments.",
+      "source": "Ajuntament de Sóller Instagram",
+      "source_id": "watched-instagram-ajuntament_de_soller",
+      "source_type": "social",
+      "category": "news",
       "language": "es",
-      "published_at": "2026-12-31T18:00:13+00:00",
-      "alert_status": "scheduled",
-      "alert_valid_from": "2027-01-02T09:00:00+00:00",
-      "alert_valid_until": "2027-01-02T22:59:00+00:00",
-      "original_url": "https://www.aemet.es/documentos_d/eltiempo/prediccion/avisos/cap/Z_CAP_C_LEMM_20261231180013_AFAZ645401COCO0223.xml",
-      "content_policy": "short_factual_excerpt",
-      "rights_status": "reuse_authorized_with_attribution",
+      "published_at": "2026-12-31T19:14:33+00:00",
+      "original_url": "https://www.instagram.com/reel/Dhn8xKrANg5/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
       "platforms": [
-        "facebook",
-        "instagram"
+        "facebook"
       ],
-      "image_url": "https://soller-ara.github.io/soller-ara/assets/generated/social/d41823186f9733bbab4a.jpg"
+      "image_url": "",
+      "watch_instagram": true
     }
   ]
 }

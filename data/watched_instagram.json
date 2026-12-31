@@ -9769,6 +9769,27 @@
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "🍬✨ Qui ha dit que s’ha d’esperar fins a mitjanit per celebrar el cap d’any? Els més petits han fet…"
+    },
+    {
+      "id": "watch-ig-af147abd9851c8a23e34",
+      "source_id": "watched-instagram-ajuntament_de_soller",
+      "source": "Ajuntament de Sóller Instagram",
+      "source_type": "social",
+      "platform": "Instagram",
+      "account": "@ajuntament_de_soller",
+      "language": "es",
+      "category": "news",
+      "locality": "Sóller",
+      "published_at": "2026-12-31T19:14:33+00:00",
+      "collected_at": "2026-12-31T20:07:11.577238+00:00",
+      "title": "Publicación de Ajuntament de Sóller Instagram",
+      "summary": "La publicación menciona: any, s’acaba, ens, deixa, moments.",
+      "url": "https://www.instagram.com/reel/Dhn8xKrANg5/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "image_allowed": false,
+      "watch_instagram": true,
+      "instagram_caption": "✨ Un any s’acaba i ens deixa moments viscuts, persones amb qui els hem compartit i records que ens acompanyaran…"
     }
   ],
   "seen": [
@@ -10250,6 +10271,7 @@
     "Dhm5pzOBzcq",
     "DhmwrHXAwi0",
     "DhmyUfwKV5D",
+    "Dhn8xKrANg5",
     "DhnGkgxoNhZ",
     "DhnTzGFgLq1",
     "DhnbeElgvFA"
