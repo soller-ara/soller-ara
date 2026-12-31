@@ -1,12 +1,12 @@
 {
   "version": 1,
   "month": "2026-12",
-  "requests_this_month": 2096,
-  "credits": 0.0012700025000054183,
-  "refilled_at": "2026-12-30T23:00:41.468250+00:00",
+  "requests_this_month": 2099,
+  "credits": 0.0017582475000050835,
+  "refilled_at": "2026-12-31T00:00:42.054144+00:00",
   "queries": {
     "Sóller": {
-      "checked_at": "2026-12-30T23:00:41.468250+00:00",
+      "checked_at": "2026-12-31T00:00:42.054144+00:00",
       "results": [
         {
           "title": "El PP pide al Parlament priorizar a quienes lleven hasta 18 años de residencia legal en Balares en el acceso a una vivienda del Ibavi",
@@ -550,7 +550,7 @@
       ]
     },
     "Fornalutx": {
-      "checked_at": "2026-12-30T22:00:39.219599+00:00",
+      "checked_at": "2026-12-31T00:00:42.054144+00:00",
       "results": [
         {
           "title": "Los pueblos de Mallorca que tendrán hasta seis días seguidos de fiesta en 2027 sin pedir vacaciones",
@@ -601,7 +601,7 @@
       "results": []
     },
     "Deià": {
-      "checked_at": "2026-12-30T22:00:39.219599+00:00",
+      "checked_at": "2026-12-31T00:00:42.054144+00:00",
       "results": [
         {
           "title": "La música de Mallorca sonará en Albania de la mano de Riu Dolç Brass",
