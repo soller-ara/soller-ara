@@ -765,7 +765,7 @@
     }
   ],
   "social_integration_status": [],
-  "post_count": 1015,
+  "post_count": 1016,
   "related_pair_count": 496,
   "errors": [
     {
@@ -786,6 +786,25 @@
     }
   ],
   "posts": [
+    {
+      "id": "soller-ara-640c0ce9d2f64c5f",
+      "category": "sports",
+      "source_id": "soller-ara",
+      "source": "Publicació de xarxa",
+      "source_type": "own",
+      "language": "ca",
+      "locality": "Sóller",
+      "published_at": "2026-12-31T10:16:11.585559+00:00",
+      "show_in_now": true,
+      "content_type": "social_link",
+      "title": "",
+      "summary": "",
+      "url": "https://soller-ara.github.io/soller-ara/noticies/soller-ara-640c0ce9d2f64c5f.html",
+      "content_policy": "manual_link_reference",
+      "rights_status": "no_reuse_reference_only",
+      "image_allowed": false,
+      "original_url": "https://www.instagram.com/p/DhmivllDsxS/?cnvx=MWdkNGE4bnM0c2J0dg=="
+    },
     {
       "id": "9d285f783d87c9f2dc0c",
       "category": "services",
@@ -30827,6 +30846,6 @@
     }
   ],
   "sources_checked_at": "2026-12-31T10:06:47.791809+00:00",
-  "fetched_at": "2026-12-31T10:06:47.791809+00:00",
+  "fetched_at": "2026-12-31T10:16:11.618170+00:00",
   "watch_scheduled_at": "2026-12-31T10:06:42.210418+00:00"
 }

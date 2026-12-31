@@ -2,6 +2,16 @@
   "version": 1,
   "entries": [
     {
+      "id": "d90f9e1302fb063e",
+      "timestamp": "2026-12-31T10:16:11.697237+00:00",
+      "action": "publish",
+      "area": "publications",
+      "target_id": "soller-ara-640c0ce9d2f64c5f",
+      "title": "soller-ara-640c0ce9d2f64c5f",
+      "detail": "Publicación propia creada desde Administración",
+      "status": "success"
+    },
+    {
       "id": "b80e175c85aecb22",
       "timestamp": "2026-12-30T17:39:42.987343+00:00",
       "action": "publish",
@@ -2489,16 +2499,6 @@
       "target_id": "soller-ara-d8b5c98dc2827f87",
       "title": "Oferta de feina. Som joves.",
       "detail": "Publicación propia editada desde Administración",
-      "status": "success"
-    },
-    {
-      "id": "723d3f79a43ead04",
-      "timestamp": "2026-10-02T12:47:45.746299+00:00",
-      "action": "publish",
-      "area": "publications",
-      "target_id": "soller-ara-c1d97d0c8ccd8278",
-      "title": "Oferta de feina a Deià",
-      "detail": "Publicación propia creada desde Administración",
       "status": "success"
     }
   ]
