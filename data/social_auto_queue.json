@@ -1,48 +1,6 @@
 {
   "version": 1,
   "enabled": true,
-  "generated_at": "2026-12-31T23:09:28.845272+00:00",
-  "entries": [
-    {
-      "post_id": "0bfb3199baf89f697816",
-      "title": "Aviso. Nivel amarillo. Costeros. Sierra Tramontana",
-      "summary": "Aviso de costeros de nivel amarillo de 00:00 03-01-2027 CET (UTC+1) a 17:59 03-01-2027 CET (UTC+1).",
-      "source": "AEMET · Serra de Tramuntana",
-      "source_id": "aemet-avisos-mallorca",
-      "source_type": "official",
-      "category": "alerts",
-      "language": "es",
-      "published_at": "2026-12-31T22:50:01+00:00",
-      "alert_status": "scheduled",
-      "alert_valid_from": "2027-01-02T23:00:00+00:00",
-      "alert_valid_until": "2027-01-03T16:59:00+00:00",
-      "original_url": "https://www.aemet.es/documentos_d/eltiempo/prediccion/avisos/cap/Z_CAP_C_LEMM_20261231225001_AFAZ645401COCO0317.xml",
-      "content_policy": "short_factual_excerpt",
-      "rights_status": "reuse_authorized_with_attribution",
-      "platforms": [
-        "facebook",
-        "instagram"
-      ],
-      "image_url": "https://soller-ara.github.io/soller-ara/assets/generated/social/0bfb3199baf89f697816.jpg"
-    },
-    {
-      "post_id": "bb1dde5cbc7f2a9a56de",
-      "title": "Alarma en Sóller por un incendio en la última noche del año",
-      "summary": "",
-      "source": "Última Hora",
-      "source_id": "ultima-hora-soller",
-      "source_type": "media",
-      "category": "alerts",
-      "language": "es",
-      "published_at": "2026-12-31T23:25:00+01:00",
-      "original_url": "https://www.ultimahora.es/sucesos/ultimas/2026/12/31/2780253/alarma-soller-por-incendio-ultima-noche-del-ano.html",
-      "content_policy": "headline_date_link_only",
-      "rights_status": "permission_pending",
-      "platforms": [
-        "facebook",
-        "instagram"
-      ],
-      "image_url": "https://soller-ara.github.io/soller-ara/assets/generated/social/bb1dde5cbc7f2a9a56de.jpg"
-    }
-  ]
+  "generated_at": null,
+  "entries": []
 }
