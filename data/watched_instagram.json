@@ -9832,6 +9832,48 @@
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "¡Feliz 2027! Empieza un año nuevo y, con él, otro capítulo de una historia que arrancó en 1912. Gracias por…"
+    },
+    {
+      "id": "watch-ig-efbafdd2533a6fd7372c",
+      "source_id": "watched-instagram-mespersoller",
+      "source": "Mes per Sóller Instagram",
+      "source_type": "social",
+      "platform": "Instagram",
+      "account": "@mespersoller",
+      "language": "es",
+      "category": "news",
+      "locality": "Sóller",
+      "published_at": "2027-01-01T09:37:53+00:00",
+      "collected_at": "2027-01-01T11:09:19.629680+00:00",
+      "title": "Publicación de Mes per Sóller Instagram",
+      "summary": "La publicación menciona: BON, ANY, Començam, nou, carregat.",
+      "url": "https://www.instagram.com/p/Dhpf2HVBFOa/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "image_allowed": false,
+      "watch_instagram": true,
+      "instagram_caption": "✨ BON ANY 2027! Començam un any nou, un any carregat d'esperança, de reptes i d'oportunitats. Però enguany serà especialment…"
+    },
+    {
+      "id": "watch-ig-f20dd03f28fd5997a970",
+      "source_id": "watched-instagram-ajuntament_de_soller",
+      "source": "Ajuntament de Sóller Instagram",
+      "source_type": "social",
+      "platform": "Instagram",
+      "account": "@ajuntament_de_soller",
+      "language": "es",
+      "category": "news",
+      "locality": "Sóller",
+      "published_at": "2027-01-01T09:46:42+00:00",
+      "collected_at": "2027-01-01T11:09:19.629680+00:00",
+      "title": "Publicación de Ajuntament de Sóller Instagram",
+      "summary": "La publicación menciona: ens, dugui, salut, il·lusió, temps.",
+      "url": "https://www.instagram.com/p/Dhpg3BvgNKL/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "image_allowed": false,
+      "watch_instagram": true,
+      "instagram_caption": "🥰✨ Que el 2027 ens dugui salut, il·lusió i temps per compartir amb les persones que estimam. Un any per…"
     }
   ],
   "seen": [
@@ -10318,7 +10360,9 @@
     "DhnTzGFgLq1",
     "DhnbeElgvFA",
     "DhoZxqCubU5",
-    "Dhpbh_9pG_k"
+    "Dhpbh_9pG_k",
+    "Dhpf2HVBFOa",
+    "Dhpg3BvgNKL"
   ],
   "started_at": "2026-12-03T16:56:48.333107+00:00"
 }

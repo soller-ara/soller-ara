@@ -1,12 +1,12 @@
 {
   "version": 1,
   "month": "2027-01",
-  "requests_this_month": 32,
-  "credits": 0.993486550000009,
-  "refilled_at": "2027-01-01T10:00:32.128107+00:00",
+  "requests_this_month": 36,
+  "credits": 0.006909133333341977,
+  "refilled_at": "2027-01-01T11:00:48.235207+00:00",
   "queries": {
     "Sóller": {
-      "checked_at": "2027-01-01T10:00:32.128107+00:00",
+      "checked_at": "2027-01-01T11:00:48.235207+00:00",
       "results": [
         {
           "title": "¿El 12 de septiembre o el 31 de diciembre? Por qué Mallorca tiene dos fechas para celebrar su Diada",
@@ -604,7 +604,7 @@
       ]
     },
     "Fornalutx": {
-      "checked_at": "2027-01-01T09:00:33.346970+00:00",
+      "checked_at": "2027-01-01T11:00:48.235207+00:00",
       "results": [
         {
           "title": "Los pueblos de Mallorca que tendrán hasta seis días seguidos de fiesta en 2027 sin pedir vacaciones",
@@ -651,7 +651,7 @@
       ]
     },
     "Biniaraix": {
-      "checked_at": "2027-01-01T09:00:33.346970+00:00",
+      "checked_at": "2027-01-01T11:00:48.235207+00:00",
       "results": []
     },
     "Deià": {
@@ -768,7 +768,7 @@
       ]
     },
     "Deia": {
-      "checked_at": "2027-01-01T09:00:33.346970+00:00",
+      "checked_at": "2027-01-01T11:00:48.235207+00:00",
       "results": [
         {
           "title": "Maragall, el record seré",
