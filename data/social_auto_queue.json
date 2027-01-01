@@ -1,6 +1,26 @@
 {
   "version": 1,
   "enabled": true,
-  "generated_at": null,
-  "entries": []
+  "generated_at": "2027-01-01T20:54:09.454906+00:00",
+  "entries": [
+    {
+      "post_id": "b057adb65ac498f3a36e",
+      "title": "Fin de año complejo en Sóller: Una noche de viento y fuego a más de 500 metros de altura",
+      "summary": "",
+      "source": "Última Hora",
+      "source_id": "ultima-hora-soller",
+      "source_type": "media",
+      "category": "alerts",
+      "language": "es",
+      "published_at": "2027-01-01T21:06:00+01:00",
+      "original_url": "https://www.ultimahora.es/sucesos/ultimas/2027/01/01/2780557/fin-ano-complejo-soller-noche-viento-fuego-mas-500-metros-altura.html",
+      "content_policy": "headline_date_link_only",
+      "rights_status": "permission_pending",
+      "platforms": [
+        "facebook",
+        "instagram"
+      ],
+      "image_url": "https://soller-ara.github.io/soller-ara/assets/generated/social/b057adb65ac498f3a36e.jpg"
+    }
+  ]
 }

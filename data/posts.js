@@ -12,7 +12,7 @@ window.SOLLER_ARA_DATA = {
       "count": 9,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2027-01-01T20:07:11.147960+00:00"
+      "checked_at": "2027-01-01T20:54:09.224275+00:00"
     },
     {
       "source_id": "sa-veu-soller",
@@ -23,7 +23,7 @@ window.SOLLER_ARA_DATA = {
       "count": 12,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2027-01-01T20:07:11.147960+00:00"
+      "checked_at": "2027-01-01T20:54:09.224275+00:00"
     },
     {
       "source_id": "setmanari-soller",
@@ -34,7 +34,7 @@ window.SOLLER_ARA_DATA = {
       "count": 20,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2027-01-01T20:07:11.147960+00:00"
+      "checked_at": "2027-01-01T20:54:09.224275+00:00"
     },
     {
       "source_id": "soller-2010",
@@ -45,7 +45,7 @@ window.SOLLER_ARA_DATA = {
       "count": 1,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2027-01-01T20:07:11.147960+00:00"
+      "checked_at": "2027-01-01T20:54:09.224275+00:00"
     },
     {
       "source_id": "aemet-avisos-mallorca",
@@ -56,7 +56,7 @@ window.SOLLER_ARA_DATA = {
       "count": 117,
       "archived_count": 113,
       "error": null,
-      "checked_at": "2027-01-01T20:07:11.147960+00:00"
+      "checked_at": "2027-01-01T20:54:09.224275+00:00"
     },
     {
       "source_id": "youtube-ajuntament-soller",
@@ -67,7 +67,7 @@ window.SOLLER_ARA_DATA = {
       "count": 2,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2027-01-01T20:07:11.147960+00:00"
+      "checked_at": "2027-01-01T20:54:09.224275+00:00"
     },
     {
       "source_id": "youtube-ib3-noticies-soller",
@@ -78,7 +78,7 @@ window.SOLLER_ARA_DATA = {
       "count": 0,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2027-01-01T20:07:11.147960+00:00"
+      "checked_at": "2027-01-01T20:54:09.224275+00:00"
     },
     {
       "source_id": "goib-noticies-soller",
@@ -89,7 +89,7 @@ window.SOLLER_ARA_DATA = {
       "count": 3,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2027-01-01T20:07:11.147960+00:00"
+      "checked_at": "2027-01-01T20:54:09.224275+00:00"
     },
     {
       "source_id": "ib3-noticies-soller",
@@ -100,7 +100,7 @@ window.SOLLER_ARA_DATA = {
       "count": 6,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2027-01-01T20:07:11.147960+00:00"
+      "checked_at": "2027-01-01T20:54:09.224275+00:00"
     },
     {
       "source_id": "dbalears-soller",
@@ -111,7 +111,7 @@ window.SOLLER_ARA_DATA = {
       "count": 0,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2027-01-01T20:07:11.147960+00:00"
+      "checked_at": "2027-01-01T20:54:09.224275+00:00"
     },
     {
       "source_id": "diario-mallorca-soller",
@@ -122,11 +122,11 @@ window.SOLLER_ARA_DATA = {
       "count": 20,
       "archived_count": 0,
       "error": null,
-      "api_oldest_query_checked_at": "2027-01-01T19:00:33.435059+00:00",
-      "api_latest_query_checked_at": "2027-01-01T20:00:39.826397+00:00",
-      "api_requests_this_month": 62,
+      "api_oldest_query_checked_at": "2027-01-01T20:00:39.826397+00:00",
+      "api_latest_query_checked_at": "2027-01-01T20:47:37.684194+00:00",
+      "api_requests_this_month": 65,
       "api_monthly_limit": 2700,
-      "checked_at": "2027-01-01T20:07:11.147960+00:00"
+      "checked_at": "2027-01-01T20:54:09.224275+00:00"
     },
     {
       "source_id": "ultima-hora-soller",
@@ -134,10 +134,10 @@ window.SOLLER_ARA_DATA = {
       "source_type": "media",
       "method": "html_listing_regex",
       "ok": true,
-      "count": 21,
+      "count": 22,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2027-01-01T20:07:11.147960+00:00"
+      "checked_at": "2027-01-01T20:54:09.224275+00:00"
     },
     {
       "source_id": "mallorca-directo-soller",
@@ -148,7 +148,7 @@ window.SOLLER_ARA_DATA = {
       "count": 0,
       "retained_count": 0,
       "error": "HTTP 410 Gone: la font ha retirat aquesta pàgina; pendent d'un canal alternatiu verificat.",
-      "checked_at": "2027-01-01T20:07:11.147960+00:00"
+      "checked_at": "2027-01-01T20:54:09.224275+00:00"
     },
     {
       "source_id": "tib-avisos-soller",
@@ -159,7 +159,7 @@ window.SOLLER_ARA_DATA = {
       "count": 0,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2027-01-01T20:07:11.147960+00:00"
+      "checked_at": "2027-01-01T20:54:09.224275+00:00"
     },
     {
       "source_id": "consell-mallorca-soller",
@@ -170,7 +170,7 @@ window.SOLLER_ARA_DATA = {
       "count": 2,
       "retained_count": 2,
       "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1035)>",
-      "checked_at": "2027-01-01T20:07:11.147960+00:00"
+      "checked_at": "2027-01-01T20:54:09.224275+00:00"
     },
     {
       "source_id": "youtube-can-prunera",
@@ -181,7 +181,7 @@ window.SOLLER_ARA_DATA = {
       "count": 4,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2027-01-01T20:07:11.147960+00:00"
+      "checked_at": "2027-01-01T20:54:09.224275+00:00"
     },
     {
       "source_id": "youtube-aires-sollerics",
@@ -192,7 +192,7 @@ window.SOLLER_ARA_DATA = {
       "count": 0,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2027-01-01T20:07:11.147960+00:00"
+      "checked_at": "2027-01-01T20:54:09.224275+00:00"
     },
     {
       "source_id": "youtube-xeremiers-soller",
@@ -203,7 +203,7 @@ window.SOLLER_ARA_DATA = {
       "count": 1,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2027-01-01T20:07:11.147960+00:00"
+      "checked_at": "2027-01-01T20:54:09.224275+00:00"
     },
     {
       "source_id": "youtube-club-volei-soller",
@@ -214,7 +214,7 @@ window.SOLLER_ARA_DATA = {
       "count": 15,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2027-01-01T20:07:11.147960+00:00"
+      "checked_at": "2027-01-01T20:54:09.224275+00:00"
     },
     {
       "source_id": "youtube-ballades-mallorca-soller",
@@ -225,7 +225,7 @@ window.SOLLER_ARA_DATA = {
       "count": 0,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2027-01-01T20:07:11.147960+00:00"
+      "checked_at": "2027-01-01T20:54:09.224275+00:00"
     },
     {
       "source_id": "youtube-tramuntana-xxi",
@@ -236,7 +236,7 @@ window.SOLLER_ARA_DATA = {
       "count": 0,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2027-01-01T20:07:11.147960+00:00"
+      "checked_at": "2027-01-01T20:54:09.224275+00:00"
     },
     {
       "source_id": "youtube-gob-mallorca-soller",
@@ -247,7 +247,7 @@ window.SOLLER_ARA_DATA = {
       "count": 0,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2027-01-01T20:07:11.147960+00:00"
+      "checked_at": "2027-01-01T20:54:09.224275+00:00"
     },
     {
       "source_id": "youtube-museu-maritim-soller",
@@ -258,7 +258,7 @@ window.SOLLER_ARA_DATA = {
       "count": 0,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2027-01-01T20:07:11.147960+00:00"
+      "checked_at": "2027-01-01T20:54:09.224275+00:00"
     },
     {
       "source_id": "youtube-serra-tramuntana",
@@ -269,7 +269,7 @@ window.SOLLER_ARA_DATA = {
       "count": 1,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2027-01-01T20:07:11.147960+00:00"
+      "checked_at": "2027-01-01T20:54:09.224275+00:00"
     },
     {
       "source_id": "youtube-consell-mallorca-soller",
@@ -280,7 +280,7 @@ window.SOLLER_ARA_DATA = {
       "count": 0,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2027-01-01T20:07:11.147960+00:00"
+      "checked_at": "2027-01-01T20:54:09.224275+00:00"
     },
     {
       "source_id": "mucbo-noticies",
@@ -291,7 +291,7 @@ window.SOLLER_ARA_DATA = {
       "count": 10,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2027-01-01T20:07:11.147960+00:00"
+      "checked_at": "2027-01-01T20:54:09.224275+00:00"
     },
     {
       "source_id": "can-prunera-noticies",
@@ -302,7 +302,7 @@ window.SOLLER_ARA_DATA = {
       "count": 3,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2027-01-01T20:07:11.147960+00:00"
+      "checked_at": "2027-01-01T20:54:09.224275+00:00"
     },
     {
       "source_id": "cronica-balear-soller",
@@ -313,11 +313,11 @@ window.SOLLER_ARA_DATA = {
       "count": 0,
       "archived_count": 0,
       "error": null,
-      "api_oldest_query_checked_at": "2027-01-01T19:00:33.435059+00:00",
-      "api_latest_query_checked_at": "2027-01-01T20:00:39.826397+00:00",
-      "api_requests_this_month": 62,
+      "api_oldest_query_checked_at": "2027-01-01T20:00:39.826397+00:00",
+      "api_latest_query_checked_at": "2027-01-01T20:47:37.684194+00:00",
+      "api_requests_this_month": 65,
       "api_monthly_limit": 2700,
-      "checked_at": "2027-01-01T20:07:11.147960+00:00"
+      "checked_at": "2027-01-01T20:54:09.224275+00:00"
     },
     {
       "source_id": "ara-balears-soller",
@@ -328,7 +328,7 @@ window.SOLLER_ARA_DATA = {
       "count": 0,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2027-01-01T20:07:11.147960+00:00"
+      "checked_at": "2027-01-01T20:54:09.224275+00:00"
     },
     {
       "source_id": "fora-vila-soller",
@@ -339,7 +339,7 @@ window.SOLLER_ARA_DATA = {
       "count": 0,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2027-01-01T20:07:11.147960+00:00"
+      "checked_at": "2027-01-01T20:54:09.224275+00:00"
     },
     {
       "source_id": "tren-soller-noticies",
@@ -350,7 +350,7 @@ window.SOLLER_ARA_DATA = {
       "count": 0,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2027-01-01T20:07:11.147960+00:00"
+      "checked_at": "2027-01-01T20:54:09.224275+00:00"
     },
     {
       "source_id": "ajuntament-fornalutx-noticies",
@@ -361,7 +361,7 @@ window.SOLLER_ARA_DATA = {
       "count": 5,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2027-01-01T20:07:11.147960+00:00"
+      "checked_at": "2027-01-01T20:54:09.224275+00:00"
     },
     {
       "source_id": "futbol-balear-cf-soller",
@@ -372,7 +372,7 @@ window.SOLLER_ARA_DATA = {
       "count": 0,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2027-01-01T20:07:11.147960+00:00"
+      "checked_at": "2027-01-01T20:54:09.224275+00:00"
     },
     {
       "source_id": "mancomunitat-tramuntana-soller",
@@ -383,7 +383,7 @@ window.SOLLER_ARA_DATA = {
       "count": 0,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2027-01-01T20:07:11.147960+00:00"
+      "checked_at": "2027-01-01T20:54:09.224275+00:00"
     },
     {
       "source_id": "youtube-sus-mallorca-soller",
@@ -394,7 +394,7 @@ window.SOLLER_ARA_DATA = {
       "count": 0,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2027-01-01T20:07:11.147960+00:00"
+      "checked_at": "2027-01-01T20:54:09.224275+00:00"
     },
     {
       "source_id": "partido-popular-soller",
@@ -405,7 +405,7 @@ window.SOLLER_ARA_DATA = {
       "count": 0,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2027-01-01T20:07:11.147960+00:00"
+      "checked_at": "2027-01-01T20:54:09.224275+00:00"
     },
     {
       "source_id": "ports-ib-port-soller",
@@ -416,7 +416,7 @@ window.SOLLER_ARA_DATA = {
       "count": 0,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2027-01-01T20:07:11.147960+00:00"
+      "checked_at": "2027-01-01T20:54:09.224275+00:00"
     },
     {
       "source_id": "mes-per-soller",
@@ -427,7 +427,7 @@ window.SOLLER_ARA_DATA = {
       "count": 7,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2027-01-01T20:07:11.147960+00:00"
+      "checked_at": "2027-01-01T20:54:09.224275+00:00"
     },
     {
       "source_id": "psib-psoe-soller",
@@ -438,7 +438,7 @@ window.SOLLER_ARA_DATA = {
       "count": 0,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2027-01-01T20:07:11.147960+00:00"
+      "checked_at": "2027-01-01T20:54:09.224275+00:00"
     },
     {
       "source_id": "uep-mallorca-soller",
@@ -449,7 +449,7 @@ window.SOLLER_ARA_DATA = {
       "count": 1,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2027-01-01T20:07:11.147960+00:00"
+      "checked_at": "2027-01-01T20:54:09.224275+00:00"
     },
     {
       "source_id": "ies-guillem-colom-casasnoves",
@@ -460,7 +460,7 @@ window.SOLLER_ARA_DATA = {
       "count": 0,
       "retained_count": 0,
       "error": "<urlopen error timed out>",
-      "checked_at": "2027-01-01T20:07:11.147960+00:00"
+      "checked_at": "2027-01-01T20:54:09.224275+00:00"
     },
     {
       "source_id": "ajuntament-deia-noticies",
@@ -471,7 +471,7 @@ window.SOLLER_ARA_DATA = {
       "count": 10,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2027-01-01T20:07:11.147960+00:00"
+      "checked_at": "2027-01-01T20:54:09.224275+00:00"
     },
     {
       "source_id": "mallorcadiario-soller",
@@ -482,7 +482,7 @@ window.SOLLER_ARA_DATA = {
       "count": 0,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2027-01-01T20:07:11.147960+00:00"
+      "checked_at": "2027-01-01T20:54:09.224275+00:00"
     },
     {
       "source_id": "fibwi-diario-soller",
@@ -493,7 +493,7 @@ window.SOLLER_ARA_DATA = {
       "count": 0,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2027-01-01T20:07:11.147960+00:00"
+      "checked_at": "2027-01-01T20:54:09.224275+00:00"
     },
     {
       "source_id": "youtube-fibwi-diario-soller",
@@ -504,7 +504,7 @@ window.SOLLER_ARA_DATA = {
       "count": 0,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2027-01-01T20:07:11.147960+00:00"
+      "checked_at": "2027-01-01T20:54:09.224275+00:00"
     },
     {
       "source_id": "gob-mallorca-noticies",
@@ -515,7 +515,7 @@ window.SOLLER_ARA_DATA = {
       "count": 0,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2027-01-01T20:07:11.147960+00:00"
+      "checked_at": "2027-01-01T20:54:09.224275+00:00"
     },
     {
       "source_id": "eldiario-balears-soller",
@@ -526,7 +526,7 @@ window.SOLLER_ARA_DATA = {
       "count": 0,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2027-01-01T20:07:11.147960+00:00"
+      "checked_at": "2027-01-01T20:54:09.224275+00:00"
     },
     {
       "source_id": "majorca-daily-bulletin-soller",
@@ -537,7 +537,7 @@ window.SOLLER_ARA_DATA = {
       "count": 8,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2027-01-01T20:07:11.147960+00:00"
+      "checked_at": "2027-01-01T20:54:09.224275+00:00"
     },
     {
       "source_id": "ceip-es-puig-soller",
@@ -548,7 +548,7 @@ window.SOLLER_ARA_DATA = {
       "count": 0,
       "retained_count": 0,
       "error": "<urlopen error timed out>",
-      "checked_at": "2027-01-01T20:07:11.147960+00:00"
+      "checked_at": "2027-01-01T20:54:09.224275+00:00"
     },
     {
       "source_id": "sagrats-cors-soller",
@@ -559,7 +559,7 @@ window.SOLLER_ARA_DATA = {
       "count": 4,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2027-01-01T20:07:11.147960+00:00"
+      "checked_at": "2027-01-01T20:54:09.224275+00:00"
     },
     {
       "source_id": "europa-press-balears-soller",
@@ -570,7 +570,7 @@ window.SOLLER_ARA_DATA = {
       "count": 0,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2027-01-01T20:07:11.147960+00:00"
+      "checked_at": "2027-01-01T20:54:09.224275+00:00"
     },
     {
       "source_id": "mallorca-confidencial-soller",
@@ -581,7 +581,7 @@ window.SOLLER_ARA_DATA = {
       "count": 0,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2027-01-01T20:07:11.147960+00:00"
+      "checked_at": "2027-01-01T20:54:09.224275+00:00"
     },
     {
       "source_id": "mallorca-global-mag-soller",
@@ -592,7 +592,7 @@ window.SOLLER_ARA_DATA = {
       "count": 0,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2027-01-01T20:07:11.147960+00:00"
+      "checked_at": "2027-01-01T20:54:09.224275+00:00"
     },
     {
       "source_id": "esport-balear-soller",
@@ -603,7 +603,7 @@ window.SOLLER_ARA_DATA = {
       "count": 2,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2027-01-01T20:07:11.147960+00:00"
+      "checked_at": "2027-01-01T20:54:09.224275+00:00"
     },
     {
       "source_id": "ajuntament-deia-agenda",
@@ -614,7 +614,7 @@ window.SOLLER_ARA_DATA = {
       "count": 3,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2027-01-01T20:07:11.147960+00:00"
+      "checked_at": "2027-01-01T20:54:09.224275+00:00"
     },
     {
       "source_id": "mallorca-caprice-soller",
@@ -625,7 +625,7 @@ window.SOLLER_ARA_DATA = {
       "count": 0,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2027-01-01T20:07:11.147960+00:00"
+      "checked_at": "2027-01-01T20:54:09.224275+00:00"
     },
     {
       "source_id": "soller-en-mallorca-noticies",
@@ -636,7 +636,7 @@ window.SOLLER_ARA_DATA = {
       "count": 30,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2027-01-01T20:07:11.147960+00:00"
+      "checked_at": "2027-01-01T20:54:09.224275+00:00"
     },
     {
       "source_id": "ocio-mallorca-soller",
@@ -647,7 +647,7 @@ window.SOLLER_ARA_DATA = {
       "count": 1,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2027-01-01T20:07:11.147960+00:00"
+      "checked_at": "2027-01-01T20:54:09.224275+00:00"
     },
     {
       "source_id": "cooperativa-agricola-soller",
@@ -658,7 +658,7 @@ window.SOLLER_ARA_DATA = {
       "count": 1,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2027-01-01T20:07:11.147960+00:00"
+      "checked_at": "2027-01-01T20:54:09.224275+00:00"
     },
     {
       "source_id": "esport-solleric",
@@ -669,7 +669,7 @@ window.SOLLER_ARA_DATA = {
       "count": 1,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2027-01-01T20:07:11.147960+00:00"
+      "checked_at": "2027-01-01T20:54:09.224275+00:00"
     },
     {
       "source_id": "canal4-diario-zona-soller",
@@ -680,7 +680,7 @@ window.SOLLER_ARA_DATA = {
       "count": 8,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2027-01-01T20:07:11.147960+00:00"
+      "checked_at": "2027-01-01T20:54:09.224275+00:00"
     },
     {
       "source_id": "youtube-mallorca-by-utmb",
@@ -691,7 +691,7 @@ window.SOLLER_ARA_DATA = {
       "count": 3,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2027-01-01T20:07:11.147960+00:00"
+      "checked_at": "2027-01-01T20:54:09.224275+00:00"
     },
     {
       "source_id": "ajuntament-soller-agenda",
@@ -702,7 +702,7 @@ window.SOLLER_ARA_DATA = {
       "count": 10,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2027-01-01T20:07:11.147960+00:00"
+      "checked_at": "2027-01-01T20:54:09.224275+00:00"
     },
     {
       "source_id": "mallorca-magazin-soller",
@@ -713,7 +713,7 @@ window.SOLLER_ARA_DATA = {
       "count": 3,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2027-01-01T20:07:11.147960+00:00"
+      "checked_at": "2027-01-01T20:54:09.224275+00:00"
     },
     {
       "source_id": "boib-soller",
@@ -729,7 +729,7 @@ window.SOLLER_ARA_DATA = {
         "https://www.caib.es/eboibfront/ca/2026/12380",
         "https://www.caib.es/eboibfront/ca/2026/12381"
       ],
-      "checked_at": "2027-01-01T20:07:11.147960+00:00"
+      "checked_at": "2027-01-01T20:54:09.224275+00:00"
     },
     {
       "source_id": "consorci-serra-tramuntana-noticies",
@@ -740,7 +740,7 @@ window.SOLLER_ARA_DATA = {
       "count": 0,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2027-01-01T20:07:11.147960+00:00"
+      "checked_at": "2027-01-01T20:54:09.224275+00:00"
     },
     {
       "source_id": "diario-marratxi-soller",
@@ -751,7 +751,7 @@ window.SOLLER_ARA_DATA = {
       "count": 1,
       "archived_count": 0,
       "error": null,
-      "checked_at": "2027-01-01T20:07:11.147960+00:00"
+      "checked_at": "2027-01-01T20:54:09.224275+00:00"
     },
     {
       "source_id": "soller-ara",
@@ -761,11 +761,11 @@ window.SOLLER_ARA_DATA = {
       "ok": true,
       "count": 198,
       "error": null,
-      "checked_at": "2027-01-01T20:07:11.147960+00:00"
+      "checked_at": "2027-01-01T20:54:09.224275+00:00"
     }
   ],
   "social_integration_status": [],
-  "post_count": 1034,
+  "post_count": 1035,
   "related_pair_count": 515,
   "errors": [
     {
@@ -787,6 +787,26 @@ window.SOLLER_ARA_DATA = {
   ],
   "posts": [
     {
+      "id": "b057adb65ac498f3a36e",
+      "category": "alerts",
+      "source_id": "ultima-hora-soller",
+      "source": "Última Hora",
+      "source_type": "media",
+      "language": "es",
+      "locality": "Sóller",
+      "published_at": "2027-01-01T21:06:00+01:00",
+      "title": "Fin de año complejo en Sóller: Una noche de viento y fuego a más de 500 metros de altura",
+      "summary": "",
+      "url": "https://www.ultimahora.es/sucesos/ultimas/2027/01/01/2780557/fin-ano-complejo-soller-noche-viento-fuego-mas-500-metros-altura.html",
+      "platform": null,
+      "account": null,
+      "media_type": null,
+      "content_policy": "headline_date_link_only",
+      "rights_status": "permission_pending",
+      "image_allowed": false,
+      "related_sources": []
+    },
+    {
       "id": "watch-ig-a729dc848c453364a76a",
       "source_id": "watched-instagram-ajuntament_de_soller",
       "source": "Ajuntament de Sóller Instagram",
@@ -806,7 +826,7 @@ window.SOLLER_ARA_DATA = {
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "👑🎶 Hi ha cançons que ens duen records i d’altres que encara esperen convertir-s’hi. Entre retrobaments, veus que canten plegades…",
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": [
         {
           "source_id": "watched-instagram-mespersoller",
@@ -838,7 +858,7 @@ window.SOLLER_ARA_DATA = {
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "Quina manera de començar s’any🎄🌟❤️!! Vos esperam Diumenge 3 de gener a partir de les 17:30h a Sa Plaça amb…",
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -861,7 +881,7 @@ window.SOLLER_ARA_DATA = {
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "ESPEREM QUE EL 2027 VENGUI TAN RODAT CON AQUESTS DOS🤣 SALUT, AMOR, FELICITAT, PROSPERITAT I VISCA AL TEATRE❤️ #2027 #salut…",
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -1002,7 +1022,7 @@ window.SOLLER_ARA_DATA = {
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "🥰✨ Que el 2027 ens dugui salut, il·lusió i temps per compartir amb les persones que estimam. Un any per…",
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": [
         {
           "source_id": "watched-instagram-mespersoller",
@@ -1058,7 +1078,7 @@ window.SOLLER_ARA_DATA = {
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "✨ BON ANY 2027! Començam un any nou, un any carregat d'esperança, de reptes i d'oportunitats. Però enguany serà especialment…",
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": [
         {
           "source_id": "watched-instagram-ajuntament_de_soller",
@@ -1130,7 +1150,7 @@ window.SOLLER_ARA_DATA = {
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "¡Feliz 2027! Empieza un año nuevo y, con él, otro capítulo de una historia que arrancó en 1912. Gracias por…",
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -1153,7 +1173,7 @@ window.SOLLER_ARA_DATA = {
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "🎆💙 FELIÇ ANY 2027! 💙🎆 Des del Poliesportiu Son Angelats volem desitjar-vos un any nou ple de salut, felicitat i…",
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -1220,7 +1240,7 @@ window.SOLLER_ARA_DATA = {
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "✨ Un any s’acaba i ens deixa moments viscuts, persones amb qui els hem compartit i records que ens acompanyaran…",
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": [
         {
           "source_id": "watched-instagram-mespersoller",
@@ -1332,7 +1352,7 @@ window.SOLLER_ARA_DATA = {
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "🍬✨ Qui ha dit que s’ha d’esperar fins a mitjanit per celebrar el cap d’any? Els més petits han fet…",
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": [
         {
           "source_id": "watched-instagram-mespersoller",
@@ -1380,7 +1400,7 @@ window.SOLLER_ARA_DATA = {
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "🏃🎉 Si l’any s’ha d’acabar, que ens trobi amb les sabates en marxa i ganes de passar-ho bé! Aquest matí…",
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": [
         {
           "source_id": "watched-instagram-mespersoller",
@@ -1488,7 +1508,7 @@ window.SOLLER_ARA_DATA = {
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "Des de restauraciosoller vos desitjam un feliç 2027🎄🥂! Que aquest nou any estigui ple de salut, noves experiències gastronòmiques…",
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -1622,7 +1642,7 @@ window.SOLLER_ARA_DATA = {
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "\"La nostra Diada recorda un fet bèl·lic. El 31 de desembre de 1229 va caure Madina Mayurqa, i un poble…",
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": [
         {
           "source_id": "watched-instagram-ajuntament_de_soller",
@@ -1710,7 +1730,7 @@ window.SOLLER_ARA_DATA = {
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "Último día del año. Gracias a todos los que habéis subido a nuestros vagones de madera y a nuestro tranvía…",
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -1733,7 +1753,7 @@ window.SOLLER_ARA_DATA = {
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "Un pla perfecte per acabar l’any de la millor manera possible! Gaudint del bàsquet i de veure jugar l’azulmarinopalma 🏀!…",
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -1778,7 +1798,7 @@ window.SOLLER_ARA_DATA = {
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "Avui, 31 de desembre, celebram qui som, reivindicam els nostres drets i refermam la voluntat de decidir el nostre futur…",
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": [
         {
           "source_id": "watched-instagram-ajuntament_de_soller",
@@ -1825,7 +1845,7 @@ window.SOLLER_ARA_DATA = {
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -1848,7 +1868,7 @@ window.SOLLER_ARA_DATA = {
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "✨ Hi ha dies que guarden un poc de tot: les rialles d’una cursa, la il·lusió dels més petits i…",
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -1871,7 +1891,7 @@ window.SOLLER_ARA_DATA = {
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "Nuevo año. Nuevos recuerdos. La misma magia mediterránea. 🌅✨ Algunos atardeceres se quedan contigo mucho después de que termine el…",
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -1938,7 +1958,7 @@ window.SOLLER_ARA_DATA = {
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "🥳✨ Hi ha dies que guarden un poc de tot: les rialles d’una cursa, la il·lusió dels més petits i…",
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -1961,7 +1981,7 @@ window.SOLLER_ARA_DATA = {
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "I és aquí on volem posar el focus: volem recuperar casa nostra i recuperar el dret a viure bé a…",
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": [
         {
           "source_id": "watched-instagram-ajuntament_de_soller",
@@ -2085,7 +2105,7 @@ window.SOLLER_ARA_DATA = {
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "🏃🎉 Demà feim les darreres passes del 2026… i les volem fer amb vosaltres! Posau-vos les esportives, preparau una disfressa…",
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -2108,7 +2128,7 @@ window.SOLLER_ARA_DATA = {
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "Passejar pels carrers de Sóller en aquestes dates és descobrir Nadal en molts de petits racons. Els nostres comerços hi…",
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": [
         {
           "source_id": "watched-instagram-mespersoller",
@@ -2164,7 +2184,7 @@ window.SOLLER_ARA_DATA = {
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "🎨✨ Damunt la taula, els colors van passant de mà en mà. Damunt els fulls, cada infant hi deixa alguna…",
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -2187,7 +2207,7 @@ window.SOLLER_ARA_DATA = {
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "Per què ha pujat la taxa del fems? 🗑️ Aquesta és la pregunta que ens fa molta gent. Ho expliquem…",
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": [
         {
           "source_id": "watched-instagram-mespersoller",
@@ -2243,7 +2263,7 @@ window.SOLLER_ARA_DATA = {
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "Jornades de tecnificació del joventutmariana 🏀🔥! Els nostres jugadors i jugadores han aprofitat les festes de Nadal per seguir…",
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -2332,7 +2352,7 @@ window.SOLLER_ARA_DATA = {
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "🎲✨ Una partida que s’allarga, unes mans que donen forma a una idea i una tassa calenta entre conversa i…",
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -2355,7 +2375,7 @@ window.SOLLER_ARA_DATA = {
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "Acomiadam el 2026 recordant tot el que hem viscut: hores de camí entre Palma i Sóller, tretze túnels, ponts de…",
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -2378,7 +2398,7 @@ window.SOLLER_ARA_DATA = {
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "Un altre any que se'n va... 🍂🌱 Ens acomiadem del 2026 com un final d'una gran obra teatral. Diem adéu…",
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -2421,7 +2441,7 @@ window.SOLLER_ARA_DATA = {
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "👑🎶👑 Mentre esperam els Reis, que soni la música! Aquest dissabte ens trobam a plaça amb el Tardeo de Reis…",
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": [
         {
           "source_id": "watched-instagram-mespersoller",
@@ -2453,7 +2473,7 @@ window.SOLLER_ARA_DATA = {
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "VPC 03🪩💛 Es vespre de dissabte va ser increïble, només tenim paraules d’agraïment per tots voltrus. Gràcies a tots per…",
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -2476,7 +2496,7 @@ window.SOLLER_ARA_DATA = {
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "🎲✨ Mans que creen, jocs que ens ajunten. Un bon record de Nadal. Vos recordam que demà «Patis oberts a…",
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -2499,7 +2519,7 @@ window.SOLLER_ARA_DATA = {
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "🎲✨ Una partida que s’allarga, unes mans que donen forma a una idea i una tassa calenta entre conversa i…",
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -2542,7 +2562,7 @@ window.SOLLER_ARA_DATA = {
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "💫🧵Un fil, una idea i algú devora amb qui compartir-la. Aquest matí hem compartit el taller de trapillo a plaça…",
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -2631,7 +2651,7 @@ window.SOLLER_ARA_DATA = {
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "🎁✨ La campanya Coratge continua repartint sort! Dijous passat coneguèrem el nom de la tercera persona afortunada, que s’endú una…",
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -2654,7 +2674,7 @@ window.SOLLER_ARA_DATA = {
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "Encara no tens el llibre Sóller Inèdit? Vols aconseguir-ne un exemplar? Demà dimecres 30 de desembre, de 11.30 a 13.00…",
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -2677,7 +2697,7 @@ window.SOLLER_ARA_DATA = {
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "Half an hour, orange groves on both sides and the sea waiting at the end of the line. As the…",
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -2700,7 +2720,7 @@ window.SOLLER_ARA_DATA = {
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "Partit de les nostres Infantil Femení B joventutmariana adrec_soller vs mares i pares! Qui va gianyar😜? Un pla de Nadal…",
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -2723,7 +2743,7 @@ window.SOLLER_ARA_DATA = {
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "👑✨ Hi ha una màgia que passa de carrer en carrer i ens fa tornar a mirar el món amb…",
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -2746,7 +2766,7 @@ window.SOLLER_ARA_DATA = {
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "🧶✨ Entre fils que s’entrellacen i mans que creen, també es teixeixen records de Nadal. Avui dimarts ens trobam a…",
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -3050,7 +3070,7 @@ window.SOLLER_ARA_DATA = {
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "🪨🔨Un tram del camí de Cas Manyo es renova amb un acabat de pedra Continuam millorant els carrers i camins…",
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": [
         {
           "source_id": "watched-instagram-mespersoller",
@@ -3166,7 +3186,7 @@ window.SOLLER_ARA_DATA = {
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "Sóller es también el punto de partida para perderse entre olivos centenarios y caminos de la Serra de Tramuntana. 🥾🌿…",
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -3189,7 +3209,7 @@ window.SOLLER_ARA_DATA = {
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "🧶✨ Entre fils que s’entrellacen i mans que creen, també es teixeixen records de Nadal. Demà dimarts ens trobam a…",
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -3212,7 +3232,7 @@ window.SOLLER_ARA_DATA = {
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "Ens veim Dissabte 2 a les 17h show infantil i a les 18:30h Entrega de cartes als Patges Reials.🌟❤️",
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -3341,7 +3361,7 @@ window.SOLLER_ARA_DATA = {
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "🧶✨ Entre punt i punt, una estona per compartir ✨🧶 Demà vos esperam a plaça per compartir un matí de…",
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -3384,7 +3404,7 @@ window.SOLLER_ARA_DATA = {
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "A Can Dulce aquests dies hem gaudit d'activitats nadalenques per tota la família. Ahir de la mà del grup Sibil·la…",
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -3426,7 +3446,7 @@ window.SOLLER_ARA_DATA = {
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -3489,7 +3509,7 @@ window.SOLLER_ARA_DATA = {
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "Olivos centenarios, bancales de piedra en seco y muros levantados a mano generación tras generación. La Serra de Tramuntana que…",
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -3512,7 +3532,7 @@ window.SOLLER_ARA_DATA = {
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "Anunci de la convocatòria del pròxim ple extraordinari que tindrà lloc avui, 28 de desembre, a les 11:00 h.",
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": [
         {
           "source_id": "watched-instagram-mespersoller",
@@ -3544,7 +3564,7 @@ window.SOLLER_ARA_DATA = {
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "🎨✨ Amb les mans petites i la imaginació ben gran, Nadal pren mil formes diferents. Avui, els més petits tenen…",
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -3587,7 +3607,7 @@ window.SOLLER_ARA_DATA = {
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "✊🏾 Avui tenim ple extraordinari. Segueix-lo en directe a través del canal de l'Ajuntament: https://www.youtube.com/ajuntamentdesoller_",
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": [
         {
           "source_id": "watched-instagram-ajuntament_de_soller",
@@ -3643,7 +3663,7 @@ window.SOLLER_ARA_DATA = {
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "🏐 RESUM PRIMERA JORNADA DE LA COPA D'ESPANYA! 🇪🇸 Els nostres quatre equips ja han debutat a la Copa d'Espanya…",
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -3806,7 +3826,7 @@ window.SOLLER_ARA_DATA = {
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "✨🎶 Les darreres campanades de l’any, les compartim a plaça! Hi ha un moment en què tots miram el rellotge…",
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -3849,7 +3869,7 @@ window.SOLLER_ARA_DATA = {
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "✉️✨ Hi ha cartes que guarden molt més que paraules: dibuixos, desitjos i tota la il·lusió de qui les escriu…",
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -3872,7 +3892,7 @@ window.SOLLER_ARA_DATA = {
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "Ens agradarà un poc... Però aqui teniu la guanyadora del sorteig de la panera de Nadal!!! Enhorabona Neus Juárez!!!",
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -3895,7 +3915,7 @@ window.SOLLER_ARA_DATA = {
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "🎨✨ De vegades, basta un poc de color i una idea petita per donar forma a un món ple d’il·lusió…",
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -3918,7 +3938,7 @@ window.SOLLER_ARA_DATA = {
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "🎨✨ Amb les mans petites i la imaginació ben gran, Nadal pren mil formes diferents. Demà dilluns, els més petits…",
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -3941,7 +3961,7 @@ window.SOLLER_ARA_DATA = {
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "👟🍇Dijous que ve acomiadam l’any d’una manera ben especial amb la SANT SILVESTRE i la FESTA INFANTIL DE CAP D’ANY…",
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -3964,7 +3984,7 @@ window.SOLLER_ARA_DATA = {
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "FESTA DE CAP D’ANY🥂🎄❤️🍾 Dj Marxifiesta 23:30h-3h🎧🎹🎶 Ens veim dia 31 a Sa Plaça!!",
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -4007,7 +4027,7 @@ window.SOLLER_ARA_DATA = {
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "🎲✨ Hi ha matins de vacances que es guarden entre una partida compartida, una idea feta amb les mans i…",
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -4030,7 +4050,7 @@ window.SOLLER_ARA_DATA = {
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "Darrer diumenge de l'any i un pla que mai falla: pujar al tramvia al centre de Sóller, passar entre tarongers…",
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -4073,7 +4093,7 @@ window.SOLLER_ARA_DATA = {
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "COPA D'ESPANYA 2026 🏆⭐️ Els nostres 4 equips que juguen la Copa d'Espanya 2026 ja son a Almería i Guadalajara…",
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -4096,7 +4116,7 @@ window.SOLLER_ARA_DATA = {
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "Próxima parada: 2027. 🚋✨ Nuevos caminos por recorrer, nuevos rincones por descubrir, nuevos sabores por probar y nuevas historias a…",
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -4139,7 +4159,7 @@ window.SOLLER_ARA_DATA = {
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "Des del CF Sóller volem expressar el nostre més sincer condol a en Marc Torres per la pèrdua del seu…",
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": [
         {
           "source_id": "watched-instagram-cfportdesoller",
@@ -4179,7 +4199,7 @@ window.SOLLER_ARA_DATA = {
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "🍬🎶 Les dotze campanades més dolces de l’any! Hi ha celebracions que fa il·lusió viure amb els més petits: comptar…",
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -4202,7 +4222,7 @@ window.SOLLER_ARA_DATA = {
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "👟🎭 Acomiadam l’any amb la Sant Silvestre i un bon grapat de rialles! Una disfressa improvisada, els amics que s’hi…",
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -4225,7 +4245,7 @@ window.SOLLER_ARA_DATA = {
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "🎶✨ Hi ha retrobaments que comencen amb una abraçada i continuen al ritme d’una cançó. Aquest dissabte, 26 de desembre…",
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -4248,7 +4268,7 @@ window.SOLLER_ARA_DATA = {
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "Vos desitjam molt bones festes!💖💖💖 Que tengueu tots tan bon rotllo i \"catxondeo\" com aquestes membres de atrezzo, apunt i…",
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -4291,7 +4311,7 @@ window.SOLLER_ARA_DATA = {
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "Happy Boxing Day to all our British friends! After the Christmas feast, nothing beats a gentle stroll: wander through Sóller…",
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -4378,7 +4398,7 @@ window.SOLLER_ARA_DATA = {
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "🎶✨ Hi ha retrobaments que comencen amb una abraçada i continuen al ritme d’una cançó. Aquest dissabte, 26 de desembre…",
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -4401,7 +4421,7 @@ window.SOLLER_ARA_DATA = {
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "Moltes gràcies a tots els que ahir vàreu venir a cantar nadales amb nosaltres i a compartir una estona tan…",
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -4424,7 +4444,7 @@ window.SOLLER_ARA_DATA = {
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "Bon Nadal! Avui és dia de taula compartida, de família i de records. I entre aquests records, molts guarden un…",
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": [
         {
           "source_id": "watched-instagram-esverges",
@@ -4455,7 +4475,7 @@ window.SOLLER_ARA_DATA = {
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -4498,7 +4518,7 @@ window.SOLLER_ARA_DATA = {
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "Desde el CF Port de Sóller us desitjam BON NADAL i un feliç any 2027🎄⚓️🔵⚪️",
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": [
         {
           "source_id": "watched-instagram-cfsoller",
@@ -4530,7 +4550,7 @@ window.SOLLER_ARA_DATA = {
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "Vivim temps de grans canvis i incerteses, i Sóller no n'és una excepció. Ha estat un any intens, en què…",
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": [
         {
           "source_id": "watched-instagram-ajuntament_de_soller",
@@ -4633,7 +4653,7 @@ window.SOLLER_ARA_DATA = {
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -4656,7 +4676,7 @@ window.SOLLER_ARA_DATA = {
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "Chocolate a la taza, una ensaimada y el invierno saboreado sin prisas. ☕✨ En Sóller, también los pequeños momentos saben…",
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -4679,7 +4699,7 @@ window.SOLLER_ARA_DATA = {
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "🎄 Vos desitjam un bon Nadal i unes bones festes! Que aquests dies estiguin plens d’alegria, salut, il·lusió i moments…",
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -4724,7 +4744,7 @@ window.SOLLER_ARA_DATA = {
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "🚀✨ Avui hem comprovat que, per tocar les estrelles, basta posar-se a ballar! Aquest matí, moltes famílies han compartit una…",
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -4747,7 +4767,7 @@ window.SOLLER_ARA_DATA = {
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "Tancam un altre any ple de bons moments, aventures i natura, i no podem fer més que donar-vos les gràcies…",
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -4770,7 +4790,7 @@ window.SOLLER_ARA_DATA = {
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "Veu de Sóller. 18 de desembre 2026",
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -4793,7 +4813,7 @@ window.SOLLER_ARA_DATA = {
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "🎄✨ Que aquest Nadal ens trobi junts, compartint somriures, il·lusions i moments que ens fan créixer. Perquè cada dia, a…",
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -4816,7 +4836,7 @@ window.SOLLER_ARA_DATA = {
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "🎄❤️ BON NADAL I FELIÇ ANY NOU! 💙🏐 La família del CV Sóller vos desitja unes festes plenes d'alegria, il·lusió…",
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -4839,7 +4859,7 @@ window.SOLLER_ARA_DATA = {
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "🎄✨ BON NADAL I BONES FESTES! ✨🎅 Des del Poliesportiu Son Angelats vos volem desitjar unes festes plenes d’alegria, salut…",
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -4862,7 +4882,7 @@ window.SOLLER_ARA_DATA = {
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "🎄SOPAR DE NADAL🔵⚪️ Dimarts vàrem celebrar el tradicional sopar de nadal de l’equip 🍍 Un sopar on vàrem deixar a…",
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": [
         {
           "source_id": "watched-instagram-cfsoller",
@@ -4916,7 +4936,7 @@ window.SOLLER_ARA_DATA = {
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "🧶✨ Entre punt i punt, una estona per compartir ✨🧶 Tant si ja en sabeu com si vos fa ganes…",
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -4939,7 +4959,7 @@ window.SOLLER_ARA_DATA = {
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "💚🎄 El Grinch ens volia llevar les ganes de Nadal, però no li va sortir bé! Ahir vàrem compartir una…",
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": [
         {
           "source_id": "watched-instagram-mespersoller",
@@ -4990,7 +5010,7 @@ window.SOLLER_ARA_DATA = {
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -5013,7 +5033,7 @@ window.SOLLER_ARA_DATA = {
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "Nit de Nadal, nit de TramNit: aquesta nit el tramvia de Sóller no s'atura. Surt cada hora entre el poble…",
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -5077,7 +5097,7 @@ window.SOLLER_ARA_DATA = {
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "🚀✨ Aquest Nadal, ens enlairam amb la imaginació! Abans de la Nit de Nadal, els més petits tenen una missió…",
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -5100,7 +5120,7 @@ window.SOLLER_ARA_DATA = {
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "🎉✨ De les rialles del matí als retrobaments de la nit, Nadal també es viu a plaça. Avui dijous, 24…",
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -5123,7 +5143,7 @@ window.SOLLER_ARA_DATA = {
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "✈️✨ De les rialles del matí als retrobaments de la nit, Nadal també es viu a plaça. Demà dijous, 24…",
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -5146,7 +5166,7 @@ window.SOLLER_ARA_DATA = {
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "🎨✨ De vegades, basta un poc de color i una idea petita per donar forma a un món ple d’il·lusió…",
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -5189,7 +5209,7 @@ window.SOLLER_ARA_DATA = {
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "Des de la família del joventutmariana 🏀🧡 vos desitjam un bon Nadal i un feliç 2027! Que aquest nou any…",
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -5212,7 +5232,7 @@ window.SOLLER_ARA_DATA = {
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "🚨CONVOCATÒRIA TORNEIG DE NADAL 2026🚨 Ja tenim la llista dels 9 gladiadors que es deixaran la pell a la pista…",
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": [
         {
           "source_id": "watched-instagram-trendesoller",
@@ -5244,7 +5264,7 @@ window.SOLLER_ARA_DATA = {
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "Pistes, nervis a flor de pell i un repte màgic per davant! ✨🔑 Avui un grup d'infants s'ha endinsat en…",
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -5607,7 +5627,7 @@ window.SOLLER_ARA_DATA = {
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "💚🎄El Grinch diu que no vengueu. Nosaltres vos hi esperam!! No li agraden els llums, les nadales ni tota aquesta…",
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -5630,7 +5650,7 @@ window.SOLLER_ARA_DATA = {
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "✨ Hi ha dies de Nadal que es teixeixen entre jocs, misteris i històries per compartir. Avui, 23 de desembre…",
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -5653,7 +5673,7 @@ window.SOLLER_ARA_DATA = {
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "Some traditions never fade. Since 1913, our tram has been ringing its bell through the orange groves between Sóller and…",
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -5696,7 +5716,7 @@ window.SOLLER_ARA_DATA = {
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "Aquest 2026 el nostre centre a fet 45 anys! Quatre dècades i mitja treballant de valent per a oferir una…",
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -5719,7 +5739,7 @@ window.SOLLER_ARA_DATA = {
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "S'altre dia donàrem els premis d'una nova edició del concurs de taules parades a Can Dulce! ✨ Un any més…",
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -5742,7 +5762,7 @@ window.SOLLER_ARA_DATA = {
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "Que bé ens trobam aquí, que bé ens trobam per Nadal! Compartint somriures i moments que ens uneixen. Tot l’alumnat…",
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -5785,7 +5805,7 @@ window.SOLLER_ARA_DATA = {
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "💫✨ Hi ha dies de Nadal que es teixeixen entre jocs, misteris i històries per compartir. Demà dimecres, 23 de…",
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -5808,7 +5828,7 @@ window.SOLLER_ARA_DATA = {
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "🍪✨ Hi ha records de Nadal que es fan amb les mans i es guarden amb un somriure. Aquesta horabaixa…",
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -5831,7 +5851,7 @@ window.SOLLER_ARA_DATA = {
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "Desde el valle de Sóller, con toda la calidez del Mediterráneo. ✨🍊 Que estas fiestas te regalen momentos tranquilos, recuerdos…",
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -5919,7 +5939,7 @@ window.SOLLER_ARA_DATA = {
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "🎄❤️ Bones festes i Bon Nadal! Avui hem compartit el tradicional brindis de Nadal a l’Ajuntament, una estona per reunir-nos…",
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -6182,7 +6202,7 @@ window.SOLLER_ARA_DATA = {
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "📢Gimcana TRIA B, TRIA NADAL. JUGUEM AMB FAMÍLIA📢🎄🧑‍🧑‍🧒‍🧒 Recorreu el centre de Sóller, completau el més aviat possible les diferents…",
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -6205,7 +6225,7 @@ window.SOLLER_ARA_DATA = {
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "Arribam al Nadal amb un nou recull dels caps de setmana de la família del joventutmariana 🏀👏! 📷(1/2): Les nostres…",
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -6228,7 +6248,7 @@ window.SOLLER_ARA_DATA = {
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "🚮⚠️NOUS HORARIS DE RECOLLIDA PORTA A PORTA PER AQUESTS PROPERS DIES ⚠️🚮",
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -6251,7 +6271,7 @@ window.SOLLER_ARA_DATA = {
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "Des de la batucada us desitgem Bon Nadal i un 2027 a tope 🎄🥁 Gràcies per seguir el ritme tot…",
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -6274,7 +6294,7 @@ window.SOLLER_ARA_DATA = {
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "💛✨ Els millors desitjos per a totes les llars Que aquestes festes siguin dies de pau, de retrobaments i de…",
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": [
         {
           "source_id": "watched-instagram-mespersoller",
@@ -6306,7 +6326,7 @@ window.SOLLER_ARA_DATA = {
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "Joan Miró va escriure que les coses més senzilles de la vida són les més profundes. Què és el Nadal?…",
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -6329,7 +6349,7 @@ window.SOLLER_ARA_DATA = {
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "🍪✨ Hi ha records de Nadal que comencen amb les mans enfarinades i acaben amb un somriure ben dolç. Avui…",
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -6448,7 +6468,7 @@ window.SOLLER_ARA_DATA = {
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "Recuerdos de la temporada 2026: familias asomadas a la ventanilla, viajeros que repetían y otros que subían por primera vez…",
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -6471,7 +6491,7 @@ window.SOLLER_ARA_DATA = {
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "Des de l’Escola de Música de Soller i els fantastics dibuixos dels nostres alumnes de 1er de Grau Elemental …",
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -6494,7 +6514,7 @@ window.SOLLER_ARA_DATA = {
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "Tot l’equip de Seny I Sentit vos desitjam que tengueu unes festes entranyables amb els vostres estimats. Molts d’anys I…",
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -6633,7 +6653,7 @@ window.SOLLER_ARA_DATA = {
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "Des del MUCBO | Fundació Jardí Botànic de Sóller – Museu Balear de Ciències Naturals, vos desitjam unes molt bones…",
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": [
         {
           "source_id": "watched-instagram-cfsoller",
@@ -6665,7 +6685,7 @@ window.SOLLER_ARA_DATA = {
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "Bon dia!! Us facilitam es recull d'algunes de les incidències més rellevants: ☎️ Ens informen que una persona s'ha desplomat…",
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -6688,7 +6708,7 @@ window.SOLLER_ARA_DATA = {
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "🎶✨ Una cançó que vos fa aixecar, una trobada amb els amics i aquell «quedam un poc més?». Aquest dissabte…",
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -6711,7 +6731,7 @@ window.SOLLER_ARA_DATA = {
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "🍪✨ Hi ha records de Nadal que comencen amb les mans enfarinades i acaben amb un somriure ben dolç. Demà…",
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -6734,7 +6754,7 @@ window.SOLLER_ARA_DATA = {
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "L’any 1966, al jaciment de sa Roca Roja de Sóller, es varen descobrir tres extraordinàries estatuetes de bronze datades dels…",
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": [
         {
           "source_id": "watched-instagram-mespersoller",
@@ -7018,7 +7038,7 @@ window.SOLLER_ARA_DATA = {
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "👉RESULTATS DE LA JORNADA d’aquest cap de setmana! joventutmariana 🏀👏! 👉RESULTADOS DE LA JORNADA de este fin de semana! joventutmariana…",
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -7041,7 +7061,7 @@ window.SOLLER_ARA_DATA = {
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "Des de VOX Sóller vos volem desitjar un Feliç Nadal💚🎄",
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": [
         {
           "source_id": "watched-instagram-veudesoller",
@@ -7425,7 +7445,7 @@ window.SOLLER_ARA_DATA = {
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "Time to explore. Time to discover. Let's go Mallorca! 🏝️ Running, culture and adventure. All in one place: SÓLLER BEN…",
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -7448,7 +7468,7 @@ window.SOLLER_ARA_DATA = {
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "Càpsul.les del temps per obrir al 2030, si Déu vol... Encara falta... Idò ja veureu que aviat passa el temps…",
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -7471,7 +7491,7 @@ window.SOLLER_ARA_DATA = {
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "¿Te acuerdas de este momento? 🚋💛 Guarda el recuerdo… y empieza a imaginar tu próxima visita a Sóller en 2027…",
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -7494,7 +7514,7 @@ window.SOLLER_ARA_DATA = {
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "Aquest Nadal, recuperam la tradició oral rebuda de la gent gran i la memòria cultural del Nadal mallorquí amb una…",
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -7517,7 +7537,7 @@ window.SOLLER_ARA_DATA = {
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "🕯️ Quarta setmana d’Advent. L’amor viu en els petits gestos: una abraçada, una mirada o un somriure. Perquè la màgia…",
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -7580,7 +7600,7 @@ window.SOLLER_ARA_DATA = {
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "El departament d’hoteleria va organitzar el passat divendres el dinar de Nadal per al personal del nostre IES. Una saborosa…",
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -7603,7 +7623,7 @@ window.SOLLER_ARA_DATA = {
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "CROSS VIA VERDA CIUTAT DE MANACOR 2026 - VITA COCO TXALENTX CROS MALLORCA 26/27 - CAMPEONATO MALLORCA ESCOLAR INDIVIDUAL DE…",
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -7626,7 +7646,7 @@ window.SOLLER_ARA_DATA = {
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "🎨 **TENS TALENT CREATIU? AQUESTA ÉS LA TEVA OPORTUNITAT!** ✨ El Consell de Mallorca ha obert la convocatòria dels **PREMIS…",
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -7649,7 +7669,7 @@ window.SOLLER_ARA_DATA = {
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "MERCADET DE NADAL I ACTIVITAT INFANTIL❤️🍀🎄 Aquest cap de setmana hem tengut el mercadet de nadal a Sa Plaça, gràcies…",
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -7672,7 +7692,7 @@ window.SOLLER_ARA_DATA = {
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "🎁 Horari especial de Nadal Us desitgem unes molt bones festes! Recordeu que aquests dies canviam l'horari 👆👇 Moltes gràcies…",
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -7761,7 +7781,7 @@ window.SOLLER_ARA_DATA = {
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "L'Ajuntament de Fornalutx vos desitja un Bon Nadal i un bon Any Nou ple de salut i pau.",
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -7832,7 +7852,7 @@ window.SOLLER_ARA_DATA = {
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "🍄🌿 Descobrim el fascinant món dels bolets al Parc Natural de la Península de Llevant! El passat dissabte 19 de…",
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -7855,7 +7875,7 @@ window.SOLLER_ARA_DATA = {
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "🎨🎄 Avui horabaixa, feim lloc a la imaginació! Vos recordam que ens trobam a plaça amb els tallers i manualitats…",
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -7922,7 +7942,7 @@ window.SOLLER_ARA_DATA = {
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "Avui arriba el solstici d'hivern, el dia més curt de l'any. A la Serra de Tramuntana, la llum d'aquests dies…",
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -8025,7 +8045,7 @@ window.SOLLER_ARA_DATA = {
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "Nadal a Sóller · 21 de desembre Hi ha poques coses com veure un infant mostrar, ben orgullós, allò que…",
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -8168,7 +8188,7 @@ window.SOLLER_ARA_DATA = {
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "JUVENIL | PRIMERA DIVISIÓ CV MANACOR 3️⃣ CVS U ENERGIA SÓLLER 0️⃣ Les juvenils CVS U Energia Sóller han perdut…",
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -8327,7 +8347,7 @@ window.SOLLER_ARA_DATA = {
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "BENJAMÍ ALGAIDA VC 2️⃣ CVS MÓN NÀUTIC SÓLLER 1️⃣ Les benjamins CVS Món Nàutic Sóller acaben la lliga primeres, tot…",
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -8350,7 +8370,7 @@ window.SOLLER_ARA_DATA = {
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "TERCERA BALEAR CVS OBRES BALTON SÓLLER 3️⃣ RAFAL VELL B 1️⃣ Les senior CVS Obres Balton Sóller acaben la lliga…",
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -8413,7 +8433,7 @@ window.SOLLER_ARA_DATA = {
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "Bon dia!! Us desitjam molt bones festes, plenes de salut i alegria!!",
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -8436,7 +8456,7 @@ window.SOLLER_ARA_DATA = {
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "Previsió de Reserves d’estacionament🚫 / Tancaments ⛔️/ Ocupacions🚧 Per els dies 21 al 22/12/2026. (la procedència d’aquestes dades són…",
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -8459,7 +8479,7 @@ window.SOLLER_ARA_DATA = {
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "✨ A mitjanit, el Nadal sona a plaça! La Nit de Nadal, després de sopar amb la família, arriba el…",
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -8482,7 +8502,7 @@ window.SOLLER_ARA_DATA = {
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "Nadal a Sóller · 21 de desembre Hi ha poques coses com veure un infant mostrar, ben orgullós, allò que…",
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -8505,7 +8525,7 @@ window.SOLLER_ARA_DATA = {
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "🎅🎄Hi ha moments de Nadal que es queden guardats per sempre: els ulls brillants dels infants, les rialles nervioses, les…",
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -8528,7 +8548,7 @@ window.SOLLER_ARA_DATA = {
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "A les sessions d’Educació Física de 5è de primària hem treballat la fona. 👌 Un element emblemàtic de la nostra…",
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -8551,7 +8571,7 @@ window.SOLLER_ARA_DATA = {
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "Nou perfil de facebook de l’IES Guillem Colom Casasnovas. https://www.facebook.com/share/1ChenSEtQE/?mibextid=wwXIfr",
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -8574,7 +8594,7 @@ window.SOLLER_ARA_DATA = {
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "Festival de Nadales Memorial Maria Rosa . 2026",
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -8597,7 +8617,7 @@ window.SOLLER_ARA_DATA = {
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "FINAL FINAL FINAL‼️ ELS 3 PUNTS QUEDEN A CASA🏠 #passiópesportisoller⚓️🔵⚪️",
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -8619,7 +8639,7 @@ window.SOLLER_ARA_DATA = {
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -8642,7 +8662,7 @@ window.SOLLER_ARA_DATA = {
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "PRIMERA NACIONAL | JORNADA 12 CV SANT MARTÍ PALTRONETO 2️⃣ CVS TREN DE SÓLLER 3️⃣ [18-25/25-21/25-11/14-25/13-15] CVS Tren de Sóller…",
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -8665,7 +8685,7 @@ window.SOLLER_ARA_DATA = {
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "🚀✨ Aquest Nadal, ens enlairam amb la imaginació! Abans de la Nit de Nadal, els més petits tenen una missió…",
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -8688,7 +8708,7 @@ window.SOLLER_ARA_DATA = {
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "🎄🌊 Ahir, amb motiu de les festes de Nadal, el maritimmallorca va acollir una activitat molt especial per acostar les…",
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": [
         {
           "source_id": "watched-instagram-mespersoller",
@@ -8860,7 +8880,7 @@ window.SOLLER_ARA_DATA = {
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "Ahir vàrem viure ses matances de Seny i Sentit, i quin dia! 🐖❤️ Un dia de feina, de rialles i…",
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -8883,7 +8903,7 @@ window.SOLLER_ARA_DATA = {
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "DIA DE PARTIT⚓️🔵⚪️ Darrera jornada de l’any i volem que els 3 punts quedin a casa⚓️🔵⚪️ AFICIÓ, US ESPERAM🥁📢🏠",
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -8906,7 +8926,7 @@ window.SOLLER_ARA_DATA = {
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "🎅 Una carta entre les mans i tota la il·lusió del món Hi ha desitjos que s’escriuen amb lletres encara…",
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -8929,7 +8949,7 @@ window.SOLLER_ARA_DATA = {
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "Nadal a Sóller · 20 de desembre Hi ha cartes que es repassen fins al darrer moment i infants que…",
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -8952,7 +8972,7 @@ window.SOLLER_ARA_DATA = {
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "SUPERLLIGA 2 | JORNADA 12 INDESCAR ZARAGOZA 1️⃣ CVS U ENERGIA SÓLLER 3️⃣ [15-25/25-23/21-25/15-25] CVS U Energia Sóller suma els…",
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -8975,7 +8995,7 @@ window.SOLLER_ARA_DATA = {
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "A December Sunday in the Sóller valley, with orange groves glowing with ripe fruit and the mountains all around. The…",
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -9350,7 +9370,7 @@ window.SOLLER_ARA_DATA = {
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "INFANTIL | SEGONA DIVISIÓ CE SAGRAT COR 3️⃣ CVS AQUALIA SÓLLER 0️⃣ Les infantils CVS Aqualia Sóller han perdut 3…",
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -9373,7 +9393,7 @@ window.SOLLER_ARA_DATA = {
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "Nadal a Sóller · 20 de desembre Hi ha cartes que es repassen fins al darrer moment i infants que…",
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -9396,7 +9416,7 @@ window.SOLLER_ARA_DATA = {
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "CADET | SEGONA DIVISIÓ B VOLEY CIDE PALMA FUTURE 1️⃣ CVS SALSA PICANTE MARTÍNEZ SÓLLER 3️⃣ Les cadets CVS Salsa…",
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -9419,7 +9439,7 @@ window.SOLLER_ARA_DATA = {
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "SEGONA NACIONAL CV CIUTADELLA 3️⃣ CVS PIZZERIA LA CUARTETA SÓLLER 0️⃣ Les senior CVS Pizzeria La Cuarteta Sóller han perdut…",
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -9442,7 +9462,7 @@ window.SOLLER_ARA_DATA = {
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "CADET CVS BAR BINI SÓLLER 3️⃣ CV MAÓ 0️⃣ Els cadets CVS Bar Bini Sóller acaben la lliga i l'any…",
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -9465,7 +9485,7 @@ window.SOLLER_ARA_DATA = {
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "BENJAMÍ ESPORLES VC 3️⃣ CVS PORTAL SOCIOS SÓLLER 0️⃣ Les benjamins CVS Portal Socios Sóller han perdut 3 a 0…",
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -9488,7 +9508,7 @@ window.SOLLER_ARA_DATA = {
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "💚🎄El Grinch diu que no vengueu. Nosaltres vos hi esperam!! No li agraden els llums, les nadales ni tota aquesta…",
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": [
         {
           "source_id": "watched-instagram-mespersoller",
@@ -9520,7 +9540,7 @@ window.SOLLER_ARA_DATA = {
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "🎄✨ Aquest matí, la plaça s’ha convertit en un petit escenari per a la il·lusió! Amb el seu vestuari i…",
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -9543,7 +9563,7 @@ window.SOLLER_ARA_DATA = {
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "AFICIÓ‼️⚓️🔵⚪️ Us esperam demà al camp de Can Maiol per a animar a l’equip🥁📢🏠 VAMOS PORT⚓️🔵⚪️ #pasiópesportisóller🔵⚪️",
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": [
         {
           "source_id": "watched-instagram-cfsoller",
@@ -9695,7 +9715,7 @@ window.SOLLER_ARA_DATA = {
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "🎄TORNEIG DE PETANCA NADAL 2026 🎄 El passat diumenge, les pistes de Son Angelats varen acollir el tradicional Torneig de…",
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": [
         {
           "source_id": "watched-instagram-mespersoller",
@@ -9727,7 +9747,7 @@ window.SOLLER_ARA_DATA = {
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "🎄 Feim galletes, compartim Nadal! Arbres, estrelles i les formes que ens suggereixi la imaginació… Aquest dimarts vos convidam a…",
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -9750,7 +9770,7 @@ window.SOLLER_ARA_DATA = {
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "DEMÀ JUGAM! Ens desplaçam fins a Andratx per disputar la jornada 15, amb ganes de lluitar pels tres punts! 💪🏼…",
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": [
         {
           "source_id": "watched-instagram-mucbosoller",
@@ -9918,7 +9938,7 @@ window.SOLLER_ARA_DATA = {
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "BARTOMEU BARCELÓ I MIQUEL (1896-1951) «Els versos en castellà se m’esboldreguen entre les mans. Fins que no hi hagi llibertat…",
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -9941,7 +9961,7 @@ window.SOLLER_ARA_DATA = {
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "Nadal a Sóller · 19 de desembre Hi ha dissabtes que comencen acompanyant els més petits i acaben cantant amb…",
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -9964,7 +9984,7 @@ window.SOLLER_ARA_DATA = {
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "Sábado de compras navideñas en Sóller: comercios de toda la vida en el centro, productos del valle para regalar, como…",
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -9987,7 +10007,7 @@ window.SOLLER_ARA_DATA = {
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "CADET | PRIMERA DIVISIÓ ANKE MAYURQA VOLEY PALMA 2️⃣ CVS CONST. M. MORELL SÓLLER 3️⃣ Intens i irregular partit entre…",
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -10010,7 +10030,7 @@ window.SOLLER_ARA_DATA = {
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "INFANTIL | SEGONA DIVISIÓ B CV VILAFRANCA 3️⃣ CVS PINTURES M. ESTEVA SÓLLER 0️⃣ Les infantils CVS Pintures M. Esteva…",
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -10263,7 +10283,7 @@ window.SOLLER_ARA_DATA = {
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "ALEVÍ CVS T-LINK SÓLLER 0️⃣ CV SANT JOSEP 3️⃣ Molt bon partit dels nins de CVS T-Link Sóller contra CV…",
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -10330,7 +10350,7 @@ window.SOLLER_ARA_DATA = {
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "🍀🎱 Avui, el bingo ens ha reunit a la plaça per compartir una tarda diferent, amb gent de totes les…",
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -10353,7 +10373,7 @@ window.SOLLER_ARA_DATA = {
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "Nadal a Sóller · 19 de desembre Hi ha dissabtes que comencen acompanyant els més petits i acaben cantant amb…",
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -10376,7 +10396,7 @@ window.SOLLER_ARA_DATA = {
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "👦🏻✨ Demà matí, tenim una cita a plaça, petits i grans! A les 11.30 h, vos esperam a la plaça…",
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -10471,7 +10491,7 @@ window.SOLLER_ARA_DATA = {
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "🎄🎶 Avui a les classes de Son Angelats s’han sentit nadales i s’ha omplit tot d’esperit nadalenc! I és que…",
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -10514,7 +10534,7 @@ window.SOLLER_ARA_DATA = {
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "🎁✨ Ja tenim la 2a guanyadora de la campanya de Nadal “Coratge”! Avui hem celebrat el segon sorteig de les…",
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -10557,7 +10577,7 @@ window.SOLLER_ARA_DATA = {
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "🎄 Ens anam de vacances de Nadal! L'Espai Jove i el Centre d'Informació Jove tancam uns dies per descansar i…",
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -10580,7 +10600,7 @@ window.SOLLER_ARA_DATA = {
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "🙋🏻‍♂️🍀 Avui horabaixa, ens trobam a plaça per cantar bingo! A les 18.00 h, vos esperam a la plaça Constitució…",
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -10922,7 +10942,7 @@ window.SOLLER_ARA_DATA = {
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "✨🕯️ Hem celebrat l’Advent al nostre col·legi, preparant amb il·lusió el nostre oasi per a l’arribada de Jesús 🌿❤️ Un…",
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -11041,7 +11061,7 @@ window.SOLLER_ARA_DATA = {
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "🏆✨ Campions 2025: orgull de poble i d’esport! Dissabte passat vàrem compartir una vetllada de reconeixement als esportistes, clubs i…",
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -11132,7 +11152,7 @@ window.SOLLER_ARA_DATA = {
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "Fa una estona hem tengut l'oportunitat de connectar amb Eloy Moreno, autor de \"Invisible\" per conèixer detalls del seu llibre…",
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -11275,7 +11295,7 @@ window.SOLLER_ARA_DATA = {
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "Nadal a Sóller · 18 de desembre Avui encetam el cap de setmana amb una proposta per trobar-nos, riure i…",
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -11418,7 +11438,7 @@ window.SOLLER_ARA_DATA = {
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "Sóller ja fa olor de Nadal: llums als carrers, aparadors guarnits i la plaça vestida de festa. Un cafè calent…",
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -11829,7 +11849,7 @@ window.SOLLER_ARA_DATA = {
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "🎄✨ Nadal i Natura al MUCBO: una jornada plena de màgia i participació! El passat 13 de desembre vàrem celebrar…",
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -11920,7 +11940,7 @@ window.SOLLER_ARA_DATA = {
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "🎄✨ CANTADA DE NADALES ✨🎄 Un any més vos convidam a gaudir de la nostra tradicional cantada de nadales, una…",
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -11943,7 +11963,7 @@ window.SOLLER_ARA_DATA = {
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "Nadal a Sóller · 18 de desembre Demà encetam el cap de setmana amb una proposta per trobar-nos, riure i…",
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -11966,7 +11986,7 @@ window.SOLLER_ARA_DATA = {
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "📚📷 Hi ha fotografies que ens ajuden a recordar i d’altres que ens mostren un Sóller que no hem conegut…",
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -11989,7 +12009,7 @@ window.SOLLER_ARA_DATA = {
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "🎨🎄 Mans petites, idees grans! Un poc d’imaginació i les ganes de provar, crear i fer alguna cosa ben seva…",
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -12036,7 +12056,7 @@ window.SOLLER_ARA_DATA = {
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "Aquest dissabte passat vàrem gaudir d’una jornada ben especial🐴 Vam poder aprendre sobre els cavalls i a cuidar-los 🫂. Els…",
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -12059,7 +12079,7 @@ window.SOLLER_ARA_DATA = {
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "🚋✨ Aquestes festes, tornam a tenir TRAMNIT! La Regidoria de Festes ha gestionat un any més un servei especial de…",
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -12082,7 +12102,7 @@ window.SOLLER_ARA_DATA = {
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "🎅💌 Ja teniu la carta preparada? El Pare Noel ve a Sóller! Aquest diumenge, els més petits podran acostar-se al…",
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -12105,7 +12125,7 @@ window.SOLLER_ARA_DATA = {
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "📚💫El talent de la nostra vall continua traspassant fronteres! Des de l’Ajuntament de Sóller volem felicitar l’escriptora fornalutxenca…",
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -12248,7 +12268,7 @@ window.SOLLER_ARA_DATA = {
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "👎🏾Menys comissions informatives. 👎🏾Manca d'accés als expedients. 👎🏼Silenci davant les nostres peticions per registre. 👎Desestimació de…",
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": [
         {
           "source_id": "watched-instagram-ajuntament_de_soller",
@@ -12304,7 +12324,7 @@ window.SOLLER_ARA_DATA = {
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "Festa de l'Estendard a Sóller! ​Un any més, celebram la nostra història i tradició amb la representació de La Colcada…",
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -12327,7 +12347,7 @@ window.SOLLER_ARA_DATA = {
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "Ara que ja és època de festes de Nadal, hi han molts díes que, pels que ja tenim una edat…",
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -12350,7 +12370,7 @@ window.SOLLER_ARA_DATA = {
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "🏡Cada barriada té les seves particularitats, necessitats i inquietuds, i ningú les coneix millor que les persones que hi viuen…",
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -12373,7 +12393,7 @@ window.SOLLER_ARA_DATA = {
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "👉 HORARIS DE LA JORNADA d’aquest cap de setmana! joventutmariana 🏀👏! 👉 HORARIOS DE LA JORNADA de este fin de…",
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -12396,7 +12416,7 @@ window.SOLLER_ARA_DATA = {
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "JORNADA 13‼️ 📅DIUMENGE 20 DE DESEMBRE A LES 12:45⏰ 🏟️ Camp de futbol de Can Maiol Tornam a casa amb…",
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": [
         {
           "source_id": "watched-instagram-cfsoller",
@@ -12428,7 +12448,7 @@ window.SOLLER_ARA_DATA = {
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "Com que tenim la gran sort de tenir un meravellós Museu de Ciències Naturals a Sóller, hem anat a fer…",
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -12823,7 +12843,7 @@ window.SOLLER_ARA_DATA = {
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "Aquest horabaixa, Pere Andreo i Antoni Quetglas ens acompanyaran per presentar «Sóller inèdit». Vos convidam a escoltar-los i compartir…",
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -12846,7 +12866,7 @@ window.SOLLER_ARA_DATA = {
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "Nadal a Sóller · 17 de desembre Entre les trobades i els preparatius d’aquests dies, també hi ha temps per…",
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -12869,7 +12889,7 @@ window.SOLLER_ARA_DATA = {
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "A ride for every generation: grandparents sharing memories, children waving from the open windows and the sea appearing at the…",
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -12892,7 +12912,7 @@ window.SOLLER_ARA_DATA = {
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "🦋 Peça del mes de desembre: la siurelleta (Utetheisa pulchella) 🦋 Una papallona que sembla un siurell mallorquí! La siurelleta…",
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": [
         {
           "source_id": "watched-instagram-cfsoller",
@@ -12939,7 +12959,7 @@ window.SOLLER_ARA_DATA = {
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": [
         {
           "source_id": "watched-instagram-veudesoller",
@@ -13091,7 +13111,7 @@ window.SOLLER_ARA_DATA = {
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "🌺 PLANTA DEL MES DE DESEMBRE: Una joia de la laurisilva canària al Jardí Botànic de Sóller! El bicácaro és…",
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": [
         {
           "source_id": "watched-instagram-cfsoller",
@@ -13257,7 +13277,7 @@ window.SOLLER_ARA_DATA = {
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "Calendari per aquesta setmana!",
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": [
         {
           "source_id": "watched-instagram-cfportdesoller",
@@ -13305,7 +13325,7 @@ window.SOLLER_ARA_DATA = {
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "AGENDA DE PARTITS | DEL 18 AL 20 DE DESEMBRE I amb un no res ha arribat el darrer cap…",
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -13351,7 +13371,7 @@ window.SOLLER_ARA_DATA = {
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -13373,7 +13393,7 @@ window.SOLLER_ARA_DATA = {
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -13395,7 +13415,7 @@ window.SOLLER_ARA_DATA = {
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -13417,7 +13437,7 @@ window.SOLLER_ARA_DATA = {
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -13439,7 +13459,7 @@ window.SOLLER_ARA_DATA = {
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": [
         {
           "source_id": "watched-instagram-ajuntament_de_soller",
@@ -13606,7 +13626,7 @@ window.SOLLER_ARA_DATA = {
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -13628,7 +13648,7 @@ window.SOLLER_ARA_DATA = {
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -14078,7 +14098,7 @@ window.SOLLER_ARA_DATA = {
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -14100,7 +14120,7 @@ window.SOLLER_ARA_DATA = {
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -14146,7 +14166,7 @@ window.SOLLER_ARA_DATA = {
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -14168,7 +14188,7 @@ window.SOLLER_ARA_DATA = {
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -14190,7 +14210,7 @@ window.SOLLER_ARA_DATA = {
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -14232,7 +14252,7 @@ window.SOLLER_ARA_DATA = {
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -14254,7 +14274,7 @@ window.SOLLER_ARA_DATA = {
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -14276,7 +14296,7 @@ window.SOLLER_ARA_DATA = {
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -14342,7 +14362,7 @@ window.SOLLER_ARA_DATA = {
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -14384,7 +14404,7 @@ window.SOLLER_ARA_DATA = {
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -14779,7 +14799,7 @@ window.SOLLER_ARA_DATA = {
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": [
         {
           "source_id": "watched-instagram-mespersoller",
@@ -15120,7 +15140,7 @@ window.SOLLER_ARA_DATA = {
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": [
         {
           "source_id": "watched-instagram-cfsoller",
@@ -15289,7 +15309,7 @@ window.SOLLER_ARA_DATA = {
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -15331,7 +15351,7 @@ window.SOLLER_ARA_DATA = {
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -15353,7 +15373,7 @@ window.SOLLER_ARA_DATA = {
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -15375,7 +15395,7 @@ window.SOLLER_ARA_DATA = {
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -15397,7 +15417,7 @@ window.SOLLER_ARA_DATA = {
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -15419,7 +15439,7 @@ window.SOLLER_ARA_DATA = {
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": [
         {
           "source_id": "watched-instagram-mucbosoller",
@@ -15466,7 +15486,7 @@ window.SOLLER_ARA_DATA = {
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -15488,7 +15508,7 @@ window.SOLLER_ARA_DATA = {
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": [
         {
           "source_id": "watched-instagram-mespersoller",
@@ -15519,7 +15539,7 @@ window.SOLLER_ARA_DATA = {
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -15541,7 +15561,7 @@ window.SOLLER_ARA_DATA = {
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -15583,7 +15603,7 @@ window.SOLLER_ARA_DATA = {
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -15605,7 +15625,7 @@ window.SOLLER_ARA_DATA = {
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -15627,7 +15647,7 @@ window.SOLLER_ARA_DATA = {
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": [
         {
           "source_id": "watched-instagram-mespersoller",
@@ -15785,7 +15805,7 @@ window.SOLLER_ARA_DATA = {
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -15827,7 +15847,7 @@ window.SOLLER_ARA_DATA = {
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -15849,7 +15869,7 @@ window.SOLLER_ARA_DATA = {
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -15871,7 +15891,7 @@ window.SOLLER_ARA_DATA = {
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -15893,7 +15913,7 @@ window.SOLLER_ARA_DATA = {
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -15915,7 +15935,7 @@ window.SOLLER_ARA_DATA = {
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -16270,7 +16290,7 @@ window.SOLLER_ARA_DATA = {
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": [
         {
           "source_id": "watched-instagram-mespersoller",
@@ -16301,7 +16321,7 @@ window.SOLLER_ARA_DATA = {
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -16323,7 +16343,7 @@ window.SOLLER_ARA_DATA = {
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -16365,7 +16385,7 @@ window.SOLLER_ARA_DATA = {
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -16387,7 +16407,7 @@ window.SOLLER_ARA_DATA = {
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -16409,7 +16429,7 @@ window.SOLLER_ARA_DATA = {
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": [
         {
           "source_id": "watched-instagram-mespersoller",
@@ -16440,7 +16460,7 @@ window.SOLLER_ARA_DATA = {
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": [
         {
           "source_id": "watched-instagram-mucbosoller",
@@ -16479,7 +16499,7 @@ window.SOLLER_ARA_DATA = {
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -16501,7 +16521,7 @@ window.SOLLER_ARA_DATA = {
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -16523,7 +16543,7 @@ window.SOLLER_ARA_DATA = {
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -16545,7 +16565,7 @@ window.SOLLER_ARA_DATA = {
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -16567,7 +16587,7 @@ window.SOLLER_ARA_DATA = {
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -16629,7 +16649,7 @@ window.SOLLER_ARA_DATA = {
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -16651,7 +16671,7 @@ window.SOLLER_ARA_DATA = {
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -16673,7 +16693,7 @@ window.SOLLER_ARA_DATA = {
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": [
         {
           "source_id": "watched-instagram-mespersoller",
@@ -16704,7 +16724,7 @@ window.SOLLER_ARA_DATA = {
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": [
         {
           "source_id": "watched-instagram-mespersoller",
@@ -16735,7 +16755,7 @@ window.SOLLER_ARA_DATA = {
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -16779,7 +16799,7 @@ window.SOLLER_ARA_DATA = {
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": [
         {
           "source_id": "watched-instagram-ajuntament_de_soller",
@@ -16890,7 +16910,7 @@ window.SOLLER_ARA_DATA = {
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -16912,7 +16932,7 @@ window.SOLLER_ARA_DATA = {
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -16934,7 +16954,7 @@ window.SOLLER_ARA_DATA = {
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -16956,7 +16976,7 @@ window.SOLLER_ARA_DATA = {
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -16978,7 +16998,7 @@ window.SOLLER_ARA_DATA = {
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -17000,7 +17020,7 @@ window.SOLLER_ARA_DATA = {
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -17042,7 +17062,7 @@ window.SOLLER_ARA_DATA = {
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": [
         {
           "source_id": "watched-instagram-veudesoller",
@@ -17193,7 +17213,7 @@ window.SOLLER_ARA_DATA = {
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -17215,7 +17235,7 @@ window.SOLLER_ARA_DATA = {
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": [
         {
           "source_id": "watched-instagram-mespersoller",
@@ -17246,7 +17266,7 @@ window.SOLLER_ARA_DATA = {
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -17268,7 +17288,7 @@ window.SOLLER_ARA_DATA = {
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -17321,7 +17341,7 @@ window.SOLLER_ARA_DATA = {
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -17343,7 +17363,7 @@ window.SOLLER_ARA_DATA = {
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -17365,7 +17385,7 @@ window.SOLLER_ARA_DATA = {
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -17387,7 +17407,7 @@ window.SOLLER_ARA_DATA = {
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -17409,7 +17429,7 @@ window.SOLLER_ARA_DATA = {
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -17542,7 +17562,7 @@ window.SOLLER_ARA_DATA = {
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -17564,7 +17584,7 @@ window.SOLLER_ARA_DATA = {
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -17586,7 +17606,7 @@ window.SOLLER_ARA_DATA = {
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -17608,7 +17628,7 @@ window.SOLLER_ARA_DATA = {
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -17630,7 +17650,7 @@ window.SOLLER_ARA_DATA = {
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -17652,7 +17672,7 @@ window.SOLLER_ARA_DATA = {
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -17674,7 +17694,7 @@ window.SOLLER_ARA_DATA = {
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -17696,7 +17716,7 @@ window.SOLLER_ARA_DATA = {
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -17718,7 +17738,7 @@ window.SOLLER_ARA_DATA = {
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -17779,7 +17799,7 @@ window.SOLLER_ARA_DATA = {
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": [
         {
           "source_id": "watched-instagram-mespersoller",
@@ -17818,7 +17838,7 @@ window.SOLLER_ARA_DATA = {
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": [
         {
           "source_id": "watched-instagram-mespersoller",
@@ -17849,7 +17869,7 @@ window.SOLLER_ARA_DATA = {
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": [
         {
           "source_id": "watched-instagram-cfsoller",
@@ -18190,7 +18210,7 @@ window.SOLLER_ARA_DATA = {
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -18212,7 +18232,7 @@ window.SOLLER_ARA_DATA = {
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -18357,7 +18377,7 @@ window.SOLLER_ARA_DATA = {
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -18379,7 +18399,7 @@ window.SOLLER_ARA_DATA = {
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": [
         {
           "source_id": "watched-instagram-mespersoller",
@@ -18452,7 +18472,7 @@ window.SOLLER_ARA_DATA = {
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": [
         {
           "source_id": "watched-instagram-cfportdesoller",
@@ -18499,7 +18519,7 @@ window.SOLLER_ARA_DATA = {
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": [
         {
           "source_id": "watched-instagram-mespersoller",
@@ -18673,7 +18693,7 @@ window.SOLLER_ARA_DATA = {
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": [
         {
           "source_id": "watched-instagram-cfsoller",
@@ -18763,7 +18783,7 @@ window.SOLLER_ARA_DATA = {
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -18785,7 +18805,7 @@ window.SOLLER_ARA_DATA = {
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -18838,7 +18858,7 @@ window.SOLLER_ARA_DATA = {
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -18860,7 +18880,7 @@ window.SOLLER_ARA_DATA = {
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -19054,7 +19074,7 @@ window.SOLLER_ARA_DATA = {
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -19163,7 +19183,7 @@ window.SOLLER_ARA_DATA = {
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": [
         {
           "source_id": "watched-instagram-mespersoller",
@@ -19194,7 +19214,7 @@ window.SOLLER_ARA_DATA = {
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -19541,7 +19561,7 @@ window.SOLLER_ARA_DATA = {
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": [
         {
           "source_id": "watched-instagram-ppdesoller",
@@ -19778,7 +19798,7 @@ window.SOLLER_ARA_DATA = {
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": [
         {
           "source_id": "watched-instagram-mespersoller",
@@ -19809,7 +19829,7 @@ window.SOLLER_ARA_DATA = {
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": [
         {
           "source_id": "watched-instagram-ppdesoller",
@@ -20008,7 +20028,7 @@ window.SOLLER_ARA_DATA = {
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": [
         {
           "source_id": "watched-instagram-mespersoller",
@@ -20039,7 +20059,7 @@ window.SOLLER_ARA_DATA = {
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -20346,7 +20366,7 @@ window.SOLLER_ARA_DATA = {
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -20368,7 +20388,7 @@ window.SOLLER_ARA_DATA = {
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -20390,7 +20410,7 @@ window.SOLLER_ARA_DATA = {
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -20412,7 +20432,7 @@ window.SOLLER_ARA_DATA = {
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -20434,7 +20454,7 @@ window.SOLLER_ARA_DATA = {
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -20456,7 +20476,7 @@ window.SOLLER_ARA_DATA = {
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -20478,7 +20498,7 @@ window.SOLLER_ARA_DATA = {
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": [
         {
           "source_id": "watched-instagram-cfsoller",
@@ -20539,7 +20559,7 @@ window.SOLLER_ARA_DATA = {
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -20561,7 +20581,7 @@ window.SOLLER_ARA_DATA = {
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -20583,7 +20603,7 @@ window.SOLLER_ARA_DATA = {
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -20605,7 +20625,7 @@ window.SOLLER_ARA_DATA = {
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -20627,7 +20647,7 @@ window.SOLLER_ARA_DATA = {
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -20934,7 +20954,7 @@ window.SOLLER_ARA_DATA = {
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -20956,7 +20976,7 @@ window.SOLLER_ARA_DATA = {
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -20978,7 +20998,7 @@ window.SOLLER_ARA_DATA = {
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -21000,7 +21020,7 @@ window.SOLLER_ARA_DATA = {
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -21022,7 +21042,7 @@ window.SOLLER_ARA_DATA = {
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -21044,7 +21064,7 @@ window.SOLLER_ARA_DATA = {
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -21066,7 +21086,7 @@ window.SOLLER_ARA_DATA = {
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -21088,7 +21108,7 @@ window.SOLLER_ARA_DATA = {
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -21110,7 +21130,7 @@ window.SOLLER_ARA_DATA = {
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -21275,7 +21295,7 @@ window.SOLLER_ARA_DATA = {
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -21319,7 +21339,7 @@ window.SOLLER_ARA_DATA = {
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -21341,7 +21361,7 @@ window.SOLLER_ARA_DATA = {
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": [
         {
           "source_id": "watched-instagram-mespersoller",
@@ -21372,7 +21392,7 @@ window.SOLLER_ARA_DATA = {
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": [
         {
           "source_id": "watched-instagram-mespersoller",
@@ -21411,7 +21431,7 @@ window.SOLLER_ARA_DATA = {
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -21502,7 +21522,7 @@ window.SOLLER_ARA_DATA = {
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -21524,7 +21544,7 @@ window.SOLLER_ARA_DATA = {
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -21586,7 +21606,7 @@ window.SOLLER_ARA_DATA = {
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -21607,7 +21627,7 @@ window.SOLLER_ARA_DATA = {
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": [
         {
           "source_id": "watched-instagram-mespersoller",
@@ -21637,7 +21657,7 @@ window.SOLLER_ARA_DATA = {
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -21658,7 +21678,7 @@ window.SOLLER_ARA_DATA = {
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -21679,7 +21699,7 @@ window.SOLLER_ARA_DATA = {
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": [
         {
           "source_id": "watched-instagram-veudesoller",
@@ -21881,7 +21901,7 @@ window.SOLLER_ARA_DATA = {
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -22064,7 +22084,7 @@ window.SOLLER_ARA_DATA = {
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": [
         {
           "source_id": "watched-instagram-mucbosoller",
@@ -22216,7 +22236,7 @@ window.SOLLER_ARA_DATA = {
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -22257,7 +22277,7 @@ window.SOLLER_ARA_DATA = {
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -22278,7 +22298,7 @@ window.SOLLER_ARA_DATA = {
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -22299,7 +22319,7 @@ window.SOLLER_ARA_DATA = {
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -22320,7 +22340,7 @@ window.SOLLER_ARA_DATA = {
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": [
         {
           "source_id": "watched-instagram-mespersoller",
@@ -22350,7 +22370,7 @@ window.SOLLER_ARA_DATA = {
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -22391,7 +22411,7 @@ window.SOLLER_ARA_DATA = {
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -22412,7 +22432,7 @@ window.SOLLER_ARA_DATA = {
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -22433,7 +22453,7 @@ window.SOLLER_ARA_DATA = {
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -22454,7 +22474,7 @@ window.SOLLER_ARA_DATA = {
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": [
         {
           "source_id": "watched-instagram-mespersoller",
@@ -22484,7 +22504,7 @@ window.SOLLER_ARA_DATA = {
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": [
         {
           "source_id": "watched-instagram-mespersoller",
@@ -22514,7 +22534,7 @@ window.SOLLER_ARA_DATA = {
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -22535,7 +22555,7 @@ window.SOLLER_ARA_DATA = {
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -22556,7 +22576,7 @@ window.SOLLER_ARA_DATA = {
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -22577,7 +22597,7 @@ window.SOLLER_ARA_DATA = {
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -22598,7 +22618,7 @@ window.SOLLER_ARA_DATA = {
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": [
         {
           "source_id": "watched-instagram-mespersoller",
@@ -22628,7 +22648,7 @@ window.SOLLER_ARA_DATA = {
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -22649,7 +22669,7 @@ window.SOLLER_ARA_DATA = {
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -22740,7 +22760,7 @@ window.SOLLER_ARA_DATA = {
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -22801,7 +22821,7 @@ window.SOLLER_ARA_DATA = {
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -22822,7 +22842,7 @@ window.SOLLER_ARA_DATA = {
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": [
         {
           "source_id": "watched-instagram-mespersoller",
@@ -22852,7 +22872,7 @@ window.SOLLER_ARA_DATA = {
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": [
         {
           "source_id": "watched-instagram-mespersoller",
@@ -22882,7 +22902,7 @@ window.SOLLER_ARA_DATA = {
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": [
         {
           "source_id": "watched-instagram-mespersoller",
@@ -22912,7 +22932,7 @@ window.SOLLER_ARA_DATA = {
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": [
         {
           "source_id": "watched-instagram-mespersoller",
@@ -22950,7 +22970,7 @@ window.SOLLER_ARA_DATA = {
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": [
         {
           "source_id": "watched-instagram-mespersoller",
@@ -23029,7 +23049,7 @@ window.SOLLER_ARA_DATA = {
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": [
         {
           "source_id": "watched-instagram-mespersoller",
@@ -23089,7 +23109,7 @@ window.SOLLER_ARA_DATA = {
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -23110,7 +23130,7 @@ window.SOLLER_ARA_DATA = {
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": [
         {
           "source_id": "watched-instagram-mespersoller",
@@ -23140,7 +23160,7 @@ window.SOLLER_ARA_DATA = {
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": [
         {
           "source_id": "watched-instagram-mespersoller",
@@ -23240,7 +23260,7 @@ window.SOLLER_ARA_DATA = {
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -23301,7 +23321,7 @@ window.SOLLER_ARA_DATA = {
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -23322,7 +23342,7 @@ window.SOLLER_ARA_DATA = {
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -23343,7 +23363,7 @@ window.SOLLER_ARA_DATA = {
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": [
         {
           "source_id": "watched-instagram-mespersoller",
@@ -23373,7 +23393,7 @@ window.SOLLER_ARA_DATA = {
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -23488,7 +23508,7 @@ window.SOLLER_ARA_DATA = {
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -23529,7 +23549,7 @@ window.SOLLER_ARA_DATA = {
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -23550,7 +23570,7 @@ window.SOLLER_ARA_DATA = {
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": [
         {
           "source_id": "watched-instagram-ajuntament_de_soller",
@@ -23797,7 +23817,7 @@ window.SOLLER_ARA_DATA = {
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -23934,7 +23954,7 @@ window.SOLLER_ARA_DATA = {
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -23955,7 +23975,7 @@ window.SOLLER_ARA_DATA = {
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -23976,7 +23996,7 @@ window.SOLLER_ARA_DATA = {
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": [
         {
           "source_id": "watched-instagram-mespersoller",
@@ -24176,7 +24196,7 @@ window.SOLLER_ARA_DATA = {
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -24197,7 +24217,7 @@ window.SOLLER_ARA_DATA = {
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -24218,7 +24238,7 @@ window.SOLLER_ARA_DATA = {
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": [
         {
           "source_id": "watched-instagram-ajuntament_de_soller",
@@ -24326,7 +24346,7 @@ window.SOLLER_ARA_DATA = {
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -24347,7 +24367,7 @@ window.SOLLER_ARA_DATA = {
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -24390,7 +24410,7 @@ window.SOLLER_ARA_DATA = {
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": [
         {
           "source_id": "watched-instagram-mespersoller",
@@ -24420,7 +24440,7 @@ window.SOLLER_ARA_DATA = {
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -24441,7 +24461,7 @@ window.SOLLER_ARA_DATA = {
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -24462,7 +24482,7 @@ window.SOLLER_ARA_DATA = {
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -24483,7 +24503,7 @@ window.SOLLER_ARA_DATA = {
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -24504,7 +24524,7 @@ window.SOLLER_ARA_DATA = {
       "rights_status": "platform_embed",
       "image_allowed": false,
       "watch_instagram": true,
-      "watch_active": true,
+      "watch_active": false,
       "related_sources": []
     },
     {
@@ -31586,7 +31606,7 @@ window.SOLLER_ARA_DATA = {
       "related_sources": []
     }
   ],
-  "sources_checked_at": "2027-01-01T20:07:11.147960+00:00",
-  "fetched_at": "2027-01-01T20:07:11.147960+00:00",
+  "sources_checked_at": "2027-01-01T20:54:09.224275+00:00",
+  "fetched_at": "2027-01-01T20:54:09.224275+00:00",
   "watch_scheduled_at": "2027-01-01T20:07:02.561080+00:00"
 };
