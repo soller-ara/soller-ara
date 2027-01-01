@@ -9811,6 +9811,27 @@
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "🎆💙 FELIÇ ANY 2027! 💙🎆 Des del Poliesportiu Son Angelats volem desitjar-vos un any nou ple de salut, felicitat i…"
+    },
+    {
+      "id": "watch-ig-73f7b162536b62a44115",
+      "source_id": "watched-instagram-trendesoller",
+      "source": "Tren de Sóller",
+      "source_type": "social",
+      "platform": "Instagram",
+      "account": "@trendesoller",
+      "language": "es",
+      "category": "services",
+      "locality": "Sóller",
+      "published_at": "2027-01-01T09:00:10+00:00",
+      "collected_at": "2027-01-01T10:06:39.657690+00:00",
+      "title": "Publicación de Tren de Sóller",
+      "summary": "La publicación trata de el transporte. Referencias: Feliz, Empieza, año, nuevo.",
+      "url": "https://www.instagram.com/p/Dhpbh_9pG_k/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "image_allowed": false,
+      "watch_instagram": true,
+      "instagram_caption": "¡Feliz 2027! Empieza un año nuevo y, con él, otro capítulo de una historia que arrancó en 1912. Gracias por…"
     }
   ],
   "seen": [
@@ -10296,7 +10317,8 @@
     "DhnGkgxoNhZ",
     "DhnTzGFgLq1",
     "DhnbeElgvFA",
-    "DhoZxqCubU5"
+    "DhoZxqCubU5",
+    "Dhpbh_9pG_k"
   ],
   "started_at": "2026-12-03T16:56:48.333107+00:00"
 }
