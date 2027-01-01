@@ -1,31 +1,12 @@
 {
   "version": 1,
   "enabled": true,
-  "generated_at": "2027-01-01T13:06:44.885745+00:00",
+  "generated_at": "2027-01-01T14:06:12.498793+00:00",
   "entries": [
     {
-      "post_id": "watch-ig-6d2c398defe4ef285a30",
-      "title": "Publicación de Corriola Teatre",
-      "summary": "La publicación menciona: ESPEREM, VENGUI, TAN, RODAT, AQUESTS.",
-      "source": "Corriola Teatre",
-      "source_id": "watched-instagram-corriolateatresoller",
-      "source_type": "social",
-      "category": "news",
-      "language": "es",
-      "published_at": "2027-01-01T11:26:51+00:00",
-      "original_url": "https://www.instagram.com/reel/DhprFUVSqTH/",
-      "content_policy": "generated_social_summary",
-      "rights_status": "platform_embed",
-      "platforms": [
-        "facebook"
-      ],
-      "image_url": "",
-      "watch_instagram": true
-    },
-    {
-      "post_id": "eaa618c4df23a4826382",
-      "title": "Aviso. Nivel amarillo. Vientos. Sierra Tramontana",
-      "summary": "Aviso de rachas máximas de nivel amarillo de 06:00 02-01-2027 CET (UTC+1) a 15:59 02-01-2027 CET (UTC+1).",
+      "post_id": "fb17febc5ef0a9ca34ad",
+      "title": "Aviso. Nivel amarillo. Costeros. Sierra Tramontana",
+      "summary": "Aviso de costeros de nivel amarillo de 06:00 02-01-2027 CET (UTC+1) a 23:59 02-01-2027 CET (UTC+1).",
       "source": "AEMET · Serra de Tramuntana",
       "source_id": "aemet-avisos-mallorca",
       "source_type": "official",
@@ -34,15 +15,15 @@
       "published_at": "2027-01-01T10:09:17+00:00",
       "alert_status": "scheduled",
       "alert_valid_from": "2027-01-02T05:00:00+00:00",
-      "alert_valid_until": "2027-01-02T14:59:00+00:00",
-      "original_url": "https://www.aemet.es/documentos_d/eltiempo/prediccion/avisos/cap/Z_CAP_C_LEMM_20270101100917_AFAZ645401VIRM0215.xml",
+      "alert_valid_until": "2027-01-02T22:59:00+00:00",
+      "original_url": "https://www.aemet.es/documentos_d/eltiempo/prediccion/avisos/cap/Z_CAP_C_LEMM_20270101100917_AFAZ645401COCO0223.xml",
       "content_policy": "short_factual_excerpt",
       "rights_status": "reuse_authorized_with_attribution",
       "platforms": [
         "facebook",
         "instagram"
       ],
-      "image_url": "https://soller-ara.github.io/soller-ara/assets/generated/social/eaa618c4df23a4826382.jpg"
+      "image_url": "https://soller-ara.github.io/soller-ara/assets/generated/social/fb17febc5ef0a9ca34ad.jpg"
     }
   ]
 }
