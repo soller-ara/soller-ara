@@ -9874,6 +9874,27 @@
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "🥰✨ Que el 2027 ens dugui salut, il·lusió i temps per compartir amb les persones que estimam. Un any per…"
+    },
+    {
+      "id": "watch-ig-6d2c398defe4ef285a30",
+      "source_id": "watched-instagram-corriolateatresoller",
+      "source": "Corriola Teatre",
+      "source_type": "social",
+      "platform": "Instagram",
+      "account": "@corriolateatresoller",
+      "language": "es",
+      "category": "news",
+      "locality": "Sóller",
+      "published_at": "2027-01-01T11:26:51+00:00",
+      "collected_at": "2027-01-01T13:06:35.780301+00:00",
+      "title": "Publicación de Corriola Teatre",
+      "summary": "La publicación menciona: ESPEREM, VENGUI, TAN, RODAT, AQUESTS.",
+      "url": "https://www.instagram.com/reel/DhprFUVSqTH/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "image_allowed": false,
+      "watch_instagram": true,
+      "instagram_caption": "ESPEREM QUE EL 2027 VENGUI TAN RODAT CON AQUESTS DOS🤣 SALUT, AMOR, FELICITAT, PROSPERITAT I VISCA AL TEATRE❤️ #2027 #salut…"
     }
   ],
   "seen": [
@@ -10362,7 +10383,8 @@
     "DhoZxqCubU5",
     "Dhpbh_9pG_k",
     "Dhpf2HVBFOa",
-    "Dhpg3BvgNKL"
+    "Dhpg3BvgNKL",
+    "DhprFUVSqTH"
   ],
   "started_at": "2026-12-03T16:56:48.333107+00:00"
 }
