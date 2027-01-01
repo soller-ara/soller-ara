@@ -1,12 +1,12 @@
 {
   "version": 1,
   "month": "2027-01",
-  "requests_this_month": 44,
-  "credits": 0.9972718075000091,
-  "refilled_at": "2027-01-01T14:00:36.670416+00:00",
+  "requests_this_month": 47,
+  "credits": 0.9985575608333424,
+  "refilled_at": "2027-01-01T15:00:38.213320+00:00",
   "queries": {
     "Sóller": {
-      "checked_at": "2027-01-01T13:00:34.780675+00:00",
+      "checked_at": "2027-01-01T15:00:38.213320+00:00",
       "results": [
         {
           "title": "¿El 12 de septiembre o el 31 de diciembre? Por qué Mallorca tiene dos fechas para celebrar su Diada",
@@ -604,7 +604,7 @@
       ]
     },
     "Fornalutx": {
-      "checked_at": "2027-01-01T13:00:34.780675+00:00",
+      "checked_at": "2027-01-01T15:00:38.213320+00:00",
       "results": [
         {
           "title": "Los pueblos de Mallorca que tendrán hasta seis días seguidos de fiesta en 2027 sin pedir vacaciones",
@@ -651,7 +651,7 @@
       ]
     },
     "Biniaraix": {
-      "checked_at": "2027-01-01T13:00:34.780675+00:00",
+      "checked_at": "2027-01-01T15:00:38.213320+00:00",
       "results": []
     },
     "Deià": {
