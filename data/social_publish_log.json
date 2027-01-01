@@ -18477,23 +18477,6 @@
     {
       "post_id": "e38875ade2854044edaa",
       "platform": "instagram",
-      "status": "publishing",
-      "remote_id": "",
-      "remote_url": "",
-      "title": "El Torneig de Nadal serà del 26 al 30 de desembre",
-      "post_url": "https://www.elsoller.cat/soller/esports/2026/12/04/354893/torneig-nadal-sera-del-desembre.html",
-      "source": "Setmanari Sóller",
-      "source_id": "setmanari-soller",
-      "mode": "automatic_collected",
-      "recorded_at": "2026-12-04T11:08:36.594150+00:00",
-      "error": "",
-      "retry_requested": true,
-      "container_id": "18129853339905740",
-      "stage": "media_publish"
-    },
-    {
-      "post_id": "e38875ade2854044edaa",
-      "platform": "instagram",
       "status": "success",
       "remote_id": "18119834924521119",
       "remote_url": "https://www.instagram.com/p/Dghj98BGry1/",
@@ -32992,6 +32975,20 @@
       "source_id": "watched-instagram-ajuntamentdefornalutx",
       "mode": "automatic_collected",
       "recorded_at": "2027-01-01T17:07:46.475249+00:00",
+      "error": "No se pudo consultar la vista previa en Meta (RuntimeError) [code=10, subcode=None]."
+    },
+    {
+      "post_id": "watch-ig-a729dc848c453364a76a",
+      "platform": "facebook",
+      "status": "review_required",
+      "remote_id": "",
+      "remote_url": "",
+      "title": "Publicación de Ajuntament de Sóller Instagram",
+      "post_url": "https://www.instagram.com/p/DhqQ-pOAJhP/",
+      "source": "Ajuntament de Sóller Instagram",
+      "source_id": "watched-instagram-ajuntament_de_soller",
+      "mode": "automatic_collected",
+      "recorded_at": "2027-01-01T18:06:45.509197+00:00",
       "error": "No se pudo consultar la vista previa en Meta (RuntimeError) [code=10, subcode=None]."
     }
   ],
