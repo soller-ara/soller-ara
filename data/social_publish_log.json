@@ -18489,34 +18489,6 @@
       "error": ""
     },
     {
-      "post_id": "watch-ig-fbcae819259337a951e2",
-      "platform": "facebook",
-      "status": "review_required",
-      "remote_id": "",
-      "remote_url": "",
-      "title": "Publicación de Mes per Sóller Instagram",
-      "post_url": "https://www.instagram.com/p/DghkGgtxjb9/",
-      "source": "Mes per Sóller Instagram",
-      "source_id": "watched-instagram-mespersoller",
-      "mode": "automatic_collected",
-      "recorded_at": "2026-12-04T12:07:54.418335+00:00",
-      "error": "No se pudo consultar la vista previa en Meta (RuntimeError) [code=10, subcode=None]."
-    },
-    {
-      "post_id": "watch-ig-40d0a7fa66c46d1be597",
-      "platform": "facebook",
-      "status": "review_required",
-      "remote_id": "",
-      "remote_url": "",
-      "title": "Publicación de Poliesportiu Son Angelats",
-      "post_url": "https://www.instagram.com/p/DghW0quNR3_/",
-      "source": "Poliesportiu Son Angelats",
-      "source_id": "watched-instagram-sonangelats_soller",
-      "mode": "automatic_collected",
-      "recorded_at": "2026-12-04T12:07:54.708574+00:00",
-      "error": "No se pudo consultar la vista previa en Meta (RuntimeError) [code=10, subcode=None]."
-    },
-    {
       "post_id": "watch-ig-3af003cd5a9a26eddaa5",
       "platform": "facebook",
       "status": "review_required",
@@ -32990,6 +32962,51 @@
       "mode": "automatic_collected",
       "recorded_at": "2027-01-01T18:06:45.509197+00:00",
       "error": "No se pudo consultar la vista previa en Meta (RuntimeError) [code=10, subcode=None]."
+    },
+    {
+      "post_id": "b057adb65ac498f3a36e",
+      "platform": "facebook",
+      "status": "success",
+      "remote_id": "1384755221378998_122145931347467310",
+      "remote_url": "https://www.facebook.com/1384755221378998_122145931347467310",
+      "title": "Fin de año complejo en Sóller: Una noche de viento y fuego a más de 500 metros de altura",
+      "post_url": "https://www.ultimahora.es/sucesos/ultimas/2027/01/01/2780557/fin-ano-complejo-soller-noche-viento-fuego-mas-500-metros-altura.html",
+      "source": "Última Hora",
+      "source_id": "ultima-hora-soller",
+      "mode": "automatic_collected",
+      "recorded_at": "2027-01-01T20:54:45.614094+00:00",
+      "error": ""
+    },
+    {
+      "post_id": "b057adb65ac498f3a36e",
+      "platform": "instagram",
+      "status": "publishing",
+      "remote_id": "",
+      "remote_url": "",
+      "title": "Fin de año complejo en Sóller: Una noche de viento y fuego a más de 500 metros de altura",
+      "post_url": "https://www.ultimahora.es/sucesos/ultimas/2027/01/01/2780557/fin-ano-complejo-soller-noche-viento-fuego-mas-500-metros-altura.html",
+      "source": "Última Hora",
+      "source_id": "ultima-hora-soller",
+      "mode": "automatic_collected",
+      "recorded_at": "2027-01-01T20:55:05.814908+00:00",
+      "error": "",
+      "retry_requested": true,
+      "container_id": "18135146281905740",
+      "stage": "media_publish"
+    },
+    {
+      "post_id": "b057adb65ac498f3a36e",
+      "platform": "instagram",
+      "status": "success",
+      "remote_id": "18092637161311816",
+      "remote_url": "https://www.instagram.com/p/DhqtVNvjUx3/",
+      "title": "Fin de año complejo en Sóller: Una noche de viento y fuego a más de 500 metros de altura",
+      "post_url": "https://www.ultimahora.es/sucesos/ultimas/2027/01/01/2780557/fin-ano-complejo-soller-noche-viento-fuego-mas-500-metros-altura.html",
+      "source": "Última Hora",
+      "source_id": "ultima-hora-soller",
+      "mode": "automatic_collected",
+      "recorded_at": "2027-01-01T20:55:09.643982+00:00",
+      "error": ""
     }
   ],
   "cooldowns": {
