@@ -9916,6 +9916,27 @@
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "Quina manera de començar s’any🎄🌟❤️!! Vos esperam Diumenge 3 de gener a partir de les 17:30h a Sa Plaça amb…"
+    },
+    {
+      "id": "watch-ig-a729dc848c453364a76a",
+      "source_id": "watched-instagram-ajuntament_de_soller",
+      "source": "Ajuntament de Sóller Instagram",
+      "source_type": "social",
+      "platform": "Instagram",
+      "account": "@ajuntament_de_soller",
+      "language": "es",
+      "category": "news",
+      "locality": "Sóller",
+      "published_at": "2027-01-01T16:47:10+00:00",
+      "collected_at": "2027-01-01T18:06:05.916989+00:00",
+      "title": "Publicación de Ajuntament de Sóller Instagram",
+      "summary": "La publicación menciona: cançons, ens, duen, records, d’altres. Hora mencionada: 18.00 h.",
+      "url": "https://www.instagram.com/p/DhqQ-pOAJhP/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "image_allowed": false,
+      "watch_instagram": true,
+      "instagram_caption": "👑🎶 Hi ha cançons que ens duen records i d’altres que encara esperen convertir-s’hi. Entre retrobaments, veus que canten plegades…"
     }
   ],
   "seen": [
@@ -10406,7 +10427,8 @@
     "Dhpf2HVBFOa",
     "Dhpg3BvgNKL",
     "DhprFUVSqTH",
-    "DhqIWd4q6ub"
+    "DhqIWd4q6ub",
+    "DhqQ-pOAJhP"
   ],
   "started_at": "2026-12-03T16:56:48.333107+00:00"
 }
