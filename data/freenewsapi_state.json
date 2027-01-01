@@ -1,13 +1,19 @@
 {
   "version": 1,
   "month": "2027-01",
-  "requests_this_month": 17,
-  "credits": 0.9978824708333418,
-  "refilled_at": "2027-01-01T05:00:37.403212+00:00",
+  "requests_this_month": 20,
+  "credits": 0.993289053333342,
+  "refilled_at": "2027-01-01T06:00:31.891111+00:00",
   "queries": {
     "Sóller": {
-      "checked_at": "2027-01-01T03:43:32.088197+00:00",
+      "checked_at": "2027-01-01T06:00:31.891111+00:00",
       "results": [
+        {
+          "title": "El Azulmarino Mallorca cae de pie en la Liga Endesa tras el ascenso",
+          "url": "https://www.diariodemallorca.es/deportes/2026/12/31/azulmarino-mallorca-cae-pie-liga-137705450.html",
+          "published_at": "2026-12-31T04:59:49Z",
+          "lang": "es"
+        },
         {
           "title": "Las Sant Silvestre de Mallorca: dónde y a qué hora se corre este 31 de diciembre",
           "url": "https://www.diariodemallorca.es/deportes/2026/12/30/sant-silvestre-mallorca-hora-corre-137933653.html",
@@ -479,7 +485,7 @@
       ]
     },
     "Port de Sóller": {
-      "checked_at": "2027-01-01T03:43:32.088197+00:00",
+      "checked_at": "2027-01-01T06:00:31.891111+00:00",
       "results": [
         {
           "title": "Las Sant Silvestre de Mallorca: dónde y a qué hora se corre este 31 de diciembre",
@@ -631,8 +637,14 @@
       "results": []
     },
     "Deià": {
-      "checked_at": "2027-01-01T03:43:32.088197+00:00",
+      "checked_at": "2027-01-01T06:00:31.891111+00:00",
       "results": [
+        {
+          "title": "Los extranjeros pagan más del triple por metro cuadrado que los españoles en tres pueblos de Mallorca",
+          "url": "https://www.diariodemallorca.es/part-forana/2026/12/31/extranjeros-pagan-triple-metro-cuadrado-137908870.html",
+          "published_at": "2026-12-31T05:01:15Z",
+          "lang": "es"
+        },
         {
           "title": "El Pla teme una grave crisis hídrica en 2027 tras gastar 600.000 euros en camiones cisterna",
           "url": "https://www.diariodemallorca.es/part-forana/2026/12/30/pla-teme-grave-crisis-hidrica-137913196.html",
