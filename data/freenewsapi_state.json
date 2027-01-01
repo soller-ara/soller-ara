@@ -1,12 +1,12 @@
 {
   "version": 1,
   "month": "2027-01",
-  "requests_this_month": 5,
-  "credits": 0.9993605208333411,
-  "refilled_at": "2027-01-01T01:00:39.176872+00:00",
+  "requests_this_month": 9,
+  "credits": 0.010455444166674432,
+  "refilled_at": "2027-01-01T02:00:52.490780+00:00",
   "queries": {
     "Sóller": {
-      "checked_at": "2027-01-01T01:00:39.176872+00:00",
+      "checked_at": "2027-01-01T02:00:52.490780+00:00",
       "results": [
         {
           "title": "Las Sant Silvestre de Mallorca: dónde y a qué hora se corre este 31 de diciembre",
@@ -479,7 +479,7 @@
       ]
     },
     "Port de Sóller": {
-      "checked_at": "2027-01-01T00:00:38.025429+00:00",
+      "checked_at": "2027-01-01T02:00:52.490780+00:00",
       "results": [
         {
           "title": "Las Sant Silvestre de Mallorca: dónde y a qué hora se corre este 31 de diciembre",
@@ -631,7 +631,7 @@
       "results": []
     },
     "Deià": {
-      "checked_at": "2027-01-01T00:00:38.025429+00:00",
+      "checked_at": "2027-01-01T02:00:52.490780+00:00",
       "results": [
         {
           "title": "El Pla teme una grave crisis hídrica en 2027 tras gastar 600.000 euros en camiones cisterna",
@@ -726,7 +726,7 @@
       ]
     },
     "Deia": {
-      "checked_at": "2026-12-31T23:00:49.826041+00:00",
+      "checked_at": "2027-01-01T02:00:52.490780+00:00",
       "results": [
         {
           "title": "Maragall, el record seré",
