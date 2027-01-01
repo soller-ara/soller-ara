@@ -9790,6 +9790,27 @@
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "✨ Un any s’acaba i ens deixa moments viscuts, persones amb qui els hem compartit i records que ens acompanyaran…"
+    },
+    {
+      "id": "watch-ig-98496d01e782df81fd81",
+      "source_id": "watched-instagram-sonangelats_soller",
+      "source": "Poliesportiu Son Angelats",
+      "source_type": "social",
+      "platform": "Instagram",
+      "account": "@sonangelats_soller",
+      "language": "es",
+      "category": "sports",
+      "locality": "Sóller",
+      "published_at": "2026-12-31T23:25:41+00:00",
+      "collected_at": "2027-01-01T01:06:04.960391+00:00",
+      "title": "Publicación de Poliesportiu Son Angelats",
+      "summary": "La publicación menciona: FELIÇ, ANY, Poliesportiu, Son, Angelats.",
+      "url": "https://www.instagram.com/p/DhoZxqCubU5/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "image_allowed": false,
+      "watch_instagram": true,
+      "instagram_caption": "🎆💙 FELIÇ ANY 2027! 💙🎆 Des del Poliesportiu Son Angelats volem desitjar-vos un any nou ple de salut, felicitat i…"
     }
   ],
   "seen": [
@@ -10274,7 +10295,8 @@
     "Dhn8xKrANg5",
     "DhnGkgxoNhZ",
     "DhnTzGFgLq1",
-    "DhnbeElgvFA"
+    "DhnbeElgvFA",
+    "DhoZxqCubU5"
   ],
   "started_at": "2026-12-03T16:56:48.333107+00:00"
 }
