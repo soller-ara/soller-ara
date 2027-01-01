@@ -9895,6 +9895,27 @@
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "ESPEREM QUE EL 2027 VENGUI TAN RODAT CON AQUESTS DOS🤣 SALUT, AMOR, FELICITAT, PROSPERITAT I VISCA AL TEATRE❤️ #2027 #salut…"
+    },
+    {
+      "id": "watch-ig-bbd32b83cad5807d177a",
+      "source_id": "watched-instagram-ajuntamentdefornalutx",
+      "source": "Aj Fornalutx Instagram",
+      "source_type": "social",
+      "platform": "Instagram",
+      "account": "@ajuntamentdefornalutx",
+      "language": "es",
+      "category": "news",
+      "locality": "Sóller",
+      "published_at": "2027-01-01T15:33:31+00:00",
+      "collected_at": "2027-01-01T17:07:01.612027+00:00",
+      "title": "Publicación de Aj Fornalutx Instagram",
+      "summary": "La publicación menciona: Quina, manera, començar, s’any, Vos. Hora mencionada: 17:30h.",
+      "url": "https://www.instagram.com/p/DhqIWd4q6ub/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "image_allowed": false,
+      "watch_instagram": true,
+      "instagram_caption": "Quina manera de començar s’any🎄🌟❤️!! Vos esperam Diumenge 3 de gener a partir de les 17:30h a Sa Plaça amb…"
     }
   ],
   "seen": [
@@ -10384,7 +10405,8 @@
     "Dhpbh_9pG_k",
     "Dhpf2HVBFOa",
     "Dhpg3BvgNKL",
-    "DhprFUVSqTH"
+    "DhprFUVSqTH",
+    "DhqIWd4q6ub"
   ],
   "started_at": "2026-12-03T16:56:48.333107+00:00"
 }
