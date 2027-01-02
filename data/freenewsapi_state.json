@@ -1,9 +1,9 @@
 {
   "version": 1,
   "month": "2027-01",
-  "requests_this_month": 102,
-  "credits": 0.31473396666667597,
-  "refilled_at": "2027-01-02T09:06:57.625007+00:00",
+  "requests_this_month": 105,
+  "credits": 0.012061186666675994,
+  "refilled_at": "2027-01-02T10:00:54.417671+00:00",
   "queries": {
     "Sóller": {
       "checked_at": "2027-01-02T09:06:57.625007+00:00",
@@ -521,7 +521,7 @@
       ]
     },
     "Port de Sóller": {
-      "checked_at": "2027-01-02T08:00:39.465899+00:00",
+      "checked_at": "2027-01-02T10:00:54.417671+00:00",
       "results": [
         {
           "title": "Dónde celebrar la Nochevieja en Mallorca: fiestas, conciertos y verbenas en los pueblos para recibir 2027",
@@ -628,7 +628,7 @@
       ]
     },
     "Fornalutx": {
-      "checked_at": "2027-01-02T08:59:30.038278+00:00",
+      "checked_at": "2027-01-02T10:00:54.417671+00:00",
       "results": [
         {
           "title": "Los pueblos de Mallorca que tendrán hasta seis días seguidos de fiesta en 2027 sin pedir vacaciones",
@@ -792,7 +792,7 @@
       ]
     },
     "Deia": {
-      "checked_at": "2027-01-02T08:00:39.465899+00:00",
+      "checked_at": "2027-01-02T10:00:54.417671+00:00",
       "results": [
         {
           "title": "Maragall, el record seré",

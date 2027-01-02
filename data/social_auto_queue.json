@@ -1,6 +1,64 @@
 {
   "version": 1,
   "enabled": true,
-  "generated_at": null,
-  "entries": []
+  "generated_at": "2027-01-02T10:07:56.933770+00:00",
+  "entries": [
+    {
+      "post_id": "watch-ig-a5acb5fbba955ba0934b",
+      "title": "Publicación de Policia Local Sóller Instagram",
+      "summary": "La publicación menciona: Bon, dia, Any, cada, nostres.",
+      "source": "Policia Local Sóller Instagram",
+      "source_id": "watched-instagram-policialocaldesoller",
+      "source_type": "social",
+      "category": "news",
+      "language": "es",
+      "published_at": "2027-01-02T09:24:00+00:00",
+      "original_url": "https://www.instagram.com/p/DhsDDavsavP/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "platforms": [
+        "facebook"
+      ],
+      "image_url": "",
+      "watch_instagram": true
+    },
+    {
+      "post_id": "watch-ig-7d5a0f47cabc51b7d16c",
+      "title": "Publicación de Ajuntament de Sóller Instagram",
+      "summary": "La publicación menciona: cançons, ens, duen, records, d’altres. Hora mencionada: 18.00 h.",
+      "source": "Ajuntament de Sóller Instagram",
+      "source_id": "watched-instagram-ajuntament_de_soller",
+      "source_type": "social",
+      "category": "news",
+      "language": "es",
+      "published_at": "2027-01-02T09:15:57+00:00",
+      "original_url": "https://www.instagram.com/p/DhsCE25AVea/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "platforms": [
+        "facebook"
+      ],
+      "image_url": "",
+      "watch_instagram": true
+    },
+    {
+      "post_id": "watch-ig-1206c7aa27af0a7b3ebb",
+      "title": "Publicación de Tren de Sóller",
+      "summary": "La publicación menciona: First, Saturday, year, need, rush.",
+      "source": "Tren de Sóller",
+      "source_id": "watched-instagram-trendesoller",
+      "source_type": "social",
+      "category": "news",
+      "language": "es",
+      "published_at": "2027-01-02T09:00:05+00:00",
+      "original_url": "https://www.instagram.com/p/DhsAUQMwsax/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "platforms": [
+        "facebook"
+      ],
+      "image_url": "",
+      "watch_instagram": true
+    }
+  ]
 }
