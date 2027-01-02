@@ -1,31 +1,31 @@
 {
   "version": 1,
   "enabled": true,
-  "generated_at": "2027-01-02T08:07:20.197981+00:00",
+  "generated_at": "2027-01-02T09:05:36.296246+00:00",
   "entries": [
     {
-      "post_id": "a63efd6407226b71f8d8",
-      "title": "Sóller torna superar els 14.000 habitants i registra un creixement demogràfic de l’1,34%",
+      "post_id": "61d5416b8025f5f08a79",
+      "title": "Mallorca fire and fierce winds turn New Year's Eve into a nightmare in the mountains above Soller",
       "summary": "",
-      "source": "Sa Veu de Sóller",
-      "source_id": "sa-veu-soller",
+      "source": "Majorca Daily Bulletin · Sóller",
+      "source_id": "majorca-daily-bulletin-soller",
       "source_type": "media",
       "category": "news",
-      "language": "ca",
-      "published_at": "2027-01-02T08:00:00+00:00",
-      "original_url": "https://saveu.cat/noticies/soller-torna-superar-els-14-000-habitants-i-registra-un-creixement-demografic-de-l134/",
+      "language": "en",
+      "published_at": "2027-01-02T09:34:00+01:00",
+      "original_url": "https://www.majorcadailybulletin.com/news/local/2027/01/02/148843/mallorca-fire-and-fierce-winds-turn-new-year-eve-into-nightmare-the-mountains-above-soller.html",
       "content_policy": "headline_date_link_only",
-      "rights_status": "permission_pending",
+      "rights_status": "link_only_no_media_license",
       "platforms": [
         "facebook",
         "instagram"
       ],
-      "image_url": "https://soller-ara.github.io/soller-ara/assets/generated/social/a63efd6407226b71f8d8.jpg"
+      "image_url": "https://soller-ara.github.io/soller-ara/assets/generated/social/61d5416b8025f5f08a79.jpg"
     },
     {
-      "post_id": "9bcbef4ee60021f2ffa6",
-      "title": "Aviso. Nivel amarillo. Vientos. Sierra Tramontana",
-      "summary": "Aviso de rachas máximas de nivel amarillo de 08:00 02-01-2027 CET (UTC+1) a 23:59 02-01-2027 CET (UTC+1).",
+      "post_id": "f7f3f18310bc1ff4002b",
+      "title": "Aviso. Nivel amarillo. Costeros. Sierra Tramontana",
+      "summary": "Aviso de costeros de nivel amarillo de 08:00 02-01-2027 CET (UTC+1) a 23:59 02-01-2027 CET (UTC+1).",
       "source": "AEMET · Serra de Tramuntana",
       "source_id": "aemet-avisos-mallorca",
       "source_type": "official",
@@ -35,14 +35,14 @@
       "alert_status": "active",
       "alert_valid_from": "2027-01-02T07:00:00+00:00",
       "alert_valid_until": "2027-01-02T22:59:00+00:00",
-      "original_url": "https://www.aemet.es/documentos_d/eltiempo/prediccion/avisos/cap/Z_CAP_C_LEMM_20270102073510_AFAZ645401VIRM0223.xml",
+      "original_url": "https://www.aemet.es/documentos_d/eltiempo/prediccion/avisos/cap/Z_CAP_C_LEMM_20270102073510_AFAZ645401COCO0223.xml",
       "content_policy": "short_factual_excerpt",
       "rights_status": "reuse_authorized_with_attribution",
       "platforms": [
         "facebook",
         "instagram"
       ],
-      "image_url": "https://soller-ara.github.io/soller-ara/assets/generated/social/9bcbef4ee60021f2ffa6.jpg"
+      "image_url": "https://soller-ara.github.io/soller-ara/assets/generated/social/f7f3f18310bc1ff4002b.jpg"
     }
   ]
 }
