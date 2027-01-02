@@ -1,9 +1,9 @@
 {
   "version": 1,
   "month": "2027-01",
-  "requests_this_month": 78,
-  "credits": 0.014813985000008856,
-  "refilled_at": "2027-01-02T01:00:57.721029+00:00",
+  "requests_this_month": 80,
+  "credits": 0.7337292933333424,
+  "refilled_at": "2027-01-02T01:55:20.419399+00:00",
   "queries": {
     "Sóller": {
       "checked_at": "2027-01-02T01:00:57.721029+00:00",
@@ -497,7 +497,7 @@
       ]
     },
     "Port de Sóller": {
-      "checked_at": "2027-01-02T00:00:31.456208+00:00",
+      "checked_at": "2027-01-02T01:55:20.419399+00:00",
       "results": [
         {
           "title": "Dónde celebrar la Nochevieja en Mallorca: fiestas, conciertos y verbenas en los pueblos para recibir 2027",
@@ -655,7 +655,7 @@
       "results": []
     },
     "Deià": {
-      "checked_at": "2027-01-02T00:00:31.456208+00:00",
+      "checked_at": "2027-01-02T01:55:20.419399+00:00",
       "results": [
         {
           "title": "Cara para unos, imposible para otros",
