@@ -1,9 +1,9 @@
 {
   "version": 1,
   "month": "2027-01",
-  "requests_this_month": 105,
-  "credits": 0.012061186666675994,
-  "refilled_at": "2027-01-02T10:00:54.417671+00:00",
+  "requests_this_month": 107,
+  "credits": 0.9963573058333424,
+  "refilled_at": "2027-01-02T11:00:35.573014+00:00",
   "queries": {
     "Sóller": {
       "checked_at": "2027-01-02T09:06:57.625007+00:00",
@@ -675,11 +675,11 @@
       ]
     },
     "Biniaraix": {
-      "checked_at": "2027-01-02T08:59:30.038278+00:00",
+      "checked_at": "2027-01-02T11:00:35.573014+00:00",
       "results": []
     },
     "Deià": {
-      "checked_at": "2027-01-02T08:59:30.038278+00:00",
+      "checked_at": "2027-01-02T11:00:35.573014+00:00",
       "results": [
         {
           "title": "Cara para unos, imposible para otros",
