@@ -1,9 +1,9 @@
 {
   "version": 1,
   "month": "2027-01",
-  "requests_this_month": 87,
-  "credits": 0.0012642058333423023,
-  "refilled_at": "2027-01-02T04:00:41.461294+00:00",
+  "requests_this_month": 89,
+  "credits": 0.9960536450000088,
+  "refilled_at": "2027-01-02T05:00:35.208621+00:00",
   "queries": {
     "Sóller": {
       "checked_at": "2027-01-02T04:00:41.461294+00:00",
@@ -604,7 +604,7 @@
       ]
     },
     "Fornalutx": {
-      "checked_at": "2027-01-02T03:00:54.722545+00:00",
+      "checked_at": "2027-01-02T05:00:35.208621+00:00",
       "results": [
         {
           "title": "Los pueblos de Mallorca que tendrán hasta seis días seguidos de fiesta en 2027 sin pedir vacaciones",
@@ -651,7 +651,7 @@
       ]
     },
     "Biniaraix": {
-      "checked_at": "2027-01-02T03:00:54.722545+00:00",
+      "checked_at": "2027-01-02T05:00:35.208621+00:00",
       "results": []
     },
     "Deià": {
