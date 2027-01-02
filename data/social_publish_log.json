@@ -18533,23 +18533,6 @@
     {
       "post_id": "52cecefc4d67452e4a15",
       "platform": "instagram",
-      "status": "publishing",
-      "remote_id": "",
-      "remote_url": "",
-      "title": "Es ven el bar Can Topa del Coll de Sóller per 790 mil euros",
-      "post_url": "https://www.youtube.com/watch?v=nrUbQO9G8eY",
-      "source": "IB3 Notícies · YouTube",
-      "source_id": "youtube-ib3-noticies-soller",
-      "mode": "automatic_collected",
-      "recorded_at": "2026-12-04T15:08:21.473398+00:00",
-      "error": "",
-      "retry_requested": true,
-      "container_id": "18129886786905740",
-      "stage": "media_publish"
-    },
-    {
-      "post_id": "52cecefc4d67452e4a15",
-      "platform": "instagram",
       "status": "success",
       "remote_id": "17951641398365119",
       "remote_url": "https://www.instagram.com/p/Dgh_ZxRDyiz/",
@@ -33058,6 +33041,48 @@
       "mode": "automatic_collected",
       "recorded_at": "2027-01-02T09:06:35.985410+00:00",
       "error": ""
+    },
+    {
+      "post_id": "watch-ig-a5acb5fbba955ba0934b",
+      "platform": "facebook",
+      "status": "review_required",
+      "remote_id": "",
+      "remote_url": "",
+      "title": "Publicación de Policia Local Sóller Instagram",
+      "post_url": "https://www.instagram.com/p/DhsDDavsavP/",
+      "source": "Policia Local Sóller Instagram",
+      "source_id": "watched-instagram-policialocaldesoller",
+      "mode": "automatic_collected",
+      "recorded_at": "2027-01-02T10:08:24.867670+00:00",
+      "error": "No se pudo consultar la vista previa en Meta (RuntimeError) [code=10, subcode=None]."
+    },
+    {
+      "post_id": "watch-ig-7d5a0f47cabc51b7d16c",
+      "platform": "facebook",
+      "status": "review_required",
+      "remote_id": "",
+      "remote_url": "",
+      "title": "Publicación de Ajuntament de Sóller Instagram",
+      "post_url": "https://www.instagram.com/p/DhsCE25AVea/",
+      "source": "Ajuntament de Sóller Instagram",
+      "source_id": "watched-instagram-ajuntament_de_soller",
+      "mode": "automatic_collected",
+      "recorded_at": "2027-01-02T10:08:25.037398+00:00",
+      "error": "No se pudo consultar la vista previa en Meta (RuntimeError) [code=10, subcode=None]."
+    },
+    {
+      "post_id": "watch-ig-1206c7aa27af0a7b3ebb",
+      "platform": "facebook",
+      "status": "review_required",
+      "remote_id": "",
+      "remote_url": "",
+      "title": "Publicación de Tren de Sóller",
+      "post_url": "https://www.instagram.com/p/DhsAUQMwsax/",
+      "source": "Tren de Sóller",
+      "source_id": "watched-instagram-trendesoller",
+      "mode": "automatic_collected",
+      "recorded_at": "2027-01-02T10:08:25.265981+00:00",
+      "error": "No se pudo consultar la vista previa en Meta (RuntimeError) [code=10, subcode=None]."
     }
   ],
   "cooldowns": {
