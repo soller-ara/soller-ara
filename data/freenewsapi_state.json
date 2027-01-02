@@ -1,12 +1,12 @@
 {
   "version": 1,
   "month": "2027-01",
-  "requests_this_month": 107,
-  "credits": 0.9963573058333424,
-  "refilled_at": "2027-01-02T11:00:35.573014+00:00",
+  "requests_this_month": 110,
+  "credits": 0.9991157258333425,
+  "refilled_at": "2027-01-02T12:00:38.883118+00:00",
   "queries": {
     "Sóller": {
-      "checked_at": "2027-01-02T09:06:57.625007+00:00",
+      "checked_at": "2027-01-02T12:00:38.883118+00:00",
       "results": [
         {
           "title": "Las fuerzas del estado avivan la lucha contra el turismo de masas",
@@ -521,7 +521,7 @@
       ]
     },
     "Port de Sóller": {
-      "checked_at": "2027-01-02T10:00:54.417671+00:00",
+      "checked_at": "2027-01-02T12:00:38.883118+00:00",
       "results": [
         {
           "title": "Dónde celebrar la Nochevieja en Mallorca: fiestas, conciertos y verbenas en los pueblos para recibir 2027",
@@ -628,7 +628,7 @@
       ]
     },
     "Fornalutx": {
-      "checked_at": "2027-01-02T10:00:54.417671+00:00",
+      "checked_at": "2027-01-02T12:00:38.883118+00:00",
       "results": [
         {
           "title": "Los pueblos de Mallorca que tendrán hasta seis días seguidos de fiesta en 2027 sin pedir vacaciones",

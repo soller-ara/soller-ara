@@ -10000,6 +10000,27 @@
       "image_allowed": false,
       "watch_instagram": true,
       "instagram_caption": "Bon dia i Bon Any!! Com cada any els nostres companys han realitzat els serveis de Nit Bona i Nit…"
+    },
+    {
+      "id": "watch-ig-4eae328b497f04318e37",
+      "source_id": "watched-instagram-policialocaldesoller",
+      "source": "Policia Local Sóller Instagram",
+      "source_type": "social",
+      "platform": "Instagram",
+      "account": "@policialocaldesoller",
+      "language": "es",
+      "category": "news",
+      "locality": "Sóller",
+      "published_at": "2027-01-02T10:15:38+00:00",
+      "collected_at": "2027-01-02T12:07:01.258112+00:00",
+      "title": "Publicación de Policia Local Sóller Instagram",
+      "summary": "La publicación trata de la circulación o el aparcamiento. Referencias: Bon, dia, Facilitam, recull.",
+      "url": "https://www.instagram.com/p/DhsI9lDM7mH/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "image_allowed": false,
+      "watch_instagram": true,
+      "instagram_caption": "Bon dia!! Facilitam es recull d'algunes de les incidències més rellevants: 🚁 112 informa que un pescador ha patit una…"
     }
   ],
   "seen": [
@@ -10494,7 +10515,8 @@
     "DhqQ-pOAJhP",
     "DhsAUQMwsax",
     "DhsCE25AVea",
-    "DhsDDavsavP"
+    "DhsDDavsavP",
+    "DhsI9lDM7mH"
   ],
   "started_at": "2026-12-03T16:56:48.333107+00:00"
 }

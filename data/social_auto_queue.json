@@ -1,12 +1,31 @@
 {
   "version": 1,
   "enabled": true,
-  "generated_at": "2027-01-02T11:06:48.146198+00:00",
+  "generated_at": "2027-01-02T12:07:13.041261+00:00",
   "entries": [
     {
-      "post_id": "1350a52f269905b05d85",
-      "title": "Aviso. Nivel amarillo. Vientos. Sierra Tramontana",
-      "summary": "Aviso de rachas máximas de nivel amarillo de 11:00 02-01-2027 CET (UTC+1) a 05:59 03-01-2027 CET (UTC+1).",
+      "post_id": "970b35d629226dcc9e99",
+      "title": "Flammen in der Serra de Tramuntana: Buschbrand auf Berg bei Sóller gelöscht",
+      "summary": "",
+      "source": "Mallorca Magazin · Sóller",
+      "source_id": "mallorca-magazin-soller",
+      "source_type": "media",
+      "category": "news",
+      "language": "de",
+      "published_at": "2027-01-02T12:07:26+01:00",
+      "original_url": "https://www.mallorcamagazin.com/nachrichten/lokales/2027/01/02/162031/flammen-der-serra-tramuntana-buschbrand-auf-berg-bei-soller-geloscht.html",
+      "content_policy": "headline_date_link_only",
+      "rights_status": "link_only_no_media_license",
+      "platforms": [
+        "facebook",
+        "instagram"
+      ],
+      "image_url": "https://soller-ara.github.io/soller-ara/assets/generated/social/970b35d629226dcc9e99.jpg"
+    },
+    {
+      "post_id": "f1312b8d4dd4a46f4c17",
+      "title": "Aviso. Nivel amarillo. Costeros. Sierra Tramontana",
+      "summary": "Aviso de costeros de nivel amarillo de 11:00 02-01-2027 CET (UTC+1) a 09:59 03-01-2027 CET (UTC+1).",
       "source": "AEMET · Serra de Tramuntana",
       "source_id": "aemet-avisos-mallorca",
       "source_type": "official",
@@ -15,15 +34,34 @@
       "published_at": "2027-01-02T10:27:17+00:00",
       "alert_status": "active",
       "alert_valid_from": "2027-01-02T10:00:00+00:00",
-      "alert_valid_until": "2027-01-03T04:59:00+00:00",
-      "original_url": "https://www.aemet.es/documentos_d/eltiempo/prediccion/avisos/cap/Z_CAP_C_LEMM_20270102102717_AFAZ645401VIRM0305.xml",
+      "alert_valid_until": "2027-01-03T08:59:00+00:00",
+      "original_url": "https://www.aemet.es/documentos_d/eltiempo/prediccion/avisos/cap/Z_CAP_C_LEMM_20270102102717_AFAZ645401COCO0309.xml",
       "content_policy": "short_factual_excerpt",
       "rights_status": "reuse_authorized_with_attribution",
       "platforms": [
         "facebook",
         "instagram"
       ],
-      "image_url": "https://soller-ara.github.io/soller-ara/assets/generated/social/1350a52f269905b05d85.jpg"
+      "image_url": "https://soller-ara.github.io/soller-ara/assets/generated/social/f1312b8d4dd4a46f4c17.jpg"
+    },
+    {
+      "post_id": "watch-ig-4eae328b497f04318e37",
+      "title": "Publicación de Policia Local Sóller Instagram",
+      "summary": "La publicación trata de la circulación o el aparcamiento. Referencias: Bon, dia, Facilitam, recull.",
+      "source": "Policia Local Sóller Instagram",
+      "source_id": "watched-instagram-policialocaldesoller",
+      "source_type": "social",
+      "category": "news",
+      "language": "es",
+      "published_at": "2027-01-02T10:15:38+00:00",
+      "original_url": "https://www.instagram.com/p/DhsI9lDM7mH/",
+      "content_policy": "generated_social_summary",
+      "rights_status": "platform_embed",
+      "platforms": [
+        "facebook"
+      ],
+      "image_url": "",
+      "watch_instagram": true
     }
   ]
 }
