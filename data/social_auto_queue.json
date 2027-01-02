@@ -1,6 +1,48 @@
 {
   "version": 1,
   "enabled": true,
-  "generated_at": null,
-  "entries": []
+  "generated_at": "2027-01-02T08:07:20.197981+00:00",
+  "entries": [
+    {
+      "post_id": "a63efd6407226b71f8d8",
+      "title": "Sóller torna superar els 14.000 habitants i registra un creixement demogràfic de l’1,34%",
+      "summary": "",
+      "source": "Sa Veu de Sóller",
+      "source_id": "sa-veu-soller",
+      "source_type": "media",
+      "category": "news",
+      "language": "ca",
+      "published_at": "2027-01-02T08:00:00+00:00",
+      "original_url": "https://saveu.cat/noticies/soller-torna-superar-els-14-000-habitants-i-registra-un-creixement-demografic-de-l134/",
+      "content_policy": "headline_date_link_only",
+      "rights_status": "permission_pending",
+      "platforms": [
+        "facebook",
+        "instagram"
+      ],
+      "image_url": "https://soller-ara.github.io/soller-ara/assets/generated/social/a63efd6407226b71f8d8.jpg"
+    },
+    {
+      "post_id": "9bcbef4ee60021f2ffa6",
+      "title": "Aviso. Nivel amarillo. Vientos. Sierra Tramontana",
+      "summary": "Aviso de rachas máximas de nivel amarillo de 08:00 02-01-2027 CET (UTC+1) a 23:59 02-01-2027 CET (UTC+1).",
+      "source": "AEMET · Serra de Tramuntana",
+      "source_id": "aemet-avisos-mallorca",
+      "source_type": "official",
+      "category": "alerts",
+      "language": "es",
+      "published_at": "2027-01-02T07:35:10+00:00",
+      "alert_status": "active",
+      "alert_valid_from": "2027-01-02T07:00:00+00:00",
+      "alert_valid_until": "2027-01-02T22:59:00+00:00",
+      "original_url": "https://www.aemet.es/documentos_d/eltiempo/prediccion/avisos/cap/Z_CAP_C_LEMM_20270102073510_AFAZ645401VIRM0223.xml",
+      "content_policy": "short_factual_excerpt",
+      "rights_status": "reuse_authorized_with_attribution",
+      "platforms": [
+        "facebook",
+        "instagram"
+      ],
+      "image_url": "https://soller-ara.github.io/soller-ara/assets/generated/social/9bcbef4ee60021f2ffa6.jpg"
+    }
+  ]
 }
