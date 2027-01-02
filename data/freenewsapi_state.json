@@ -1,13 +1,37 @@
 {
   "version": 1,
   "month": "2027-01",
-  "requests_this_month": 89,
-  "credits": 0.9960536450000088,
-  "refilled_at": "2027-01-02T05:00:35.208621+00:00",
+  "requests_this_month": 92,
+  "credits": 0.995727307500009,
+  "refilled_at": "2027-01-02T06:00:34.817016+00:00",
   "queries": {
     "Sóller": {
-      "checked_at": "2027-01-02T04:00:41.461294+00:00",
+      "checked_at": "2027-01-02T06:00:34.817016+00:00",
       "results": [
+        {
+          "title": "Las fuerzas del estado avivan la lucha contra el turismo de masas",
+          "url": "https://www.diariodemallorca.es/mallorca/2027/01/01/fuerzas-avivan-lucha-turismo-masas-137816352.html",
+          "published_at": "2027-01-01T05:00:52Z",
+          "lang": "es"
+        },
+        {
+          "title": "Así es Escorca, el único municipio de Mallorca que pierde población en diez años",
+          "url": "https://www.diariodemallorca.es/mallorca/2027/01/01/escorca-unico-municipio-mallorca-pierde-137955366.html",
+          "published_at": "2027-01-01T05:00:49Z",
+          "lang": "es"
+        },
+        {
+          "title": "Los pueblos de Mallorca que más población han ganado en los últimos diez años: consulta el ranking de los 53 municipios",
+          "url": "https://www.diariodemallorca.es/mallorca/2027/01/01/pueblos-mallorca-poblacion-han-ganado-137933385.html",
+          "published_at": "2027-01-01T05:00:48Z",
+          "lang": "es"
+        },
+        {
+          "title": "La recogida de basuras y la limpieza viaria cuestan casi 7.000 euros diarios en Sóller",
+          "url": "https://www.diariodemallorca.es/part-forana/2027/01/01/recogida-basuras-limpieza-viaria-cuestan-137941640.html",
+          "published_at": "2027-01-01T05:00:43Z",
+          "lang": "es"
+        },
         {
           "title": "¿El 12 de septiembre o el 31 de diciembre? Por qué Mallorca tiene dos fechas para celebrar su Diada",
           "url": "https://www.diariodemallorca.es/mallorca/2026/12/31/12-septiembre-o-31-diciembre-diada-mallorca-dvl-137952784.html",
@@ -497,7 +521,7 @@
       ]
     },
     "Port de Sóller": {
-      "checked_at": "2027-01-02T04:00:41.461294+00:00",
+      "checked_at": "2027-01-02T06:00:34.817016+00:00",
       "results": [
         {
           "title": "Dónde celebrar la Nochevieja en Mallorca: fiestas, conciertos y verbenas en los pueblos para recibir 2027",
@@ -768,7 +792,7 @@
       ]
     },
     "Deia": {
-      "checked_at": "2027-01-02T03:00:54.722545+00:00",
+      "checked_at": "2027-01-02T06:00:34.817016+00:00",
       "results": [
         {
           "title": "Maragall, el record seré",
