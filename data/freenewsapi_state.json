@@ -1,9 +1,9 @@
 {
   "version": 1,
   "month": "2027-01",
-  "requests_this_month": 114,
-  "credits": 0.01299745333334279,
-  "refilled_at": "2027-01-02T13:00:55.541191+00:00",
+  "requests_this_month": 116,
+  "credits": 1.0003972600000095,
+  "refilled_at": "2027-01-02T14:00:40.420959+00:00",
   "queries": {
     "Sóller": {
       "checked_at": "2027-01-02T13:00:55.541191+00:00",
@@ -521,7 +521,7 @@
       ]
     },
     "Port de Sóller": {
-      "checked_at": "2027-01-02T12:00:38.883118+00:00",
+      "checked_at": "2027-01-02T14:00:40.420959+00:00",
       "results": [
         {
           "title": "Dónde celebrar la Nochevieja en Mallorca: fiestas, conciertos y verbenas en los pueblos para recibir 2027",
@@ -628,7 +628,7 @@
       ]
     },
     "Fornalutx": {
-      "checked_at": "2027-01-02T12:00:38.883118+00:00",
+      "checked_at": "2027-01-02T14:00:40.420959+00:00",
       "results": [
         {
           "title": "Los pueblos de Mallorca que tendrán hasta seis días seguidos de fiesta en 2027 sin pedir vacaciones",
