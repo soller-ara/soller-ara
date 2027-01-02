@@ -1,12 +1,12 @@
 {
   "version": 1,
   "month": "2027-01",
-  "requests_this_month": 101,
-  "credits": 0.9417450258333426,
-  "refilled_at": "2027-01-02T08:59:30.038278+00:00",
+  "requests_this_month": 102,
+  "credits": 0.31473396666667597,
+  "refilled_at": "2027-01-02T09:06:57.625007+00:00",
   "queries": {
     "Sóller": {
-      "checked_at": "2027-01-02T08:00:39.465899+00:00",
+      "checked_at": "2027-01-02T09:06:57.625007+00:00",
       "results": [
         {
           "title": "Las fuerzas del estado avivan la lucha contra el turismo de masas",

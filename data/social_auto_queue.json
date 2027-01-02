@@ -1,48 +1,6 @@
 {
   "version": 1,
   "enabled": true,
-  "generated_at": "2027-01-02T09:05:36.296246+00:00",
-  "entries": [
-    {
-      "post_id": "61d5416b8025f5f08a79",
-      "title": "Mallorca fire and fierce winds turn New Year's Eve into a nightmare in the mountains above Soller",
-      "summary": "",
-      "source": "Majorca Daily Bulletin · Sóller",
-      "source_id": "majorca-daily-bulletin-soller",
-      "source_type": "media",
-      "category": "news",
-      "language": "en",
-      "published_at": "2027-01-02T09:34:00+01:00",
-      "original_url": "https://www.majorcadailybulletin.com/news/local/2027/01/02/148843/mallorca-fire-and-fierce-winds-turn-new-year-eve-into-nightmare-the-mountains-above-soller.html",
-      "content_policy": "headline_date_link_only",
-      "rights_status": "link_only_no_media_license",
-      "platforms": [
-        "facebook",
-        "instagram"
-      ],
-      "image_url": "https://soller-ara.github.io/soller-ara/assets/generated/social/61d5416b8025f5f08a79.jpg"
-    },
-    {
-      "post_id": "f7f3f18310bc1ff4002b",
-      "title": "Aviso. Nivel amarillo. Costeros. Sierra Tramontana",
-      "summary": "Aviso de costeros de nivel amarillo de 08:00 02-01-2027 CET (UTC+1) a 23:59 02-01-2027 CET (UTC+1).",
-      "source": "AEMET · Serra de Tramuntana",
-      "source_id": "aemet-avisos-mallorca",
-      "source_type": "official",
-      "category": "alerts",
-      "language": "es",
-      "published_at": "2027-01-02T07:35:10+00:00",
-      "alert_status": "active",
-      "alert_valid_from": "2027-01-02T07:00:00+00:00",
-      "alert_valid_until": "2027-01-02T22:59:00+00:00",
-      "original_url": "https://www.aemet.es/documentos_d/eltiempo/prediccion/avisos/cap/Z_CAP_C_LEMM_20270102073510_AFAZ645401COCO0223.xml",
-      "content_policy": "short_factual_excerpt",
-      "rights_status": "reuse_authorized_with_attribution",
-      "platforms": [
-        "facebook",
-        "instagram"
-      ],
-      "image_url": "https://soller-ara.github.io/soller-ara/assets/generated/social/f7f3f18310bc1ff4002b.jpg"
-    }
-  ]
+  "generated_at": null,
+  "entries": []
 }
