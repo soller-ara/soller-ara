@@ -1,9 +1,9 @@
 {
   "version": 1,
   "month": "2027-01",
-  "requests_this_month": 92,
-  "credits": 0.995727307500009,
-  "refilled_at": "2027-01-02T06:00:34.817016+00:00",
+  "requests_this_month": 95,
+  "credits": 0.9945644675000094,
+  "refilled_at": "2027-01-02T07:00:33.421608+00:00",
   "queries": {
     "Sóller": {
       "checked_at": "2027-01-02T06:00:34.817016+00:00",
@@ -628,7 +628,7 @@
       ]
     },
     "Fornalutx": {
-      "checked_at": "2027-01-02T05:00:35.208621+00:00",
+      "checked_at": "2027-01-02T07:00:33.421608+00:00",
       "results": [
         {
           "title": "Los pueblos de Mallorca que tendrán hasta seis días seguidos de fiesta en 2027 sin pedir vacaciones",
@@ -675,11 +675,11 @@
       ]
     },
     "Biniaraix": {
-      "checked_at": "2027-01-02T05:00:35.208621+00:00",
+      "checked_at": "2027-01-02T07:00:33.421608+00:00",
       "results": []
     },
     "Deià": {
-      "checked_at": "2027-01-02T04:00:41.461294+00:00",
+      "checked_at": "2027-01-02T07:00:33.421608+00:00",
       "results": [
         {
           "title": "Cara para unos, imposible para otros",
