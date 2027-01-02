@@ -18561,23 +18561,6 @@
     {
       "post_id": "3cc4b38d081ec4d301fe",
       "platform": "instagram",
-      "status": "publishing",
-      "remote_id": "",
-      "remote_url": "",
-      "title": "IB3N | Es ven el bar Can Topa del Coll de Sóller per 790 mil euros",
-      "post_url": "https://ib3.org/es-ven-el-bar-can-topa-del-coll-de-soller-per-790-mil-euros",
-      "source": "IB3 Notícies",
-      "source_id": "ib3-noticies-soller",
-      "mode": "automatic_collected",
-      "recorded_at": "2026-12-04T15:08:45.085205+00:00",
-      "error": "",
-      "retry_requested": true,
-      "container_id": "18129886864905740",
-      "stage": "media_publish"
-    },
-    {
-      "post_id": "3cc4b38d081ec4d301fe",
-      "platform": "instagram",
       "status": "success",
       "remote_id": "17970919074237829",
       "remote_url": "https://www.instagram.com/p/Dgh_c2hDhMo/",
@@ -18588,20 +18571,6 @@
       "mode": "automatic_collected",
       "recorded_at": "2026-12-04T15:08:48.997293+00:00",
       "error": ""
-    },
-    {
-      "post_id": "watch-ig-313f797e638ee0a1ae0b",
-      "platform": "facebook",
-      "status": "review_required",
-      "remote_id": "",
-      "remote_url": "",
-      "title": "Publicación de Setmanari Sóller Instagram",
-      "post_url": "https://www.instagram.com/p/DghY4YXMG3-/",
-      "source": "Setmanari Sóller Instagram",
-      "source_id": "watched-instagram-setmanarisoller",
-      "mode": "automatic_collected",
-      "recorded_at": "2026-12-04T15:08:49.285157+00:00",
-      "error": "No se pudo consultar la vista previa en Meta (RuntimeError) [code=10, subcode=None]."
     },
     {
       "post_id": "watch-ig-09cd111318123efc3881",
@@ -33083,6 +33052,51 @@
       "mode": "automatic_collected",
       "recorded_at": "2027-01-02T10:08:25.265981+00:00",
       "error": "No se pudo consultar la vista previa en Meta (RuntimeError) [code=10, subcode=None]."
+    },
+    {
+      "post_id": "1350a52f269905b05d85",
+      "platform": "facebook",
+      "status": "success",
+      "remote_id": "1384755221378998_122146077207467310",
+      "remote_url": "https://www.facebook.com/1384755221378998_122146077207467310",
+      "title": "Aviso. Nivel amarillo. Vientos. Sierra Tramontana",
+      "post_url": "https://www.aemet.es/documentos_d/eltiempo/prediccion/avisos/cap/Z_CAP_C_LEMM_20270102102717_AFAZ645401VIRM0305.xml",
+      "source": "AEMET · Serra de Tramuntana",
+      "source_id": "aemet-avisos-mallorca",
+      "mode": "automatic_collected",
+      "recorded_at": "2027-01-02T11:07:18.056866+00:00",
+      "error": ""
+    },
+    {
+      "post_id": "1350a52f269905b05d85",
+      "platform": "instagram",
+      "status": "publishing",
+      "remote_id": "",
+      "remote_url": "",
+      "title": "Aviso. Nivel amarillo. Vientos. Sierra Tramontana",
+      "post_url": "https://www.aemet.es/documentos_d/eltiempo/prediccion/avisos/cap/Z_CAP_C_LEMM_20270102102717_AFAZ645401VIRM0305.xml",
+      "source": "AEMET · Serra de Tramuntana",
+      "source_id": "aemet-avisos-mallorca",
+      "mode": "automatic_collected",
+      "recorded_at": "2027-01-02T11:07:27.984070+00:00",
+      "error": "",
+      "retry_requested": true,
+      "container_id": "18135236308905740",
+      "stage": "media_publish"
+    },
+    {
+      "post_id": "1350a52f269905b05d85",
+      "platform": "instagram",
+      "status": "success",
+      "remote_id": "18109475564659080",
+      "remote_url": "https://www.instagram.com/p/DhsO46eIJQ8/",
+      "title": "Aviso. Nivel amarillo. Vientos. Sierra Tramontana",
+      "post_url": "https://www.aemet.es/documentos_d/eltiempo/prediccion/avisos/cap/Z_CAP_C_LEMM_20270102102717_AFAZ645401VIRM0305.xml",
+      "source": "AEMET · Serra de Tramuntana",
+      "source_id": "aemet-avisos-mallorca",
+      "mode": "automatic_collected",
+      "recorded_at": "2027-01-02T11:07:32.172433+00:00",
+      "error": ""
     }
   ],
   "cooldowns": {
