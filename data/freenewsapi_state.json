@@ -1,12 +1,12 @@
 {
   "version": 1,
   "month": "2027-01",
-  "requests_this_month": 110,
-  "credits": 0.9991157258333425,
-  "refilled_at": "2027-01-02T12:00:38.883118+00:00",
+  "requests_this_month": 114,
+  "credits": 0.01299745333334279,
+  "refilled_at": "2027-01-02T13:00:55.541191+00:00",
   "queries": {
     "Sóller": {
-      "checked_at": "2027-01-02T12:00:38.883118+00:00",
+      "checked_at": "2027-01-02T13:00:55.541191+00:00",
       "results": [
         {
           "title": "Las fuerzas del estado avivan la lucha contra el turismo de masas",
@@ -675,11 +675,11 @@
       ]
     },
     "Biniaraix": {
-      "checked_at": "2027-01-02T11:00:35.573014+00:00",
+      "checked_at": "2027-01-02T13:00:55.541191+00:00",
       "results": []
     },
     "Deià": {
-      "checked_at": "2027-01-02T11:00:35.573014+00:00",
+      "checked_at": "2027-01-02T13:00:55.541191+00:00",
       "results": [
         {
           "title": "Cara para unos, imposible para otros",
@@ -792,7 +792,7 @@
       ]
     },
     "Deia": {
-      "checked_at": "2027-01-02T10:00:54.417671+00:00",
+      "checked_at": "2027-01-02T13:00:55.541191+00:00",
       "results": [
         {
           "title": "Maragall, el record seré",
